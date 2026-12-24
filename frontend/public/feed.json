@@ -1,4 +1,1181 @@
 {
-  "generated_at": null,
-  "items": []
+  "generated_at": "2026-12-24T18:28:26.628510+00:00",
+  "items": [
+    {
+      "id": "hn:51039205",
+      "external_id": "hn:51039205",
+      "source": "hackernews",
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "discussion_url": "https://news.ycombinator.com/item?id=51039205",
+      "author": "Bluestein",
+      "source_meta": {
+        "points": 367,
+        "comments": 104
+      },
+      "tldr_bullets": [
+        "Merry Christmas thread with UM66T melody ROM dump",
+        "Reverse-engineered 1980s chip playing Christmas tunes",
+        "Delightful hardware nostalgia from HN community"
+      ],
+      "tags": [
+        "Systems",
+        "Algorithms"
+      ],
+      "difficulty": "intermediate",
+      "score": 82.88,
+      "published_at": "2026-12-24T15:58:26+00:00"
+    },
+    {
+      "id": "hn:51039008",
+      "external_id": "hn:51039008",
+      "source": "hackernews",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51039008",
+      "author": "trollied",
+      "source_meta": {
+        "points": 226,
+        "comments": 99
+      },
+      "tldr_bullets": [
+        "Arm Hackintosh with Metal driver for AMD RDNA3 GPUs",
+        "Running macOS on non-Apple Arm hardware",
+        "Deep graphics-driver and platform hackery"
+      ],
+      "tags": [
+        "Systems"
+      ],
+      "difficulty": "advanced",
+      "score": 77.26,
+      "published_at": "2026-12-24T15:42:51+00:00"
+    },
+    {
+      "id": "hn:51036170",
+      "external_id": "hn:51036170",
+      "source": "hackernews",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "discussion_url": "https://news.ycombinator.com/item?id=51036170",
+      "author": "theanonymousone",
+      "source_meta": {
+        "points": 846,
+        "comments": 501
+      },
+      "tldr_bullets": [
+        "Nvidia reportedly becoming a frontier AI model company",
+        "Shift beyond chips into model development",
+        "Major implications for AI infrastructure competition"
+      ],
+      "tags": [
+        "AI/ML",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 97.73,
+      "published_at": "2026-12-24T11:33:09+00:00"
+    },
+    {
+      "id": "hn:51036098",
+      "external_id": "hn:51036098",
+      "source": "hackernews",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51036098",
+      "author": "jacquesm",
+      "source_meta": {
+        "points": 363,
+        "comments": 849
+      },
+      "tldr_bullets": [
+        "Dutch court orders Meta to halt smart-glasses sales",
+        "Privacy litigation over wearable cameras",
+        "849 HN comments; regulatory risk for wearables"
+      ],
+      "tags": [
+        "Security",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 90.02,
+      "published_at": "2026-12-24T11:23:22+00:00"
+    },
+    {
+      "id": "hn:51035653",
+      "external_id": "hn:51035653",
+      "source": "hackernews",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51035653",
+      "author": "giuliomagnifico",
+      "source_meta": {
+        "points": 162,
+        "comments": 76
+      },
+      "tldr_bullets": [
+        "New tech diagnoses four deadly diseases within an hour",
+        "Uses little blood, per Notre Dame report",
+        "Potential for faster point-of-care diagnostics"
+      ],
+      "tags": [
+        "AI/ML"
+      ],
+      "difficulty": "beginner",
+      "score": 72.61,
+      "published_at": "2026-12-24T10:20:46+00:00"
+    },
+    {
+      "id": "hn:51034783",
+      "external_id": "hn:51034783",
+      "source": "hackernews",
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "discussion_url": "https://news.ycombinator.com/item?id=51034783",
+      "author": "mnkypete",
+      "source_meta": {
+        "points": 243,
+        "comments": 87
+      },
+      "tldr_bullets": [
+        "Samsung moves SmartThings API behind paywall",
+        "Impacts Home Assistant integrations",
+        "Another smart-home platform closing open access"
+      ],
+      "tags": [
+        "DevOps",
+        "Web"
+      ],
+      "difficulty": "beginner",
+      "score": 77.63,
+      "published_at": "2026-12-24T08:12:25+00:00"
+    },
+    {
+      "id": "hn:51033885",
+      "external_id": "hn:51033885",
+      "source": "hackernews",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51033885",
+      "author": "thrtythreeforty",
+      "source_meta": {
+        "points": 635,
+        "comments": 297
+      },
+      "tldr_bullets": [
+        "Neutrino-2: 26B reasoning model in 4.8 GB",
+        "Frontier-level reasoning at small footprint",
+        "Relevant for local inference and edge deployment"
+      ],
+      "tags": [
+        "AI/ML",
+        "Systems"
+      ],
+      "difficulty": "advanced",
+      "score": 92.68,
+      "published_at": "2026-12-24T06:01:58+00:00"
+    },
+    {
+      "id": "hn:51030873",
+      "external_id": "hn:51030873",
+      "source": "hackernews",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51030873",
+      "author": "seizethecheese",
+      "source_meta": {
+        "points": 615,
+        "comments": 281
+      },
+      "tldr_bullets": [
+        "Humorous benchmark of model condescension: Opus 5.6 vs 5.5",
+        "Measures tone quirks benchmarks usually ignore",
+        "Reminder that UX quality is not just capability"
+      ],
+      "tags": [
+        "AI/ML"
+      ],
+      "difficulty": "beginner",
+      "score": 92.13,
+      "published_at": "2026-12-23T23:53:32+00:00"
+    },
+    {
+      "id": "hn:51030851",
+      "external_id": "hn:51030851",
+      "source": "hackernews",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "discussion_url": "https://news.ycombinator.com/item?id=51030851",
+      "author": "gmays",
+      "source_meta": {
+        "points": 483,
+        "comments": 175
+      },
+      "tldr_bullets": [
+        "Neon vs Opus comparison beyond standard benchmarks",
+        "Measures qualities benchmarks cannot capture",
+        "Useful read on real-world model evaluation"
+      ],
+      "tags": [
+        "AI/ML"
+      ],
+      "difficulty": "intermediate",
+      "score": 87.77,
+      "published_at": "2026-12-23T23:51:07+00:00"
+    },
+    {
+      "id": "hn:51026332",
+      "external_id": "hn:51026332",
+      "source": "hackernews",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51026332",
+      "author": "hubraumhugo",
+      "source_meta": {
+        "points": 481,
+        "comments": 231
+      },
+      "tldr_bullets": [
+        "Dashboard tracking HN sentiment on AI labs and models",
+        "Visualizes community perception over time",
+        "Fun meta-signal, not a capability benchmark"
+      ],
+      "tags": [
+        "AI/ML",
+        "Web"
+      ],
+      "difficulty": "beginner",
+      "score": 88.68,
+      "published_at": "2026-12-23T17:46:50+00:00"
+    },
+    {
+      "id": "hn:51025885",
+      "external_id": "hn:51025885",
+      "source": "hackernews",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51025885",
+      "author": "samwho",
+      "source_meta": {
+        "points": 1273,
+        "comments": 162
+      },
+      "tldr_bullets": [
+        "Shellvetica: a playful shell-themed web experience",
+        "Top HN story with 1273 points",
+        "Lightweight creative coding worth a quick look"
+      ],
+      "tags": [
+        "Web",
+        "Frontend"
+      ],
+      "difficulty": "beginner",
+      "score": 98.43,
+      "published_at": "2026-12-23T17:13:48+00:00"
+    },
+    {
+      "id": "hn:51020661",
+      "external_id": "hn:51020661",
+      "source": "hackernews",
+      "title": "The Langlands Lab",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51020661",
+      "author": "mathgenius",
+      "source_meta": {
+        "points": 169,
+        "comments": 79
+      },
+      "tldr_bullets": [
+        "The Langlands Lab: mathematics meets formalization",
+        "From the Xena Project blog",
+        "For readers interested in proof assistants"
+      ],
+      "tags": [
+        "Algorithms",
+        "Career"
+      ],
+      "difficulty": "advanced",
+      "score": 73.22,
+      "published_at": "2026-12-23T09:36:47+00:00"
+    },
+    {
+      "id": "hn:51011477",
+      "external_id": "hn:51011477",
+      "source": "hackernews",
+      "title": "New Inkling Interaction Model",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51011477",
+      "author": "maxall4",
+      "source_meta": {
+        "points": 181,
+        "comments": 34
+      },
+      "tldr_bullets": [
+        "Thinking Machines introduces Inkling interaction model",
+        "New approach to human-AI interaction",
+        "Worth watching for interface design direction"
+      ],
+      "tags": [
+        "AI/ML",
+        "Frontend"
+      ],
+      "difficulty": "intermediate",
+      "score": 71.11,
+      "published_at": "2026-12-22T19:03:56+00:00"
+    },
+    {
+      "id": "hn:51010247",
+      "external_id": "hn:51010247",
+      "source": "hackernews",
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "discussion_url": "https://news.ycombinator.com/item?id=51010247",
+      "author": "rbanffy",
+      "source_meta": {
+        "points": 273,
+        "comments": 185
+      },
+      "tldr_bullets": [
+        "PalmPilot retrospective: rich software, no app store",
+        "Open distribution enabled a vibrant app ecosystem",
+        "Lessons for today's gated mobile platforms"
+      ],
+      "tags": [
+        "Career",
+        "Systems"
+      ],
+      "difficulty": "beginner",
+      "score": 81.54,
+      "published_at": "2026-12-22T17:40:08+00:00"
+    },
+    {
+      "id": "hn:50999769",
+      "external_id": "hn:50999769",
+      "source": "hackernews",
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=50999769",
+      "author": "carnevalem",
+      "source_meta": {
+        "points": 861,
+        "comments": 1237
+      },
+      "tldr_bullets": [
+        "Essay arguing software is entering a singularity phase",
+        "AI tooling compounding developer output and capability",
+        "Heavily discussed: 861 points, 1237 comments on HN"
+      ],
+      "tags": [
+        "AI/ML",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 100.0,
+      "published_at": "2026-12-22T00:22:44+00:00"
+    },
+    {
+      "id": "gh:1505220364",
+      "external_id": "gh:1505220364",
+      "source": "github",
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "discussion_url": "https://github.com/21ar/open-ui",
+      "author": "21ar",
+      "source_meta": {
+        "stars": 4120,
+        "forks": 423,
+        "language": "Python",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "Curated collection of real-world UI interactions",
+        "Motion patterns and design guides included",
+        "Practical inspiration for frontend polish"
+      ],
+      "tags": [
+        "Frontend",
+        "Web"
+      ],
+      "difficulty": "beginner",
+      "score": 86.76,
+      "published_at": "2026-12-21T06:15:06Z"
+    },
+    {
+      "id": "gh:1503764845",
+      "external_id": "gh:1503764845",
+      "source": "github",
+      "title": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "discussion_url": "https://github.com/PycKamil/skyfall",
+      "author": "PycKamil",
+      "source_meta": {
+        "stars": 2552,
+        "forks": 157,
+        "language": "Swift",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "Local-first macOS computer-use agent",
+        "Powered by Gemma and Apple Core AI on-device",
+        "Proposes actions without sending data to cloud"
+      ],
+      "tags": [
+        "AI/ML",
+        "Security"
+      ],
+      "difficulty": "advanced",
+      "score": 81.77,
+      "published_at": "2026-12-19T22:45:06Z"
+    },
+    {
+      "id": "gh:1503277210",
+      "external_id": "gh:1503277210",
+      "source": "github",
+      "title": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "discussion_url": "https://github.com/the-shop/mitnc",
+      "author": "the-shop",
+      "source_meta": {
+        "stars": 24015,
+        "forks": 676,
+        "language": "Unknown",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "MIT-style license excluding Anthropic from its permissive terms",
+        "Raises questions about license discrimination and enforceability",
+        "Check compatibility before adopting in open-source projects"
+      ],
+      "tags": [
+        "Open Source",
+        "Career"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2026-12-19T13:24:49Z"
+    },
+    {
+      "id": "gh:1502548912",
+      "external_id": "gh:1502548912",
+      "source": "github",
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "discussion_url": "https://github.com/Bndrwe/bob",
+      "author": "Bndrwe",
+      "source_meta": {
+        "stars": 3793,
+        "forks": 338,
+        "language": "Python",
+        "topics": [
+          "3d",
+          "agents",
+          "ai-agents",
+          "cad",
+          "llm-tools"
+        ]
+      },
+      "tldr_bullets": [
+        "3D modeling and rendering engine built for AI agents",
+        "Single 1.16 MB Python file, no dependencies",
+        "MCP and LLM-tool friendly CAD workflows"
+      ],
+      "tags": [
+        "Python",
+        "AI/ML"
+      ],
+      "difficulty": "advanced",
+      "score": 85.9,
+      "published_at": "2026-12-18T20:56:48Z"
+    },
+    {
+      "id": "gh:1493371032",
+      "external_id": "gh:1493371032",
+      "source": "github",
+      "title": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "discussion_url": "https://github.com/anomalyco/blood",
+      "author": "anomalyco",
+      "source_meta": {
+        "stars": 9255,
+        "forks": 315,
+        "language": "C",
+        "topics": [
+          "blood",
+          "cli",
+          "compiler",
+          "programming-language",
+          "refinement-types"
+        ]
+      },
+      "tldr_bullets": [
+        "New C-implemented language promising extreme speed",
+        "Refinement types and systems-programming focus",
+        "Early-stage; watch design tradeoffs and maturity"
+      ],
+      "tags": [
+        "Systems",
+        "Algorithms"
+      ],
+      "difficulty": "advanced",
+      "score": 95.19,
+      "published_at": "2026-12-12T01:26:58Z"
+    },
+    {
+      "id": "gh:1490952445",
+      "external_id": "gh:1490952445",
+      "source": "github",
+      "title": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "discussion_url": "https://github.com/future-agi/omega",
+      "author": "future-agi",
+      "source_meta": {
+        "stars": 4489,
+        "forks": 113,
+        "language": "TypeScript",
+        "topics": [
+          "agent-framework",
+          "ai-agents",
+          "autonomous-agents",
+          "mcp",
+          "multi-agent"
+        ]
+      },
+      "tldr_bullets": [
+        "Framework for long-running autonomous agent teams",
+        "Self-improving, multi-agent, MCP support",
+        "Apache 2.0; evaluate reliability claims carefully"
+      ],
+      "tags": [
+        "AI/ML",
+        "TypeScript",
+        "Architecture"
+      ],
+      "difficulty": "advanced",
+      "score": 87.65,
+      "published_at": "2026-12-10T07:24:56Z"
+    },
+    {
+      "id": "gh:1461522454",
+      "external_id": "gh:1461522454",
+      "source": "github",
+      "title": "HuhDept/WinRust",
+      "url": "https://github.com/HuhDept/WinRust",
+      "discussion_url": "https://github.com/HuhDept/WinRust",
+      "author": "HuhDept",
+      "source_meta": {
+        "stars": 12931,
+        "forks": 759,
+        "language": "Rust",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "Windows shell replacement written in Rust",
+        "Taskbar, file manager, NTFS search, task manager included",
+        "Single installer; ambitious systems-level desktop project"
+      ],
+      "tags": [
+        "Rust",
+        "Systems"
+      ],
+      "difficulty": "advanced",
+      "score": 98.68,
+      "published_at": "2026-11-17T14:27:06Z"
+    },
+    {
+      "id": "gh:1442385098",
+      "external_id": "gh:1442385098",
+      "source": "github",
+      "title": "expo/exact",
+      "url": "https://github.com/expo/exact",
+      "discussion_url": "https://github.com/expo/exact",
+      "author": "expo",
+      "source_meta": {
+        "stars": 6430,
+        "forks": 261,
+        "language": "Rust",
+        "topics": [
+          "ai-agents",
+          "appkit",
+          "coding-agents",
+          "cross-platform",
+          "css"
+        ]
+      },
+      "tldr_bullets": [
+        "Rust-based cross-platform app framework, agent-native",
+        "Targets web, iOS, macOS, Android and Linux",
+        "High-performance alternative in crowded cross-platform space"
+      ],
+      "tags": [
+        "Rust",
+        "Frontend",
+        "Architecture"
+      ],
+      "difficulty": "advanced",
+      "score": 91.4,
+      "published_at": "2026-11-02T01:29:01Z"
+    },
+    {
+      "id": "gh:1432967563",
+      "external_id": "gh:1432967563",
+      "source": "github",
+      "title": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "discussion_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "author": "ccch1mneyyy",
+      "source_meta": {
+        "stars": 75128,
+        "forks": 3084,
+        "language": "Dart",
+        "topics": [
+          "ai-agent",
+          "android",
+          "android-app",
+          "coding-agent",
+          "deepseek"
+        ]
+      },
+      "tldr_bullets": [
+        "Run and remote-control coding agents from your phone",
+        "Supports DeepSeek Harness, Claude Code, Codex, Antigravity",
+        "Pocket-sized agent supervision for Android"
+      ],
+      "tags": [
+        "AI/ML",
+        "Frontend"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2026-10-25T08:09:52Z"
+    },
+    {
+      "id": "gh:1413549354",
+      "external_id": "gh:1413549354",
+      "source": "github",
+      "title": "opengeos/RustGIS",
+      "url": "https://github.com/opengeos/RustGIS",
+      "discussion_url": "https://github.com/opengeos/RustGIS",
+      "author": "opengeos",
+      "source_meta": {
+        "stars": 3629,
+        "forks": 564,
+        "language": "Rust",
+        "topics": [
+          "geospatial",
+          "gis",
+          "remote-sensing",
+          "rust",
+          "rust-lang"
+        ]
+      },
+      "tldr_bullets": [
+        "Fast open-source GIS written in pure Rust",
+        "Geospatial tooling without heavy dependencies",
+        "Promising for performance-sensitive mapping work"
+      ],
+      "tags": [
+        "Rust",
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 85.44,
+      "published_at": "2026-10-10T18:45:41Z"
+    },
+    {
+      "id": "gh:1385776214",
+      "external_id": "gh:1385776214",
+      "source": "github",
+      "title": "Droid-Deck/DroidDeck",
+      "url": "https://github.com/Droid-Deck/DroidDeck",
+      "discussion_url": "https://github.com/Droid-Deck/DroidDeck",
+      "author": "Droid-Deck",
+      "source_meta": {
+        "stars": 25759,
+        "forks": 1321,
+        "language": "Kotlin",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "Brings SteamOS-like experience to Android devices",
+        "Kotlin project with rapid community interest",
+        "Interesting for handheld and gaming-focused Android setups"
+      ],
+      "tags": [
+        "Systems",
+        "Frontend"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2026-09-24T15:14:13Z"
+    },
+    {
+      "id": "gh:1284174979",
+      "external_id": "gh:1284174979",
+      "source": "github",
+      "title": "YTwsy/OpenSurge-for-Mac",
+      "url": "https://github.com/YTwsy/OpenSurge-for-Mac",
+      "discussion_url": "https://github.com/YTwsy/OpenSurge-for-Mac",
+      "author": "YTwsy",
+      "source_meta": {
+        "stars": 3068,
+        "forks": 232,
+        "language": "Go",
+        "topics": [
+          "bypass-router",
+          "dhcp",
+          "dns",
+          "dnsmasq",
+          "gateway"
+        ]
+      },
+      "tldr_bullets": [
+        "Surge-style whole-home gateway for macOS",
+        "mihomo TUN, dnsmasq DHCP/DNS, per-device routing",
+        "Agent-friendly validation workspace included"
+      ],
+      "tags": [
+        "Go",
+        "DevOps",
+        "Security"
+      ],
+      "difficulty": "advanced",
+      "score": 83.69,
+      "published_at": "2026-06-29T15:41:44Z"
+    },
+    {
+      "id": "gh:1219087723",
+      "external_id": "gh:1219087723",
+      "source": "github",
+      "title": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "discussion_url": "https://github.com/future-agi/future-agi",
+      "author": "future-agi",
+      "source_meta": {
+        "stars": 4667,
+        "forks": 778,
+        "language": "Python",
+        "topics": [
+          "agent-evaluation",
+          "ai-agents",
+          "ai-evals",
+          "ai-gateway",
+          "ai-observability"
+        ]
+      },
+      "tldr_bullets": [
+        "End-to-end platform for evaluating LLM applications",
+        "Tracing, evals, simulations, gateway and guardrails",
+        "Self-hostable, Apache 2.0, Python-based"
+      ],
+      "tags": [
+        "AI/ML",
+        "Python",
+        "DevOps"
+      ],
+      "difficulty": "advanced",
+      "score": 88.06,
+      "published_at": "2026-04-23T14:11:31Z"
+    },
+    {
+      "id": "gh:1209966933",
+      "external_id": "gh:1209966933",
+      "source": "github",
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "discussion_url": "https://github.com/morluto/rea",
+      "author": "morluto",
+      "source_meta": {
+        "stars": 509763,
+        "forks": 121282,
+        "language": "TypeScript",
+        "topics": [
+          "agent-skills",
+          "ai",
+          "android",
+          "claude-code",
+          "cli"
+        ]
+      },
+      "tldr_bullets": [
+        "Reverse-engineering toolkit spanning apps to native binaries",
+        "Agent skills for analyzing behavior and binaries",
+        "Very popular; check scope and safety before use"
+      ],
+      "tags": [
+        "Security",
+        "Systems",
+        "AI/ML"
+      ],
+      "difficulty": "advanced",
+      "score": 100.0,
+      "published_at": "2026-04-14T00:51:32Z"
+    },
+    {
+      "id": "gh:1183888342",
+      "external_id": "gh:1183888342",
+      "source": "github",
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "discussion_url": "https://github.com/stablyai/orca",
+      "author": "stablyai",
+      "source_meta": {
+        "stars": 210412,
+        "forks": 13660,
+        "language": "TypeScript",
+        "topics": [
+          "ade",
+          "agent-ide",
+          "ai-agents",
+          "automation",
+          "bot"
+        ]
+      },
+      "tldr_bullets": [
+        "Run a fleet of coding bots with your own subscriptions",
+        "Supports Claude Code, Grok and Codex agents",
+        "Desktop, mobile and remote runtime options"
+      ],
+      "tags": [
+        "AI/ML",
+        "TypeScript",
+        "DevOps"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2026-03-17T03:28:57Z"
+    },
+    {
+      "id": "gh:1170821064",
+      "external_id": "gh:1170821064",
+      "source": "github",
+      "title": "paperclipai/paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "discussion_url": "https://github.com/paperclipai/paperclip",
+      "author": "paperclipai",
+      "source_meta": {
+        "stars": 124134,
+        "forks": 20730,
+        "language": "TypeScript",
+        "topics": [
+          "acpx",
+          "agent-orchestration",
+          "agent-skills",
+          "agentic-ai",
+          "ai-agents"
+        ]
+      },
+      "tldr_bullets": [
+        "Open-source app for managing AI agents at work",
+        "Focuses on orchestration, skills and governance",
+        "Aimed at teams running many agents in production"
+      ],
+      "tags": [
+        "AI/ML",
+        "TypeScript",
+        "DevOps"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2026-03-02T15:01:51Z"
+    },
+    {
+      "id": "gh:1157102282",
+      "external_id": "gh:1157102282",
+      "source": "github",
+      "title": "cheaper-inference/OmniRoute",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "discussion_url": "https://github.com/cheaper-inference/OmniRoute",
+      "author": "cheaper-inference",
+      "source_meta": {
+        "stars": 96107,
+        "forks": 15385,
+        "language": "TypeScript",
+        "topics": [
+          "a2a",
+          "ai-agents",
+          "ai-gateway",
+          "anthropic",
+          "claude"
+        ]
+      },
+      "tldr_bullets": [
+        "One OpenAI-compatible endpoint routing to many LLM providers",
+        "Smart routing, quota fallback, caching and token compression",
+        "Claims large free-token pool across free models"
+      ],
+      "tags": [
+        "AI/ML",
+        "TypeScript",
+        "Backend"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2026-02-13T12:38:31Z"
+    },
+    {
+      "id": "gh:1153130349",
+      "external_id": "gh:1153130349",
+      "source": "github",
+      "title": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "discussion_url": "https://github.com/pingdotgg/t3code",
+      "author": "pingdotgg",
+      "source_meta": {
+        "stars": 110702,
+        "forks": 18320,
+        "language": "TypeScript",
+        "topics": [
+          "agent-orchestration",
+          "agents",
+          "ai",
+          "chatgpt",
+          "claude"
+        ]
+      },
+      "tldr_bullets": [
+        "Control Claude Code, Codex and other coding agents remotely",
+        "Works from any computer or phone",
+        "Useful for supervising long agent sessions away from desk"
+      ],
+      "tags": [
+        "AI/ML",
+        "TypeScript",
+        "CLI"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2026-02-08T23:46:22Z"
+    },
+    {
+      "id": "gh:1103012935",
+      "external_id": "gh:1103012935",
+      "source": "github",
+      "title": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "discussion_url": "https://github.com/openclaw/openclaw",
+      "author": "openclaw",
+      "source_meta": {
+        "stars": 396735,
+        "forks": 83281,
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "assistant",
+          "crustacean",
+          "molty",
+          "openclaw"
+        ]
+      },
+      "tldr_bullets": [
+        "Personal AI assistant that acts across platforms",
+        "Open-source, own-your-data positioning",
+        "Huge community; evaluate security model before granting access"
+      ],
+      "tags": [
+        "AI/ML",
+        "TypeScript",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2025-11-24T10:16:47Z"
+    },
+    {
+      "id": "gh:1079825753",
+      "external_id": "gh:1079825753",
+      "source": "github",
+      "title": "elvisc06/antigravity-context-viewer",
+      "url": "https://github.com/elvisc06/antigravity-context-viewer",
+      "discussion_url": "https://github.com/elvisc06/antigravity-context-viewer",
+      "author": "elvisc06",
+      "source_meta": {
+        "stars": 3792,
+        "forks": 216,
+        "language": "JavaScript",
+        "topics": [
+          "antigravity",
+          "antigravity-cli",
+          "antigravity-extension",
+          "antigravity-i18n",
+          "antigravity-ide"
+        ]
+      },
+      "tldr_bullets": [
+        "Real-time context-window inspector for Antigravity",
+        "Quota tracking, account switching, token analytics",
+        "52-week stats across 21 UI languages"
+      ],
+      "tags": [
+        "AI/ML",
+        "CLI"
+      ],
+      "difficulty": "intermediate",
+      "score": 85.9,
+      "published_at": "2025-10-20T12:53:36Z"
+    },
+    {
+      "id": "gh:1048065319",
+      "external_id": "gh:1048065319",
+      "source": "github",
+      "title": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "discussion_url": "https://github.com/thedotmack/claude-mem",
+      "author": "thedotmack",
+      "source_meta": {
+        "stars": 124032,
+        "forks": 10951,
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "ai-memory",
+          "anthropic",
+          "artificial-intelligence"
+        ]
+      },
+      "tldr_bullets": [
+        "Persistent memory layer for coding agents across sessions",
+        "Captures session activity, compresses it, reinjects relevant context",
+        "Supports Claude Code, Codex, Gemini, Copilot and more"
+      ],
+      "tags": [
+        "AI/ML",
+        "TypeScript",
+        "Architecture"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2025-08-31T20:50:03Z"
+    },
+    {
+      "id": "gh:929868765",
+      "external_id": "gh:929868765",
+      "source": "github",
+      "title": "LearningCircuit/local-deep-research",
+      "url": "https://github.com/LearningCircuit/local-deep-research",
+      "discussion_url": "https://github.com/LearningCircuit/local-deep-research",
+      "author": "LearningCircuit",
+      "source_meta": {
+        "stars": 9885,
+        "forks": 1062,
+        "language": "Python",
+        "topics": [
+          "academia",
+          "anthropic",
+          "arxiv",
+          "brave",
+          "deep-research"
+        ]
+      },
+      "tldr_bullets": [
+        "Local deep-research agent using local or cloud LLMs",
+        "Searches arXiv, PubMed and private documents",
+        "Local and encrypted; strong SimpleQA claims"
+      ],
+      "tags": [
+        "AI/ML",
+        "Python"
+      ],
+      "difficulty": "advanced",
+      "score": 95.88,
+      "published_at": "2025-02-09T15:41:32Z"
+    },
+    {
+      "id": "gh:197275551",
+      "external_id": "gh:197275551",
+      "source": "github",
+      "title": "microsoft/winget-pkgs",
+      "url": "https://github.com/microsoft/winget-pkgs",
+      "discussion_url": "https://github.com/microsoft/winget-pkgs",
+      "author": "microsoft",
+      "source_meta": {
+        "stars": 11495,
+        "forks": 15745,
+        "language": "Unknown",
+        "topics": [
+          "hacktoberfest"
+        ]
+      },
+      "tldr_bullets": [
+        "Community manifest repository for Windows Package Manager",
+        "Powers winget package definitions",
+        "Good first-contribution target for packaging work"
+      ],
+      "tags": [
+        "Open Source",
+        "DevOps"
+      ],
+      "difficulty": "beginner",
+      "score": 97.45,
+      "published_at": "2019-07-16T22:21:48Z"
+    },
+    {
+      "id": "gh:88535378",
+      "external_id": "gh:88535378",
+      "source": "github",
+      "title": "amberframework/amber",
+      "url": "https://github.com/amberframework/amber",
+      "discussion_url": "https://github.com/amberframework/amber",
+      "author": "amberframework",
+      "source_meta": {
+        "stars": 2605,
+        "forks": 207,
+        "language": "Crystal",
+        "topics": [
+          "amber",
+          "amber-framework",
+          "amber-v2",
+          "cli",
+          "cohesive"
+        ]
+      },
+      "tldr_bullets": [
+        "Amber V2: Crystal web framework, fast and simple",
+        "V2 on v2-dev branch; 1.x hard deprecated",
+        "Crystal option for Rails-like productivity"
+      ],
+      "tags": [
+        "Web",
+        "Backend",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 81.98,
+      "published_at": "2017-04-17T18:02:35Z"
+    },
+    {
+      "id": "gh:58876201",
+      "external_id": "gh:58876201",
+      "source": "github",
+      "title": "easylist/easylist",
+      "url": "https://github.com/easylist/easylist",
+      "discussion_url": "https://github.com/easylist/easylist",
+      "author": "easylist",
+      "source_meta": {
+        "stars": 3263,
+        "forks": 945,
+        "language": "Adblock Filter List",
+        "topics": [
+          "adblock",
+          "adblock-list",
+          "adblock-plus",
+          "adblocker",
+          "adblocking"
+        ]
+      },
+      "tldr_bullets": [
+        "EasyList adblock filter subscriptions maintained openly",
+        "Includes EasyPrivacy and cookie-annoyance lists",
+        "Core infrastructure behind uBlock and Adblock Plus"
+      ],
+      "tags": [
+        "Open Source",
+        "Security",
+        "Web"
+      ],
+      "difficulty": "beginner",
+      "score": 84.33,
+      "published_at": "2016-05-15T18:01:18Z"
+    }
+  ]
 }
