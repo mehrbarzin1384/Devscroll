@@ -8,12 +8,15 @@ Pipeline (runs every 10 minutes on Muse's host, no external AI API):
 2. Muse (the scheduled agent) reads the queue, writes a 3-bullet TL;DR,
                  1-3 tags and a difficulty for each item, and saves the
                  result as a summarized JSON file.
-3. ``publish`` — validate the summarized file and upsert the rows into
-                 the Supabase ``feed_items`` table.
+3. ``publish`` — validate the summarized file and merge the rows into
+                 ``frontend/public/feed.json`` (newest first, deduped by
+                 ``external_id``, capped). Pushing that file redeploys the
+                 GitHub Pages Mini App, so there is no database at all.
 
 Usage:
     python scraper/main.py fetch   [--queue queue.json] [--state state.json]
     python scraper/main.py publish --input summarized.json [--dry-run]
+                                   [--feed frontend/public/feed.json]
 
 Summarized file format (either shape is accepted)::
 
@@ -102,6 +105,8 @@ REQUEST_TIMEOUT = 15.0
 _HERE = Path(__file__).resolve().parent
 DEFAULT_QUEUE = _HERE / "queue.json"
 DEFAULT_STATE = _HERE / "state.json"
+DEFAULT_FEED = _HERE.parent / "frontend" / "public" / "feed.json"
+MAX_FEED_ITEMS = 300
 
 
 @dataclass(slots=True)
@@ -191,6 +196,7 @@ class SummarizedItem(BaseModel):
 
     def to_row(self) -> dict[str, Any]:
         return {
+            "id": self.external_id,
             "external_id": self.external_id,
             "source": self.source,
             "title": self.title,
@@ -493,7 +499,7 @@ def fetch_all_sources() -> list[RawFeedItem]:
 
 
 # --------------------------------------------------------------------------
-# State / Supabase helpers
+# State / feed.json helpers
 # --------------------------------------------------------------------------
 
 def _load_json(path: Path, default: Any) -> Any:
@@ -518,31 +524,29 @@ def load_state(state_path: Path) -> dict[str, Any]:
     return state
 
 
-def supabase_client() -> Any | None:
-    """Return a Supabase client if credentials are configured, else None."""
-    url = os.getenv("SUPABASE_URL", "").strip()
-    key = os.getenv("SUPABASE_SERVICE_ROLE_KEY", "").strip()
-    if not url or not key:
-        return None
-    from supabase import create_client  # lazy: fetch works without the SDK
+def load_feed(feed_path: Path) -> dict[str, Any]:
+    """Load feed.json as {"generated_at": ..., "items": [...]}.
 
-    return create_client(url, key)
+    Tolerates a bare list (older/hand-written files) and a missing file.
+    """
+    data = _load_json(feed_path, {})
+    if isinstance(data, list):
+        return {"generated_at": None, "items": [i for i in data if isinstance(i, dict)]}
+    if isinstance(data, dict):
+        items = data.get("items", [])
+        return {
+            "generated_at": data.get("generated_at"),
+            "items": [i for i in items if isinstance(i, dict)] if isinstance(items, list) else [],
+        }
+    return {"generated_at": None, "items": []}
 
 
-def existing_ids_in_supabase(supabase: Any, external_ids: list[str]) -> set[str]:
-    if not external_ids:
-        return set()
-    try:
-        resp = (
-            supabase.table("feed_items")
-            .select("external_id")
-            .in_("external_id", external_ids)
-            .execute()
-        )
-        return {row["external_id"] for row in (resp.data or [])}
-    except Exception as exc:
-        logger.warning("Failed checking existing items in Supabase: %s", exc)
-        return set()
+def feed_external_ids(feed_path: Path) -> set[str]:
+    return {
+        item["external_id"]
+        for item in load_feed(feed_path)["items"]
+        if item.get("external_id")
+    }
 
 
 # --------------------------------------------------------------------------
@@ -569,14 +573,11 @@ def cmd_fetch(args: argparse.Namespace) -> int:
 
     raw_items = fetch_all_sources()
 
-    known_ids = published_ids | {item["external_id"] for item in backlog}
-    supabase = None if args.no_supabase else supabase_client()
-    if supabase is not None:
-        known_ids |= existing_ids_in_supabase(
-            supabase, [item.external_id for item in raw_items]
-        )
-    else:
-        logger.info("No Supabase credentials; deduping against local state only.")
+    known_ids = (
+        published_ids
+        | {item["external_id"] for item in backlog}
+        | feed_external_ids(Path(args.feed))
+    )
 
     fresh = [item for item in raw_items if item.external_id not in known_ids]
     logger.info(
@@ -638,33 +639,44 @@ def cmd_publish(args: argparse.Namespace) -> int:
         logger.info("No items to publish.")
         return 0
 
+    feed_path = Path(args.feed)
+    existing = load_feed(feed_path)["items"]
+    by_id: dict[str, dict[str, Any]] = {
+        item["external_id"]: item for item in existing if item.get("external_id")
+    }
+    for row in rows:  # fresh copy wins on re-publish
+        by_id[row["external_id"]] = row
+    merged = sorted(
+        by_id.values(), key=lambda x: x.get("published_at", ""), reverse=True
+    )[:MAX_FEED_ITEMS]
+    feed = {
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "items": merged,
+    }
+
     if args.dry_run:
-        logger.info("Dry run OK: %d row(s) validated, nothing written.", len(rows))
-        print(json.dumps(rows, indent=2, ensure_ascii=False))
+        logger.info(
+            "Dry run OK: %d row(s) validated; feed would hold %d item(s).",
+            len(rows),
+            len(merged),
+        )
+        print(json.dumps(feed, indent=2, ensure_ascii=False))
         return 0
 
-    supabase = supabase_client()
-    if supabase is None:
-        logger.error(
-            "Missing SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY; "
-            "cannot publish (use --dry-run to only validate)."
-        )
-        return 1
-
-    try:
-        supabase.table("feed_items").upsert(rows, on_conflict="external_id").execute()
-    except Exception as exc:
-        logger.error("Supabase upsert failed: %s", exc)
-        return 1
+    _write_json(feed_path, feed)
 
     state_path = Path(args.state)
     state = load_state(state_path)
     published = list(dict.fromkeys(state.get("published_ids", []) + [r["external_id"] for r in rows]))
-    # Keep the state file bounded; Supabase remains the source of truth.
     state["published_ids"] = published[-5000:]
-    state["last_published_at"] = datetime.now(timezone.utc).isoformat()
+    state["last_published_at"] = feed["generated_at"]
     _write_json(state_path, state)
-    logger.info("Published %d feed item(s) to Supabase.", len(rows))
+    logger.info(
+        "Published %d item(s); %s now holds %d item(s).",
+        len(rows),
+        feed_path,
+        len(merged),
+    )
     return 0
 
 
@@ -677,15 +689,20 @@ def build_parser() -> argparse.ArgumentParser:
     fetch.add_argument("--state", default=str(DEFAULT_STATE))
     fetch.add_argument("--max-summaries", type=int, default=MAX_SUMMARIES_PER_RUN)
     fetch.add_argument(
-        "--no-supabase",
-        action="store_true",
-        help="Dedupe against local state only, even if credentials exist",
+        "--feed",
+        default=str(DEFAULT_FEED),
+        help="feed.json to dedupe against (already-published items)",
     )
     fetch.set_defaults(func=cmd_fetch)
 
-    publish = sub.add_parser("publish", help="Validate + upsert summarized items")
+    publish = sub.add_parser("publish", help="Validate + merge summarized items into feed.json")
     publish.add_argument("--input", required=True, help="Summarized JSON file")
     publish.add_argument("--state", default=str(DEFAULT_STATE))
+    publish.add_argument(
+        "--feed",
+        default=str(DEFAULT_FEED),
+        help="feed.json to merge into (default: frontend/public/feed.json)",
+    )
     publish.add_argument(
         "--dry-run", action="store_true", help="Validate only; write nothing"
     )

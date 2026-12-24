@@ -1,5 +1,5 @@
 import { Bookmark, ExternalLink, Trash2, X } from 'lucide-react';
-import type { FeedItem } from '../lib/supabase';
+import type { FeedItem } from '../lib/feed';
 import { hapticImpact, openExternalUrl } from '../lib/telegram';
 
 interface BookmarksDrawerProps {

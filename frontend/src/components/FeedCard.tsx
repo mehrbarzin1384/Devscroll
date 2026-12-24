@@ -11,7 +11,7 @@ import {
   Star,
 } from 'lucide-react';
 import type { RankedFeedItem } from '../lib/recommender';
-import type { UserInteraction } from '../lib/supabase';
+import type { UserInteraction } from '../lib/feed';
 import { hapticImpact, openExternalUrl, shareLink } from '../lib/telegram';
 
 interface FeedCardProps {

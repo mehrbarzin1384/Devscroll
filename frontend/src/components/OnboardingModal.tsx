@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Check, Sparkles, Terminal } from 'lucide-react';
-import { AVAILABLE_TAGS } from '../lib/supabase';
+import { AVAILABLE_TAGS } from '../lib/feed';
 import { hapticImpact, hapticNotification } from '../lib/telegram';
 
 interface OnboardingModalProps {

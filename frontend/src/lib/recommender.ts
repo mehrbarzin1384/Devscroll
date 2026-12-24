@@ -1,4 +1,4 @@
-import type { FeedItem, UserInteraction, UserProfile } from './supabase';
+import type { FeedItem, UserInteraction, UserProfile } from './feed';
 
 export interface RankedFeedItem extends FeedItem {
   isExploration: boolean;

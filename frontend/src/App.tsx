@@ -14,13 +14,12 @@ import {
   fetchFeedItems,
   fetchOrCreateProfile,
   fetchUserInteractions,
-  isDemoMode,
   updateUserProfile,
   upsertInteraction,
   type FeedItem,
   type UserInteraction,
   type UserProfile,
-} from './lib/supabase';
+} from './lib/feed';
 import { initTelegramApp, type TelegramUserContext } from './lib/telegram';
 
 export default function App() {
@@ -45,8 +44,8 @@ export default function App() {
       const [loadedProfile, loadedItems, loadedInteractions] =
         await Promise.all([
           fetchOrCreateProfile(tgUser),
-          fetchFeedItems(tgUser.telegramId),
-          fetchUserInteractions(tgUser.telegramId),
+          fetchFeedItems(),
+          fetchUserInteractions(),
         ]);
       setProfile(loadedProfile);
       setItems(loadedItems);
@@ -196,7 +195,6 @@ export default function App() {
       <TagFilterBar
         activeTag={activeTag}
         preferredTags={profile?.preferred_tags ?? []}
-        isDemoMode={isDemoMode}
         onSelectTag={setActiveTag}
       />
 

@@ -1,17 +1,15 @@
-import { AVAILABLE_TAGS } from '../lib/supabase';
+import { AVAILABLE_TAGS } from '../lib/feed';
 import { hapticImpact } from '../lib/telegram';
 
 interface TagFilterBarProps {
   activeTag: string | null;
   preferredTags: string[];
-  isDemoMode: boolean;
   onSelectTag: (tag: string | null) => void;
 }
 
 export function TagFilterBar({
   activeTag,
   preferredTags,
-  isDemoMode,
   onSelectTag,
 }: TagFilterBarProps) {
   const orderedTags = [
@@ -56,12 +54,6 @@ export function TagFilterBar({
             </button>
           );
         })}
-
-        {isDemoMode && (
-          <span className="shrink-0 ml-auto px-2 py-1 rounded-md bg-amber-500/10 border border-amber-500/30 text-amber-300 font-mono text-[10px] uppercase">
-            Demo
-          </span>
-        )}
       </div>
     </header>
   );
