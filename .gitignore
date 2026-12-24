@@ -12,3 +12,8 @@ venv/
 node_modules/
 frontend/dist/
 .DS_Store
+
+# DevScroll ingestion runtime state (Muse host)
+scraper/queue.json
+scraper/summarized.json
+scraper/state.json

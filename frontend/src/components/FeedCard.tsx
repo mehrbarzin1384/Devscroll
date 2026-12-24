@@ -166,7 +166,7 @@ export function FeedCard({
         <div className="rounded-2xl border border-zinc-800/90 bg-zinc-900/55 p-4 shadow-lg">
           <div className="flex items-center justify-between mb-3">
             <span className="font-mono text-[11px] uppercase tracking-widest text-emerald-400 font-semibold">
-              TL;DR // Gemini 2.5
+              TL;DR // Muse
             </span>
             <span className="font-mono text-[11px] text-zinc-500">
               Signal {Math.round(item.score)}/100

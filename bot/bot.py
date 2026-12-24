@@ -64,8 +64,8 @@ async def start_command(update: Update, context: ContextTypes.DEFAULT_TYPE) -> N
     text = (
         f"Hey {first_name} — welcome to *DevScroll*.\n\n"
         "High-signal engineering discovery in a vertical Reels-style feed:\n"
-        "• *GitHub, Hacker News & Reddit* curated every 4 hours\n"
-        "• *3-bullet Gemini TL;DRs* for zero-fluff scanning\n"
+        "• *GitHub, Hacker News & Reddit* curated every 10 minutes\n"
+        "• *3-bullet Muse TL;DRs* for zero-fluff scanning\n"
         "• *Adaptive ranking* with 15% serendipity exploration\n\n"
         "Tap below or use the *DevScroll* menu button anytime."
     )

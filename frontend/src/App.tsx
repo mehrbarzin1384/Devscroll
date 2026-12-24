@@ -206,7 +206,7 @@ export default function App() {
             No items for #{activeTag} yet
           </p>
           <p className="mt-1 text-xs text-zinc-500">
-            New engineering posts are ingested every 4 hours.
+            New engineering posts are ingested every 10 minutes.
           </p>
           <button
             type="button"
