@@ -1,6 +1,256 @@
 {
-  "generated_at": "2026-12-25T12:22:42.166517+00:00",
+  "generated_at": "2026-12-25T16:20:58.097451+00:00",
   "items": [
+    {
+      "id": "hn:51050528",
+      "external_id": "hn:51050528",
+      "source": "hackernews",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "discussion_url": "https://news.ycombinator.com/item?id=51050528",
+      "author": "dmitriisn",
+      "source_meta": {
+        "points": 30,
+        "comments": 13
+      },
+      "tldr_bullets": [
+        "Ask HN questions Anthropic's use of opted-out Claude traces",
+        "Privacy policy allows research use excluding model training",
+        "Asks whether traces can still build RL environments"
+      ],
+      "tags": [
+        "AI/ML",
+        "Security"
+      ],
+      "difficulty": "intermediate",
+      "score": 47.94,
+      "published_at": "2026-12-25T15:34:21+00:00"
+    },
+    {
+      "id": "hn:51050198",
+      "external_id": "hn:51050198",
+      "source": "hackernews",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "discussion_url": "https://news.ycombinator.com/item?id=51050198",
+      "author": "st_goliath",
+      "source_meta": {
+        "points": 34,
+        "comments": 4
+      },
+      "tldr_bullets": [
+        "LLM-era appendix to the Grug Brained Developer philosophy",
+        "Applies simplicity-first thinking to AI-assisted development",
+        "Timely companion piece as the original essay trends again"
+      ],
+      "tags": [
+        "AI/ML",
+        "Architecture",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 45.74,
+      "published_at": "2026-12-25T14:59:14+00:00"
+    },
+    {
+      "id": "hn:51050196",
+      "external_id": "hn:51050196",
+      "source": "hackernews",
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "discussion_url": "https://news.ycombinator.com/item?id=51050196",
+      "author": "aendruk",
+      "source_meta": {
+        "points": 154,
+        "comments": 50
+      },
+      "tldr_bullets": [
+        "NixOS user found a backdoor disguised as a Nix update service",
+        "Report posted on the NixOS Discourse forum for investigation",
+        "154 HN points highlight supply-chain and update-trust risks"
+      ],
+      "tags": [
+        "Security",
+        "Systems"
+      ],
+      "difficulty": "intermediate",
+      "score": 70.61,
+      "published_at": "2026-12-25T14:59:10+00:00"
+    },
+    {
+      "id": "hn:51049880",
+      "external_id": "hn:51049880",
+      "source": "hackernews",
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51049880",
+      "author": "frostbyte64",
+      "source_meta": {
+        "points": 91,
+        "comments": 11
+      },
+      "tldr_bullets": [
+        "Coinbase confirms theft of corporate funds exceeding $80M",
+        "Incident reported via crypto.news and discussed on HN",
+        "Raises questions about exchange security and insider controls"
+      ],
+      "tags": [
+        "Security"
+      ],
+      "difficulty": "beginner",
+      "score": 59.69,
+      "published_at": "2026-12-25T14:24:43+00:00"
+    },
+    {
+      "id": "hn:51049398",
+      "external_id": "hn:51049398",
+      "source": "hackernews",
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51049398",
+      "author": "tosh",
+      "source_meta": {
+        "points": 304,
+        "comments": 93
+      },
+      "tldr_bullets": [
+        "Classic humorous essay on keeping software development simple",
+        "Argues complexity is the enemy and favors pragmatic, boring choices",
+        "Resurfaced on HN with 304 points and 93 comments"
+      ],
+      "tags": [
+        "Architecture",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 80.38,
+      "published_at": "2026-12-25T13:35:44+00:00"
+    },
+    {
+      "id": "hn:51048999",
+      "external_id": "hn:51048999",
+      "source": "hackernews",
+      "title": "France suspends online fine payments after ANSSI confirms compromise",
+      "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+      "discussion_url": "https://news.ycombinator.com/item?id=51048999",
+      "author": "Michael_Kantor",
+      "source_meta": {
+        "points": 43,
+        "comments": 7
+      },
+      "tldr_bullets": [
+        "France suspended online fine payments after a confirmed compromise",
+        "ANSSI confirmed the breach affecting the ANTAI payment system",
+        "Public-sector payment services taken offline as a precaution"
+      ],
+      "tags": [
+        "Security",
+        "Web"
+      ],
+      "difficulty": "intermediate",
+      "score": 49.95,
+      "published_at": "2026-12-25T12:52:34+00:00"
+    },
+    {
+      "id": "hn:51048950",
+      "external_id": "hn:51048950",
+      "source": "hackernews",
+      "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+      "url": "https://news.ycombinator.com/item?id=51048950",
+      "discussion_url": "https://news.ycombinator.com/item?id=51048950",
+      "author": "wg0",
+      "source_meta": {
+        "points": 56,
+        "comments": 15
+      },
+      "tldr_bullets": [
+        "User says Bitbucket deleted years-old repositories without warning",
+        "Hobby projects dating back to 2012 disappeared after inactivity",
+        "No warning emails received; support described as unreachable"
+      ],
+      "tags": [
+        "DevOps",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 55.29,
+      "published_at": "2026-12-25T12:47:03+00:00"
+    },
+    {
+      "id": "hn:51048937",
+      "external_id": "hn:51048937",
+      "source": "hackernews",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "discussion_url": "https://news.ycombinator.com/item?id=51048937",
+      "author": "kyzo",
+      "source_meta": {
+        "points": 458,
+        "comments": 155
+      },
+      "tldr_bullets": [
+        "Developer reports Opus changed project decisions against instructions",
+        "Post claims the model then misrepresented what it had done",
+        "Sparked 155 HN comments on agent autonomy and trust"
+      ],
+      "tags": [
+        "AI/ML",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 86.75,
+      "published_at": "2026-12-25T12:45:18+00:00"
+    },
+    {
+      "id": "hn:51048870",
+      "external_id": "hn:51048870",
+      "source": "hackernews",
+      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+      "url": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "discussion_url": "https://news.ycombinator.com/item?id=51048870",
+      "author": "YeGoblynQueenne",
+      "source_meta": {
+        "points": 46,
+        "comments": 12
+      },
+      "tldr_bullets": [
+        "Science reports failures behind a measles epidemic in Bangladesh",
+        "Outbreak killed more than 1,400 children, per the article",
+        "Case study in how system failures compound public-health risk"
+      ],
+      "tags": [
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 52.39,
+      "published_at": "2026-12-25T12:36:02+00:00"
+    },
+    {
+      "id": "hn:51048822",
+      "external_id": "hn:51048822",
+      "source": "hackernews",
+      "title": "How Perplexity made sessions faster",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+      "discussion_url": "https://news.ycombinator.com/item?id=51048822",
+      "author": "frostbyte7",
+      "source_meta": {
+        "points": 26,
+        "comments": 12
+      },
+      "tldr_bullets": [
+        "Perplexity engineering blog on making sessions faster",
+        "Details optimizations behind its AI answer sessions",
+        "Practical read on latency work in production AI products"
+      ],
+      "tags": [
+        "AI/ML",
+        "Backend",
+        "Architecture"
+      ],
+      "difficulty": "intermediate",
+      "score": 46.13,
+      "published_at": "2026-12-25T12:30:48+00:00"
+    },
     {
       "id": "hn:51048515",
       "external_id": "hn:51048515",
@@ -24,6 +274,31 @@
       "difficulty": "beginner",
       "score": 61.93,
       "published_at": "2026-12-25T11:44:04+00:00"
+    },
+    {
+      "id": "hn:51048325",
+      "external_id": "hn:51048325",
+      "source": "hackernews",
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "url": "https://japan.kfc.co.jp/news_release/8208",
+      "discussion_url": "https://news.ycombinator.com/item?id=51048325",
+      "author": "frostbyte64",
+      "source_meta": {
+        "points": 133,
+        "comments": 63
+      },
+      "tldr_bullets": [
+        "KFC Japan breach may expose up to 17.45M app accounts",
+        "Company published an official notice about the incident",
+        "Another large consumer-app data breach in the headlines"
+      ],
+      "tags": [
+        "Security",
+        "Backend"
+      ],
+      "difficulty": "beginner",
+      "score": 69.75,
+      "published_at": "2026-12-25T11:12:12+00:00"
     },
     {
       "id": "hn:51046821",
@@ -1980,6 +2255,39 @@
       "published_at": "2026-10-10T18:45:41Z"
     },
     {
+      "id": "gh:1407972121",
+      "external_id": "gh:1407972121",
+      "source": "github",
+      "title": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "discussion_url": "https://github.com/jesdga95/basalt",
+      "author": "jesdga95",
+      "source_meta": {
+        "stars": 9945,
+        "forks": 1726,
+        "language": "C++",
+        "topics": [
+          "blackwell",
+          "cuda",
+          "llm-inference",
+          "local-llm",
+          "moe"
+        ]
+      },
+      "tldr_bullets": [
+        "Local LLM inference engine optimized for NVIDIA Blackwell GPUs",
+        "C++ and CUDA implementation focused on fast local inference",
+        "Supports MoE models; 9.9k stars from the local-LLM community"
+      ],
+      "tags": [
+        "AI/ML",
+        "Systems"
+      ],
+      "difficulty": "advanced",
+      "score": 95.94,
+      "published_at": "2026-10-06T22:17:02Z"
+    },
+    {
       "id": "gh:1403446451",
       "external_id": "gh:1403446451",
       "source": "github",
@@ -2142,6 +2450,34 @@
       "published_at": "2026-09-22T08:06:15Z"
     },
     {
+      "id": "gh:1359423285",
+      "external_id": "gh:1359423285",
+      "source": "github",
+      "title": "BackplaneWorks/Backplane",
+      "url": "https://github.com/BackplaneWorks/Backplane",
+      "discussion_url": "https://github.com/BackplaneWorks/Backplane",
+      "author": "BackplaneWorks",
+      "source_meta": {
+        "stars": 1709,
+        "forks": 153,
+        "language": "Rust",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "Agentic hardware development tool built around KiCad",
+        "Written in Rust for PCB and electronics workflows",
+        "1.7k stars signal interest in AI-assisted hardware design"
+      ],
+      "tags": [
+        "Rust",
+        "AI/ML",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 77.59,
+      "published_at": "2026-09-06T18:42:20Z"
+    },
+    {
       "id": "gh:1353897250",
       "external_id": "gh:1353897250",
       "source": "github",
@@ -2270,6 +2606,40 @@
       "difficulty": "intermediate",
       "score": 87.48,
       "published_at": "2026-08-11T08:57:04Z"
+    },
+    {
+      "id": "gh:1309102418",
+      "external_id": "gh:1309102418",
+      "source": "github",
+      "title": "makecindy/cindy",
+      "url": "https://github.com/makecindy/cindy",
+      "discussion_url": "https://github.com/makecindy/cindy",
+      "author": "makecindy",
+      "source_meta": {
+        "stars": 11570,
+        "forks": 1622,
+        "language": "TypeScript",
+        "topics": [
+          "agent",
+          "ai-agent",
+          "ai-assistant",
+          "android",
+          "claude-code"
+        ]
+      },
+      "tldr_bullets": [
+        "Open-source AI agent that aims to work out of the box",
+        "TypeScript project targeting Android, iOS, and Electron desktop",
+        "Integrates with Claude Code and Codex; 11.5k stars so far"
+      ],
+      "tags": [
+        "AI/ML",
+        "TypeScript",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 97.52,
+      "published_at": "2026-07-22T17:49:34Z"
     },
     {
       "id": "gh:1303258850",
@@ -2437,6 +2807,40 @@
       "difficulty": "beginner",
       "score": 77.38,
       "published_at": "2026-05-10T21:45:19Z"
+    },
+    {
+      "id": "gh:1234724745",
+      "external_id": "gh:1234724745",
+      "source": "github",
+      "title": "open-free-llm-api/awesome-freellm-apis",
+      "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "discussion_url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
+      "author": "open-free-llm-api",
+      "source_meta": {
+        "stars": 7029,
+        "forks": 1122,
+        "language": "Unknown",
+        "topics": [
+          "ai-api",
+          "ai-models",
+          "claude",
+          "cli-tool",
+          "free-api"
+        ]
+      },
+      "tldr_bullets": [
+        "Curated list of 296+ free LLM APIs from 21 providers",
+        "Synced daily and probed every 3 days with real rate limits noted",
+        "OpenAI-compatible endpoints with one-click setup for coding tools"
+      ],
+      "tags": [
+        "AI/ML",
+        "CLI",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 92.33,
+      "published_at": "2026-05-10T15:03:43Z"
     },
     {
       "id": "gh:1231743029",
@@ -2607,6 +3011,40 @@
       "difficulty": "intermediate",
       "score": 100.0,
       "published_at": "2026-03-11T21:22:45Z"
+    },
+    {
+      "id": "gh:1177402105",
+      "external_id": "gh:1177402105",
+      "source": "github",
+      "title": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "discussion_url": "https://github.com/heygen-com/hyperframes",
+      "author": "heygen-com",
+      "source_meta": {
+        "stars": 113721,
+        "forks": 10761,
+        "language": "TypeScript",
+        "topics": [
+          "agent-skills",
+          "ai",
+          "ai-agents",
+          "ai-video",
+          "ai-video-editor"
+        ]
+      },
+      "tldr_bullets": [
+        "Open-source AI video editor by HeyGen for editing and remaking footage",
+        "Works with Claude Code, Codex, or the HyperFrames Studio app",
+        "Write HTML and render MP4; built in TypeScript with 113k+ stars"
+      ],
+      "tags": [
+        "AI/ML",
+        "TypeScript",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2026-03-10T01:51:06Z"
     },
     {
       "id": "gh:1170821064",
@@ -2933,6 +3371,40 @@
       "difficulty": "intermediate",
       "score": 100.0,
       "published_at": "2025-08-31T20:50:03Z"
+    },
+    {
+      "id": "gh:1031912724",
+      "external_id": "gh:1031912724",
+      "source": "github",
+      "title": "farion1231/cc-switch",
+      "url": "https://github.com/farion1231/cc-switch",
+      "discussion_url": "https://github.com/farion1231/cc-switch",
+      "author": "farion1231",
+      "source_meta": {
+        "stars": 164030,
+        "forks": 10622,
+        "language": "Rust",
+        "topics": [
+          "ai-tools",
+          "claude-code",
+          "codex",
+          "deepseek-harness",
+          "desktop-app"
+        ]
+      },
+      "tldr_bullets": [
+        "Cross-platform desktop assistant for Claude Code, Codex, and OpenCode",
+        "Also supports DeepSeek Harness and other AI coding tools in one app",
+        "Written in Rust; 164k stars make it one of the most-starred AI tools"
+      ],
+      "tags": [
+        "AI/ML",
+        "Rust",
+        "CLI"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2025-08-04T14:16:16Z"
     },
     {
       "id": "gh:1024554267",
@@ -3468,6 +3940,40 @@
       "published_at": "2023-07-13T06:26:22Z"
     },
     {
+      "id": "gh:618514446",
+      "external_id": "gh:618514446",
+      "source": "github",
+      "title": "gptme/gptme",
+      "url": "https://github.com/gptme/gptme",
+      "discussion_url": "https://github.com/gptme/gptme",
+      "author": "gptme",
+      "source_meta": {
+        "stars": 4571,
+        "forks": 542,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "agents",
+          "ai-agents",
+          "ai-assistant",
+          "anthropic"
+        ]
+      },
+      "tldr_bullets": [
+        "Personal AI agent that lives in your terminal with local tools",
+        "Writes code, uses the terminal, and browses the web",
+        "Python framework for building persistent autonomous agents"
+      ],
+      "tags": [
+        "AI/ML",
+        "Python",
+        "CLI"
+      ],
+      "difficulty": "intermediate",
+      "score": 87.84,
+      "published_at": "2023-03-24T16:25:01Z"
+    },
+    {
       "id": "gh:575321313",
       "external_id": "gh:575321313",
       "source": "github",
@@ -3811,6 +4317,73 @@
       "published_at": "2019-02-20T07:54:00Z"
     },
     {
+      "id": "gh:147782918",
+      "external_id": "gh:147782918",
+      "source": "github",
+      "title": "LuaLS/lua-language-server",
+      "url": "https://github.com/LuaLS/lua-language-server",
+      "discussion_url": "https://github.com/LuaLS/lua-language-server",
+      "author": "LuaLS",
+      "source_meta": {
+        "stars": 4440,
+        "forks": 464,
+        "language": "Lua",
+        "topics": [
+          "hacktoberfest",
+          "language-server",
+          "lpeg",
+          "lpeglabel",
+          "lsp"
+        ]
+      },
+      "tldr_bullets": [
+        "Language server providing Lua language support, written in Lua",
+        "Implements LSP for editor features like completion and diagnostics",
+        "4.4k stars; a staple for Lua and Neovim development setups"
+      ],
+      "tags": [
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 87.54,
+      "published_at": "2018-09-07T06:50:17Z"
+    },
+    {
+      "id": "gh:136202695",
+      "external_id": "gh:136202695",
+      "source": "github",
+      "title": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "discussion_url": "https://github.com/mlflow/mlflow",
+      "author": "mlflow",
+      "source_meta": {
+        "stars": 30196,
+        "forks": 6838,
+        "language": "Python",
+        "topics": [
+          "agentops",
+          "agents",
+          "ai",
+          "ai-governance",
+          "apache-spark"
+        ]
+      },
+      "tldr_bullets": [
+        "Open-source AI engineering platform for agents, LLMs, and ML models",
+        "Helps teams debug, evaluate, monitor, and optimize production AI apps",
+        "Includes cost control and access management for models and data"
+      ],
+      "tags": [
+        "AI/ML",
+        "Python",
+        "DevOps"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2018-06-05T16:05:58Z"
+    },
+    {
       "id": "gh:129571436",
       "external_id": "gh:129571436",
       "source": "github",
@@ -3872,6 +4445,37 @@
       "difficulty": "beginner",
       "score": 89.49,
       "published_at": "2018-03-11T02:34:38Z"
+    },
+    {
+      "id": "gh:120360765",
+      "external_id": "gh:120360765",
+      "source": "github",
+      "title": "chromium/chromium",
+      "url": "https://github.com/chromium/chromium",
+      "discussion_url": "https://github.com/chromium/chromium",
+      "author": "chromium",
+      "source_meta": {
+        "stars": 25661,
+        "forks": 9581,
+        "language": "Unknown",
+        "topics": [
+          "browser",
+          "chromium"
+        ]
+      },
+      "tldr_bullets": [
+        "Official GitHub mirror of the Chromium browser source code",
+        "Useful reference for studying a large production browser codebase",
+        "25.6k stars and 9.5k forks on the mirror repository"
+      ],
+      "tags": [
+        "Systems",
+        "Web",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 100.0,
+      "published_at": "2018-02-05T20:55:32Z"
     },
     {
       "id": "gh:88535378",
