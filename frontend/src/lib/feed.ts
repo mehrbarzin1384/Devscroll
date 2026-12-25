@@ -4,7 +4,7 @@ import type { TelegramUserContext } from './telegram';
  * DevScroll data layer — no backend, no database.
  *
  * The feed is a static `feed.json` shipped with the site and refreshed
- * every 10 minutes by Muse (fetch -> summarize -> publish -> push ->
+ * every 2 hours by Muse (fetch -> summarize -> publish -> push ->
  * GitHub Pages redeploy). Profile, bookmarks and interactions live in
  * the browser's localStorage on the user's device.
  */
@@ -135,8 +135,10 @@ interface FeedFile {
 export async function fetchFeedItems(): Promise<FeedItem[]> {
   // BASE_URL is './' for the GitHub Pages project site, so this resolves
   // to /Devscroll/feed.json in production and /feed.json in dev.
-  const url = `${import.meta.env.BASE_URL}feed.json`;
-  const response = await fetch(url, { cache: 'no-cache' });
+  // Cache-bust so Telegram's webview / GitHub Pages CDN never serves a
+  // stale feed after a new publish.
+  const url = `${import.meta.env.BASE_URL}feed.json?v=${Date.now()}`;
+  const response = await fetch(url, { cache: 'no-store' });
   if (!response.ok) {
     throw new Error(`Failed to load feed (${response.status}).`);
   }

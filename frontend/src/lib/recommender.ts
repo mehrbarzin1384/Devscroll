@@ -6,7 +6,13 @@ export interface RankedFeedItem extends FeedItem {
 }
 
 const EXPLORATION_INTERVAL = 7;
-const HALF_LIFE_HOURS = 36;
+// Recency dominates ranking: with a 6h half-life a fresh item starts near
+// 100 and halves every 6 hours, so anything under ~6h old clearly beats
+// anything over ~12h old unless the older item's score/tag bonuses are
+// overwhelming. Score is a boost/tiebreak, not the main signal.
+const HALF_LIFE_HOURS = 6;
+const RECENCY_WEIGHT = 100;
+const SCORE_WEIGHT = 0.25;
 
 export function rankFeedItems(
   items: FeedItem[],
@@ -28,16 +34,17 @@ export function rankFeedItems(
       (nowMs - new Date(item.published_at).getTime()) / (1000 * 60 * 60)
     );
     const recencyMultiplier = Math.pow(0.5, ageHours / HALF_LIFE_HOURS);
-    let relevance = item.score * 0.45 + recencyMultiplier * 35;
+    let relevance =
+      recencyMultiplier * RECENCY_WEIGHT + item.score * SCORE_WEIGHT;
 
     let matchesPreferred = preferredSet.size === 0;
     for (const tag of item.tags) {
       if (preferredSet.has(tag)) {
-        relevance += 18;
+        relevance += 6;
         matchesPreferred = true;
       }
       const learnedWeight = tagWeights[tag] ?? 0;
-      relevance += Math.max(-15, Math.min(25, learnedWeight * 4));
+      relevance += Math.max(-8, Math.min(12, learnedWeight * 2));
     }
 
     const interaction = interactions[item.id];
@@ -64,7 +71,7 @@ export function rankFeedItems(
 
   const explorePool = scored
     .filter((item) => item.isExploration)
-    .sort((a, b) => b.score - a.score);
+    .sort((a, b) => b.relevanceScore - a.relevanceScore);
 
   if (explorePool.length === 0) {
     return exploitPool;
