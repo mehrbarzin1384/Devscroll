@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-25T10:23:20.906838+00:00",
+  "generated_at": "2026-12-25T12:22:42.166517+00:00",
   "items": [
+    {
+      "id": "hn:51048515",
+      "external_id": "hn:51048515",
+      "source": "hackernews",
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "url": "https://yle.fi/a/74-20264001",
+      "discussion_url": "https://news.ycombinator.com/item?id=51048515",
+      "author": "Sami_Lehtinen",
+      "source_meta": {
+        "points": 79,
+        "comments": 35
+      },
+      "tldr_bullets": [
+        "Finland shot down an object, likely a Russian cruise missile",
+        "HN discussion at 79 points, 35 comments",
+        "Geopolitics story trending beyond tech circles"
+      ],
+      "tags": [
+        "Security"
+      ],
+      "difficulty": "beginner",
+      "score": 61.93,
+      "published_at": "2026-12-25T11:44:04+00:00"
+    },
     {
       "id": "hn:51046821",
       "external_id": "hn:51046821",
@@ -2653,6 +2677,33 @@
       "published_at": "2026-03-02T00:38:18Z"
     },
     {
+      "id": "gh:1167402829",
+      "external_id": "gh:1167402829",
+      "source": "github",
+      "title": "LingJingMaster/Shadowrocket-Rules",
+      "url": "https://github.com/LingJingMaster/Shadowrocket-Rules",
+      "discussion_url": "https://github.com/LingJingMaster/Shadowrocket-Rules",
+      "author": "LingJingMaster",
+      "source_meta": {
+        "stars": 1649,
+        "forks": 189,
+        "language": "Unknown",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "Shadowrocket rules collection for proxy routing",
+        "1.6k stars despite minimal description",
+        "Handy reference for rule-based traffic splitting"
+      ],
+      "tags": [
+        "Security",
+        "DevOps"
+      ],
+      "difficulty": "beginner",
+      "score": 77.22,
+      "published_at": "2026-02-26T08:58:37Z"
+    },
+    {
       "id": "gh:1157102282",
       "external_id": "gh:1157102282",
       "source": "github",
@@ -2814,6 +2865,40 @@
       "difficulty": "intermediate",
       "score": 85.9,
       "published_at": "2025-10-20T12:53:36Z"
+    },
+    {
+      "id": "gh:1075381375",
+      "external_id": "gh:1075381375",
+      "source": "github",
+      "title": "getpaseo/paseo",
+      "url": "https://github.com/getpaseo/paseo",
+      "discussion_url": "https://github.com/getpaseo/paseo",
+      "author": "getpaseo",
+      "source_meta": {
+        "stars": 28877,
+        "forks": 3630,
+        "language": "TypeScript",
+        "topics": [
+          "ade",
+          "agents",
+          "android",
+          "claude-code",
+          "codex"
+        ]
+      },
+      "tldr_bullets": [
+        "Paseo orchestrates multiple coding agents from desktop and mobile",
+        "Works with Claude Code, Codex, Copilot and other agents",
+        "28.9k stars signal strong demand for agent tooling"
+      ],
+      "tags": [
+        "AI/ML",
+        "TypeScript",
+        "CLI"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2025-10-13T12:27:02Z"
     },
     {
       "id": "gh:1048065319",
@@ -3248,6 +3333,40 @@
       "published_at": "2023-11-13T06:02:16Z"
     },
     {
+      "id": "gh:689299900",
+      "external_id": "gh:689299900",
+      "source": "github",
+      "title": "langwatch/langwatch",
+      "url": "https://github.com/langwatch/langwatch",
+      "discussion_url": "https://github.com/langwatch/langwatch",
+      "author": "langwatch",
+      "source_meta": {
+        "stars": 5099,
+        "forks": 467,
+        "language": "TypeScript",
+        "topics": [
+          "agent-testing",
+          "ai",
+          "analytics",
+          "datasets",
+          "dspy"
+        ]
+      },
+      "tldr_bullets": [
+        "LangWatch adds observability and evals for AI agents",
+        "Trace, test, route and govern agents company-wide",
+        "Open-source platform for AI product teams"
+      ],
+      "tags": [
+        "AI/ML",
+        "DevOps",
+        "TypeScript"
+      ],
+      "difficulty": "intermediate",
+      "score": 88.98,
+      "published_at": "2023-09-09T11:33:18Z"
+    },
+    {
       "id": "gh:675859069",
       "external_id": "gh:675859069",
       "source": "github",
@@ -3628,6 +3747,39 @@
       "published_at": "2019-07-16T22:21:48Z"
     },
     {
+      "id": "gh:172680589",
+      "external_id": "gh:172680589",
+      "source": "github",
+      "title": "zhkl0228/unidbg",
+      "url": "https://github.com/zhkl0228/unidbg",
+      "discussion_url": "https://github.com/zhkl0228/unidbg",
+      "author": "zhkl0228",
+      "source_meta": {
+        "stars": 5379,
+        "forks": 1207,
+        "language": "Java",
+        "topics": [
+          "android",
+          "capstone",
+          "debugger",
+          "dynarmic",
+          "emulation"
+        ]
+      },
+      "tldr_bullets": [
+        "unidbg emulates Android native libraries for debugging",
+        "Also experiments with iOS emulation",
+        "Useful for reverse engineering and security research"
+      ],
+      "tags": [
+        "Security",
+        "Systems"
+      ],
+      "difficulty": "advanced",
+      "score": 89.54,
+      "published_at": "2019-02-26T09:32:15Z"
+    },
+    {
       "id": "gh:171626656",
       "external_id": "gh:171626656",
       "source": "github",
@@ -3788,6 +3940,121 @@
       "difficulty": "beginner",
       "score": 84.33,
       "published_at": "2016-05-15T18:01:18Z"
+    },
+    {
+      "id": "gh:42730886",
+      "external_id": "gh:42730886",
+      "source": "github",
+      "title": "KDE/plasma-desktop",
+      "url": "https://github.com/KDE/plasma-desktop",
+      "discussion_url": "https://github.com/KDE/plasma-desktop",
+      "author": "KDE",
+      "source_meta": {
+        "stars": 1434,
+        "forks": 176,
+        "language": "QML",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "KDE Plasma Desktop, the QML-based Linux desktop",
+        "Core of the KDE desktop experience",
+        "Active mirror of a major open-source project"
+      ],
+      "tags": [
+        "Systems",
+        "Frontend",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 75.76,
+      "published_at": "2015-09-18T15:34:58Z"
+    },
+    {
+      "id": "gh:36278089",
+      "external_id": "gh:36278089",
+      "source": "github",
+      "title": "igorbarinov/awesome-bitcoin",
+      "url": "https://github.com/igorbarinov/awesome-bitcoin",
+      "discussion_url": "https://github.com/igorbarinov/awesome-bitcoin",
+      "author": "igorbarinov",
+      "source_meta": {
+        "stars": 1357,
+        "forks": 395,
+        "language": "Unknown",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "Awesome Bitcoin curates services and tools for developers",
+        "1.3k stars, long-maintained resource list",
+        "Good starting map of the Bitcoin ecosystem"
+      ],
+      "tags": [
+        "Open Source",
+        "Backend"
+      ],
+      "difficulty": "beginner",
+      "score": 75.19,
+      "published_at": "2015-05-26T07:00:29Z"
+    },
+    {
+      "id": "gh:7077690",
+      "external_id": "gh:7077690",
+      "source": "github",
+      "title": "darlinghq/darling",
+      "url": "https://github.com/darlinghq/darling",
+      "discussion_url": "https://github.com/darlinghq/darling",
+      "author": "darlinghq",
+      "source_meta": {
+        "stars": 14103,
+        "forks": 605,
+        "language": "Objective-C",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "Darling is a Darwin/macOS emulation layer for Linux",
+        "Lets macOS binaries run without a Mac",
+        "Objective-C codebase with 14k stars"
+      ],
+      "tags": [
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 99.58,
+      "published_at": "2012-12-09T10:31:44Z"
+    },
+    {
+      "id": "gh:3992324",
+      "external_id": "gh:3992324",
+      "source": "github",
+      "title": "darold/pgbadger",
+      "url": "https://github.com/darold/pgbadger",
+      "discussion_url": "https://github.com/darold/pgbadger",
+      "author": "darold",
+      "source_meta": {
+        "stars": 4086,
+        "forks": 381,
+        "language": "Perl",
+        "topics": [
+          "log",
+          "perfomance",
+          "postgresql",
+          "sql",
+          "tuning"
+        ]
+      },
+      "tldr_bullets": [
+        "pgBadger is a fast PostgreSQL log analyzer",
+        "Surfaces slow queries and tuning opportunities",
+        "Long-running Perl tool with 4k stars"
+      ],
+      "tags": [
+        "Databases",
+        "Backend"
+      ],
+      "difficulty": "intermediate",
+      "score": 86.67,
+      "published_at": "2012-04-11T10:09:17Z"
     }
   ]
 }
