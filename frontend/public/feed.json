@@ -1,6 +1,354 @@
 {
-  "generated_at": "2026-12-25T18:23:12.751180+00:00",
+  "generated_at": "2026-12-25T22:06:15.979563+00:00",
   "items": [
+    {
+      "id": "hn:51053961",
+      "external_id": "hn:51053961",
+      "source": "hackernews",
+      "title": "/visualize (open-source skill to visualize anything)",
+      "url": "https://aaryan1524.github.io/Visualize/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51053961",
+      "author": "aaryangajula18",
+      "source_meta": {
+        "points": 29,
+        "comments": 3
+      },
+      "tldr_bullets": [
+        "/visualize is an open-source skill to visualize anything",
+        "29 points on Hacker News",
+        "Agent-skill style tooling keeps spreading"
+      ],
+      "tags": [
+        "AI/ML",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 43.22,
+      "published_at": "2026-12-25T21:11:10+00:00"
+    },
+    {
+      "id": "hn:51053511",
+      "external_id": "hn:51053511",
+      "source": "hackernews",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "discussion_url": "https://news.ycombinator.com/item?id=51053511",
+      "author": "aiNohY6g",
+      "source_meta": {
+        "points": 29,
+        "comments": 5
+      },
+      "tldr_bullets": [
+        "Hyperbox is a fast email client for Linux, macOS and Windows",
+        "Open source on GitHub",
+        "29 points on Hacker News"
+      ],
+      "tags": [
+        "Open Source",
+        "Systems"
+      ],
+      "difficulty": "beginner",
+      "score": 44.63,
+      "published_at": "2026-12-25T20:26:59+00:00"
+    },
+    {
+      "id": "hn:51053272",
+      "external_id": "hn:51053272",
+      "source": "hackernews",
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51053272",
+      "author": "azhenley",
+      "source_meta": {
+        "points": 48,
+        "comments": 38
+      },
+      "tldr_bullets": [
+        "Part two of building a Ruby compiler from scratch",
+        "48 points and 38 comments on Hacker News",
+        "Deep dive for language and compiler enthusiasts"
+      ],
+      "tags": [
+        "Systems",
+        "Algorithms"
+      ],
+      "difficulty": "advanced",
+      "score": 56.67,
+      "published_at": "2026-12-25T20:05:39+00:00"
+    },
+    {
+      "id": "hn:51053113",
+      "external_id": "hn:51053113",
+      "source": "hackernews",
+      "title": "Hy4.1 Flash",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "discussion_url": "https://news.ycombinator.com/item?id=51053113",
+      "author": "tosh",
+      "source_meta": {
+        "points": 70,
+        "comments": 7
+      },
+      "tldr_bullets": [
+        "Tencent Hunyuan's Hy4.1 Flash model on GitHub",
+        "70 points on Hacker News",
+        "Another open model release to benchmark"
+      ],
+      "tags": [
+        "AI/ML",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 55.36,
+      "published_at": "2026-12-25T19:50:33+00:00"
+    },
+    {
+      "id": "hn:51052794",
+      "external_id": "hn:51052794",
+      "source": "hackernews",
+      "title": "Jev 1.16",
+      "url": "https://typesafe.ai/blog/jev-1-16",
+      "discussion_url": "https://news.ycombinator.com/item?id=51052794",
+      "author": "solatic",
+      "source_meta": {
+        "points": 101,
+        "comments": 59
+      },
+      "tldr_bullets": [
+        "Jev 1.16 release from TypeSafe",
+        "101 points and 59 comments on Hacker News",
+        "Discussion worth reading for type-safety fans"
+      ],
+      "tags": [
+        "Systems"
+      ],
+      "difficulty": "intermediate",
+      "score": 66.45,
+      "published_at": "2026-12-25T19:15:02+00:00"
+    },
+    {
+      "id": "hn:51052363",
+      "external_id": "hn:51052363",
+      "source": "hackernews",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51052363",
+      "author": "tosh",
+      "source_meta": {
+        "points": 51,
+        "comments": 0
+      },
+      "tldr_bullets": [
+        "Astronauts did a Christmas Eve spacewalk to repair the ISS",
+        "51 points on Hacker News",
+        "A rare holiday EVA story"
+      ],
+      "tags": [
+        "Systems"
+      ],
+      "difficulty": "beginner",
+      "score": 47.02,
+      "published_at": "2026-12-25T18:32:19+00:00"
+    },
+    {
+      "id": "hn:51052301",
+      "external_id": "hn:51052301",
+      "source": "hackernews",
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=51052301",
+      "author": "azhenley",
+      "source_meta": {
+        "points": 83,
+        "comments": 35
+      },
+      "tldr_bullets": [
+        "A classic list of challenging projects every programmer should try",
+        "From 2019, still sparking discussion",
+        "Great inspiration for side projects beyond tutorials"
+      ],
+      "tags": [
+        "Career",
+        "Algorithms"
+      ],
+      "difficulty": "beginner",
+      "score": 62.48,
+      "published_at": "2026-12-25T18:26:27+00:00"
+    },
+    {
+      "id": "hn:51052051",
+      "external_id": "hn:51052051",
+      "source": "hackernews",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51052051",
+      "author": "theanonymousone",
+      "source_meta": {
+        "points": 432,
+        "comments": 147
+      },
+      "tldr_bullets": [
+        "Freenet reaches 1.0, its decentralized peer-to-peer network milestone",
+        "432 points and 147 comments on Hacker News",
+        "Worth a look for anyone interested in censorship-resistant apps"
+      ],
+      "tags": [
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 85.91,
+      "published_at": "2026-12-25T18:01:56+00:00"
+    },
+    {
+      "id": "hn:51052017",
+      "external_id": "hn:51052017",
+      "source": "hackernews",
+      "title": "What makes a quantum programming language?",
+      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51052017",
+      "author": "todsacerdoti",
+      "source_meta": {
+        "points": 29,
+        "comments": 6
+      },
+      "tldr_bullets": [
+        "Explores what makes a programming language 'quantum'",
+        "29 points on Hacker News",
+        "Conceptual read on quantum language design"
+      ],
+      "tags": [
+        "Algorithms",
+        "Systems"
+      ],
+      "difficulty": "advanced",
+      "score": 45.17,
+      "published_at": "2026-12-25T17:59:16+00:00"
+    },
+    {
+      "id": "hn:51051998",
+      "external_id": "hn:51051998",
+      "source": "hackernews",
+      "title": "World's largest telescope dome perform its first half-turn",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "discussion_url": "https://news.ycombinator.com/item?id=51051998",
+      "author": "Tomte",
+      "source_meta": {
+        "points": 26,
+        "comments": 0
+      },
+      "tldr_bullets": [
+        "The world's largest telescope dome made its first half-turn",
+        "26 points on Hacker News",
+        "Engineering milestone for the next generation of telescopes"
+      ],
+      "tags": [
+        "Systems"
+      ],
+      "difficulty": "beginner",
+      "score": 39.62,
+      "published_at": "2026-12-25T17:57:49+00:00"
+    },
+    {
+      "id": "hn:51051890",
+      "external_id": "hn:51051890",
+      "source": "hackernews",
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "discussion_url": "https://news.ycombinator.com/item?id=51051890",
+      "author": "johnnysilicio",
+      "source_meta": {
+        "points": 46,
+        "comments": 6
+      },
+      "tldr_bullets": [
+        "Rogue edits open-weight language models without a refusal vector",
+        "Open-source tool on GitHub",
+        "46 points on Show HN; expect debate about model editing"
+      ],
+      "tags": [
+        "AI/ML",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 50.24,
+      "published_at": "2026-12-25T17:48:18+00:00"
+    },
+    {
+      "id": "hn:51051727",
+      "external_id": "hn:51051727",
+      "source": "hackernews",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51051727",
+      "author": "saikatsg",
+      "source_meta": {
+        "points": 28,
+        "comments": 1
+      },
+      "tldr_bullets": [
+        "How Google built a data center supply chain AI platform",
+        "Uses ADK and MCP in production",
+        "28 points on Hacker News"
+      ],
+      "tags": [
+        "AI/ML",
+        "DevOps",
+        "Architecture"
+      ],
+      "difficulty": "advanced",
+      "score": 40.43,
+      "published_at": "2026-12-25T17:35:19+00:00"
+    },
+    {
+      "id": "hn:51051388",
+      "external_id": "hn:51051388",
+      "source": "hackernews",
+      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "url": "https://microsprite.com/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51051388",
+      "author": "mighil",
+      "source_meta": {
+        "points": 38,
+        "comments": 12
+      },
+      "tldr_bullets": [
+        "Microsprite is a pixel art editor with Godot and Phaser export",
+        "Supports MCP, so AI tools can drive it",
+        "38 points on Show HN"
+      ],
+      "tags": [
+        "Frontend",
+        "AI/ML"
+      ],
+      "difficulty": "beginner",
+      "score": 50.28,
+      "published_at": "2026-12-25T17:03:56+00:00"
+    },
+    {
+      "id": "hn:51051252",
+      "external_id": "hn:51051252",
+      "source": "hackernews",
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "url": "https://rejigged.app/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51051252",
+      "author": "watersb1323",
+      "source_meta": {
+        "points": 51,
+        "comments": 13
+      },
+      "tldr_bullets": [
+        "Rejigged generates new LEGO Technic designs from sets you own",
+        "Built by a software engineer and LEGO fan",
+        "51 points on Show HN"
+      ],
+      "tags": [
+        "Web",
+        "Algorithms"
+      ],
+      "difficulty": "beginner",
+      "score": 53.79,
+      "published_at": "2026-12-25T16:49:28+00:00"
+    },
     {
       "id": "hn:51050983",
       "external_id": "hn:51050983",
@@ -200,6 +548,30 @@
       "difficulty": "beginner",
       "score": 59.69,
       "published_at": "2026-12-25T14:24:43+00:00"
+    },
+    {
+      "id": "hn:51049767",
+      "external_id": "hn:51049767",
+      "source": "hackernews",
+      "title": "Post-Millennium Problem 1",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51049767",
+      "author": "lokicik",
+      "source_meta": {
+        "points": 43,
+        "comments": 5
+      },
+      "tldr_bullets": [
+        "John Baez poses a new post-millennium math problem",
+        "43 points on Hacker News",
+        "For readers who enjoy hard open problems"
+      ],
+      "tags": [
+        "Algorithms"
+      ],
+      "difficulty": "advanced",
+      "score": 48.95,
+      "published_at": "2026-12-25T14:11:51+00:00"
     },
     {
       "id": "hn:51049698",
@@ -428,6 +800,30 @@
       "published_at": "2026-12-25T12:30:48+00:00"
     },
     {
+      "id": "hn:51048642",
+      "external_id": "hn:51048642",
+      "source": "hackernews",
+      "title": "The Teletext Museum",
+      "url": "https://teletext.mb21.co.uk/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51048642",
+      "author": "reqo",
+      "source_meta": {
+        "points": 25,
+        "comments": 5
+      },
+      "tldr_bullets": [
+        "The Teletext Museum preserves the old broadcast text system",
+        "25 points on Hacker News",
+        "Nostalgic deep dive into pre-web information tech"
+      ],
+      "tags": [
+        "Web"
+      ],
+      "difficulty": "beginner",
+      "score": 43.01,
+      "published_at": "2026-12-25T12:03:11+00:00"
+    },
+    {
       "id": "hn:51048515",
       "external_id": "hn:51048515",
       "source": "hackernews",
@@ -475,6 +871,31 @@
       "difficulty": "beginner",
       "score": 69.75,
       "published_at": "2026-12-25T11:12:12+00:00"
+    },
+    {
+      "id": "hn:51047663",
+      "external_id": "hn:51047663",
+      "source": "hackernews",
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "url": "https://github.com/1c3d1v3r/C-Portify",
+      "discussion_url": "https://news.ycombinator.com/item?id=51047663",
+      "author": "CTOSian",
+      "source_meta": {
+        "points": 72,
+        "comments": 13
+      },
+      "tldr_bullets": [
+        "Kit to convert USB-B ports to USB-C",
+        "Hardware mod shared on GitHub",
+        "72 points on Hacker News"
+      ],
+      "tags": [
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 57.62,
+      "published_at": "2026-12-25T09:12:35+00:00"
     },
     {
       "id": "hn:51046821",
@@ -576,6 +997,31 @@
       "difficulty": "intermediate",
       "score": 58.93,
       "published_at": "2026-12-25T04:43:34+00:00"
+    },
+    {
+      "id": "hn:51046184",
+      "external_id": "hn:51046184",
+      "source": "hackernews",
+      "title": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51046184",
+      "author": "luyu_wu",
+      "source_meta": {
+        "points": 41,
+        "comments": 25
+      },
+      "tldr_bullets": [
+        "Proposal for a new KDE design and styling system",
+        "41 points and 25 comments on Hacker News",
+        "Relevant to Linux desktop and design-system folks"
+      ],
+      "tags": [
+        "Frontend",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 53.52,
+      "published_at": "2026-12-25T04:38:21+00:00"
     },
     {
       "id": "hn:51045657",
@@ -703,6 +1149,34 @@
       "difficulty": "advanced",
       "score": 48.37,
       "published_at": "2026-12-24T22:37:23+00:00"
+    },
+    {
+      "id": "gh:1510691550",
+      "external_id": "gh:1510691550",
+      "source": "github",
+      "title": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "discussion_url": "https://github.com/fursonek/smooth",
+      "author": "fursonek",
+      "source_meta": {
+        "stars": 2418,
+        "forks": 209,
+        "language": "Rust",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "A bar, home panel, Start menu and window switcher for Windows 11",
+        "Written in Rust for speed",
+        "2.4k stars; a fresh take on the Windows shell"
+      ],
+      "tags": [
+        "Rust",
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 81.21,
+      "published_at": "2026-12-24T22:29:12Z"
     },
     {
       "id": "hn:51043296",
@@ -2202,6 +2676,39 @@
       "published_at": "2026-12-18T15:11:56Z"
     },
     {
+      "id": "gh:1496974666",
+      "external_id": "gh:1496974666",
+      "source": "github",
+      "title": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "discussion_url": "https://github.com/saadkamal/opensky",
+      "author": "saadkamal",
+      "source_meta": {
+        "stars": 8489,
+        "forks": 1273,
+        "language": "JavaScript",
+        "topics": [
+          "ai-agent",
+          "chatgpt",
+          "codex",
+          "computer-use",
+          "desktop-agent"
+        ]
+      },
+      "tldr_bullets": [
+        "Open-source desktop agent for macOS, Windows and Linux",
+        "Computer-use automation in the style of OpenAI's Skydive",
+        "Electron app with 8k+ stars"
+      ],
+      "tags": [
+        "AI/ML",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 94.29,
+      "published_at": "2026-12-14T22:23:08Z"
+    },
+    {
       "id": "gh:1493371032",
       "external_id": "gh:1493371032",
       "source": "github",
@@ -2654,6 +3161,40 @@
       "published_at": "2026-09-24T15:14:13Z"
     },
     {
+      "id": "gh:1383809012",
+      "external_id": "gh:1383809012",
+      "source": "github",
+      "title": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "discussion_url": "https://github.com/yetone/magpie",
+      "author": "yetone",
+      "source_meta": {
+        "stars": 52281,
+        "forks": 4995,
+        "language": "Go",
+        "topics": [
+          "ai-agents",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex"
+        ]
+      },
+      "tldr_bullets": [
+        "Pools your Claude, ChatGPT, Copilot, GLM and Kimi plans into one place",
+        "Use any paid plan inside any coding agent",
+        "52k+ stars; Go project trending with AI-agent users"
+      ],
+      "tags": [
+        "AI/ML",
+        "Go",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2026-09-23T16:22:35Z"
+    },
+    {
       "id": "gh:1381093165",
       "external_id": "gh:1381093165",
       "source": "github",
@@ -2947,6 +3488,33 @@
       "published_at": "2026-06-29T15:41:44Z"
     },
     {
+      "id": "gh:1279781303",
+      "external_id": "gh:1279781303",
+      "source": "github",
+      "title": "quantskills/quantskills",
+      "url": "https://github.com/quantskills/quantskills",
+      "discussion_url": "https://github.com/quantskills/quantskills",
+      "author": "quantskills",
+      "source_meta": {
+        "stars": 3030,
+        "forks": 368,
+        "language": "JavaScript",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "Open-source quant skills and agents for AI-driven trading research",
+        "Covers data, factor research, backtesting and risk monitoring",
+        "Aims at end-to-end trading automation"
+      ],
+      "tags": [
+        "AI/ML",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 83.56,
+      "published_at": "2026-06-25T02:28:37Z"
+    },
+    {
       "id": "gh:1275465781",
       "external_id": "gh:1275465781",
       "source": "github",
@@ -3012,6 +3580,34 @@
       "difficulty": "beginner",
       "score": 93.88,
       "published_at": "2026-05-25T01:35:04Z"
+    },
+    {
+      "id": "gh:1235824690",
+      "external_id": "gh:1235824690",
+      "source": "github",
+      "title": "perminder-klair/subwave",
+      "url": "https://github.com/perminder-klair/subwave",
+      "discussion_url": "https://github.com/perminder-klair/subwave",
+      "author": "perminder-klair",
+      "source_meta": {
+        "stars": 1769,
+        "forks": 163,
+        "language": "TypeScript",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "Personal internet radio run by an agentic AI DJ",
+        "TypeScript project with 1.7k stars",
+        "Fun example of agents curating media for one listener"
+      ],
+      "tags": [
+        "AI/ML",
+        "TypeScript",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 77.95,
+      "published_at": "2026-05-11T17:33:56Z"
     },
     {
       "id": "gh:1234968036",
@@ -4268,6 +4864,32 @@
       "published_at": "2024-01-10T12:25:00Z"
     },
     {
+      "id": "gh:727073288",
+      "external_id": "gh:727073288",
+      "source": "github",
+      "title": "hujingguang/ChinaIPTV",
+      "url": "https://github.com/hujingguang/ChinaIPTV",
+      "discussion_url": "https://github.com/hujingguang/ChinaIPTV",
+      "author": "hujingguang",
+      "source_meta": {
+        "stars": 2208,
+        "forks": 250,
+        "language": "Unknown",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "Live Chinese TV stream sources in m3u format",
+        "Kept updated in real time",
+        "2.2k stars on GitHub"
+      ],
+      "tags": [
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 80.26,
+      "published_at": "2023-12-04T05:59:48Z"
+    },
+    {
       "id": "gh:725205304",
       "external_id": "gh:725205304",
       "source": "github",
@@ -4686,6 +5308,39 @@
       "difficulty": "beginner",
       "score": 83.9,
       "published_at": "2022-03-02T05:56:19Z"
+    },
+    {
+      "id": "gh:450143450",
+      "external_id": "gh:450143450",
+      "source": "github",
+      "title": "Pawdroid/Free-servers",
+      "url": "https://github.com/Pawdroid/Free-servers",
+      "discussion_url": "https://github.com/Pawdroid/Free-servers",
+      "author": "Pawdroid",
+      "source_meta": {
+        "stars": 20587,
+        "forks": 1268,
+        "language": "Unknown",
+        "topics": [
+          "clash",
+          "client",
+          "fanqiang",
+          "fq",
+          "free-servers"
+        ]
+      },
+      "tldr_bullets": [
+        "Free proxy subscription nodes updated every 6 hours",
+        "Clash, Shadowrocket, SS/V2Ray/Trojan formats supported",
+        "20k+ stars; shared free servers for circumvention tools"
+      ],
+      "tags": [
+        "Open Source",
+        "Systems"
+      ],
+      "difficulty": "beginner",
+      "score": 100.0,
+      "published_at": "2022-01-20T15:05:23Z"
     },
     {
       "id": "gh:371871016",
@@ -5169,6 +5824,39 @@
       "published_at": "2018-02-05T20:55:32Z"
     },
     {
+      "id": "gh:113006883",
+      "external_id": "gh:113006883",
+      "source": "github",
+      "title": "arkadiyt/bounty-targets-data",
+      "url": "https://github.com/arkadiyt/bounty-targets-data",
+      "discussion_url": "https://github.com/arkadiyt/bounty-targets-data",
+      "author": "arkadiyt",
+      "source_meta": {
+        "stars": 4062,
+        "forks": 678,
+        "language": "Unknown",
+        "topics": [
+          "bounty",
+          "bug",
+          "bugcrowd",
+          "federacy",
+          "hackenproof"
+        ]
+      },
+      "tldr_bullets": [
+        "Hourly-updated dumps of bug bounty program scopes",
+        "Covers HackerOne, Bugcrowd, Intigriti and more",
+        "Handy dataset for security researchers and recon tooling"
+      ],
+      "tags": [
+        "Security",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 86.61,
+      "published_at": "2017-12-04T06:57:56Z"
+    },
+    {
       "id": "gh:103435985",
       "external_id": "gh:103435985",
       "source": "github",
@@ -5331,6 +6019,40 @@
       "difficulty": "beginner",
       "score": 96.11,
       "published_at": "2015-09-01T05:12:10Z"
+    },
+    {
+      "id": "gh:40684033",
+      "external_id": "gh:40684033",
+      "source": "github",
+      "title": "getsops/sops",
+      "url": "https://github.com/getsops/sops",
+      "discussion_url": "https://github.com/getsops/sops",
+      "author": "getsops",
+      "source_meta": {
+        "stars": 24149,
+        "forks": 1153,
+        "language": "Go",
+        "topics": [
+          "aws",
+          "azure",
+          "devops",
+          "gcp",
+          "pgp"
+        ]
+      },
+      "tldr_bullets": [
+        "Simple, flexible tool for managing secrets",
+        "Works with AWS, Azure, GCP and PGP",
+        "24k+ stars; a DevOps staple for encrypted config"
+      ],
+      "tags": [
+        "Security",
+        "DevOps",
+        "Go"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2015-08-13T22:11:00Z"
     },
     {
       "id": "gh:36278089",
