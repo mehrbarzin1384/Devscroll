@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:06:15.979563+00:00",
+  "generated_at": "2026-12-25T22:23:14.204595+00:00",
   "items": [
     {
       "id": "hn:51053961",
@@ -650,6 +650,31 @@
       "published_at": "2026-12-25T14:00:12+00:00"
     },
     {
+      "id": "hn:51049564",
+      "external_id": "hn:51049564",
+      "source": "hackernews",
+      "title": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
+      "url": "https://progklub.si/news/programmable-christmas-tree/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51049564",
+      "author": "filips123",
+      "source_meta": {
+        "points": 27,
+        "comments": 3
+      },
+      "tldr_bullets": [
+        "Programmable 3D Christmas tree with 1000 lights",
+        "Inspired by Matt Parker's famous maths Christmas tree",
+        "A festive hardware and coding build to explore"
+      ],
+      "tags": [
+        "Algorithms",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 42.44,
+      "published_at": "2026-12-25T13:50:14+00:00"
+    },
+    {
       "id": "hn:51049398",
       "external_id": "hn:51049398",
       "source": "hackernews",
@@ -871,6 +896,31 @@
       "difficulty": "beginner",
       "score": 69.75,
       "published_at": "2026-12-25T11:12:12+00:00"
+    },
+    {
+      "id": "hn:51048204",
+      "external_id": "hn:51048204",
+      "source": "hackernews",
+      "title": "A V.92 software modem that connects to real modems, plus the BBS",
+      "url": "https://github.com/D-Modem",
+      "discussion_url": "https://news.ycombinator.com/item?id=51048204",
+      "author": "rmoriz",
+      "source_meta": {
+        "points": 26,
+        "comments": 8
+      },
+      "tldr_bullets": [
+        "A V.92 software modem that talks to real modems",
+        "Includes a BBS, reviving dial-up era tech in software",
+        "Fun retro-systems project trending on Hacker News"
+      ],
+      "tags": [
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 44.85,
+      "published_at": "2026-12-25T10:52:14+00:00"
     },
     {
       "id": "hn:51047663",
@@ -2871,6 +2921,33 @@
       "published_at": "2026-11-17T14:27:06Z"
     },
     {
+      "id": "gh:1451419767",
+      "external_id": "gh:1451419767",
+      "source": "github",
+      "title": "kolbicz/WQFiles",
+      "url": "https://github.com/kolbicz/WQFiles",
+      "discussion_url": "https://github.com/kolbicz/WQFiles",
+      "author": "kolbicz",
+      "source_meta": {
+        "stars": 2436,
+        "forks": 186,
+        "language": "Objective-C",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "iOS file browser and app-data manager without a jailbreak",
+        "Uses sandbox escapes to clean caches on iOS 15 to 27",
+        "2.4k stars; Objective-C project for power users"
+      ],
+      "tags": [
+        "Security",
+        "Systems"
+      ],
+      "difficulty": "advanced",
+      "score": 81.28,
+      "published_at": "2026-11-09T13:43:40Z"
+    },
+    {
       "id": "gh:1442385098",
       "external_id": "gh:1442385098",
       "source": "github",
@@ -3132,6 +3209,40 @@
       "difficulty": "intermediate",
       "score": 100.0,
       "published_at": "2026-09-30T13:37:48Z"
+    },
+    {
+      "id": "gh:1387586059",
+      "external_id": "gh:1387586059",
+      "source": "github",
+      "title": "n8n-io/nod",
+      "url": "https://github.com/n8n-io/nod",
+      "discussion_url": "https://github.com/n8n-io/nod",
+      "author": "n8n-io",
+      "source_meta": {
+        "stars": 8042,
+        "forks": 1212,
+        "language": "TypeScript",
+        "topics": [
+          "agents",
+          "ai-agent",
+          "ai-assistant",
+          "anthropic",
+          "automation"
+        ]
+      },
+      "tldr_bullets": [
+        "Personal AI agent from n8n with its own computer",
+        "Handles invoices, call prep, and trial cancellations on real websites",
+        "Asks before acting; runs locally with your chosen model"
+      ],
+      "tags": [
+        "AI/ML",
+        "TypeScript",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 93.73,
+      "published_at": "2026-09-25T13:46:42Z"
     },
     {
       "id": "gh:1385776214",
@@ -3549,6 +3660,40 @@
       "published_at": "2026-06-20T18:15:05Z"
     },
     {
+      "id": "gh:1274703665",
+      "external_id": "gh:1274703665",
+      "source": "github",
+      "title": "ardia-browser/ardia",
+      "url": "https://github.com/ardia-browser/ardia",
+      "discussion_url": "https://github.com/ardia-browser/ardia",
+      "author": "ardia-browser",
+      "source_meta": {
+        "stars": 6014,
+        "forks": 750,
+        "language": "Rust",
+        "topics": [
+          "arc-alternative",
+          "browser",
+          "browser-automation",
+          "chromium",
+          "claude-code"
+        ]
+      },
+      "tldr_bullets": [
+        "Free open-source Chromium browser with Arc-style sidebar",
+        "Built-in uBlock Origin and a CLI for your own agents",
+        "Runs on Mac, Windows, Linux, iOS, and Android"
+      ],
+      "tags": [
+        "Web",
+        "Rust",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 90.7,
+      "published_at": "2026-06-19T19:56:08Z"
+    },
+    {
       "id": "gh:1248716248",
       "external_id": "gh:1248716248",
       "source": "github",
@@ -3776,6 +3921,40 @@
       "difficulty": "advanced",
       "score": 100.0,
       "published_at": "2026-04-14T00:51:32Z"
+    },
+    {
+      "id": "gh:1206390571",
+      "external_id": "gh:1206390571",
+      "source": "github",
+      "title": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "discussion_url": "https://github.com/debpalash/VoiceStudio",
+      "author": "debpalash",
+      "source_meta": {
+        "stars": 135616,
+        "forks": 15207,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "audiobook",
+          "cuda",
+          "dubbing",
+          "elevenlabs-alternative"
+        ]
+      },
+      "tldr_bullets": [
+        "Fully local, open-source alternative to ElevenLabs",
+        "Voice cloning, dubbing, dictation, and audiobooks in 646 languages",
+        "Huge traction at 135k+ stars; Python, local-first"
+      ],
+      "tags": [
+        "AI/ML",
+        "Python",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2026-04-09T21:40:26Z"
     },
     {
       "id": "gh:1202057891",
@@ -4068,6 +4247,34 @@
       "difficulty": "beginner",
       "score": 77.22,
       "published_at": "2026-02-26T08:58:37Z"
+    },
+    {
+      "id": "gh:1162021647",
+      "external_id": "gh:1162021647",
+      "source": "github",
+      "title": "kenn-io/agentsview",
+      "url": "https://github.com/kenn-io/agentsview",
+      "discussion_url": "https://github.com/kenn-io/agentsview",
+      "author": "kenn-io",
+      "source_meta": {
+        "stars": 6791,
+        "forks": 662,
+        "language": "Go",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "Local-first search and analytics over coding-agent sessions",
+        "Tracks token use across Claude Code, Codex, and 50+ other agents",
+        "Go tool for understanding where your agent budget goes"
+      ],
+      "tags": [
+        "AI/ML",
+        "Go",
+        "CLI"
+      ],
+      "difficulty": "intermediate",
+      "score": 91.97,
+      "published_at": "2026-02-19T19:33:24Z"
     },
     {
       "id": "gh:1157102282",
@@ -4628,6 +4835,74 @@
       "published_at": "2025-02-09T15:41:32Z"
     },
     {
+      "id": "gh:925270205",
+      "external_id": "gh:925270205",
+      "source": "github",
+      "title": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "discussion_url": "https://github.com/trycua/cua",
+      "author": "trycua",
+      "source_meta": {
+        "stars": 37099,
+        "forks": 2823,
+        "language": "Rust",
+        "topics": [
+          "agent",
+          "ai-agent",
+          "apple",
+          "computer-use",
+          "computer-use-agent"
+        ]
+      },
+      "tldr_bullets": [
+        "Open-source drivers and sandboxes for computer-use agents",
+        "Cross-OS environments for training, evaluation, and data generation",
+        "37k+ stars; infrastructure for desktop-automation agents"
+      ],
+      "tags": [
+        "AI/ML",
+        "Rust",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 100.0,
+      "published_at": "2025-01-31T15:02:49Z"
+    },
+    {
+      "id": "gh:907125224",
+      "external_id": "gh:907125224",
+      "source": "github",
+      "title": "Viren070/AIOStreams",
+      "url": "https://github.com/Viren070/AIOStreams",
+      "discussion_url": "https://github.com/Viren070/AIOStreams",
+      "author": "Viren070",
+      "source_meta": {
+        "stars": 3553,
+        "forks": 1044,
+        "language": "TypeScript",
+        "topics": [
+          "debrid",
+          "jellyfin",
+          "self-hosted",
+          "streaming",
+          "stremio"
+        ]
+      },
+      "tldr_bullets": [
+        "Unifies Stremio addons, debrid services, and Usenet in one list",
+        "Filter, sort, and format streams your way",
+        "Plays in Stremio or its own apps on every screen"
+      ],
+      "tags": [
+        "Web",
+        "TypeScript",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 85.22,
+      "published_at": "2024-12-22T21:55:55Z"
+    },
+    {
       "id": "gh:839037098",
       "external_id": "gh:839037098",
       "source": "github",
@@ -4985,6 +5260,39 @@
       "published_at": "2023-09-09T11:33:18Z"
     },
     {
+      "id": "gh:687227685",
+      "external_id": "gh:687227685",
+      "source": "github",
+      "title": "perixtar/Tech-OA-Interview-Questions",
+      "url": "https://github.com/perixtar/Tech-OA-Interview-Questions",
+      "discussion_url": "https://github.com/perixtar/Tech-OA-Interview-Questions",
+      "author": "perixtar",
+      "source_meta": {
+        "stars": 7796,
+        "forks": 599,
+        "language": "Python",
+        "topics": [
+          "amazon",
+          "amazon-interview",
+          "amazon-interview-practice",
+          "amazon-interview-preparation",
+          "fulltime"
+        ]
+      },
+      "tldr_bullets": [
+        "Daily-updated list of tech company OA and interview questions",
+        "Collects problems from Amazon and other big tech firms in one place",
+        "Saves hunting across the internet during interview prep"
+      ],
+      "tags": [
+        "Career",
+        "Algorithms"
+      ],
+      "difficulty": "beginner",
+      "score": 93.41,
+      "published_at": "2023-09-04T23:34:24Z"
+    },
+    {
       "id": "gh:675859069",
       "external_id": "gh:675859069",
       "source": "github",
@@ -5154,6 +5462,67 @@
       "published_at": "2023-03-06T15:09:55Z"
     },
     {
+      "id": "gh:586920414",
+      "external_id": "gh:586920414",
+      "source": "github",
+      "title": "jdx/mise",
+      "url": "https://github.com/jdx/mise",
+      "discussion_url": "https://github.com/jdx/mise",
+      "author": "jdx",
+      "source_meta": {
+        "stars": 37414,
+        "forks": 1584,
+        "language": "Rust",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "One Rust tool for dev tool versions, env vars, and tasks",
+        "Replaces juggling separate version managers and task runners",
+        "37k+ stars, widely adopted in dev workflows"
+      ],
+      "tags": [
+        "CLI",
+        "Rust",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2023-01-09T14:44:21Z"
+    },
+    {
+      "id": "gh:576895240",
+      "external_id": "gh:576895240",
+      "source": "github",
+      "title": "mthcht/awesome-lists",
+      "url": "https://github.com/mthcht/awesome-lists",
+      "discussion_url": "https://github.com/mthcht/awesome-lists",
+      "author": "mthcht",
+      "source_meta": {
+        "stars": 2019,
+        "forks": 279,
+        "language": "YARA",
+        "topics": [
+          "awesome-list",
+          "blueteam",
+          "blueteam-tools",
+          "cti",
+          "detection"
+        ]
+      },
+      "tldr_bullets": [
+        "Curated awesome-lists for security teams",
+        "Covers SOC, CERT, CTI, detection engineering, and DFIR",
+        "Handy reference collection for blue-team work"
+      ],
+      "tags": [
+        "Security",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 79.33,
+      "published_at": "2022-12-11T10:45:11Z"
+    },
+    {
       "id": "gh:575321313",
       "external_id": "gh:575321313",
       "source": "github",
@@ -5278,6 +5647,40 @@
       "difficulty": "beginner",
       "score": 81.53,
       "published_at": "2022-07-27T16:09:54Z"
+    },
+    {
+      "id": "gh:511691380",
+      "external_id": "gh:511691380",
+      "source": "github",
+      "title": "lance-format/lance",
+      "url": "https://github.com/lance-format/lance",
+      "discussion_url": "https://github.com/lance-format/lance",
+      "author": "lance-format",
+      "source_meta": {
+        "stars": 7478,
+        "forks": 1043,
+        "language": "Rust",
+        "topics": [
+          "apache-arrow",
+          "computer-vision",
+          "data-analysis",
+          "data-analytics",
+          "data-centric"
+        ]
+      },
+      "tldr_bullets": [
+        "Open lakehouse format built for multimodal AI data",
+        "Convert from Parquet in 2 lines; claims 100x faster random access",
+        "Vector index and data versioning; works with Pandas, DuckDB, PyTorch"
+      ],
+      "tags": [
+        "Databases",
+        "Rust",
+        "AI/ML"
+      ],
+      "difficulty": "advanced",
+      "score": 92.97,
+      "published_at": "2022-07-07T22:29:29Z"
     },
     {
       "id": "gh:465175962",
