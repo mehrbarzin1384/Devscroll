@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:20:58.097451+00:00",
+  "generated_at": "2026-12-25T16:23:21.519912+00:00",
   "items": [
     {
       "id": "hn:51050528",
@@ -2221,6 +2221,33 @@
       "published_at": "2026-10-25T08:09:52Z"
     },
     {
+      "id": "gh:1416502082",
+      "external_id": "gh:1416502082",
+      "source": "github",
+      "title": "seedds/nxnative",
+      "url": "https://github.com/seedds/nxnative",
+      "discussion_url": "https://github.com/seedds/nxnative",
+      "author": "seedds",
+      "source_meta": {
+        "stars": 18199,
+        "forks": 3359,
+        "language": "Objective-C",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "Run Switch games natively on iPhone, iPad and Mac",
+        "Turns an NSP folder into an unsigned IPA via NSO rewriting",
+        "Uses a Horizon HLE host and translates NVN graphics to Metal"
+      ],
+      "tags": [
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 100.0,
+      "published_at": "2026-10-13T05:20:14Z"
+    },
+    {
       "id": "gh:1413549354",
       "external_id": "gh:1413549354",
       "source": "github",
@@ -2945,6 +2972,67 @@
       "published_at": "2026-04-14T00:51:32Z"
     },
     {
+      "id": "gh:1202057891",
+      "external_id": "gh:1202057891",
+      "source": "github",
+      "title": "garrytan/gbrain",
+      "url": "https://github.com/garrytan/gbrain",
+      "discussion_url": "https://github.com/garrytan/gbrain",
+      "author": "garrytan",
+      "source_meta": {
+        "stars": 34662,
+        "forks": 5133,
+        "language": "TypeScript",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "An opinionated 'agent brain' for OpenClaw/Hermes agents by Garry Tan",
+        "TypeScript project with 34k+ stars and 5k+ forks",
+        "A reference for structuring memory/context for autonomous agents"
+      ],
+      "tags": [
+        "AI/ML",
+        "TypeScript",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2026-04-05T14:40:56Z"
+    },
+    {
+      "id": "gh:1189762474",
+      "external_id": "gh:1189762474",
+      "source": "github",
+      "title": "deusyu/harness-engineering",
+      "url": "https://github.com/deusyu/harness-engineering",
+      "discussion_url": "https://github.com/deusyu/harness-engineering",
+      "author": "deusyu",
+      "source_meta": {
+        "stars": 6370,
+        "forks": 555,
+        "language": "JavaScript",
+        "topics": [
+          "agents-md",
+          "chinese",
+          "claude-code",
+          "codex",
+          "coding-agents"
+        ]
+      },
+      "tldr_bullets": [
+        "Chinese study archive on harness engineering for coding agents",
+        "Covers AGENTS.md, context engineering, Claude Code and Codex",
+        "Concept notes, translations and hands-on practice records"
+      ],
+      "tags": [
+        "AI/ML",
+        "Architecture"
+      ],
+      "difficulty": "intermediate",
+      "score": 91.3,
+      "published_at": "2026-03-23T16:35:38Z"
+    },
+    {
       "id": "gh:1183888342",
       "external_id": "gh:1183888342",
       "source": "github",
@@ -3210,6 +3298,68 @@
       "published_at": "2026-02-08T23:46:22Z"
     },
     {
+      "id": "gh:1141347470",
+      "external_id": "gh:1141347470",
+      "source": "github",
+      "title": "GuDong2003/xianyu-auto-reply-fix",
+      "url": "https://github.com/GuDong2003/xianyu-auto-reply-fix",
+      "discussion_url": "https://github.com/GuDong2003/xianyu-auto-reply-fix",
+      "author": "GuDong2003",
+      "source_meta": {
+        "stars": 3276,
+        "forks": 645,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "auto-reply",
+          "automation",
+          "goofish",
+          "playwright"
+        ]
+      },
+      "tldr_bullets": [
+        "AI customer-service system for Xianyu (Goofish) sellers",
+        "Multi-account management with AI auto-replies and auto-delivery confirmation",
+        "Multi-channel notifications and a full web admin panel; Python + Playwright"
+      ],
+      "tags": [
+        "AI/ML",
+        "Python",
+        "Backend"
+      ],
+      "difficulty": "intermediate",
+      "score": 84.37,
+      "published_at": "2026-01-24T17:42:19Z"
+    },
+    {
+      "id": "gh:1131202426",
+      "external_id": "gh:1131202426",
+      "source": "github",
+      "title": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "discussion_url": "https://github.com/meta/astryx",
+      "author": "meta",
+      "source_meta": {
+        "stars": 37480,
+        "forks": 2840,
+        "language": "TypeScript",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "Meta's open-source design system, fully customizable",
+        "Built to be 'agent ready' for AI-assisted UI work",
+        "TypeScript with 37k+ stars"
+      ],
+      "tags": [
+        "Frontend",
+        "TypeScript",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2026-01-09T16:20:32Z"
+    },
+    {
       "id": "gh:1121759870",
       "external_id": "gh:1121759870",
       "source": "github",
@@ -3236,6 +3386,40 @@
       "difficulty": "advanced",
       "score": 95.77,
       "published_at": "2025-12-23T14:04:45Z"
+    },
+    {
+      "id": "gh:1113573066",
+      "external_id": "gh:1113573066",
+      "source": "github",
+      "title": "hugohe3/ppt-master",
+      "url": "https://github.com/hugohe3/ppt-master",
+      "discussion_url": "https://github.com/hugohe3/ppt-master",
+      "author": "hugohe3",
+      "source_meta": {
+        "stars": 86874,
+        "forks": 6670,
+        "language": "Python",
+        "topics": [
+          "ai-agent",
+          "aippt",
+          "office",
+          "powerpoint",
+          "powerpoint-generation"
+        ]
+      },
+      "tldr_bullets": [
+        "AI turns documents or topics into real, native PowerPoint decks",
+        "Native shapes, transitions, animations, data-backed charts and tables",
+        "Audio narration from speaker notes and support for your own .pptx templates"
+      ],
+      "tags": [
+        "AI/ML",
+        "Python",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 100.0,
+      "published_at": "2025-12-10T06:54:33Z"
     },
     {
       "id": "gh:1103012935",
@@ -3974,6 +4158,40 @@
       "published_at": "2023-03-24T16:25:01Z"
     },
     {
+      "id": "gh:610335145",
+      "external_id": "gh:610335145",
+      "source": "github",
+      "title": "sveltia/sveltia-cms",
+      "url": "https://github.com/sveltia/sveltia-cms",
+      "discussion_url": "https://github.com/sveltia/sveltia-cms",
+      "author": "sveltia",
+      "source_meta": {
+        "stars": 3224,
+        "forks": 245,
+        "language": "JavaScript",
+        "topics": [
+          "cms",
+          "content-management",
+          "content-management-system",
+          "dam",
+          "dark-mode"
+        ]
+      },
+      "tldr_bullets": [
+        "Git-based headless CMS, successor to Netlify/Decap CMS",
+        "Modern UX, first-class i18n, mobile support, dark mode",
+        "Framework-agnostic, open source and free"
+      ],
+      "tags": [
+        "Web",
+        "Frontend",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 84.2,
+      "published_at": "2023-03-06T15:09:55Z"
+    },
+    {
       "id": "gh:575321313",
       "external_id": "gh:575321313",
       "source": "github",
@@ -4189,6 +4407,73 @@
       "difficulty": "advanced",
       "score": 83.05,
       "published_at": "2021-04-21T16:36:22Z"
+    },
+    {
+      "id": "gh:334392093",
+      "external_id": "gh:334392093",
+      "source": "github",
+      "title": "st3v3nmw/obsidian-spaced-repetition",
+      "url": "https://github.com/st3v3nmw/obsidian-spaced-repetition",
+      "discussion_url": "https://github.com/st3v3nmw/obsidian-spaced-repetition",
+      "author": "st3v3nmw",
+      "source_meta": {
+        "stars": 2648,
+        "forks": 342,
+        "language": "TypeScript",
+        "topics": [
+          "flashcards",
+          "obsidian",
+          "obsidian-md",
+          "obsidian-plugin",
+          "spaced-repetition"
+        ]
+      },
+      "tldr_bullets": [
+        "Spaced-repetition plugin for Obsidian flashcards and notes",
+        "Review entire notes or cards to fight the forgetting curve",
+        "TypeScript plugin with 2.6k+ stars"
+      ],
+      "tags": [
+        "TypeScript",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 82.15,
+      "published_at": "2021-01-30T11:05:09Z"
+    },
+    {
+      "id": "gh:304836585",
+      "external_id": "gh:304836585",
+      "source": "github",
+      "title": "mayswind/ezbookkeeping",
+      "url": "https://github.com/mayswind/ezbookkeeping",
+      "discussion_url": "https://github.com/mayswind/ezbookkeeping",
+      "author": "mayswind",
+      "source_meta": {
+        "stars": 6318,
+        "forks": 827,
+        "language": "Go",
+        "topics": [
+          "accounting",
+          "app",
+          "bookkeeping",
+          "docker",
+          "expense-manager"
+        ]
+      },
+      "tldr_bullets": [
+        "Open-source, self-hosted personal finance / bookkeeping app",
+        "Expense tracking with Docker deployment support",
+        "Written in Go with 6k+ stars"
+      ],
+      "tags": [
+        "Go",
+        "Backend",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 91.22,
+      "published_at": "2020-10-17T08:54:02Z"
     },
     {
       "id": "gh:262342594",
@@ -4478,6 +4763,40 @@
       "published_at": "2018-02-05T20:55:32Z"
     },
     {
+      "id": "gh:103435985",
+      "external_id": "gh:103435985",
+      "source": "github",
+      "title": "elbywan/wretch",
+      "url": "https://github.com/elbywan/wretch",
+      "discussion_url": "https://github.com/elbywan/wretch",
+      "author": "elbywan",
+      "source_meta": {
+        "stars": 5177,
+        "forks": 113,
+        "language": "TypeScript",
+        "topics": [
+          "ajax",
+          "fetch",
+          "formdata",
+          "http",
+          "http-client"
+        ]
+      },
+      "tldr_bullets": [
+        "A tiny wrapper around the fetch API with intuitive syntax",
+        "Handles JSON, FormData and HTTP methods with less boilerplate",
+        "TypeScript, 5k+ stars, long-established library"
+      ],
+      "tags": [
+        "TypeScript",
+        "Web",
+        "Frontend"
+      ],
+      "difficulty": "beginner",
+      "score": 89.14,
+      "published_at": "2017-09-13T18:27:25Z"
+    },
+    {
       "id": "gh:88535378",
       "external_id": "gh:88535378",
       "source": "github",
@@ -4626,6 +4945,40 @@
       "difficulty": "advanced",
       "score": 99.58,
       "published_at": "2012-12-09T10:31:44Z"
+    },
+    {
+      "id": "gh:4542716",
+      "external_id": "gh:4542716",
+      "source": "github",
+      "title": "NixOS/nixpkgs",
+      "url": "https://github.com/NixOS/nixpkgs",
+      "discussion_url": "https://github.com/NixOS/nixpkgs",
+      "author": "NixOS",
+      "source_meta": {
+        "stars": 27363,
+        "forks": 21198,
+        "language": "Nix",
+        "topics": [
+          "hacktoberfest",
+          "linux",
+          "nix",
+          "nixos",
+          "nixpkgs"
+        ]
+      },
+      "tldr_bullets": [
+        "The Nix Packages collection behind NixOS",
+        "One of the largest package repositories, with 21k+ forks",
+        "Declarative, reproducible package definitions in the Nix language"
+      ],
+      "tags": [
+        "DevOps",
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 100.0,
+      "published_at": "2012-06-04T02:49:46Z"
     },
     {
       "id": "gh:3992324",
