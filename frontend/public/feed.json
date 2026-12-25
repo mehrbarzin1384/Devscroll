@@ -1,6 +1,133 @@
 {
-  "generated_at": "2026-12-25T04:14:55.174638+00:00",
+  "generated_at": "2026-12-25T10:23:20.906838+00:00",
   "items": [
+    {
+      "id": "hn:51046821",
+      "external_id": "hn:51046821",
+      "source": "hackernews",
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "url": "https://regolith-desktop.com/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51046821",
+      "author": "kermatt",
+      "source_meta": {
+        "points": 39,
+        "comments": 9
+      },
+      "tldr_bullets": [
+        "Regolith: productivity desktop for Debian and Ubuntu",
+        "Tiling, keyboard-driven workflow on a Linux base",
+        "Aimed at developers who live in their workspace"
+      ],
+      "tags": [
+        "Systems",
+        "DevOps",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 49.65,
+      "published_at": "2026-12-25T06:44:12+00:00"
+    },
+    {
+      "id": "hn:51046539",
+      "external_id": "hn:51046539",
+      "source": "hackernews",
+      "title": "Evenlab, a new color space",
+      "url": "https://meetevenlab.vercel.app/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51046539",
+      "author": "hn-aarvin",
+      "source_meta": {
+        "points": 51,
+        "comments": 10
+      },
+      "tldr_bullets": [
+        "Evenlab introduces a new color space",
+        "Interactive site lets you explore how it behaves",
+        "Fresh take on perceptually even color representation"
+      ],
+      "tags": [
+        "Frontend",
+        "Algorithms"
+      ],
+      "difficulty": "intermediate",
+      "score": 52.95,
+      "published_at": "2026-12-25T05:54:30+00:00"
+    },
+    {
+      "id": "hn:51046440",
+      "external_id": "hn:51046440",
+      "source": "hackernews",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "discussion_url": "https://news.ycombinator.com/item?id=51046440",
+      "author": "pr337h4m",
+      "source_meta": {
+        "points": 625,
+        "comments": 195
+      },
+      "tldr_bullets": [
+        "Report: Opus silently removed protein sequences from SFT data",
+        "Mutation training data allegedly lost full sequences unnoticed",
+        "Warning to audit AI-edited datasets before training"
+      ],
+      "tags": [
+        "AI/ML",
+        "Security"
+      ],
+      "difficulty": "advanced",
+      "score": 91.05,
+      "published_at": "2026-12-25T05:34:38+00:00"
+    },
+    {
+      "id": "hn:51046210",
+      "external_id": "hn:51046210",
+      "source": "hackernews",
+      "title": "Windows 3.1 source code from OS/2 leaked",
+      "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+      "discussion_url": "https://news.ycombinator.com/item?id=51046210",
+      "author": "khangaroo",
+      "source_meta": {
+        "points": 81,
+        "comments": 13
+      },
+      "tldr_bullets": [
+        "Windows 3.1 source code from OS/2 reportedly leaked",
+        "Archive.org hosts the historic IBM-era codebase",
+        "A look inside early-nineties operating system internals"
+      ],
+      "tags": [
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 58.93,
+      "published_at": "2026-12-25T04:43:34+00:00"
+    },
+    {
+      "id": "hn:51045657",
+      "external_id": "hn:51045657",
+      "source": "hackernews",
+      "title": "Anacron was backdoored, what now",
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51045657",
+      "author": "todsacerdoti",
+      "source_meta": {
+        "points": 73,
+        "comments": 42
+      },
+      "tldr_bullets": [
+        "Anacron was backdoored — what happens next?",
+        "Supply-chain compromise hits a classic cron tool",
+        "Discussion of detection, trust and remediation steps"
+      ],
+      "tags": [
+        "Security",
+        "Systems",
+        "DevOps"
+      ],
+      "difficulty": "intermediate",
+      "score": 61.67,
+      "published_at": "2026-12-25T03:05:17+00:00"
+    },
     {
       "id": "hn:51045612",
       "external_id": "hn:51045612",
@@ -1897,6 +2024,40 @@
       "published_at": "2026-09-30T13:43:03Z"
     },
     {
+      "id": "gh:1398080271",
+      "external_id": "gh:1398080271",
+      "source": "github",
+      "title": "storytold/photocraft",
+      "url": "https://github.com/storytold/photocraft",
+      "discussion_url": "https://github.com/storytold/photocraft",
+      "author": "storytold",
+      "source_meta": {
+        "stars": 85911,
+        "forks": 14857,
+        "language": "Rust",
+        "topics": [
+          "art",
+          "image-editing",
+          "image-editing-software",
+          "image-editor",
+          "images"
+        ]
+      },
+      "tldr_bullets": [
+        "Open-source photo editor written from scratch in Rust",
+        "Pure Rust image editing without legacy codebase baggage",
+        "Fast-growing project for art and photo workflows"
+      ],
+      "tags": [
+        "Rust",
+        "Open Source",
+        "Frontend"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2026-09-30T13:37:48Z"
+    },
+    {
       "id": "gh:1385776214",
       "external_id": "gh:1385776214",
       "source": "github",
@@ -1922,6 +2083,39 @@
       "difficulty": "intermediate",
       "score": 100.0,
       "published_at": "2026-09-24T15:14:13Z"
+    },
+    {
+      "id": "gh:1381093165",
+      "external_id": "gh:1381093165",
+      "source": "github",
+      "title": "Saffsanity/sill",
+      "url": "https://github.com/Saffsanity/sill",
+      "discussion_url": "https://github.com/Saffsanity/sill",
+      "author": "Saffsanity",
+      "source_meta": {
+        "stars": 5635,
+        "forks": 379,
+        "language": "Swift",
+        "topics": [
+          "apple-pencil",
+          "hevc",
+          "ios",
+          "ipad",
+          "ipados"
+        ]
+      },
+      "tldr_bullets": [
+        "Stream any Mac window live to iPhone or iPad",
+        "Supports touch, Apple Pencil, trackpad and keys",
+        "Free, open source, and uses no servers"
+      ],
+      "tags": [
+        "Open Source",
+        "Systems"
+      ],
+      "difficulty": "beginner",
+      "score": 90.02,
+      "published_at": "2026-09-22T08:06:15Z"
     },
     {
       "id": "gh:1353897250",
@@ -2154,6 +2348,39 @@
       "difficulty": "advanced",
       "score": 87.25,
       "published_at": "2026-06-20T18:15:05Z"
+    },
+    {
+      "id": "gh:1248716248",
+      "external_id": "gh:1248716248",
+      "source": "github",
+      "title": "antigravity-cn-community/Antigravity-Chinese-Localization",
+      "url": "https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization",
+      "discussion_url": "https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization",
+      "author": "antigravity-cn-community",
+      "source_meta": {
+        "stars": 8157,
+        "forks": 174,
+        "language": "JavaScript",
+        "topics": [
+          "antigravity",
+          "antigravity-cn",
+          "chinese",
+          "chinese-localization",
+          "google-antigravity"
+        ]
+      },
+      "tldr_bullets": [
+        "One-click Chinese localization for Antigravity",
+        "Community JavaScript pack translating the IDE interface",
+        "Lowers language barrier for Chinese-speaking developers"
+      ],
+      "tags": [
+        "Open Source",
+        "Frontend"
+      ],
+      "difficulty": "beginner",
+      "score": 93.88,
+      "published_at": "2026-05-25T01:35:04Z"
     },
     {
       "id": "gh:1234968036",
@@ -2657,6 +2884,74 @@
       "published_at": "2025-07-22T22:22:28Z"
     },
     {
+      "id": "gh:1020144870",
+      "external_id": "gh:1020144870",
+      "source": "github",
+      "title": "archestra-ai/archestra",
+      "url": "https://github.com/archestra-ai/archestra",
+      "discussion_url": "https://github.com/archestra-ai/archestra",
+      "author": "archestra-ai",
+      "source_meta": {
+        "stars": 4509,
+        "forks": 1228,
+        "language": "TypeScript",
+        "topics": [
+          "a2a",
+          "a2a-mcp",
+          "acp",
+          "agent",
+          "ai"
+        ]
+      },
+      "tldr_bullets": [
+        "Enterprise AI platform with guardrails built in",
+        "Includes MCP registry, gateway and orchestrator",
+        "TypeScript stack for governing agent deployments"
+      ],
+      "tags": [
+        "AI/ML",
+        "TypeScript",
+        "Architecture"
+      ],
+      "difficulty": "advanced",
+      "score": 87.7,
+      "published_at": "2025-07-15T12:07:55Z"
+    },
+    {
+      "id": "gh:1006376412",
+      "external_id": "gh:1006376412",
+      "source": "github",
+      "title": "ChenlizheMe/Infernux",
+      "url": "https://github.com/ChenlizheMe/Infernux",
+      "discussion_url": "https://github.com/ChenlizheMe/Infernux",
+      "author": "ChenlizheMe",
+      "source_meta": {
+        "stars": 2792,
+        "forks": 81,
+        "language": "Python",
+        "topics": [
+          "editor",
+          "game-engine",
+          "physics",
+          "python",
+          "rendergraph"
+        ]
+      },
+      "tldr_bullets": [
+        "Neural-network-native game engine in the making",
+        "Python authoring with C++ runtime, Vulkan and WebGPU",
+        "Targets Windows, Linux, Android and Web"
+      ],
+      "tags": [
+        "Architecture",
+        "Python",
+        "Systems"
+      ],
+      "difficulty": "advanced",
+      "score": 82.71,
+      "published_at": "2025-06-22T05:58:38Z"
+    },
+    {
       "id": "gh:929868765",
       "external_id": "gh:929868765",
       "source": "github",
@@ -2756,6 +3051,74 @@
       "published_at": "2024-06-16T08:34:34Z"
     },
     {
+      "id": "gh:799049436",
+      "external_id": "gh:799049436",
+      "source": "github",
+      "title": "gpustack/gpustack",
+      "url": "https://github.com/gpustack/gpustack",
+      "discussion_url": "https://github.com/gpustack/gpustack",
+      "author": "gpustack",
+      "source_meta": {
+        "stars": 6287,
+        "forks": 832,
+        "language": "Python",
+        "topics": [
+          "ascend",
+          "cuda",
+          "deepseek",
+          "distributed-inference",
+          "genai"
+        ]
+      },
+      "tldr_bullets": [
+        "GPU cluster manager for high-performance AI serving",
+        "Runs vLLM and SGLang with distributed inference",
+        "Offers on-demand SSH-accessible GPU instances"
+      ],
+      "tags": [
+        "AI/ML",
+        "DevOps",
+        "Python"
+      ],
+      "difficulty": "advanced",
+      "score": 91.16,
+      "published_at": "2024-05-11T03:41:58Z"
+    },
+    {
+      "id": "gh:795144462",
+      "external_id": "gh:795144462",
+      "source": "github",
+      "title": "CrossGL/crosstl",
+      "url": "https://github.com/CrossGL/crosstl",
+      "discussion_url": "https://github.com/CrossGL/crosstl",
+      "author": "CrossGL",
+      "source_meta": {
+        "stars": 2617,
+        "forks": 190,
+        "language": "Python",
+        "topics": [
+          "compiler",
+          "cuda",
+          "directx",
+          "glsl",
+          "gpu"
+        ]
+      },
+      "tldr_bullets": [
+        "Translates GPU shaders between major shading languages",
+        "Covers GLSL, HLSL, Metal, SPIR-V, CUDA and HIP",
+        "Uses CrossGL IR, including WGSL output"
+      ],
+      "tags": [
+        "Systems",
+        "Architecture",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 82.03,
+      "published_at": "2024-05-02T17:08:27Z"
+    },
+    {
       "id": "gh:793852040",
       "external_id": "gh:793852040",
       "source": "github",
@@ -2824,6 +3187,40 @@
       "published_at": "2024-01-10T12:25:00Z"
     },
     {
+      "id": "gh:725205304",
+      "external_id": "gh:725205304",
+      "source": "github",
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "discussion_url": "https://github.com/unslothai/unsloth",
+      "author": "unslothai",
+      "source_meta": {
+        "stars": 85154,
+        "forks": 7995,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "ai",
+          "chatgpt",
+          "deepseek",
+          "fine-tuning"
+        ]
+      },
+      "tldr_bullets": [
+        "Run and fine-tune LLMs and diffusion models locally",
+        "Supports GGUF, MLX, Qwen, DeepSeek, Gemma and FLUX",
+        "Popular Python toolkit for efficient local AI training"
+      ],
+      "tags": [
+        "AI/ML",
+        "Python",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2023-11-29T16:50:09Z"
+    },
+    {
       "id": "gh:717989581",
       "external_id": "gh:717989581",
       "source": "github",
@@ -2849,6 +3246,39 @@
       "difficulty": "intermediate",
       "score": 82.19,
       "published_at": "2023-11-13T06:02:16Z"
+    },
+    {
+      "id": "gh:675859069",
+      "external_id": "gh:675859069",
+      "source": "github",
+      "title": "IAHispano/Applio",
+      "url": "https://github.com/IAHispano/Applio",
+      "discussion_url": "https://github.com/IAHispano/Applio",
+      "author": "IAHispano",
+      "source_meta": {
+        "stars": 4236,
+        "forks": 674,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "applio",
+          "pytorch",
+          "rvc",
+          "speech"
+        ]
+      },
+      "tldr_bullets": [
+        "Simple, high-quality voice conversion tool",
+        "Built on RVC and PyTorch for speech-to-speech",
+        "Focuses on ease of use and performance"
+      ],
+      "tags": [
+        "AI/ML",
+        "Python"
+      ],
+      "difficulty": "intermediate",
+      "score": 87.05,
+      "published_at": "2023-08-07T22:42:16Z"
     },
     {
       "id": "gh:671269505",
@@ -2919,6 +3349,40 @@
       "published_at": "2023-07-13T06:26:22Z"
     },
     {
+      "id": "gh:575321313",
+      "external_id": "gh:575321313",
+      "source": "github",
+      "title": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "discussion_url": "https://github.com/langbot-app/LangBot",
+      "author": "langbot-app",
+      "source_meta": {
+        "stars": 27018,
+        "forks": 2550,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "coze",
+          "deepseek",
+          "dify",
+          "dingtalk"
+        ]
+      },
+      "tldr_bullets": [
+        "AI agents that work inside your chat apps",
+        "Connects Discord, Slack, Telegram, WhatsApp and more",
+        "Plugs into ChatGPT, Claude, Gemini, Ollama and workflows"
+      ],
+      "tags": [
+        "AI/ML",
+        "Python",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2022-12-07T08:48:02Z"
+    },
+    {
       "id": "gh:560574903",
       "external_id": "gh:560574903",
       "source": "github",
@@ -2949,6 +3413,39 @@
       "difficulty": "beginner",
       "score": 76.89,
       "published_at": "2022-11-01T19:50:22Z"
+    },
+    {
+      "id": "gh:548171339",
+      "external_id": "gh:548171339",
+      "source": "github",
+      "title": "timschneeb/awesome-shizuku",
+      "url": "https://github.com/timschneeb/awesome-shizuku",
+      "discussion_url": "https://github.com/timschneeb/awesome-shizuku",
+      "author": "timschneeb",
+      "source_meta": {
+        "stars": 11400,
+        "forks": 375,
+        "language": "Python",
+        "topics": [
+          "adb",
+          "android",
+          "android-mods",
+          "no-root",
+          "rootless"
+        ]
+      },
+      "tldr_bullets": [
+        "Curated list of Android apps using Shizuku",
+        "Shizuku grants system APIs without root via ADB",
+        "Handy catalogue for rootless Android power users"
+      ],
+      "tags": [
+        "Open Source",
+        "Systems"
+      ],
+      "difficulty": "beginner",
+      "score": 97.37,
+      "published_at": "2022-10-09T03:24:23Z"
     },
     {
       "id": "gh:518527624",
