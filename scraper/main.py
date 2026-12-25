@@ -2,7 +2,7 @@
 
 Pipeline (runs every 10 minutes on Muse's host, no external AI API):
 
-1. ``fetch``   — pull fresh items from GitHub, Hacker News and Reddit,
+1. ``fetch``   — pull fresh items from GitHub, Hacker News, Reddit and arXiv papers,
                  drop anything already published or already queued, and
                  write the genuinely new items to a JSON queue file.
 2. Muse (the scheduled agent) reads the queue, writes a 3-bullet TL;DR,
@@ -37,6 +37,7 @@ import math
 import os
 import sys
 import time
+import xml.etree.ElementTree as ET
 from dataclasses import asdict, dataclass, field
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -77,6 +78,10 @@ ALLOWED_TAGS: list[str] = [
     "Algorithms",
     "CLI",
     "Career",
+    "Hardware",
+    "Quantum",
+    "Research",
+    "Neuroscience",
 ]
 
 # subreddit -> minimum upvotes (smaller/niche subs get a lower bar)
@@ -112,7 +117,7 @@ MAX_FEED_ITEMS = 300
 @dataclass(slots=True)
 class RawFeedItem:
     external_id: str
-    source: Literal["github", "hackernews", "reddit"]
+    source: Literal["github", "hackernews", "reddit", "arxiv"]
     title: str
     url: str
     discussion_url: str | None
@@ -172,7 +177,7 @@ class SummarizedItem(BaseModel):
     """One publishable feed row: raw item fields + its Muse summary."""
 
     external_id: str
-    source: Literal["github", "hackernews", "reddit"]
+    source: Literal["github", "hackernews", "reddit", "arxiv"]
     title: str
     url: str
     discussion_url: str | None = None
@@ -463,6 +468,99 @@ def fetch_reddit_hot(client: httpx.Client) -> list[RawFeedItem]:
     return selected
 
 
+# arXiv: cool hardware / research papers (quantum hardware, emerging
+# tech, neural/bio computing). Free API, no key. Capped low so papers
+# feel like daily reading, not a flood.
+ARXIV_MAX_ITEMS = 10
+ARXIV_QUERIES: list[tuple[str, int]] = [
+    # Quantum hardware: qubits, photonics, trapped ions, processors
+    ('cat:quant-ph AND (abs:qubit OR abs:photonic OR abs:"trapped ion" '
+     'OR abs:processor OR abs:hardware)', 4),
+    # Emerging technologies / novel hardware
+    ('cat:cs.ET AND (abs:hardware OR abs:chip OR abs:neuromorphic '
+     'OR abs:photonic OR abs:memristor OR abs:quantum)', 3),
+    # Neural / bio computing: organoids, neuromorphic, spiking, brain
+    ('(cat:cs.NE OR cat:q-bio.NC) AND (abs:organoid OR abs:neuromorphic '
+     'OR abs:spiking OR abs:brain OR abs:wetware)', 3),
+]
+_ATOM = "{http://www.w3.org/2005/Atom}"
+_ARXIV_NS = "{http://arxiv.org/schemas/atom}"
+
+
+def fetch_arxiv_papers(client: httpx.Client) -> list[RawFeedItem]:
+    items: list[RawFeedItem] = []
+    seen: set[str] = set()
+    for query, limit in ARXIV_QUERIES:
+        try:
+            resp = client.get(
+                "https://export.arxiv.org/api/query",
+                params={
+                    "search_query": query,
+                    "start": "0",
+                    "max_results": str(limit),
+                    "sortBy": "submittedDate",
+                    "sortOrder": "descending",
+                },
+                headers={"User-Agent": "DevScroll/1.0 (research feed)"},
+            )
+            resp.raise_for_status()
+            root = ET.fromstring(resp.text)
+        except Exception as exc:
+            logger.warning("arXiv fetch failed (%s): %s", query, exc)
+            continue
+        for entry in root.findall(f"{_ATOM}entry"):
+            try:
+                raw_id = (entry.findtext(f"{_ATOM}id") or "").strip()
+                arxiv_id = raw_id.rsplit("/abs/", 1)[-1]
+                # strip version suffix v1/v2 for stable dedupe
+                base_id = arxiv_id.rsplit("v", 1)[0] if arxiv_id.rsplit("v", 1)[-1].isdigit() else arxiv_id
+                if not base_id or base_id in seen:
+                    continue
+                seen.add(base_id)
+                title = " ".join((entry.findtext(f"{_ATOM}title") or "").split())
+                abstract = " ".join((entry.findtext(f"{_ATOM}summary") or "").split())
+                authors = [
+                    (a.findtext(f"{_ATOM}name") or "").strip()
+                    for a in entry.findall(f"{_ATOM}author")
+                ]
+                authors = [a for a in authors if a]
+                categories = [
+                    c.get("term", "")
+                    for c in entry.findall(f"{_ATOM}category")
+                    if c.get("term")
+                ]
+                published = (entry.findtext(f"{_ATOM}published") or "").strip()
+                context = (
+                    f"arXiv paper {base_id} [{', '.join(categories)}]\n"
+                    f"Title: {title}\n"
+                    f"Authors: {', '.join(authors[:6])}"
+                    f"{' et al.' if len(authors) > 6 else ''}\n"
+                    f"Abstract: {abstract[:1800]}"
+                )
+                items.append(RawFeedItem(
+                    external_id=f"arxiv:{base_id}",
+                    source="arxiv",
+                    title=title,
+                    url=f"https://arxiv.org/abs/{base_id}",
+                    discussion_url=f"https://arxiv.org/abs/{base_id}",
+                    author=", ".join(authors[:3]) or None,
+                    raw_context=context,
+                    source_meta={
+                        "arxiv_id": base_id,
+                        "categories": categories,
+                        "authors": authors[:6],
+                    },
+                    score=62.0,
+                    published_at=published or datetime.now(timezone.utc).isoformat(),
+                ))
+            except Exception as inner_exc:
+                logger.debug("Skipping arXiv entry: %s", inner_exc)
+        time.sleep(1.0)  # arXiv asks for polite pacing
+    items = items[:ARXIV_MAX_ITEMS]
+    logger.info("Fetched %d items from arXiv", len(items))
+    return items
+
+
 def _sanitize_no_proxy() -> None:
     """Drop IPv6 entries from NO_PROXY; httpx rejects them otherwise.
 
@@ -489,6 +587,7 @@ def fetch_all_sources() -> list[RawFeedItem]:
         items.extend(fetch_github_trending(http))
         items.extend(fetch_hackernews_top(http))
         items.extend(fetch_reddit_hot(http))
+        items.extend(fetch_arxiv_papers(http))
     # Cross-source dedupe, keep the highest-scored copy.
     by_id: dict[str, RawFeedItem] = {}
     for item in items:

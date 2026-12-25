@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:23:14.204595+00:00",
+  "generated_at": "2026-12-25T22:28:57.581214+00:00",
   "items": [
     {
       "id": "hn:51053961",
@@ -1329,6 +1329,143 @@
       "published_at": "2026-12-24T19:48:05+00:00"
     },
     {
+      "id": "arxiv:2612.41425",
+      "external_id": "arxiv:2612.41425",
+      "source": "arxiv",
+      "title": "Automating Coherent-Error Compensation with a Learned Quantum Compiler",
+      "url": "https://arxiv.org/abs/2612.41425",
+      "discussion_url": "https://arxiv.org/abs/2612.41425",
+      "author": "Zian Wang, Himanshu Gupta",
+      "source_meta": {
+        "arxiv_id": "2612.41425",
+        "categories": [
+          "quant-ph"
+        ],
+        "authors": [
+          "Zian Wang",
+          "Himanshu Gupta"
+        ]
+      },
+      "tldr_bullets": [
+        "Learned quantum compiler probes hardware, then auto-corrects coherent circuit errors",
+        "Graph neural network picks legal correction actions and angles from probe responses",
+        "Compilers that learn the hardware instead of hand-tuned diagnostics"
+      ],
+      "tags": [
+        "Quantum",
+        "Hardware",
+        "Research"
+      ],
+      "difficulty": "advanced",
+      "score": 62.0,
+      "published_at": "2026-12-24T18:54:45Z"
+    },
+    {
+      "id": "arxiv:2612.41419",
+      "external_id": "arxiv:2612.41419",
+      "source": "arxiv",
+      "title": "Classical Obfuscation of Quantum Channels",
+      "url": "https://arxiv.org/abs/2612.41419",
+      "discussion_url": "https://arxiv.org/abs/2612.41419",
+      "author": "Atul Mantri",
+      "source_meta": {
+        "arxiv_id": "2612.41419",
+        "categories": [
+          "quant-ph",
+          "cs.CR"
+        ],
+        "authors": [
+          "Atul Mantri"
+        ]
+      },
+      "tldr_bullets": [
+        "Reusable classical obfuscator built for general polynomial-size quantum circuits",
+        "Evaluator teleports every gate, even non-Clifford, through Bell pairs",
+        "Quantum programs hidden inside classical strings, no quantum memory needed"
+      ],
+      "tags": [
+        "Quantum",
+        "Research",
+        "Security"
+      ],
+      "difficulty": "advanced",
+      "score": 62.0,
+      "published_at": "2026-12-24T18:51:44Z"
+    },
+    {
+      "id": "arxiv:2612.41417",
+      "external_id": "arxiv:2612.41417",
+      "source": "arxiv",
+      "title": "Continuous Symmetry Breaking and Multi-partite Entanglement Witness",
+      "url": "https://arxiv.org/abs/2612.41417",
+      "discussion_url": "https://arxiv.org/abs/2612.41417",
+      "author": "Fang Xie, Yuan Fang, Michael Arshawsky",
+      "source_meta": {
+        "arxiv_id": "2612.41417",
+        "categories": [
+          "cond-mat.str-el",
+          "quant-ph"
+        ],
+        "authors": [
+          "Fang Xie",
+          "Yuan Fang",
+          "Michael Arshawsky",
+          "Nicolas Pardave",
+          "Xiangyi Meng",
+          "Cameron Cogburn"
+        ]
+      },
+      "tldr_bullets": [
+        "Quantum Fisher information lower bound tied to Goldstone mode dispersion",
+        "Witnesses multipartite entanglement in symmetry-broken ground states",
+        "Tested on antiferromagnetic Heisenberg models, square and comb lattices"
+      ],
+      "tags": [
+        "Quantum",
+        "Research"
+      ],
+      "difficulty": "advanced",
+      "score": 62.0,
+      "published_at": "2026-12-24T18:50:37Z"
+    },
+    {
+      "id": "arxiv:2612.41411",
+      "external_id": "arxiv:2612.41411",
+      "source": "arxiv",
+      "title": "Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies",
+      "url": "https://arxiv.org/abs/2612.41411",
+      "discussion_url": "https://arxiv.org/abs/2612.41411",
+      "author": "Po-Shen Hsin, Ryohei Kobayashi, Guanyu Zhu",
+      "source_meta": {
+        "arxiv_id": "2612.41411",
+        "categories": [
+          "quant-ph",
+          "cond-mat.str-el",
+          "cs.IT",
+          "hep-th",
+          "math-ph"
+        ],
+        "authors": [
+          "Po-Shen Hsin",
+          "Ryohei Kobayashi",
+          "Guanyu Zhu"
+        ]
+      },
+      "tldr_bullets": [
+        "Classifies transversal non-Clifford gates on quantum LDPC codes",
+        "Cohomology operations plus topology determine the logical gate",
+        "Generates full diagonal Clifford hierarchies for fault-tolerant designs"
+      ],
+      "tags": [
+        "Quantum",
+        "Research",
+        "Algorithms"
+      ],
+      "difficulty": "advanced",
+      "score": 62.0,
+      "published_at": "2026-12-24T18:45:31Z"
+    },
+    {
       "id": "hn:51041097",
       "external_id": "hn:51041097",
       "source": "hackernews",
@@ -1764,6 +1901,78 @@
       "published_at": "2026-12-24T07:51:17+00:00"
     },
     {
+      "id": "arxiv:2612.40449",
+      "external_id": "arxiv:2612.40449",
+      "source": "arxiv",
+      "title": "A Simulated Single-Qubit Quantum Random Number Generator with Closed-Loop Calibration and Toeplitz Extraction under Gate Over-Rotation, Drift and Readout Memory",
+      "url": "https://arxiv.org/abs/2612.40449",
+      "discussion_url": "https://arxiv.org/abs/2612.40449",
+      "author": "Ragul M, Midhun V, Rishikesh M",
+      "source_meta": {
+        "arxiv_id": "2612.40449",
+        "categories": [
+          "quant-ph",
+          "cs.ET"
+        ],
+        "authors": [
+          "Ragul M",
+          "Midhun V",
+          "Rishikesh M",
+          "Aswani Kumar Cherukuri"
+        ]
+      },
+      "tldr_bullets": [
+        "Single-qubit quantum random number generator with closed-loop calibration",
+        "Toeplitz extraction fights over-rotation, drift and readout memory bias",
+        "Simulated in Qiskit Aer, honest about not being physical entropy"
+      ],
+      "tags": [
+        "Quantum",
+        "Hardware",
+        "Research"
+      ],
+      "difficulty": "intermediate",
+      "score": 62.0,
+      "published_at": "2026-12-24T07:03:56Z"
+    },
+    {
+      "id": "arxiv:2612.40432",
+      "external_id": "arxiv:2612.40432",
+      "source": "arxiv",
+      "title": "High-density EEG during imagined and executed vocalization and writing of Chinese strokes and English letters",
+      "url": "https://arxiv.org/abs/2612.40432",
+      "discussion_url": "https://arxiv.org/abs/2612.40432",
+      "author": "Jinfeng Huang, Kangqiao Liu, Zhongjie Li",
+      "source_meta": {
+        "arxiv_id": "2612.40432",
+        "categories": [
+          "cs.HC",
+          "cs.LG",
+          "eess.SP",
+          "q-bio.NC"
+        ],
+        "authors": [
+          "Jinfeng Huang",
+          "Kangqiao Liu",
+          "Zhongjie Li",
+          "Yongdong Jin"
+        ]
+      },
+      "tldr_bullets": [
+        "128-channel EEG dataset of imagined versus executed speech and writing",
+        "30 participants, Chinese strokes and English letters, 15,360 events",
+        "Fuel for non-invasive brain-computer interface research"
+      ],
+      "tags": [
+        "Neuroscience",
+        "Research",
+        "AI/ML"
+      ],
+      "difficulty": "intermediate",
+      "score": 62.0,
+      "published_at": "2026-12-24T06:48:15Z"
+    },
+    {
       "id": "hn:51033885",
       "external_id": "hn:51033885",
       "source": "hackernews",
@@ -1885,6 +2094,81 @@
       "difficulty": "intermediate",
       "score": 60.16,
       "published_at": "2026-12-23T23:50:16+00:00"
+    },
+    {
+      "id": "arxiv:2612.40045",
+      "external_id": "arxiv:2612.40045",
+      "source": "arxiv",
+      "title": "Decoembedder: Simultaneous QUBO Decomposition and Minor-Embedding for Quantum Annealers",
+      "url": "https://arxiv.org/abs/2612.40045",
+      "discussion_url": "https://arxiv.org/abs/2612.40045",
+      "author": "Aitor Gómez-Tejedor, Jose P. Pinilla, Eneko Osaba",
+      "source_meta": {
+        "arxiv_id": "2612.40045",
+        "categories": [
+          "quant-ph",
+          "cs.ET"
+        ],
+        "authors": [
+          "Aitor Gómez-Tejedor",
+          "Jose P. Pinilla",
+          "Eneko Osaba",
+          "Esther Villar-Rodriguez",
+          "Carlos Gorria-Corres"
+        ]
+      },
+      "tldr_bullets": [
+        "Decoembedder splits QUBO problems and embeds them into quantum annealers jointly",
+        "Block sizes adapt to limited hardware connectivity",
+        "Warm starts for optimization problems too big for today's annealers"
+      ],
+      "tags": [
+        "Quantum",
+        "Hardware",
+        "Algorithms"
+      ],
+      "difficulty": "advanced",
+      "score": 62.0,
+      "published_at": "2026-12-23T22:32:21Z"
+    },
+    {
+      "id": "arxiv:2612.40014",
+      "external_id": "arxiv:2612.40014",
+      "source": "arxiv",
+      "title": "Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding",
+      "url": "https://arxiv.org/abs/2612.40014",
+      "discussion_url": "https://arxiv.org/abs/2612.40014",
+      "author": "Yuchen Yuan, Alberta Dadeboe, Ramashish Gaurav",
+      "source_meta": {
+        "arxiv_id": "2612.40014",
+        "categories": [
+          "cs.NE",
+          "cs.AR",
+          "cs.DC",
+          "cs.LG"
+        ],
+        "authors": [
+          "Yuchen Yuan",
+          "Alberta Dadeboe",
+          "Ramashish Gaurav",
+          "Youzuo Lin",
+          "Yang Yi",
+          "Lei Yang"
+        ]
+      },
+      "tldr_bullets": [
+        "Neuromorphic spiking encoder cuts edge-sensor energy, not just latency",
+        "Sparse spikes match bandwidth-starved distributed sensing",
+        "Hardware-physics co-design beats shrinking CNNs on CPUs"
+      ],
+      "tags": [
+        "Hardware",
+        "Neuroscience",
+        "Research"
+      ],
+      "difficulty": "advanced",
+      "score": 62.0,
+      "published_at": "2026-12-23T21:40:06Z"
     },
     {
       "id": "hn:51028723",
@@ -2013,6 +2297,44 @@
       "published_at": "2026-12-23T18:55:20+00:00"
     },
     {
+      "id": "arxiv:2612.39699",
+      "external_id": "arxiv:2612.39699",
+      "source": "arxiv",
+      "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+      "url": "https://arxiv.org/abs/2612.39699",
+      "discussion_url": "https://arxiv.org/abs/2612.39699",
+      "author": "Mohammad Hosseini, Enes Burak Bilgin, Eray Erturk",
+      "source_meta": {
+        "arxiv_id": "2612.39699",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "q-bio.NC"
+        ],
+        "authors": [
+          "Mohammad Hosseini",
+          "Enes Burak Bilgin",
+          "Eray Erturk",
+          "Alireza Habibzadeh",
+          "Alper Ozdemir",
+          "Saba Hashemi"
+        ]
+      },
+      "tldr_bullets": [
+        "Factorized spatiotemporal autoencoder for intracranial EEG foundation models",
+        "Summary tokens compress cross-channel brain activity compactly",
+        "Transfers across subjects despite irregular electrode placement"
+      ],
+      "tags": [
+        "Neuroscience",
+        "AI/ML",
+        "Research"
+      ],
+      "difficulty": "advanced",
+      "score": 62.0,
+      "published_at": "2026-12-23T18:34:36Z"
+    },
+    {
       "id": "hn:51026332",
       "external_id": "hn:51026332",
       "source": "hackernews",
@@ -2061,6 +2383,39 @@
       "difficulty": "beginner",
       "score": 98.43,
       "published_at": "2026-12-23T17:13:48+00:00"
+    },
+    {
+      "id": "arxiv:2612.39405",
+      "external_id": "arxiv:2612.39405",
+      "source": "arxiv",
+      "title": "DQC-SMT: SMT-Based Optimization and Formal Verification for Distributed Quantum Computing",
+      "url": "https://arxiv.org/abs/2612.39405",
+      "discussion_url": "https://arxiv.org/abs/2612.39405",
+      "author": "Luan V. Nguyen, Hui Zhong",
+      "source_meta": {
+        "arxiv_id": "2612.39405",
+        "categories": [
+          "cs.LO",
+          "cs.ET"
+        ],
+        "authors": [
+          "Luan V. Nguyen",
+          "Hui Zhong"
+        ]
+      },
+      "tldr_bullets": [
+        "SMT framework optimizes and formally verifies distributed quantum computing",
+        "Joint qubit placement and gate scheduling under entanglement constraints",
+        "Implemented with Z3, soundness and completeness proven"
+      ],
+      "tags": [
+        "Quantum",
+        "Research",
+        "Systems"
+      ],
+      "difficulty": "advanced",
+      "score": 62.0,
+      "published_at": "2026-12-23T16:00:19Z"
     },
     {
       "id": "hn:51023662",

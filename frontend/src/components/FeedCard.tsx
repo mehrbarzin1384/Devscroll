@@ -8,6 +8,7 @@ import {
   MessageSquare,
   Share2,
   Star,
+  ScrollText,
 } from 'lucide-react';
 import type { RankedFeedItem } from '../lib/recommender';
 import type { UserInteraction } from '../lib/feed';
@@ -77,6 +78,22 @@ function SourceBadge({ item }: { item: RankedFeedItem }) {
         <span>Hacker News</span>
         <span className="text-orange-500/50">•</span>
         <span>▲ {formatCompactNumber(points)}</span>
+      </div>
+    );
+  }
+
+  if (item.source === 'arxiv') {
+    const cats = item.source_meta.categories ?? [];
+    return (
+      <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-rose-500/10 border border-rose-500/40 text-xs font-mono text-rose-300">
+        <ScrollText className="w-3.5 h-3.5" />
+        <span>arXiv Paper</span>
+        {cats[0] && (
+          <>
+            <span className="text-rose-500/50">•</span>
+            <span>{cats[0]}</span>
+          </>
+        )}
       </div>
     );
   }

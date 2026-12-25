@@ -37,6 +37,18 @@ export function TagFilterBar({
           For You
         </button>
 
+        <button
+          type="button"
+          onClick={() => handleSelect(activeTag === 'Research' ? null : 'Research')}
+          className={`shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-tight transition-all border ${
+            activeTag === 'Research'
+              ? 'bg-rose-500/30 text-rose-100 border-rose-400/70 shadow-[0_4px_14px_rgba(244,63,94,0.35)]'
+              : 'bg-rose-950/60 text-rose-300 border-rose-500/40 hover:text-rose-200 backdrop-blur-md'
+          }`}
+        >
+          📄 Papers
+        </button>
+
         {orderedTags.map((tag) => {
           const isActive = activeTag === tag;
           return (

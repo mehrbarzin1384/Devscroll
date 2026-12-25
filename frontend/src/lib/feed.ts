@@ -9,7 +9,7 @@ import type { TelegramUserContext } from './telegram';
  * the browser's localStorage on the user's device.
  */
 
-export type FeedSource = 'github' | 'hackernews' | 'reddit';
+export type FeedSource = 'github' | 'hackernews' | 'reddit' | 'arxiv';
 export type Difficulty = 'beginner' | 'intermediate' | 'advanced';
 
 export interface FeedItem {
@@ -29,6 +29,9 @@ export interface FeedItem {
     upvotes?: number;
     subreddit?: string;
     topics?: string[];
+    arxiv_id?: string;
+    categories?: string[];
+    authors?: string[];
   };
   tldr_bullets: string[];
   tags: string[];
@@ -73,6 +76,10 @@ export const AVAILABLE_TAGS: string[] = [
   'Algorithms',
   'CLI',
   'Career',
+  'Hardware',
+  'Quantum',
+  'Research',
+  'Neuroscience',
 ];
 
 const PROFILE_KEY = 'devscroll_profile_v1';
