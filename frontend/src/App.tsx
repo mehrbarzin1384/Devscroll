@@ -217,7 +217,7 @@ export default function App() {
       ) : (
         <main
           ref={feedContainerRef}
-          className="h-[100dvh] w-full overflow-y-auto no-scrollbar pt-14 pb-24"
+          className="h-[100dvh] w-full overflow-y-auto no-scrollbar pt-16 pb-28 px-3 space-y-3"
         >
           {rankedItems.map((item, idx) => (
             <FeedCard

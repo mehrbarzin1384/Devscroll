@@ -18,7 +18,7 @@ export function BottomNav({
 }: BottomNavProps) {
   return (
     <nav className="fixed bottom-3 inset-x-0 z-40 flex justify-center px-4 pointer-events-none">
-      <div className="pointer-events-auto flex items-center gap-1 rounded-2xl border border-zinc-800/90 bg-zinc-900/90 backdrop-blur-xl px-2 py-1.5 shadow-2xl">
+      <div className="pointer-events-auto flex items-center gap-1 rounded-full border border-zinc-700/60 bg-zinc-900/85 backdrop-blur-xl px-2 py-1.5 shadow-[0_12px_32px_rgba(0,0,0,0.5)] ring-1 ring-white/5">
         <button
           type="button"
           onClick={() => {
@@ -27,7 +27,7 @@ export function BottomNav({
           }}
           className={`flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold transition-colors ${
             !isBookmarksOpen
-              ? 'bg-zinc-100 text-zinc-950'
+              ? 'bg-gradient-to-r from-emerald-400 to-cyan-400 text-zinc-950 shadow-[0_4px_14px_rgba(16,185,129,0.4)]'
               : 'text-zinc-400 hover:text-zinc-100'
           }`}
         >
@@ -55,7 +55,7 @@ export function BottomNav({
           }}
           className={`flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold transition-colors ${
             isBookmarksOpen
-              ? 'bg-zinc-100 text-zinc-950'
+              ? 'bg-gradient-to-r from-emerald-400 to-cyan-400 text-zinc-950 shadow-[0_4px_14px_rgba(16,185,129,0.4)]'
               : 'text-zinc-400 hover:text-zinc-100'
           }`}
         >

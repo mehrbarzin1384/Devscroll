@@ -30,7 +30,7 @@ export function TagFilterBar({
           onClick={() => handleSelect(null)}
           className={`shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-tight transition-all border ${
             activeTag === null
-              ? 'bg-zinc-100 text-zinc-950 border-zinc-100 shadow-sm'
+              ? 'bg-gradient-to-r from-emerald-400 to-cyan-400 text-zinc-950 border-transparent shadow-[0_4px_14px_rgba(16,185,129,0.4)]'
               : 'bg-zinc-900/80 text-zinc-400 border-zinc-800 hover:text-zinc-200 backdrop-blur-md'
           }`}
         >
@@ -46,7 +46,7 @@ export function TagFilterBar({
               onClick={() => handleSelect(isActive ? null : tag)}
               className={`shrink-0 px-3 py-1.5 rounded-full text-xs font-medium transition-all border backdrop-blur-md ${
                 isActive
-                  ? 'bg-emerald-500/20 text-emerald-300 border-emerald-500/60'
+                  ? 'bg-emerald-500/25 text-emerald-200 border-emerald-400/70 shadow-[0_0_0_1px_rgba(52,211,153,0.25)]'
                   : 'bg-zinc-900/75 text-zinc-400 border-zinc-800/90 hover:text-zinc-200'
               }`}
             >

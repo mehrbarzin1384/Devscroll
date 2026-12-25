@@ -51,7 +51,7 @@ function SourceBadge({ item }: { item: RankedFeedItem }) {
     const stars = item.source_meta.stars ?? 0;
     const lang = item.source_meta.language;
     return (
-      <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-200">
+      <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-xs font-mono text-emerald-200">
         <GitBranch className="w-3.5 h-3.5 text-emerald-400" />
         <span>GitHub</span>
         <span className="text-zinc-600">•</span>
@@ -72,7 +72,7 @@ function SourceBadge({ item }: { item: RankedFeedItem }) {
   if (item.source === 'hackernews') {
     const points = item.source_meta.points ?? 0;
     return (
-      <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-orange-500/10 border border-orange-500/30 text-xs font-mono text-orange-300">
+      <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-orange-500/10 border border-orange-500/40 text-xs font-mono text-orange-300">
         <Flame className="w-3.5 h-3.5" />
         <span>Hacker News</span>
         <span className="text-orange-500/50">•</span>
@@ -84,9 +84,9 @@ function SourceBadge({ item }: { item: RankedFeedItem }) {
   const sub = item.source_meta.subreddit ?? 'programming';
   const upvotes = item.source_meta.upvotes ?? 0;
   return (
-    <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-indigo-500/10 border border-indigo-500/30 text-xs font-mono text-indigo-300">
+    <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-violet-500/10 border border-violet-500/40 text-violet-300 text-xs font-mono text-violet-300">
       <span>r/{sub}</span>
-      <span className="text-indigo-500/50">•</span>
+      <span className="text-violet-500/50">•</span>
       <span>▲ {formatCompactNumber(upvotes)}</span>
     </div>
   );
@@ -125,7 +125,7 @@ export function FeedCard({
   return (
     <article
       data-item-id={item.id}
-      className="relative w-full flex flex-col gap-4 px-4 py-5 bg-zinc-950 border-b border-zinc-900/80"
+      className="relative w-full flex flex-col gap-4 px-4 py-5 rounded-3xl bg-zinc-900/60 border border-zinc-800/70 shadow-[0_10px_30px_rgba(0,0,0,0.35)] backdrop-blur-sm overflow-hidden before:absolute before:inset-x-0 before:top-0 before:h-px before:bg-gradient-to-r before:from-transparent before:via-emerald-400/50 before:to-transparent"
     >
       <div className="flex flex-col gap-3 mt-1">
         <div className="flex items-center justify-between gap-2 flex-wrap">
@@ -145,7 +145,7 @@ export function FeedCard({
         </div>
 
         <div>
-          <h1 className="text-[22px] sm:text-2xl font-bold text-zinc-50 leading-snug tracking-tight line-clamp-3">
+          <h1 className="text-[21px] sm:text-2xl font-extrabold text-zinc-50 leading-snug tracking-tight line-clamp-3">
             {item.title}
           </h1>
           <div className="mt-1.5 flex items-center gap-2 text-xs font-mono text-zinc-500">
@@ -161,9 +161,9 @@ export function FeedCard({
       </div>
 
       <div>
-        <div className="rounded-2xl border border-zinc-800/90 bg-zinc-900/55 p-4 shadow-lg">
+        <div className="rounded-2xl border border-emerald-500/15 bg-gradient-to-b from-zinc-900/80 to-zinc-950/60 p-4 shadow-inner">
           <div className="flex items-center justify-between mb-3">
-            <span className="font-mono text-[11px] uppercase tracking-widest text-emerald-400 font-semibold">
+            <span className="font-mono text-[11px] uppercase tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 to-cyan-300 font-bold">
               TL;DR // Muse
             </span>
             <span className="font-mono text-[11px] text-zinc-500">
@@ -194,7 +194,7 @@ export function FeedCard({
                 hapticImpact('light');
                 onSelectTag(tag);
               }}
-              className="px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 text-xs font-mono text-zinc-300 hover:border-emerald-500/50 hover:text-emerald-300 transition-colors"
+              className="px-2.5 py-1 rounded-full bg-zinc-800/60 border border-zinc-700/60 text-xs font-mono text-zinc-300 hover:border-emerald-500/50 hover:text-emerald-300 active:scale-95 transition-colors"
             >
               #{tag}
             </button>
@@ -267,7 +267,7 @@ export function FeedCard({
           <button
             type="button"
             onClick={handleRead}
-            className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-zinc-100 hover:bg-white text-zinc-950 font-semibold text-xs transition-colors shrink-0"
+            className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-gradient-to-r from-emerald-400 to-cyan-400 hover:from-emerald-300 hover:to-cyan-300 text-zinc-950 font-bold text-xs shadow-[0_6px_18px_rgba(16,185,129,0.35)] active:scale-95 transition-colors shrink-0"
           >
             <span>Open</span>
             <ExternalLink className="w-3.5 h-3.5" />
