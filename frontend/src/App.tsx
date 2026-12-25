@@ -204,7 +204,7 @@ export default function App() {
             No items for #{activeTag} yet
           </p>
           <p className="mt-1 text-xs text-zinc-500">
-            New engineering posts are ingested every 10 minutes.
+            New engineering posts are ingested every 2 hours.
           </p>
           <button
             type="button"
@@ -217,7 +217,7 @@ export default function App() {
       ) : (
         <main
           ref={feedContainerRef}
-          className="h-[100dvh] w-full overflow-y-scroll snap-y snap-mandatory no-scrollbar"
+          className="h-[100dvh] w-full overflow-y-auto no-scrollbar pt-14 pb-24"
         >
           {rankedItems.map((item, idx) => (
             <FeedCard

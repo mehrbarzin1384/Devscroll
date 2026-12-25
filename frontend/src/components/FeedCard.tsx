@@ -1,6 +1,5 @@
 import {
   Bookmark,
-  ChevronDown,
   Compass,
   ExternalLink,
   Flame,
@@ -96,7 +95,6 @@ function SourceBadge({ item }: { item: RankedFeedItem }) {
 export function FeedCard({
   item,
   interaction,
-  isFirst,
   onToggleLike,
   onToggleBookmark,
   onOpenItem,
@@ -127,7 +125,7 @@ export function FeedCard({
   return (
     <article
       data-item-id={item.id}
-      className="relative h-[100dvh] w-full snap-start snap-always flex flex-col justify-between px-4 pt-14 pb-24 bg-zinc-950 border-b border-zinc-900/80 overflow-hidden"
+      className="relative w-full flex flex-col gap-4 px-4 py-5 bg-zinc-950 border-b border-zinc-900/80"
     >
       <div className="flex flex-col gap-3 mt-1">
         <div className="flex items-center justify-between gap-2 flex-wrap">
@@ -162,7 +160,7 @@ export function FeedCard({
         </div>
       </div>
 
-      <div className="my-auto py-3">
+      <div>
         <div className="rounded-2xl border border-zinc-800/90 bg-zinc-900/55 p-4 shadow-lg">
           <div className="flex items-center justify-between mb-3">
             <span className="font-mono text-[11px] uppercase tracking-widest text-emerald-400 font-semibold">
@@ -276,12 +274,6 @@ export function FeedCard({
           </button>
         </div>
 
-        {isFirst && (
-          <div className="flex items-center justify-center gap-1 text-[11px] font-mono text-zinc-600 animate-pulse">
-            <ChevronDown className="w-3.5 h-3.5" />
-            <span>Swipe up for next</span>
-          </div>
-        )}
       </div>
     </article>
   );
