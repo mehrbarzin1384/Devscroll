@@ -1,6 +1,81 @@
 {
-  "generated_at": "2026-12-25T16:23:21.519912+00:00",
+  "generated_at": "2026-12-25T18:23:12.751180+00:00",
   "items": [
+    {
+      "id": "hn:51050983",
+      "external_id": "hn:51050983",
+      "source": "hackernews",
+      "title": "Christmas HN Edition?",
+      "url": "https://news.ycombinator.com/item?id=51050983",
+      "discussion_url": "https://news.ycombinator.com/item?id=51050983",
+      "author": "hmokiguess",
+      "source_meta": {
+        "points": 66,
+        "comments": 25
+      },
+      "tldr_bullets": [
+        "HN numbers alternating red and green for Christmas",
+        "A small festive Easter egg spotted by users",
+        "Light holiday thread with 66 points"
+      ],
+      "tags": [
+        "Web",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 58.8,
+      "published_at": "2026-12-25T16:21:43+00:00"
+    },
+    {
+      "id": "hn:51050975",
+      "external_id": "hn:51050975",
+      "source": "hackernews",
+      "title": "AI Is an Anti-Tool",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51050975",
+      "author": "HotGarbage",
+      "source_meta": {
+        "points": 27,
+        "comments": 6
+      },
+      "tldr_bullets": [
+        "Essay arguing AI is an anti-tool",
+        "Questions how AI changes the nature of tool use",
+        "HN discussion piece on AI and craft"
+      ],
+      "tags": [
+        "AI/ML",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 44.39,
+      "published_at": "2026-12-25T16:21:01+00:00"
+    },
+    {
+      "id": "hn:51050669",
+      "external_id": "hn:51050669",
+      "source": "hackernews",
+      "title": "Inference Cooperative is AI under users' control",
+      "url": "https://docs.inference.coop/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51050669",
+      "author": "ntnsndr",
+      "source_meta": {
+        "points": 103,
+        "comments": 29
+      },
+      "tldr_bullets": [
+        "Inference Cooperative pitches AI under users' control",
+        "HN discussion with 103 points and 29 comments",
+        "Explores cooperative ownership for AI inference"
+      ],
+      "tags": [
+        "AI/ML",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 64.26,
+      "published_at": "2026-12-25T15:49:54+00:00"
+    },
     {
       "id": "hn:51050528",
       "external_id": "hn:51050528",
@@ -25,6 +100,31 @@
       "difficulty": "intermediate",
       "score": 47.94,
       "published_at": "2026-12-25T15:34:21+00:00"
+    },
+    {
+      "id": "hn:51050386",
+      "external_id": "hn:51050386",
+      "source": "hackernews",
+      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+      "url": "https://news.ycombinator.com/item?id=51050386",
+      "discussion_url": "https://news.ycombinator.com/item?id=51050386",
+      "author": "fandorin",
+      "source_meta": {
+        "points": 41,
+        "comments": 37
+      },
+      "tldr_bullets": [
+        "Ask HN: how people respond to cyberattacks and breaches",
+        "Thread asks about removing unused accounts and apps",
+        "41 points and active discussion on personal security habits"
+      ],
+      "tags": [
+        "Security",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 54.84,
+      "published_at": "2026-12-25T15:19:36+00:00"
     },
     {
       "id": "hn:51050198",
@@ -100,6 +200,82 @@
       "difficulty": "beginner",
       "score": 59.69,
       "published_at": "2026-12-25T14:24:43+00:00"
+    },
+    {
+      "id": "hn:51049698",
+      "external_id": "hn:51049698",
+      "source": "hackernews",
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "discussion_url": "https://news.ycombinator.com/item?id=51049698",
+      "author": "vegetable",
+      "source_meta": {
+        "points": 46,
+        "comments": 7
+      },
+      "tldr_bullets": [
+        "Ladybird browser alpha 2026.52.0 released",
+        "Includes password manager improvements",
+        "Independent browser engine continues weekly alphas"
+      ],
+      "tags": [
+        "Web",
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 50.7,
+      "published_at": "2026-12-25T14:05:26+00:00"
+    },
+    {
+      "id": "hn:51049676",
+      "external_id": "hn:51049676",
+      "source": "hackernews",
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "url": "https://github.com/cl3m/swift-native",
+      "discussion_url": "https://news.ycombinator.com/item?id=51049676",
+      "author": "cl3m",
+      "source_meta": {
+        "points": 34,
+        "comments": 8
+      },
+      "tldr_bullets": [
+        "Show HN: build iOS and Android apps in Swift",
+        "SwiftUI-like framework using React Native's Fabric renderer",
+        "Proof of concept with hot reload, built with Claude Code"
+      ],
+      "tags": [
+        "Frontend",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 47.78,
+      "published_at": "2026-12-25T14:02:29+00:00"
+    },
+    {
+      "id": "hn:51049653",
+      "external_id": "hn:51049653",
+      "source": "hackernews",
+      "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+      "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51049653",
+      "author": "drchiu",
+      "source_meta": {
+        "points": 48,
+        "comments": 5
+      },
+      "tldr_bullets": [
+        "What's new in Ruby 4.1 versus 4.0 and 3.4",
+        "Comparison of language and runtime changes",
+        "Useful upgrade guide for Ruby developers"
+      ],
+      "tags": [
+        "Backend",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 50.17,
+      "published_at": "2026-12-25T14:00:12+00:00"
     },
     {
       "id": "hn:51049398",
@@ -2127,6 +2303,40 @@
       "published_at": "2026-12-04T16:03:58Z"
     },
     {
+      "id": "gh:1474889702",
+      "external_id": "gh:1474889702",
+      "source": "github",
+      "title": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "discussion_url": "https://github.com/nvdriver/nvdriver",
+      "author": "nvdriver",
+      "source_meta": {
+        "stars": 10371,
+        "forks": 1313,
+        "language": "Rust",
+        "topics": [
+          "cuda",
+          "drm",
+          "gpu-driver",
+          "linux-kernel",
+          "nvidia"
+        ]
+      },
+      "tldr_bullets": [
+        "Clean-room Rust Linux kernel driver for NVIDIA GPUs",
+        "Supports Maxwell through Blackwell generations",
+        "Aims for stock CUDA, NVML, Vulkan and DRM/KMS compatibility"
+      ],
+      "tags": [
+        "Rust",
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 96.38,
+      "published_at": "2026-11-27T20:42:34Z"
+    },
+    {
       "id": "gh:1461522454",
       "external_id": "gh:1461522454",
       "source": "github",
@@ -3135,6 +3345,40 @@
       "published_at": "2026-03-10T01:51:06Z"
     },
     {
+      "id": "gh:1174747993",
+      "external_id": "gh:1174747993",
+      "source": "github",
+      "title": "siddsachar/row-bot",
+      "url": "https://github.com/siddsachar/row-bot",
+      "discussion_url": "https://github.com/siddsachar/row-bot",
+      "author": "siddsachar",
+      "source_meta": {
+        "stars": 1702,
+        "forks": 214,
+        "language": "Python",
+        "topics": [
+          "ai-assistant",
+          "langchain",
+          "langchain-python",
+          "local-llm",
+          "ollama"
+        ]
+      },
+      "tldr_bullets": [
+        "Local-first AI assistant that works in your files and apps",
+        "Remembers context, runs workflows, asks before risky actions",
+        "Supports local models via Ollama or your existing AI plan"
+      ],
+      "tags": [
+        "AI/ML",
+        "Python",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 77.55,
+      "published_at": "2026-03-06T19:50:36Z"
+    },
+    {
       "id": "gh:1170821064",
       "external_id": "gh:1170821064",
       "source": "github",
@@ -3330,6 +3574,34 @@
       "difficulty": "intermediate",
       "score": 84.37,
       "published_at": "2026-01-24T17:42:19Z"
+    },
+    {
+      "id": "gh:1139168040",
+      "external_id": "gh:1139168040",
+      "source": "github",
+      "title": "supabitapp/supacode",
+      "url": "https://github.com/supabitapp/supacode",
+      "discussion_url": "https://github.com/supabitapp/supacode",
+      "author": "supabitapp",
+      "source_meta": {
+        "stars": 2405,
+        "forks": 275,
+        "language": "Swift",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "Command center for worktree-based coding agents",
+        "Swift app for coordinating parallel agent work",
+        "2.4k stars; built around git worktree workflows"
+      ],
+      "tags": [
+        "AI/ML",
+        "CLI",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 81.15,
+      "published_at": "2026-01-21T15:59:32Z"
     },
     {
       "id": "gh:1131202426",
@@ -3693,6 +3965,40 @@
       "published_at": "2025-06-22T05:58:38Z"
     },
     {
+      "id": "gh:997390194",
+      "external_id": "gh:997390194",
+      "source": "github",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "discussion_url": "https://github.com/BitterSecurity/Decepticon",
+      "author": "BitterSecurity",
+      "source_meta": {
+        "stars": 23862,
+        "forks": 4069,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "ai",
+          "ai-penetration-testing",
+          "aof",
+          "autonomous-exploit-testing"
+        ]
+      },
+      "tldr_bullets": [
+        "Autonomous hacking agent built for red-team work",
+        "Python project focused on AI penetration and exploit testing",
+        "23k+ stars; topics include cybersecurity and generative AI"
+      ],
+      "tags": [
+        "AI/ML",
+        "Security",
+        "Python"
+      ],
+      "difficulty": "advanced",
+      "score": 100.0,
+      "published_at": "2025-06-06T12:55:02Z"
+    },
+    {
       "id": "gh:929868765",
       "external_id": "gh:929868765",
       "source": "github",
@@ -3724,6 +4030,40 @@
       "difficulty": "advanced",
       "score": 95.88,
       "published_at": "2025-02-09T15:41:32Z"
+    },
+    {
+      "id": "gh:839037098",
+      "external_id": "gh:839037098",
+      "source": "github",
+      "title": "mastra-ai/mastra",
+      "url": "https://github.com/mastra-ai/mastra",
+      "discussion_url": "https://github.com/mastra-ai/mastra",
+      "author": "mastra-ai",
+      "source_meta": {
+        "stars": 30377,
+        "forks": 3261,
+        "language": "TypeScript",
+        "topics": [
+          "agents",
+          "ai",
+          "chatbots",
+          "evals",
+          "javascript"
+        ]
+      },
+      "tldr_bullets": [
+        "Modern TypeScript framework for AI apps and agents",
+        "Covers agents, chatbots, evals, LLM and MCP tooling",
+        "30k+ stars; aimed at Next.js-style AI products"
+      ],
+      "tags": [
+        "AI/ML",
+        "TypeScript",
+        "Backend"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2024-08-06T20:44:31Z"
     },
     {
       "id": "gh:834615440",
@@ -4442,6 +4782,39 @@
       "published_at": "2021-01-30T11:05:09Z"
     },
     {
+      "id": "gh:333478800",
+      "external_id": "gh:333478800",
+      "source": "github",
+      "title": "LiteLDev/LeviLamina",
+      "url": "https://github.com/LiteLDev/LeviLamina",
+      "discussion_url": "https://github.com/LiteLDev/LeviLamina",
+      "author": "LiteLDev",
+      "source_meta": {
+        "stars": 1782,
+        "forks": 143,
+        "language": "C++",
+        "topics": [
+          "bds",
+          "bedrock-dedicated-server",
+          "liteloaderbds",
+          "minecraft",
+          "minecraft-bedrock-client"
+        ]
+      },
+      "tldr_bullets": [
+        "Modding system for Minecraft: Bedrock Edition",
+        "C++ loader for Bedrock Dedicated Server mods",
+        "Enables custom mods and client/server extensions"
+      ],
+      "tags": [
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 78.03,
+      "published_at": "2021-01-27T15:48:16Z"
+    },
+    {
       "id": "gh:304836585",
       "external_id": "gh:304836585",
       "source": "github",
@@ -4507,6 +4880,39 @@
       "difficulty": "beginner",
       "score": 100.0,
       "published_at": "2020-05-08T14:18:27Z"
+    },
+    {
+      "id": "gh:210029529",
+      "external_id": "gh:210029529",
+      "source": "github",
+      "title": "apache/maven-mvnd",
+      "url": "https://github.com/apache/maven-mvnd",
+      "discussion_url": "https://github.com/apache/maven-mvnd",
+      "author": "apache",
+      "source_meta": {
+        "stars": 3456,
+        "forks": 260,
+        "language": "Java",
+        "topics": [
+          "apache-maven",
+          "build-management",
+          "java",
+          "maven"
+        ]
+      },
+      "tldr_bullets": [
+        "Apache Maven Daemon for faster Maven builds",
+        "Keeps a warm daemon to cut JVM and build startup cost",
+        "Java build-management tool from the Apache project"
+      ],
+      "tags": [
+        "Backend",
+        "CLI",
+        "DevOps"
+      ],
+      "difficulty": "intermediate",
+      "score": 84.93,
+      "published_at": "2019-09-21T17:49:30Z"
     },
     {
       "id": "gh:197275551",
@@ -4891,6 +5297,40 @@
       "difficulty": "intermediate",
       "score": 75.76,
       "published_at": "2015-09-18T15:34:58Z"
+    },
+    {
+      "id": "gh:41718185",
+      "external_id": "gh:41718185",
+      "source": "github",
+      "title": "PatrickJS/awesome-angular",
+      "url": "https://github.com/PatrickJS/awesome-angular",
+      "discussion_url": "https://github.com/PatrickJS/awesome-angular",
+      "author": "PatrickJS",
+      "source_meta": {
+        "stars": 10102,
+        "forks": 1470,
+        "language": "HTML",
+        "topics": [
+          "angular",
+          "angular-components",
+          "angular10",
+          "angular11",
+          "angular2"
+        ]
+      },
+      "tldr_bullets": [
+        "Curated list of Angular resources",
+        "Covers Angular components across many versions",
+        "10k+ stars; a long-running community reference"
+      ],
+      "tags": [
+        "Frontend",
+        "Web",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 96.11,
+      "published_at": "2015-09-01T05:12:10Z"
     },
     {
       "id": "gh:36278089",
