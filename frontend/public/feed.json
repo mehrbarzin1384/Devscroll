@@ -1,6 +1,102 @@
 {
-  "generated_at": "2026-12-28T21:10:37.864951+00:00",
+  "generated_at": "2026-12-28T22:57:30.191799+00:00",
   "items": [
+    {
+      "id": "research:oxide-polymorphic-devices-2026",
+      "external_id": "research:oxide-polymorphic-devices-2026",
+      "source": "arxiv",
+      "title": "One oxide device that is transistor, memristor and memcapacitor at once (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13069107/",
+      "discussion_url": null,
+      "author": "Nature Communications",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tldr_bullets": [
+        "LaAlO3/SrTiO3 oxide interfaces give programmable transistor, memristor and memcapacitor behavior in one device",
+        "Transistor+memcapacitor circuits do digit recognition for physical reservoir computing",
+        "Transistor+memristor circuits store logic outputs in place, enabling reconfigurable synaptic logic"
+      ],
+      "tldr_bullets_fa": [
+        "رابط‌های اکسیدی LaAlO3/SrTiO3 رفتار قابل‌برنامه‌ریزی ترانزیستور، ممریستور و مم‌خازن را در یک قطعه می‌دهند",
+        "مدارهای ترانزیستور+مم‌خازن برای محاسبات مخزنی فیزیکی، رقم تشخیص می‌دهند",
+        "مدارهای ترانزیستور+ممریستور خروجی منطق را همان‌جا ذخیره می‌کنند و منطق سیناپسی بازپیکربندی‌پذیر می‌سازند"
+      ],
+      "tags": [
+        "Research",
+        "Hardware",
+        "Neuroscience"
+      ],
+      "difficulty": "advanced",
+      "score": 96,
+      "published_at": "2026-12-28T23:00:23.912726+00:00"
+    },
+    {
+      "id": "research:memristive-brain-silicon-synapses-2020",
+      "external_id": "research:memristive-brain-silicon-synapses-2020",
+      "source": "arxiv",
+      "title": "Memristive brain synapses connect brain and silicon spiking neurons (2020)",
+      "url": "https://www.research.unipd.it/bitstream/11577/3350276/2/s41598-020-58831-9.pdf",
+      "discussion_url": null,
+      "author": "Scientific Reports",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tldr_bullets": [
+        "Memristors link a silicon spiking neuron to a real rat hippocampus neuron in both directions",
+        "The artificial synapses emulate spike transmission and plasticity of biological synapses",
+        "A three-neuron brain-silicon network showed potentiation/depression driven by firing rates — a step toward neuromorphic BCIs"
+      ],
+      "tldr_bullets_fa": [
+        "ممریستورها یک نورون اسپایکی سیلیکونی را در هر دو جهت به نورون واقعی هیپوکامپ موش وصل می‌کنند",
+        "سیناپس‌های مصنوعی انتقال اسپایک و پلاستیسیتهٔ سیناپس‌های زیستی را تقلید می‌کنند",
+        "شبکهٔ سه‌نورونی مغز-سیلیکون تقویت/تضعیف وابسته به نرخ شلیک نشان داد؛ گامی به سوی BCIهای نورومورفیک"
+      ],
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "difficulty": "advanced",
+      "score": 95,
+      "published_at": "2026-12-28T22:59:23.912726+00:00"
+    },
+    {
+      "id": "research:robust-neuromorphic-computation-2023",
+      "external_id": "research:robust-neuromorphic-computation-2023",
+      "source": "arxiv",
+      "title": "Brain-inspired tricks make noisy neuromorphic chips compute reliably (2023)",
+      "url": "https://beta.iopscience.iop.org:443/article/10.1088/2634-4386/ace64c",
+      "discussion_url": null,
+      "author": "Neuromorphic Computing and Engineering",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tldr_bullets": [
+        "Mixed-signal neuromorphic chips are noisy and variable, but brain strategies can fix reliability",
+        "Population averaging and cortical coding make silicon neurons produce stable signal representations",
+        "Validated on the DYNAP-SE chip for selective amplification, working memory and signal restoration at ultra-low power"
+      ],
+      "tldr_bullets_fa": [
+        "چیپ‌های نورومورفیک mixed-signal نویزی و متغیرند، اما راهبردهای مغزی قابلیت اعتماد را درست می‌کنند",
+        "میانگین‌گیری جمعیتی و کدگذاری قشری، نمایش سیگنال نورون‌های سیلیکونی را پایدار می‌کند",
+        "روی چیپ DYNAP-SE برای تقویت انتخابی، حافظهٔ کاری و بازیابی سیگنال با توان بسیار کم اعتبارسنجی شده"
+      ],
+      "tags": [
+        "Research",
+        "Hardware",
+        "Neuroscience"
+      ],
+      "difficulty": "advanced",
+      "score": 94,
+      "published_at": "2026-12-28T22:58:23.912726+00:00"
+    },
     {
       "id": "research:memtransistor-perspective-2026",
       "external_id": "research:memtransistor-perspective-2026",
@@ -98,6 +194,184 @@
       "published_at": "2026-12-28T21:08:37.864951+00:00"
     },
     {
+      "id": "hn:51093899",
+      "external_id": "hn:51093899",
+      "source": "hackernews",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "discussion_url": "https://news.ycombinator.com/item?id=51093899",
+      "author": "hdjY28",
+      "source_meta": {
+        "points": 61,
+        "comments": 5
+      },
+      "tldr_bullets": [
+        "'Fraude' is presented as an Anthropic wall of shame",
+        "The HN post reached 61 points with a small comment thread",
+        "Read critically and check sources before drawing conclusions"
+      ],
+      "tldr_bullets_fa": [
+        "«Fraude» به‌عنوان دیوار شرم Anthropic معرفی شده",
+        "پست HN به ۶۱ امتیاز و رشته‌کامنتی کوچک رسید",
+        "نقدانه بخوانید و قبل از نتیجه‌گیری منابع را بررسی کنید"
+      ],
+      "tags": [
+        "AI/ML"
+      ],
+      "difficulty": "beginner",
+      "score": 52.83,
+      "published_at": "2026-12-28T20:39:57+00:00"
+    },
+    {
+      "id": "hn:51093891",
+      "external_id": "hn:51093891",
+      "source": "hackernews",
+      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+      "discussion_url": "https://news.ycombinator.com/item?id=51093891",
+      "author": "Jimmc414",
+      "source_meta": {
+        "points": 64,
+        "comments": 10
+      },
+      "tldr_bullets": [
+        "An investigation into brain injuries linked to Six Flags' X2 roller coaster",
+        "It examines how regulators blamed riders for the injuries",
+        "A reported piece on safety, regulation and accountability"
+      ],
+      "tldr_bullets_fa": [
+        "تحقیقی دربارهٔ آسیب‌های مغزی مرتبط با ترن هوایی X2 در Six Flags",
+        "بررسی می‌کند ناظران چطور تقصیر را گردن سواران انداختند",
+        "گزارشی دربارهٔ ایمنی، مقررات و پاسخ‌گویی"
+      ],
+      "tags": [
+        "Research"
+      ],
+      "difficulty": "beginner",
+      "score": 55.47,
+      "published_at": "2026-12-28T20:39:24+00:00"
+    },
+    {
+      "id": "hn:51093851",
+      "external_id": "hn:51093851",
+      "source": "hackernews",
+      "title": "Check if Claude's trojan ran on your device",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "discussion_url": "https://news.ycombinator.com/item?id=51093851",
+      "author": "prototo3",
+      "source_meta": {
+        "points": 342,
+        "comments": 114
+      },
+      "tldr_bullets": [
+        "An HN post links a checker for whether 'Claude's trojan' ran on your device",
+        "It drew 342 points and 114 comments, so verify claims before running anything",
+        "Treat unknown checkers cautiously and inspect the code first"
+      ],
+      "tldr_bullets_fa": [
+        "پستی در HN به ابزاری برای بررسی اجرای «تروجان Claude» روی دستگاه لینک می‌دهد",
+        "۳۴۲ امتیاز و ۱۱۴ کامنت گرفته؛ قبل از اجرا ادعاها را بررسی کنید",
+        "با ابزارهای ناشناس محتاط باشید و اول کد را بازبینی کنید"
+      ],
+      "tags": [
+        "Security",
+        "AI/ML"
+      ],
+      "difficulty": "intermediate",
+      "score": 82.4,
+      "published_at": "2026-12-28T20:36:56+00:00"
+    },
+    {
+      "id": "hn:51093845",
+      "external_id": "hn:51093845",
+      "source": "hackernews",
+      "title": "Beyond the Git bottleneck: scaling Git on any server",
+      "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+      "discussion_url": "https://news.ycombinator.com/item?id=51093845",
+      "author": "javierhonduco",
+      "source_meta": {
+        "points": 28,
+        "comments": 6
+      },
+      "tldr_bullets": [
+        "An article on scaling Git beyond its usual bottleneck",
+        "It discusses running Git on any server at larger scale",
+        "Relevant to teams hitting Git performance limits"
+      ],
+      "tldr_bullets_fa": [
+        "مقاله‌ای دربارهٔ مقیاس‌پذیری Git فراتر از گلوگاه معمولش",
+        "اجرای Git روی هر سروری در مقیاس بزرگ‌تر را بحث می‌کند",
+        "برای تیم‌هایی که به سقف کارایی Git رسیده‌اند مرتبط است"
+      ],
+      "tags": [
+        "Systems",
+        "DevOps"
+      ],
+      "difficulty": "advanced",
+      "score": 44.78,
+      "published_at": "2026-12-28T20:36:38+00:00"
+    },
+    {
+      "id": "hn:51093837",
+      "external_id": "hn:51093837",
+      "source": "hackernews",
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51093837",
+      "author": "hdjY28",
+      "source_meta": {
+        "points": 613,
+        "comments": 120
+      },
+      "tldr_bullets": [
+        "A Hacker News discussion titled 'Time to DeClaude' drew heavy attention",
+        "It reached 613 points and 120 comments on HN",
+        "Worth reading for community sentiment around Claude dependence"
+      ],
+      "tldr_bullets_fa": [
+        "بحثی در Hacker News با عنوان «Time to DeClaude» توجه زیادی گرفت",
+        "به ۶۱۳ امتیاز و ۱۲۰ کامنت در HN رسید",
+        "برای دیدن حس جامعه نسبت به وابستگی به Claude خواندنی است"
+      ],
+      "tags": [
+        "AI/ML",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 89.15,
+      "published_at": "2026-12-28T20:36:07+00:00"
+    },
+    {
+      "id": "hn:51093827",
+      "external_id": "hn:51093827",
+      "source": "hackernews",
+      "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+      "url": "https://yacht-simulator.up.railway.app",
+      "discussion_url": "https://news.ycombinator.com/item?id=51093827",
+      "author": "Tomasmillar",
+      "source_meta": {
+        "points": 30,
+        "comments": 6
+      },
+      "tldr_bullets": [
+        "A Show HN project teaches crewing and skippering a yacht",
+        "It combines theory with 3D simulated exercises",
+        "An interactive way to learn sailing fundamentals"
+      ],
+      "tldr_bullets_fa": [
+        "پروژه‌ای در Show HN کار خدمه و ناخدایی قایق تفریحی را آموزش می‌دهد",
+        "تئوری را با تمرین‌های شبیه‌سازی سه‌بعدی ترکیب می‌کند",
+        "راهی تعاملی برای یادگیری اصول قایقرانی"
+      ],
+      "tags": [
+        "Web",
+        "Frontend"
+      ],
+      "difficulty": "beginner",
+      "score": 45.54,
+      "published_at": "2026-12-28T20:35:37+00:00"
+    },
+    {
       "id": "hn:51093501",
       "external_id": "hn:51093501",
       "source": "hackernews",
@@ -127,6 +401,94 @@
       "difficulty": "beginner",
       "score": 65.45,
       "published_at": "2026-12-28T20:16:25+00:00"
+    },
+    {
+      "id": "hn:51093184",
+      "external_id": "hn:51093184",
+      "source": "hackernews",
+      "title": "Tell HN: Read more \"noob\" stories and comments",
+      "url": "https://news.ycombinator.com/item?id=51093184",
+      "discussion_url": "https://news.ycombinator.com/item?id=51093184",
+      "author": "Purplestein",
+      "source_meta": {
+        "points": 45,
+        "comments": 17
+      },
+      "tldr_bullets": [
+        "A Tell HN tip: read stories and comments from new 'noob' accounts",
+        "HN has hidden /noobstories and /noobcomments views",
+        "New accounts sometimes post more interesting material"
+      ],
+      "tldr_bullets_fa": [
+        "نکته‌ای در Tell HN: داستان‌ها و کامنت‌های حساب‌های تازهٔ «noob» را بخوانید",
+        "HN نماهای پنهان /noobstories و /noobcomments دارد",
+        "حساب‌های جدید گاهی مطالب جالب‌تری منتشر می‌کنند"
+      ],
+      "tags": [
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 53.27,
+      "published_at": "2026-12-28T19:55:10+00:00"
+    },
+    {
+      "id": "hn:51093131",
+      "external_id": "hn:51093131",
+      "source": "hackernews",
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "discussion_url": "https://news.ycombinator.com/item?id=51093131",
+      "author": "airhangerf15",
+      "source_meta": {
+        "points": 142,
+        "comments": 57
+      },
+      "tldr_bullets": [
+        "An essay explores how a DeepSeek engineer thinks and works",
+        "It reached 142 points and 57 comments on Hacker News",
+        "A look inside the engineering culture behind a frontier AI lab"
+      ],
+      "tldr_bullets_fa": [
+        "مقاله‌ای بررسی می‌کند مهندس DeepSeek چطور فکر و کار می‌کند",
+        "در Hacker News به ۱۴۲ امتیاز و ۵۷ کامنت رسید",
+        "نگاهی به فرهنگ مهندسی پشت یک آزمایشگاه پیشروی هوش مصنوعی"
+      ],
+      "tags": [
+        "AI/ML",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 70.15,
+      "published_at": "2026-12-28T19:51:59+00:00"
+    },
+    {
+      "id": "hn:51093092",
+      "external_id": "hn:51093092",
+      "source": "hackernews",
+      "title": "Old cRPGs on a Cheap Plastic Handheld",
+      "url": "https://max.engineer/miyoo-flip-crpgs",
+      "discussion_url": "https://news.ycombinator.com/item?id=51093092",
+      "author": "hakunin",
+      "source_meta": {
+        "points": 57,
+        "comments": 21
+      },
+      "tldr_bullets": [
+        "A post about playing old computer RPGs on a cheap plastic handheld",
+        "It covers the Miyoo Flip as a retro cRPG machine",
+        "Niche but fun reading on low-cost retro gaming setups"
+      ],
+      "tldr_bullets_fa": [
+        "پستی دربارهٔ بازی RPGهای قدیمی کامپیوتر روی یک کنسول دستی ارزان پلاستیکی",
+        "Miyoo Flip را به‌عنوان ماشین cRPG رترو بررسی می‌کند",
+        "خواندنی و خاص دربارهٔ ستاپ‌های ارزان بازی رترو"
+      ],
+      "tags": [
+        "Hardware"
+      ],
+      "difficulty": "beginner",
+      "score": 56.59,
+      "published_at": "2026-12-28T19:48:43+00:00"
     },
     {
       "id": "hn:51092981",
@@ -7647,6 +8009,44 @@
       "published_at": "2026-09-22T08:06:15Z"
     },
     {
+      "id": "gh:1360644822",
+      "external_id": "gh:1360644822",
+      "source": "github",
+      "title": "rorygallagher2024/glasshouse",
+      "url": "https://github.com/rorygallagher2024/glasshouse",
+      "discussion_url": "https://github.com/rorygallagher2024/glasshouse",
+      "author": "rorygallagher2024",
+      "source_meta": {
+        "stars": 2912,
+        "forks": 249,
+        "language": "JavaScript",
+        "topics": [
+          "adblock",
+          "adblocker",
+          "home-assistant",
+          "lgtv",
+          "mqtt"
+        ]
+      },
+      "tldr_bullets": [
+        "glasshouse runs on rooted LG webOS TVs as a live dashboard and privacy layer",
+        "It adds ad/telemetry blocking, debloating and a replacement home screen",
+        "An optional Home Assistant MQTT bridge enables smart-home control"
+      ],
+      "tldr_bullets_fa": [
+        "glasshouse روی تلویزیون‌های LG webOS روت‌شده داشبورد زنده و لایهٔ حریم خصوصی می‌آورد",
+        "مسدودسازی تبلیغ و telemetry، debloat و صفحهٔ خانهٔ جایگزین اضافه می‌کند",
+        "پل اختیاری MQTT برای Home Assistant کنترل خانهٔ هوشمند می‌دهد"
+      ],
+      "tags": [
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 83.14,
+      "published_at": "2026-09-07T20:36:30Z"
+    },
+    {
       "id": "gh:1359423285",
       "external_id": "gh:1359423285",
       "source": "github",
@@ -8498,466 +8898,6 @@
       "difficulty": "intermediate",
       "score": 85.29,
       "published_at": "2026-05-10T10:11:33Z"
-    },
-    {
-      "id": "gh:1231743029",
-      "external_id": "gh:1231743029",
-      "source": "github",
-      "title": "echo-loop/Echo-Loop",
-      "url": "https://github.com/echo-loop/Echo-Loop",
-      "discussion_url": "https://github.com/echo-loop/Echo-Loop",
-      "author": "echo-loop",
-      "source_meta": {
-        "stars": 5311,
-        "forks": 542,
-        "language": "Dart",
-        "topics": [
-          "ai",
-          "education",
-          "english-learning",
-          "flutter",
-          "language-learning"
-        ]
-      },
-      "tldr_bullets": [
-        "Echo Loop is an English listening-practice app built with Flutter",
-        "Trains audio through intensive listening, shadowing, blind listening and retelling",
-        "Uses spaced repetition to drill each clip until you can say it"
-      ],
-      "tags": [
-        "AI/ML",
-        "Frontend",
-        "Open Source"
-      ],
-      "difficulty": "beginner",
-      "score": 89.41,
-      "published_at": "2026-05-07T08:41:45Z"
-    },
-    {
-      "id": "gh:1230933500",
-      "external_id": "gh:1230933500",
-      "source": "github",
-      "title": "lightseekorg/tokenspeed",
-      "url": "https://github.com/lightseekorg/tokenspeed",
-      "discussion_url": "https://github.com/lightseekorg/tokenspeed",
-      "author": "lightseekorg",
-      "source_meta": {
-        "stars": 3142,
-        "forks": 468,
-        "language": "Python",
-        "topics": [
-          "b200",
-          "b300",
-          "blackwell",
-          "deepseek",
-          "gb200"
-        ]
-      },
-      "tldr_bullets": [
-        "TokenSpeed: a speed-of-light LLM inference engine",
-        "Targets Blackwell GPUs (B200/B300, GB200/GB300)",
-        "Built for models like DeepSeek and GLM"
-      ],
-      "tags": [
-        "AI/ML",
-        "Hardware",
-        "Python"
-      ],
-      "difficulty": "advanced",
-      "score": 83.94,
-      "published_at": "2026-05-06T13:13:21Z"
-    },
-    {
-      "id": "gh:1226971975",
-      "external_id": "gh:1226971975",
-      "source": "github",
-      "title": "beenuar/AiSOC",
-      "url": "https://github.com/beenuar/AiSOC",
-      "discussion_url": "https://github.com/beenuar/AiSOC",
-      "author": "beenuar",
-      "source_meta": {
-        "stars": 9720,
-        "forks": 1126,
-        "language": "Python",
-        "topics": [
-          "agentic-ai",
-          "ai-security",
-          "alert-triage",
-          "blue-team",
-          "cybersecurity"
-        ]
-      },
-      "tldr_bullets": [
-        "AiSOC is an open-source AI Security Operations Center",
-        "Alert fusion, LLM-agent triage, MITRE ATT&CK investigation",
-        "Replayable decision ledger; self-hostable, no API keys needed"
-      ],
-      "tldr_bullets_fa": [
-        "AiSOC یک مرکز عملیات امنیتی AI اوپن‌سورس است",
-        "ترکیب alert، تریاژ با LLM-agent و بررسی MITRE ATT&CK",
-        "دفتر تصمیم قابل‌بازپخش؛ self-hostable و بدون نیاز به API key"
-      ],
-      "tags": [
-        "Security",
-        "AI/ML",
-        "Open Source"
-      ],
-      "difficulty": "advanced",
-      "score": 95.71,
-      "published_at": "2026-05-02T03:30:19Z"
-    },
-    {
-      "id": "gh:1224172037",
-      "external_id": "gh:1224172037",
-      "source": "github",
-      "title": "t8y2/dbx",
-      "url": "https://github.com/t8y2/dbx",
-      "discussion_url": "https://github.com/t8y2/dbx",
-      "author": "t8y2",
-      "source_meta": {
-        "stars": 34842,
-        "forks": 3133,
-        "language": "Rust",
-        "topics": [
-          "ai",
-          "cli",
-          "clickhouse",
-          "database",
-          "database-client"
-        ]
-      },
-      "tldr_bullets": [
-        "Lightweight cross-platform database client for 100+ databases, from MySQL and PostgreSQL to Redis and DuckDB",
-        "Built-in AI assistant, MCP server, CLI, desktop app and Docker in one Rust tool",
-        "One client for almost every database you touch, instead of a separate GUI per engine"
-      ],
-      "tldr_bullets_fa": [
-        "کلاینت سبک و چندسکویی دیتابیس برای بیش از ۱۰۰ دیتابیس، از MySQL و PostgreSQL تا Redis و DuckDB",
-        "دستیار AI داخلی، سرور MCP، CLI، اپ دسکتاپ و Docker در یک ابزار Rust",
-        "یک کلاینت برای تقریباً همهٔ دیتابیس‌ها، به‌جای یک GUI جدا برای هر موتور"
-      ],
-      "tags": [
-        "Databases",
-        "Rust",
-        "AI/ML"
-      ],
-      "difficulty": "intermediate",
-      "score": 100.0,
-      "published_at": "2026-04-29T03:00:36Z"
-    },
-    {
-      "id": "gh:1219087723",
-      "external_id": "gh:1219087723",
-      "source": "github",
-      "title": "future-agi/future-agi",
-      "url": "https://github.com/future-agi/future-agi",
-      "discussion_url": "https://github.com/future-agi/future-agi",
-      "author": "future-agi",
-      "source_meta": {
-        "stars": 4667,
-        "forks": 778,
-        "language": "Python",
-        "topics": [
-          "agent-evaluation",
-          "ai-agents",
-          "ai-evals",
-          "ai-gateway",
-          "ai-observability"
-        ]
-      },
-      "tldr_bullets": [
-        "End-to-end platform for evaluating LLM applications",
-        "Tracing, evals, simulations, gateway and guardrails",
-        "Self-hostable, Apache 2.0, Python-based"
-      ],
-      "tags": [
-        "AI/ML",
-        "Python",
-        "DevOps"
-      ],
-      "difficulty": "advanced",
-      "score": 88.06,
-      "published_at": "2026-04-23T14:11:31Z"
-    },
-    {
-      "id": "gh:1209966933",
-      "external_id": "gh:1209966933",
-      "source": "github",
-      "title": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "discussion_url": "https://github.com/morluto/rea",
-      "author": "morluto",
-      "source_meta": {
-        "stars": 509763,
-        "forks": 121282,
-        "language": "TypeScript",
-        "topics": [
-          "agent-skills",
-          "ai",
-          "android",
-          "claude-code",
-          "cli"
-        ]
-      },
-      "tldr_bullets": [
-        "Reverse-engineering toolkit spanning apps to native binaries",
-        "Agent skills for analyzing behavior and binaries",
-        "Very popular; check scope and safety before use"
-      ],
-      "tags": [
-        "Security",
-        "Systems",
-        "AI/ML"
-      ],
-      "difficulty": "advanced",
-      "score": 100.0,
-      "published_at": "2026-04-14T00:51:32Z"
-    },
-    {
-      "id": "gh:1206390571",
-      "external_id": "gh:1206390571",
-      "source": "github",
-      "title": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "discussion_url": "https://github.com/debpalash/VoiceStudio",
-      "author": "debpalash",
-      "source_meta": {
-        "stars": 135616,
-        "forks": 15207,
-        "language": "Python",
-        "topics": [
-          "ai",
-          "audiobook",
-          "cuda",
-          "dubbing",
-          "elevenlabs-alternative"
-        ]
-      },
-      "tldr_bullets": [
-        "Fully local, open-source alternative to ElevenLabs",
-        "Voice cloning, dubbing, dictation, and audiobooks in 646 languages",
-        "Huge traction at 135k+ stars; Python, local-first"
-      ],
-      "tags": [
-        "AI/ML",
-        "Python",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 100.0,
-      "published_at": "2026-04-09T21:40:26Z"
-    },
-    {
-      "id": "gh:1202057891",
-      "external_id": "gh:1202057891",
-      "source": "github",
-      "title": "garrytan/gbrain",
-      "url": "https://github.com/garrytan/gbrain",
-      "discussion_url": "https://github.com/garrytan/gbrain",
-      "author": "garrytan",
-      "source_meta": {
-        "stars": 34662,
-        "forks": 5133,
-        "language": "TypeScript",
-        "topics": []
-      },
-      "tldr_bullets": [
-        "An opinionated 'agent brain' for OpenClaw/Hermes agents by Garry Tan",
-        "TypeScript project with 34k+ stars and 5k+ forks",
-        "A reference for structuring memory/context for autonomous agents"
-      ],
-      "tags": [
-        "AI/ML",
-        "TypeScript",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 100.0,
-      "published_at": "2026-04-05T14:40:56Z"
-    },
-    {
-      "id": "gh:1198124295",
-      "external_id": "gh:1198124295",
-      "source": "github",
-      "title": "mvschwarz/openrig",
-      "url": "https://github.com/mvschwarz/openrig",
-      "discussion_url": "https://github.com/mvschwarz/openrig",
-      "author": "mvschwarz",
-      "source_meta": {
-        "stars": 9198,
-        "forks": 828,
-        "language": "TypeScript",
-        "topics": [
-          "agent-harness",
-          "agent-orchestration",
-          "agent-skills",
-          "ai-coding",
-          "claude-code"
-        ]
-      },
-      "tldr_bullets": [
-        "OpenRig builds networks of coding agents",
-        "Persistent teams from Claude Code, Codex and Pi",
-        "Shared context and owned work across agents"
-      ],
-      "tldr_bullets_fa": [
-        "OpenRig شبکه‌ای از agentهای کدنویسی می‌سازد",
-        "تیم‌های پایدار از Claude Code، Codex و Pi",
-        "context مشترک و کار مشخص برای هر agent"
-      ],
-      "tags": [
-        "AI/ML",
-        "CLI",
-        "Open Source"
-      ],
-      "difficulty": "advanced",
-      "score": 95.13,
-      "published_at": "2026-04-01T06:22:40Z"
-    },
-    {
-      "id": "gh:1189762474",
-      "external_id": "gh:1189762474",
-      "source": "github",
-      "title": "deusyu/harness-engineering",
-      "url": "https://github.com/deusyu/harness-engineering",
-      "discussion_url": "https://github.com/deusyu/harness-engineering",
-      "author": "deusyu",
-      "source_meta": {
-        "stars": 6370,
-        "forks": 555,
-        "language": "JavaScript",
-        "topics": [
-          "agents-md",
-          "chinese",
-          "claude-code",
-          "codex",
-          "coding-agents"
-        ]
-      },
-      "tldr_bullets": [
-        "Chinese study archive on harness engineering for coding agents",
-        "Covers AGENTS.md, context engineering, Claude Code and Codex",
-        "Concept notes, translations and hands-on practice records"
-      ],
-      "tags": [
-        "AI/ML",
-        "Architecture"
-      ],
-      "difficulty": "intermediate",
-      "score": 91.3,
-      "published_at": "2026-03-23T16:35:38Z"
-    },
-    {
-      "id": "gh:1187014628",
-      "external_id": "gh:1187014628",
-      "source": "github",
-      "title": "can4hou6joeng4/boss-agent-cli",
-      "url": "https://github.com/can4hou6joeng4/boss-agent-cli",
-      "discussion_url": "https://github.com/can4hou6joeng4/boss-agent-cli",
-      "author": "can4hou6joeng4",
-      "source_meta": {
-        "stars": 2420,
-        "forks": 216,
-        "language": "Python",
-        "topics": [
-          "agent-harness",
-          "agent-tools",
-          "ai-agent",
-          "boss-zhipin",
-          "cli"
-        ]
-      },
-      "tldr_bullets": [
-        "boss-agent-cli is a schema-driven CLI/MCP harness for BOSS Zhipin",
-        "Structured JSON and resumable workflows",
-        "Platform-risk stop controls built in"
-      ],
-      "tldr_bullets_fa": [
-        "boss-agent-cli یک harness CLI/MCP schema-driven برای BOSS Zhipin است",
-        "JSON ساخت‌یافته و workflow قابل‌ادامه",
-        "کنترل توقف برای ریسک پلتفرم دارد"
-      ],
-      "tags": [
-        "CLI",
-        "AI/ML",
-        "Python"
-      ],
-      "difficulty": "intermediate",
-      "score": 81.22,
-      "published_at": "2026-03-20T08:41:59Z"
-    },
-    {
-      "id": "gh:1185223752",
-      "external_id": "gh:1185223752",
-      "source": "github",
-      "title": "leepokai/Codync",
-      "url": "https://github.com/leepokai/Codync",
-      "discussion_url": "https://github.com/leepokai/Codync",
-      "author": "leepokai",
-      "source_meta": {
-        "stars": 2828,
-        "forks": 312,
-        "language": "Rust",
-        "topics": [
-          "acp",
-          "agent-client-protocol",
-          "ai-agents",
-          "ai-assistant",
-          "claude"
-        ]
-      },
-      "tldr_bullets": [
-        "Codync: message 40+ AI coding agents as bots on your own computer",
-        "Claude Code, Codex, Gemini CLI, Cursor, Copilot and more",
-        "Agent-agnostic, bring your own subscription; built in Rust"
-      ],
-      "tldr_bullets_fa": [
-        "Codync: با بیش از ۴۰ ایجنت کدنویسی AI مثل بات روی کامپیوتر خودتان چت کنید",
-        "Claude Code، Codex، Gemini CLI، Cursor، Copilot و بیشتر",
-        "مستقل از ایجنت، با اشتراک خودتان؛ ساخته‌شده با Rust"
-      ],
-      "tags": [
-        "AI/ML",
-        "Rust",
-        "CLI"
-      ],
-      "difficulty": "intermediate",
-      "score": 82.84,
-      "published_at": "2026-03-18T11:11:05Z"
-    },
-    {
-      "id": "gh:1183888342",
-      "external_id": "gh:1183888342",
-      "source": "github",
-      "title": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "discussion_url": "https://github.com/stablyai/orca",
-      "author": "stablyai",
-      "source_meta": {
-        "stars": 210412,
-        "forks": 13660,
-        "language": "TypeScript",
-        "topics": [
-          "ade",
-          "agent-ide",
-          "ai-agents",
-          "automation",
-          "bot"
-        ]
-      },
-      "tldr_bullets": [
-        "Run a fleet of coding bots with your own subscriptions",
-        "Supports Claude Code, Grok and Codex agents",
-        "Desktop, mobile and remote runtime options"
-      ],
-      "tags": [
-        "AI/ML",
-        "TypeScript",
-        "DevOps"
-      ],
-      "difficulty": "intermediate",
-      "score": 100.0,
-      "published_at": "2026-03-17T03:28:57Z"
     }
   ]
 }
