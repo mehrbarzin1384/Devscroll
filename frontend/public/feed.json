@@ -1,6 +1,197 @@
 {
-  "generated_at": "2026-12-28T16:23:09.420797+00:00",
+  "generated_at": "2026-12-28T17:28:56.504534+00:00",
   "items": [
+    {
+      "id": "research:transistor-salty-synapse-2026",
+      "external_id": "research:transistor-salty-synapse-2026",
+      "source": "arxiv",
+      "title": "A transistor bathed in salty water mimics a brain synapse",
+      "url": "https://intouchwithscience.com/story/transistor-memory-brain-computer-interface",
+      "discussion_url": null,
+      "author": "Peng Wei et al. / Nature Communications",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tldr_bullets": [
+        "A polymer transistor in salty water remembers earlier pulses, like a synapse whose second response is boosted",
+        "Ion traps and a thin coating slow ions escaping, and dopamine changes how long the memory lasts",
+        "It filtered noise from mouse brain-surface signals in the lab, pointing to smarter brain implants"
+      ],
+      "tldr_bullets_fa": [
+        "یک ترانزیستور پلیمری در آب‌نمک پالس‌های قبلی را به یاد می‌آورد؛ شبیه سیناپسی که پاسخ دومش قوی‌تر می‌شود",
+        "تله‌های یونی و یک پوشش نازک فرار یون‌ها را کند می‌کنند و دوپامین مدت حافظه را تغییر می‌دهد",
+        "در آزمایشگاه نویز سیگنال‌های سطح مغز موش را فیلتر کرد؛ گامی به سوی ایمپلنت‌های مغزی هوشمندتر"
+      ],
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "difficulty": "advanced",
+      "score": 98,
+      "published_at": "2026-12-28T17:28:56.504534+00:00"
+    },
+    {
+      "id": "research:graphene-chemimemristor-2026",
+      "external_id": "research:graphene-chemimemristor-2026",
+      "source": "arxiv",
+      "title": "Graphene device computes in salt water and recognizes spoken words",
+      "url": "https://www.nanowerk.com/spotlight/spotid=70870.php",
+      "discussion_url": null,
+      "author": "Max Planck Institute for Polymer Research et al.",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tldr_bullets": [
+        "A graphene chemimemristor stores short-term memory as tiny pH changes in salt water at its surface",
+        "Nothing needs to enter the material, avoiding damage from ions repeatedly moving in and out",
+        "The fading memory helped distinguish spoken words and handwritten digit sequences"
+      ],
+      "tldr_bullets_fa": [
+        "یک کمی‌ممریستور گرافنی حافظهٔ کوتاه‌مدت را به شکل تغییرهای کوچک pH آب‌نمک روی سطحش ذخیره می‌کند",
+        "چیزی لازم نیست وارد ماده شود؛ پس آسیبِ رفت‌وبرگشت مداوم یون‌ها کمتر می‌شود",
+        "همین حافظهٔ محوشونده به تشخیص کلمه‌های گفته‌شده و توالی رقم‌های دست‌نویس کمک کرد"
+      ],
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "difficulty": "advanced",
+      "score": 96,
+      "published_at": "2026-12-28T17:27:56.504534+00:00"
+    },
+    {
+      "id": "research:water-salt-synapse-2024",
+      "external_id": "research:water-salt-synapse-2024",
+      "source": "arxiv",
+      "title": "First experimental proof for brain-like computer with water and salt",
+      "url": "https://phys.org/news/2024-04-experimental-proof-brain-salt.amp",
+      "discussion_url": null,
+      "author": "Utrecht University / Sogang University",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tldr_bullets": [
+        "A 150×200 micrometer iontronic memristor uses water and salt, the same medium brains compute in",
+        "Ion concentration in a cone-shaped nanochannel changes conductivity like synaptic strengthening and weakening",
+        "Channel length tunes how long information is retained, a route to efficient iontronic neuromorphic computing"
+      ],
+      "tldr_bullets_fa": [
+        "یک ممریستور یونترونیک ۱۵۰×۲۰۰ میکرومتری با آب و نمک کار می‌کند؛ همان محیطی که مغز در آن محاسبه می‌کند",
+        "غلظت یون‌ها در یک نانوکانال مخروطی رسانایی را مثل تقویت و تضعیف سیناپس تغییر می‌دهد",
+        "طول کانال مدت نگهداری اطلاعات را تنظیم می‌کند؛ مسیری برای رایانش نورومورفیک یونترونیک کم‌مصرف"
+      ],
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "difficulty": "intermediate",
+      "score": 94,
+      "published_at": "2026-12-28T17:26:56.504534+00:00"
+    },
+    {
+      "id": "research:finalspark-neuroplatform-2024",
+      "external_id": "research:finalspark-neuroplatform-2024",
+      "source": "arxiv",
+      "title": "Open and remotely accessible Neuroplatform for research in wetware computing",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11097343/",
+      "discussion_url": null,
+      "author": "Jordan et al. / FinalSpark",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tldr_bullets": [
+        "FinalSpark lets researchers remotely run experiments on living human brain organoids via a Python API",
+        "Organoids lived over 100 days; over 1,000 were used in three years, producing more than 18 TB of data",
+        "Wetware computing asks whether living neurons can compute far more energy-efficiently than silicon"
+      ],
+      "tldr_bullets_fa": [
+        "FinalSpark به پژوهشگران اجازه می‌دهد از راه دور و با API پایتون روی ارگانوئیدهای زندهٔ مغز انسان آزمایش کنند",
+        "ارگانوئیدها بیش از ۱۰۰ روز زنده ماندند؛ در سه سال بیش از ۱۰۰۰ ارگانوئید و ۱۸ ترابایت داده به کار رفت",
+        "رایانش وت‌ور می‌پرسد آیا نورون‌های زنده می‌توانند بسیار کم‌مصرف‌تر از سیلیکون محاسبه کنند"
+      ],
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "difficulty": "advanced",
+      "score": 95,
+      "published_at": "2026-12-28T17:25:56.504534+00:00"
+    },
+    {
+      "id": "research:dishbrain-pong-2022",
+      "external_id": "research:dishbrain-pong-2022",
+      "source": "arxiv",
+      "title": "Neurons in a dish learn to play Pong",
+      "url": "https://www.scientificamerican.com/article/neurons-in-a-dish-learn-to-play-pong/",
+      "discussion_url": null,
+      "author": "Cortical Labs / Neuron",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tldr_bullets": [
+        "About 800,000 human and mouse neurons on electrodes learned to control a Pong paddle",
+        "Electrical feedback taught the culture within minutes, with no learning in no-feedback controls",
+        "DishBrain is a proof of principle for biological processors, not a conscious brain"
+      ],
+      "tldr_bullets_fa": [
+        "حدود ۸۰۰ هزار نورون انسان و موش روی الکترودها یاد گرفتند راکت بازی Pong را کنترل کنند",
+        "بازخورد الکتریکی در چند دقیقه به کشت سلولی آموزش داد و در گروه بدون بازخورد یادگیری دیده نشد",
+        "DishBrain اثبات ایدهٔ پردازنده‌های زیستی است، نه یک مغز آگاه"
+      ],
+      "tags": [
+        "Research",
+        "Neuroscience"
+      ],
+      "difficulty": "intermediate",
+      "score": 93,
+      "published_at": "2026-12-28T17:24:56.504534+00:00"
+    },
+    {
+      "id": "research:intel-loihi-2-2021",
+      "external_id": "research:intel-loihi-2-2021",
+      "source": "arxiv",
+      "title": "Taking Neuromorphic Computing with Loihi 2 to the Next Level",
+      "url": "https://download.intel.com/newsroom/2021/new-technologies/neuromorphic-computing-loihi-2-brief.pdf",
+      "discussion_url": null,
+      "author": "Intel Labs",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tldr_bullets": [
+        "Intel Loihi 2 is a brain-inspired research chip built around spiking neural networks and on-chip learning",
+        "Loihi demos used far less than 1 watt where CPUs and GPUs needed tens to hundreds of watts",
+        "Applications included robot control, odor and gesture learning, drones, and optimization"
+      ],
+      "tldr_bullets_fa": [
+        "Loihi 2 اینتل یک تراشهٔ پژوهشی الهام‌گرفته از مغز است که بر شبکه‌های عصبی اسپایکی و یادگیری روی تراشه بنا شده",
+        "نمایش‌های Loihi با بسیار کمتر از ۱ وات کار کردند، جایی که CPU و GPU ده‌ها تا صدها وات می‌خواستند",
+        "کاربردها شامل کنترل ربات، یادگیری بو و حرکت، پهپاد و بهینه‌سازی بود"
+      ],
+      "tags": [
+        "Hardware",
+        "Research",
+        "Neuroscience"
+      ],
+      "difficulty": "advanced",
+      "score": 92,
+      "published_at": "2026-12-28T17:23:56.504534+00:00"
+    },
     {
       "id": "hn:51089303",
       "external_id": "hn:51089303",
@@ -8783,214 +8974,6 @@
       "difficulty": "intermediate",
       "score": 100.0,
       "published_at": "2025-04-30T20:08:00Z"
-    },
-    {
-      "id": "gh:962024783",
-      "external_id": "gh:962024783",
-      "source": "github",
-      "title": "snyk/agent-scan",
-      "url": "https://github.com/snyk/agent-scan",
-      "discussion_url": "https://github.com/snyk/agent-scan",
-      "author": "snyk",
-      "source_meta": {
-        "stars": 3404,
-        "forks": 327,
-        "language": "Python",
-        "topics": [
-          "agent",
-          "ai",
-          "mcp",
-          "modelcontextprotocol",
-          "security"
-        ]
-      },
-      "tldr_bullets": [
-        "agent-scan is Snyk's security scanner for AI agents",
-        "Covers MCP servers and agent skills",
-        "Python, 3.4k stars"
-      ],
-      "tldr_bullets_fa": [
-        "agent-scan اسکنر امنیتی Snyk برای ایجنت‌های AI است",
-        "سرورهای MCP و skillهای ایجنت را پوشش می‌دهد",
-        "Python با ۳٫۴ هزار ستاره"
-      ],
-      "tags": [
-        "Security",
-        "AI/ML",
-        "Python"
-      ],
-      "difficulty": "intermediate",
-      "score": 84.77,
-      "published_at": "2025-04-07T14:31:26Z"
-    },
-    {
-      "id": "gh:929868765",
-      "external_id": "gh:929868765",
-      "source": "github",
-      "title": "LearningCircuit/local-deep-research",
-      "url": "https://github.com/LearningCircuit/local-deep-research",
-      "discussion_url": "https://github.com/LearningCircuit/local-deep-research",
-      "author": "LearningCircuit",
-      "source_meta": {
-        "stars": 9885,
-        "forks": 1062,
-        "language": "Python",
-        "topics": [
-          "academia",
-          "anthropic",
-          "arxiv",
-          "brave",
-          "deep-research"
-        ]
-      },
-      "tldr_bullets": [
-        "Local deep-research agent using local or cloud LLMs",
-        "Searches arXiv, PubMed and private documents",
-        "Local and encrypted; strong SimpleQA claims"
-      ],
-      "tags": [
-        "AI/ML",
-        "Python"
-      ],
-      "difficulty": "advanced",
-      "score": 95.88,
-      "published_at": "2025-02-09T15:41:32Z"
-    },
-    {
-      "id": "gh:925270205",
-      "external_id": "gh:925270205",
-      "source": "github",
-      "title": "trycua/cua",
-      "url": "https://github.com/trycua/cua",
-      "discussion_url": "https://github.com/trycua/cua",
-      "author": "trycua",
-      "source_meta": {
-        "stars": 37099,
-        "forks": 2823,
-        "language": "Rust",
-        "topics": [
-          "agent",
-          "ai-agent",
-          "apple",
-          "computer-use",
-          "computer-use-agent"
-        ]
-      },
-      "tldr_bullets": [
-        "Open-source drivers and sandboxes for computer-use agents",
-        "Cross-OS environments for training, evaluation, and data generation",
-        "37k+ stars; infrastructure for desktop-automation agents"
-      ],
-      "tags": [
-        "AI/ML",
-        "Rust",
-        "Open Source"
-      ],
-      "difficulty": "advanced",
-      "score": 100.0,
-      "published_at": "2025-01-31T15:02:49Z"
-    },
-    {
-      "id": "gh:907125224",
-      "external_id": "gh:907125224",
-      "source": "github",
-      "title": "Viren070/AIOStreams",
-      "url": "https://github.com/Viren070/AIOStreams",
-      "discussion_url": "https://github.com/Viren070/AIOStreams",
-      "author": "Viren070",
-      "source_meta": {
-        "stars": 3553,
-        "forks": 1044,
-        "language": "TypeScript",
-        "topics": [
-          "debrid",
-          "jellyfin",
-          "self-hosted",
-          "streaming",
-          "stremio"
-        ]
-      },
-      "tldr_bullets": [
-        "Unifies Stremio addons, debrid services, and Usenet in one list",
-        "Filter, sort, and format streams your way",
-        "Plays in Stremio or its own apps on every screen"
-      ],
-      "tags": [
-        "Web",
-        "TypeScript",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 85.22,
-      "published_at": "2024-12-22T21:55:55Z"
-    },
-    {
-      "id": "gh:900550981",
-      "external_id": "gh:900550981",
-      "source": "github",
-      "title": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "discussion_url": "https://github.com/fastrepl/anarlog",
-      "author": "fastrepl",
-      "source_meta": {
-        "stars": 14514,
-        "forks": 1068,
-        "language": "Rust",
-        "topics": [
-          "ai-notetaker",
-          "byok",
-          "gpui",
-          "local-first",
-          "mcp"
-        ]
-      },
-      "tldr_bullets": [
-        "Open-source, local-first AI notepad for private meetings",
-        "Bot-free, stores notes in local SQLite, bring your own API key",
-        "Native Rust/GPUI alternative to Granola"
-      ],
-      "tags": [
-        "AI/ML",
-        "Rust",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 99.88,
-      "published_at": "2024-12-09T02:51:21Z"
-    },
-    {
-      "id": "gh:839037098",
-      "external_id": "gh:839037098",
-      "source": "github",
-      "title": "mastra-ai/mastra",
-      "url": "https://github.com/mastra-ai/mastra",
-      "discussion_url": "https://github.com/mastra-ai/mastra",
-      "author": "mastra-ai",
-      "source_meta": {
-        "stars": 30377,
-        "forks": 3261,
-        "language": "TypeScript",
-        "topics": [
-          "agents",
-          "ai",
-          "chatbots",
-          "evals",
-          "javascript"
-        ]
-      },
-      "tldr_bullets": [
-        "Modern TypeScript framework for AI apps and agents",
-        "Covers agents, chatbots, evals, LLM and MCP tooling",
-        "30k+ stars; aimed at Next.js-style AI products"
-      ],
-      "tags": [
-        "AI/ML",
-        "TypeScript",
-        "Backend"
-      ],
-      "difficulty": "intermediate",
-      "score": 100.0,
-      "published_at": "2024-08-06T20:44:31Z"
     }
   ]
 }
