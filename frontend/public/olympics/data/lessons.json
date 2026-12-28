@@ -1,281 +1,200 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "day": 1,
+  "title": "روز ۱ گیم‌دِو: نصب Unity و اولین صحنه",
+  "total_minutes": 180,
+  "topics": [
+    {
+      "id": "unity-install-1",
+      "icon": "🛠️",
+      "title": "نصب Unity و چک سیستم",
+      "goal": "Unity Hub و نسخه‌ی پایدار Unity LTS روی کامپیوترت نصب و آماده‌ی ساخت پروژه شود؛ اگر نصب گیر کرد، خطا و مشخصات سیستم ثبت شود تا با هم حلش کنیم.",
+      "level": 1,
+      "xp": 100,
+      "minutes": 60,
+      "summary_fa": "Unity Hub برنامه‌ی مدیریت نسخه‌های Unity است؛ از داخل آن Unity LTS (نسخه‌ی پایدار و پشتیبانی‌شده) و ماژول‌های لازم را نصب می‌کنی. برای شروع فقط پروژه‌ی دوبعدی سبک می‌سازیم تا روی هر سیستمی روان اجرا شود. اگر دانلود یا نصب خطا داد، متن یا اسکرین‌شات خطا و مشخصات سیستم (RAM و کارت گرافیک) را در یادداشت شاهد بنویس؛ ثبت دقیق خطا خودش پیشرفت حساب می‌شود.",
+      "summary_en": "Unity Hub manages Unity versions; install the stable Unity LTS release through it. We start with lightweight 2D projects so everything runs smoothly on any machine. If installation fails, record the exact error screenshot plus your RAM and GPU specs as evidence.",
+      "tasks": [
+        {
+          "id": "gd1-install-hub",
+          "text": "Unity Hub را از سایت رسمی Unity دانلود و نصب کن و با حساب Unity وارد شو (حساب رایگان Personal کافی است).",
+          "output": "اسکرین‌شات صفحه‌ی اصلی Unity Hub بعد از ورود",
+          "pass": "Unity Hub باز می‌شود و وارد حسابت شده‌ای",
+          "xp": 35
+        },
+        {
+          "id": "gd1-install-lts",
+          "text": "از داخل Unity Hub یک نسخه‌ی Unity LTS نصب کن؛ موقع انتخاب ماژول‌ها، Microsoft Visual Studio یا VS Code و در صورت امکان Windows Build Support را هم تیک بزن.",
+          "output": "اسکرین‌شات لیست Installs در Unity Hub که نسخه‌ی LTS را نشان می‌دهد",
+          "pass": "نسخه‌ی LTS در لیست نصب‌ها دیده می‌شود و بدون خطا باز می‌شود؛ اگر خطا داد، اسکرین‌شات خطا + مشخصات سیستم (RAM/گرافیک) در یادداشت شاهد ثبت شده است",
+          "xp": 45
+        },
+        {
+          "id": "gd1-system-check",
+          "text": "مشخصات سیستمت را در یادداشت شاهد بنویس: مقدار RAM، مدل کارت گرافیک و فضای خالی دیسک. بر اساس آن تصمیم می‌گیریم پروژه‌ها چقدر سبک باشند.",
+          "output": "یادداشت شاهد با RAM، کارت گرافیک و فضای خالی",
+          "pass": "هر سه مورد نوشته شده‌اند",
+          "xp": 20
+        }
+      ],
+      "resources": [
+        {
+          "title": "دانلود رسمی Unity Hub",
+          "url": "https://unity.com/download"
+        },
+        {
+          "title": "مستندات رسمی نصب Unity",
+          "url": "https://docs.unity3d.com/Manual/GettingStartedInstallingUnity.html"
+        }
+      ],
+      "newest": {
+        "text": "برای شروع همیشه نسخه‌ی LTS (پایدار) را انتخاب کن، نه نسخه‌های آزمایشی؛ برای یادگیری و ساخت بازی کوچک، پایداری مهم‌تر از جدیدترین قابلیت‌هاست.",
+        "url": "https://unity.com/download",
+        "date": ""
+      }
+    },
+    {
+      "id": "unity-editor-1",
+      "icon": "🎮",
+      "title": "ادیتور Unity و اولین صحنه‌ی دوبعدی",
+      "goal": "با بخش‌های اصلی ادیتور آشنا شوی و اولین پروژه و صحنه‌ی دوبعدی‌ات را با چند آبجکت بسازی و اجرا کنی.",
+      "level": 1,
+      "xp": 100,
+      "minutes": 60,
+      "summary_fa": "ادیتور Unity چهار بخش اصلی دارد: Scene جایی است که دنیای بازی را می‌سازی، Game همان چیزی است که بازیکن می‌بیند، Hierarchy لیست آبجکت‌های صحنه است و Inspector تنظیمات آبجکت انتخاب‌شده را نشان می‌دهد. هر چیز در بازی یک GameObject است و رفتارش از Componentها می‌آید؛ مثلاً Sprite Renderer عکسش را نشان می‌دهد و Transform جایش را مشخص می‌کند.",
+      "summary_en": "The Unity editor has four key panels: Scene (build the world), Game (player view), Hierarchy (object list) and Inspector (selected object settings). Everything is a GameObject whose behaviour comes from Components, e.g. Sprite Renderer draws it and Transform positions it.",
+      "tasks": [
+        {
+          "id": "gd1-create-project",
+          "text": "در Unity Hub یک پروژه‌ی جدید با قالب 2D بساز و اسمش را MehrGameDev بگذار.",
+          "output": "اسکرین‌شات ادیتور با پروژه‌ی بازشده",
+          "pass": "پروژه بدون خطا باز می‌شود و صحنه‌ی خالی پیش‌فرض دیده می‌شود",
+          "xp": 30
+        },
+        {
+          "id": "gd1-first-scene",
+          "text": "در صحنه حداقل سه آبجکت بساز: یک زمین (مربع کشیده)، یک بازیکن (دایره یا مربع) و یک سکه (دایره‌ی کوچک)؛ برای هرکدام از Inspector رنگ و اندازه‌ی متفاوت بده و جایشان را با Transform تنظیم کن.",
+          "output": "اسکرین‌شات صحنه با زمین، بازیکن و سکه",
+          "pass": "هر سه آبجکت در Hierarchy دیده می‌شوند و در نمای Game درست چیده شده‌اند",
+          "xp": 45
+        },
+        {
+          "id": "gd1-play-mode",
+          "text": "دکمه‌ی Play را بزن، بازی را در نمای Game ببین و بعد Stop کن. در یادداشت شاهد با زبان خودت بنویس Scene و Game چه فرقی دارند.",
+          "output": "یادداشت شاهد با توضیح تفاوت Scene و Game",
+          "pass": "توضیح درست و با زبان خودت نوشته شده است",
+          "xp": 25
+        }
+      ],
+      "resources": [
+        {
+          "title": "آشنایی رسمی با ادیتور Unity",
+          "url": "https://docs.unity3d.com/Manual/UnityOverview.html"
+        },
+        {
+          "title": "Unity Learn — مسیر شروع رسمی",
+          "url": "https://learn.unity.com/"
+        }
+      ],
+      "newest": {
+        "text": "امروز چیز تازه‌ای لازم نیست؛ فقط ادیتور و صحنه. از فردا با C# به همین صحنه حرکت می‌دهیم.",
+        "url": "",
+        "date": ""
+      }
+    },
+    {
+      "id": "csharp-intro-1",
+      "icon": "💻",
+      "title": "اولین اسکریپت C# در Unity",
+      "goal": "اولین اسکریپت C# را بسازی، به بازیکن وصل کنی و با Debug.Log در Console پیام ببینی؛ Start و Update را بفهمی.",
+      "level": 1,
+      "xp": 100,
+      "minutes": 60,
+      "summary_fa": "در Unity کد C# داخل کلاسی نوشته می‌شود که از MonoBehaviour ارث می‌برد. متد Start یک بار در ابتدای بازی اجرا می‌شود و Update در هر فریم. Debug.Log پیام را در پنجره‌ی Console چاپ می‌کند و بهترین ابزار فهمیدن این است که کدت واقعاً اجرا شده یا نه. اسکریپت وقتی کار می‌کند که به یک GameObject وصل شده باشد.",
+      "summary_en": "Unity C# scripts are classes deriving from MonoBehaviour. Start runs once at the beginning, Update runs every frame. Debug.Log prints to the Console and proves your code ran. A script only works when attached to a GameObject.",
+      "tasks": [
+        {
+          "id": "gd1-first-script",
+          "text": "یک اسکریپت C# به اسم Player بساز، داخل Start یک Debug.Log با پیام دلخواه بنویس و اسکریپت را به آبجکت بازیکن وصل کن.",
+          "output": "اسکرین‌شات Console که پیامت را بعد از Play نشان می‌دهد",
+          "pass": "پیام دقیقاً یک بار در Console چاپ می‌شود و خطای قرمز نداری",
+          "xp": 45
+        },
+        {
+          "id": "gd1-update-log",
+          "text": "همان پیام را موقتاً داخل Update بگذار، Play کن و ببین چه اتفاقی می‌افتد؛ بعد پیام را به Start برگردان. در یادداشت شاهد بنویس چرا در Update هزاران بار چاپ شد.",
+          "output": "یادداشت شاهد با توضیح تفاوت Start و Update",
+          "pass": "توضیح درست است: Update هر فریم اجرا می‌شود، Start فقط یک بار",
+          "xp": 30
+        },
+        {
+          "id": "gd1-explain-code",
+          "text": "هر خط اسکریپت Player را با زبان خودت در یادداشت شاهد توضیح بده؛ هر خطی را نفهمیدی همان‌جا علامت بزن تا فردا با هم بازش کنیم.",
+          "output": "یادداشت شاهد با توضیح خط‌به‌خط اسکریپت",
+          "pass": "برای هر خط توضیح نوشته شده و خط‌های نامفهوم مشخص‌اند",
+          "xp": 25
+        }
+      ],
+      "resources": [
+        {
+          "title": "مستندات رسمی اسکریپت‌نویسی در Unity",
+          "url": "https://docs.unity3d.com/Manual/ScriptingSection.html"
+        },
+        {
+          "title": "Unity Learn — شروع اسکریپت‌نویسی",
+          "url": "https://learn.unity.com/"
+        }
+      ],
+      "newest": {
+        "text": "فردا همین اسکریپت بازیکن را با ورودی کیبورد حرکت می‌دهیم؛ امروز فقط مطمئن شو کدت اجرا می‌شود و پیامش را می‌بینی.",
+        "url": "",
+        "date": ""
+      }
+    }
+  ],
   "grading": {
+    "total_xp": 300,
+    "rubric": [
+      {
+        "label": "انجام تسک‌ها با خروجی واقعی (اسکرین‌شات صحنه/Console یا خطای مستند نصب)",
+        "points": 150
+      },
+      {
+        "label": "توضیح با زبان خودت: تفاوت Scene/Game و Start/Update و خط‌به‌خط اسکریپت",
+        "points": 80
+      },
+      {
+        "label": "رعایت معیار قبولی هر تسک (نه فقط تیک زدن)",
+        "points": 45
+      },
+      {
+        "label": "تمام کردن در زمان تقریبی ۳ ساعت",
+        "points": 25
+      }
+    ],
     "bands": [
       {
-        "label": "عالی 🏆 آماده‌ی روز بعد",
-        "min": 400
+        "label": "عالی 🎮 آماده‌ی روز بعد: حرکت بازیکن با C#",
+        "min": 270
       },
       {
         "label": "خوب ✅ مرور کوتاه فردا",
-        "min": 312
+        "min": 210
       },
       {
         "label": "متوسط ⚠️ بخش‌های ناقص را فردا جبران کن",
-        "min": 222
+        "min": 150
       },
       {
         "label": "نیاز به تکرار 🔁 با هم برنامه را سبک‌تر می‌کنیم",
         "min": 0
       }
-    ],
-    "rubric": [
-      {
-        "label": "انجام تسک‌های درس با خروجی واقعی (فایل/کد/تست)",
-        "points": 150
-      },
-      {
-        "label": "تمرین سکوها: Accepted با لینک سابمیشن (Codeforces: ریتینگ ۸۰۰=۲۰ تا ۱۶۰۰=۸۰ XP؛ LeetCode: Easy=۱۵، Medium=۳۵، Hard=۷۰)",
-        "points": 145
-      },
-      {
-        "label": "رعایت معیار قبولی هر تسک (نه فقط تیک زدن)",
-        "points": 90
-      },
-      {
-        "label": "یادداشت شاهد برای هر تسک و هر تمرین (لینک سابمیشن/چه ساختی/کجا گیر کردی)",
-        "points": 40
-      },
-      {
-        "label": "تمام کردن در زمان تقریبی ۳ ساعت",
-        "points": 20
-      }
-    ],
-    "total_xp": 445
+    ]
   },
-  "title": "روز ۱: پایتون برای داده ۱ + آرایه‌ها",
-  "topics": [
-    {
-      "goal": "لیست، دیکشنری، comprehensions و کار با فایل را روان و بدون نگاه کردن به جزوه بنویسی.",
-      "icon": "🤖",
-      "id": "python-data-1",
-      "level": 1,
-      "minutes": 60,
-      "newest": {
-        "date": "2026-12-08",
-        "text": "جدیدترین نسخه‌ی پایدار پایتون 3.15.3 است (۸ دسامبر ۲۰۲۶، حدود ۴۲۳ رفع اشکال). برای تمرین امروز لازم نیست آپدیت کنی؛ فقط بدان نسخه‌ات را با python --version چک کنی.",
-        "url": "https://www.python.org/downloads/release/python-3153/",
-        "verified": true
-      },
-      "resources": [
-        {
-          "title": "مستندات رسمی پایتون: ساختارهای داده",
-          "url": "https://docs.python.org/3/tutorial/datastructures.html"
-        },
-        {
-          "title": "مستندات رسمی پایتون: خواندن و نوشتن فایل",
-          "url": "https://docs.python.org/3/tutorial/inputoutput.html"
-        }
-      ],
-      "summary_en": "Today you refresh Python's data backbone: lists for ordered collections, dicts for key-value mapping, comprehensions for one-line list/dict building, and file I/O with context managers. These underpin all later Pandas and text-model work.",
-      "summary_fa": "امروز اسکلت پایتونِ داده را مرور می‌کنی: لیست برای مجموعه‌ی مرتب، دیکشنری برای نگاشت کلید به مقدار، comprehension برای ساخت سریع لیست/دیکشنری در یک خط، و خواندن/نوشتن فایل با with. این‌ها پایه‌ی همه‌ی کارهای بعدی با Pandas و مدل‌های متنی‌اند؛ اگر این‌ها روان شوند، بقیه‌ی مسیر خیلی سریع‌تر می‌شود.",
-      "tasks": [
-        {
-          "id": "py1-t1",
-          "output": "فایل day1_python.py + خروجی چاپ‌شده",
-          "pass": "کد بدون خطا اجرا شود و comprehension واقعاً استفاده شده باشد، نه حلقه‌ی معمولی.",
-          "text": "یک فایل day1_python.py بساز: از یک لیست نمره‌ها، با comprehension لیست نمره‌های قبولی (≥۱۰) و میانگین را حساب و چاپ کن.",
-          "xp": 30
-        },
-        {
-          "id": "py1-t2",
-          "output": "تابع count_words در همان فایل + خروجی ۳ کلمه",
-          "pass": "برای متن نمونه، شمارش‌ها درست باشند و مرتب‌سازی نزولی انجام شده باشد.",
-          "text": "با دیکشنری، شمارش تکرار کلمات یک متن فارسی کوتاه را بنویس و ۳ کلمه‌ی پرتکرار را چاپ کن.",
-          "xp": 40
-        },
-        {
-          "id": "py1-t3",
-          "output": "فایل result.txt ساخته‌شده توسط کد",
-          "pass": "خواندن فایل دقیقاً همان محتوای نوشته‌شده را برگرداند.",
-          "text": "نتیجه‌ها را با with در فایل result.txt بنویس و دوباره بخوان و چاپ کن.",
-          "xp": 30
-        }
-      ],
-      "title": "مرور پایتون برای داده",
-      "xp": 100
-    },
-    {
-      "goal": "آرایه بسازی، برش بزنی و بدون حلقه روی کل داده عملیات انجام دهی (برداری‌سازی).",
-      "icon": "🔢",
-      "id": "numpy-1",
-      "level": 1,
-      "minutes": 60,
-      "newest": {
-        "date": "2026-12-08",
-        "text": "نسخه‌ی آزمایشی NumPy 2.6.0rc1 در ۸ دسامبر ۲۰۲۶ منتشر شده و تابع‌های جدید top_k و minmax دارد؛ هنوز نسخه‌ی نهایی نیست، پس برای تمرین روی نسخه‌ی پایدار بمان و فقط با ایده‌ی top_k آشنا شو.",
-        "url": "https://releases.news/feeds/numpy/numpy/2026-12-09/v2-6-0rc1-dec-8-2026/",
-        "verified": true
-      },
-      "resources": [
-        {
-          "title": "مستندات رسمی NumPy: شروع سریع",
-          "url": "https://numpy.org/doc/stable/user/quickstart.html"
-        },
-        {
-          "title": "مستندات رسمی NumPy: Broadcasting",
-          "url": "https://numpy.org/doc/stable/user/basics.broadcasting.html"
-        }
-      ],
-      "summary_en": "NumPy is Python's numeric core. Today you create 1D/2D arrays, slice them, apply vectorized math without loops, and understand broadcasting. ML models are built on exactly these operations.",
-      "summary_fa": "NumPy قلب محاسبات داده در پایتون است. امروز آرایه‌ی یک‌بعدی و دوبعدی می‌سازی، با برش (slicing) زیرمجموعه می‌گیری، عملیات ریاضی را روی کل آرایه یکجا انجام می‌دهی و broadcasting را می‌فهمی: یعنی جمع یک عدد یا بردار کوچک با آرایه‌ی بزرگ، خودکار پخش می‌شود. مدل‌های یادگیری ماشین دقیقاً روی همین عملیات سوارند.",
-      "tasks": [
-        {
-          "id": "np1-t1",
-          "output": "فایل day1_numpy.py + خروجی چهار عدد",
-          "pass": "هیچ حلقه‌ی for روی عناصر نباشد؛ فقط عملیات NumPy.",
-          "text": "در day1_numpy.py یک آرایه‌ی نمره بساز؛ میانگین، بیشینه، کمینه و تعداد نمره‌های بالای میانگین را بدون حلقه حساب کن.",
-          "xp": 35
-        },
-        {
-          "id": "np1-t2",
-          "output": "خروجی برش‌ها و میانگین ستون‌ها",
-          "pass": "شکل (shape) خروجی‌ها درست باشد و axis درست انتخاب شده باشد.",
-          "text": "یک ماتریس ۳×۴ بساز، سطر دوم و ستون آخر را برش بزن و میانگین هر ستون را چاپ کن.",
-          "xp": 35
-        },
-        {
-          "id": "np1-t3",
-          "output": "دو آرایه‌ی قبل و بعد",
-          "pass": "هیچ نمره‌ای از ۲۰ بیشتر نشود (np.minimum یا clip).",
-          "text": "با broadcasting به همه‌ی نمره‌ها ۲ نمره ارفاق بده (سقف ۲۰) و قبل/بعد را چاپ کن.",
-          "xp": 30
-        }
-      ],
-      "title": "NumPy: آرایه و عملیات برداری",
-      "xp": 100
-    },
-    {
-      "goal": "سه مسئله‌ی آرایه‌ای را با تحلیل پیچیدگی زمانی حل کنی؛ پایه‌ی ICPC و لیگ الگوریتم.",
-      "icon": "🧩",
-      "id": "algo-arrays-1",
-      "level": 1,
-      "minutes": 60,
-      "newest": {
-        "date": "",
-        "text": "برای مبحث آرایه‌ها چیز تازه‌ی مهمی در هفته‌های اخیر منتشر نشده؛ تکنیک‌های امروز کلاسیک و پایدارند. اگر خواستی، فردا منابع مسابقه‌ی جدید را چک می‌کنیم.",
-        "url": "",
-        "verified": false
-      },
-      "resources": [
-        {
-          "title": "CP-Algorithms: جمع پیشوندی و تکنیک‌های آرایه",
-          "url": "https://cp-algorithms.com/"
-        },
-        {
-          "title": "کوئرا: مسائل الگوریتم برای تمرین",
-          "url": "https://quera.org/problemset"
-        }
-      ],
-      "summary_en": "Arrays are the first competitive data structure. Today: traversal, running best, prefix sums, and two pointers. Solve by hand first, code second, always state time complexity.",
-      "summary_fa": "آرایه اولین ساختمان داده‌ی مسابقه‌ای است. امروز روی پیمایش، نگه داشتن بهترین جواب تا اینجا (max/min)، جمع پیشوندی و تکنیک دو اشاره‌گر تمرین می‌کنی. برای هر مسئله اول مثال را با دست حل کن، بعد کد بزن و در پایان پیچیدگی زمانی را بنویس؛ این عادت، تفاوت اصلی مسابقه‌دهنده‌ی قوی است.",
-      "tasks": [
-        {
-          "id": "al1-t1",
-          "output": "کد + تست با ۳ مثال + پیچیدگی زمانی",
-          "pass": "هر ۳ تست درست و راه‌حل O(n) باشد، نه دو حلقه‌ی تو در تو.",
-          "text": "مسئله‌ی ۱: بیشترین اختلاف دو عنصر آرایه که عنصر بزرگ‌تر بعد از کوچک‌تر بیاید (خرید و فروش سهم) را حل کن.",
-          "xp": 35
-        },
-        {
-          "id": "al1-t2",
-          "output": "کد + خروجی ۳ پرسش",
-          "pass": "پیش‌پردازش O(n) و هر پرسش O(1) باشد.",
-          "text": "مسئله‌ی ۲: با جمع پیشوندی به ۳ پرسش «جمع بازه‌ی l تا r» در O(1) جواب بده.",
-          "xp": 35
-        },
-        {
-          "id": "al1-t3",
-          "output": "کد + تست حالت پیدا شدن و نشدن",
-          "pass": "بدون استفاده از هش‌مپ و در O(n) حل شده باشد.",
-          "text": "مسئله‌ی ۳: در آرایه‌ی مرتب، با دو اشاره‌گر جفتی با مجموع هدف پیدا کن (یا بگو نیست).",
-          "xp": 30
-        }
-      ],
-      "title": "الگوریتم: آرایه‌ها",
-      "xp": 100,
-      "practice": [
-        {
-          "id": "al1-p1",
-          "platform": "Codeforces",
-          "code": "1742A",
-          "title": "Sum",
-          "rating": 800,
-          "xp": 20,
-          "url": "https://codeforces.com/problemset/problem/1742/A",
-          "skill": "پیاده‌سازی و شرط روی آرایه‌ی کوچک",
-          "evidence": "لینک سابمیشن Accepted در Codeforces (یا اسکرین‌شات وضعیت Accepted)",
-          "pass": "Accepted در Codeforces؛ بدون نگاه کردن به editorial"
-        },
-        {
-          "id": "al1-p2",
-          "platform": "Codeforces",
-          "code": "1805A",
-          "title": "We Need the Zero",
-          "rating": 800,
-          "xp": 20,
-          "url": "https://codeforces.com/problemset/problem/1805/A",
-          "skill": "پیمایش آرایه و XOR تجمعی",
-          "evidence": "لینک سابمیشن Accepted در Codeforces",
-          "pass": "Accepted؛ پیچیدگی O(n) را در یادداشت شاهد بنویس"
-        },
-        {
-          "id": "al1-p3",
-          "platform": "Codeforces",
-          "code": "1209A",
-          "title": "Paint the Numbers",
-          "rating": 800,
-          "xp": 20,
-          "url": "https://codeforces.com/problemset/problem/1209/A",
-          "skill": "آرایه، مرتب‌سازی و حذف مضرب‌ها",
-          "evidence": "لینک سابمیشن Accepted در Codeforces",
-          "pass": "Accepted؛ ایده‌ی «کوچک‌ترین عنصر» را در یک جمله در یادداشت بنویس"
-        },
-        {
-          "id": "al1-p4",
-          "platform": "Codeforces",
-          "code": "1859B",
-          "title": "Olya and Game with Arrays",
-          "rating": 1000,
-          "xp": 35,
-          "url": "https://codeforces.com/problemset/problem/1859/B",
-          "skill": "چالش امروز: آرایه‌های چندگانه و greedy روی کمینه‌ها",
-          "evidence": "لینک سابمیشن Accepted؛ اگر حل نشد، تعداد تلاش و جایی که گیر کردی",
-          "pass": "Accepted = XP کامل؛ تلاش مستند حداقل ۲۵ دقیقه بدون editorial = نصف XP در نمره‌دهی شبانه"
-        },
-        {
-          "id": "al1-p5",
-          "platform": "LeetCode",
-          "code": "121",
-          "title": "Best Time to Buy and Sell Stock",
-          "rating": "Easy",
-          "xp": 15,
-          "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
-          "skill": "آرایه، یک پیمایش و کمینه‌ی تا اینجا (همان تسک ۱ امروز روی سکوی واقعی)",
-          "evidence": "لینک سابمیشن Accepted در LeetCode یا اسکرین‌شات Accepted",
-          "pass": "Accepted با راه‌حل O(n)"
-        },
-        {
-          "id": "al1-p6",
-          "platform": "LeetCode",
-          "code": "53",
-          "title": "Maximum Subarray",
-          "rating": "Medium",
-          "xp": 35,
-          "url": "https://leetcode.com/problems/maximum-subarray/",
-          "skill": "چالش: الگوریتم Kadane روی آرایه",
-          "evidence": "لینک سابمیشن Accepted؛ اگر حل نشد تعداد تلاش و نقطه‌ی گیر",
-          "pass": "Accepted = XP کامل؛ تلاش مستند حداقل ۲۵ دقیقه بدون editorial = نصف XP"
-        }
-      ]
-    }
-  ],
-  "total_minutes": 180,
-  "pivot_note_fa": "از فردا مسیر عوض می‌شود: گیم‌دِو از پایه 🎮 اول Unity و C# با بازی‌های کوچک قابل بازی، هوش مصنوعی هم داخل بازی (رفتار دشمن، مسیریابی، تولید مرحله، ML-Agents) و بعدتر Unreal. مسابقات و تمرین Codeforces/LeetCode کاملاً حذف شدند. درس فردا: نصب Unity روی کامپیوترت + اولین صحنه و اولین اسکریپت C#. اگر نصب گیر کرد، اسکرین‌شات خطا و مشخصات سیستمت را بفرست؛ پروژه‌ها فعلاً سبک و دوبعدی‌اند.",
+  "pivot_note_fa": "مسیر جدید: گیم‌دِو از پایه 🎮 اول Unity و C# با بازی‌های کوچک قابل بازی، هوش مصنوعی هم داخل بازی (رفتار دشمن، مسیریابی، تولید مرحله، ML-Agents) و بعدتر Unreal. مسابقات کاملاً حذف شدند.",
   "next_day_preview": {
-    "date": "2026-12-29",
-    "title": "شروع گیم‌دِو: نصب Unity و اولین صحنه",
-    "note_fa": "فردا ساعت ۵ صبح درس کامل توی مینی‌اپه: نصب Unity Hub و Unity LTS، ساخت اولین پروژه‌ی دوبعدی سبک، آشنایی با ادیتور و اولین اسکریپت C#. اگه نصب گیر کرد اسکرین‌شات خطا و مشخصات سیستمت (RAM و کارت گرافیک) رو بفرست."
+    "date": "2026-12-30",
+    "title": "C# به‌اندازه‌ی بازی ۱: متغیر، شرط، حرکت بازیکن",
+    "note_fa": "فردا بازیکنت با کیبورد حرکت می‌کند: متغیر و شرط در C# داخل همان صحنه‌ای که امروز ساختی."
   }
 }
