@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import {
   Bookmark,
   Compass,
@@ -117,6 +118,11 @@ export function FeedCard({
   onOpenItem,
   onSelectTag,
 }: FeedCardProps) {
+  const [showFa, setShowFa] = useState(
+    () => typeof localStorage !== 'undefined' && localStorage.getItem('devscroll_lang') === 'fa'
+  );
+  const hasFa = !!item.tldr_bullets_fa?.length;
+  const bullets = showFa && hasFa ? item.tldr_bullets_fa! : item.tldr_bullets;
   const liked = interaction?.liked ?? false;
   const bookmarked = interaction?.bookmarked ?? false;
   const commentsCount = item.source_meta.comments;
@@ -183,18 +189,34 @@ export function FeedCard({
             <span className="font-mono text-[11px] uppercase tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-emerald-300 to-cyan-300 font-bold">
               TL;DR // Muse
             </span>
-            <span className="font-mono text-[11px] text-zinc-500">
-              Signal {Math.round(item.score)}/100
+            <span className="flex items-center gap-2">
+              {hasFa && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    hapticImpact('light');
+                    const next = !showFa;
+                    setShowFa(next);
+                    try { localStorage.setItem('devscroll_lang', next ? 'fa' : 'en'); } catch {}
+                  }}
+                  className={`px-2.5 py-1 rounded-full border text-[11px] font-bold transition-colors active:scale-95 ${showFa ? 'bg-emerald-500/20 border-emerald-400/60 text-emerald-200' : 'bg-zinc-900 border-zinc-700 text-zinc-300 hover:border-emerald-500/50'}`}
+                >
+                  {showFa ? 'EN' : '🇮🇷 فارسی'}
+                </button>
+              )}
+              <span className="font-mono text-[11px] text-zinc-500">
+                Signal {Math.round(item.score)}/100
+              </span>
             </span>
           </div>
 
-          <ul className="space-y-3">
-            {item.tldr_bullets.slice(0, 3).map((bullet, idx) => (
+          <ul className="space-y-3" dir={showFa && hasFa ? 'rtl' : 'ltr'}>
+            {bullets.slice(0, 3).map((bullet, idx) => (
               <li key={idx} className="flex items-start gap-3">
                 <span className="shrink-0 mt-0.5 font-mono text-[11px] font-semibold text-emerald-400/90 bg-emerald-500/10 border border-emerald-500/20 rounded px-1.5 py-0.5">
                   0{idx + 1}
                 </span>
-                <p className="text-sm sm:text-[15px] text-zinc-200 leading-relaxed">
+                <p className={`text-sm sm:text-[15px] text-zinc-200 leading-relaxed ${showFa && hasFa ? 'text-right' : ''}`}>
                   {bullet}
                 </p>
               </li>

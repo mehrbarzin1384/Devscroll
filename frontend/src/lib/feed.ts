@@ -34,6 +34,7 @@ export interface FeedItem {
     authors?: string[];
   };
   tldr_bullets: string[];
+  tldr_bullets_fa?: string[];
   tags: string[];
   difficulty: Difficulty;
   score: number;

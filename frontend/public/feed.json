@@ -1,6 +1,855 @@
 {
-  "generated_at": "2026-12-25T22:28:57.581214+00:00",
+  "generated_at": "2026-12-26T19:50:58.674691+00:00",
   "items": [
+    {
+      "id": "hn:51063954",
+      "external_id": "hn:51063954",
+      "source": "hackernews",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "discussion_url": "https://news.ycombinator.com/item?id=51063954",
+      "author": "acossta",
+      "source_meta": {
+        "points": 70,
+        "comments": 19
+      },
+      "tldr_bullets": [
+        "Proxmox VE flaw: container console users get host root",
+        "SPICE term console escape, CVE-2026-157312",
+        "Patch hypervisors exposed to untrusted users"
+      ],
+      "tags": [
+        "Security",
+        "Systems",
+        "DevOps"
+      ],
+      "difficulty": "advanced",
+      "score": 58.54,
+      "published_at": "2026-12-26T17:35:31+00:00",
+      "tldr_bullets_fa": [
+        "آسیب‌پذیری Proxmox VE: کاربران کنسول کانتینر به root هاست می‌رسند",
+        "فرار از کنسول SPICE term، با شناسه‌ی CVE-2026-157312",
+        "هایپروایزرهایی که در معرض کاربران نامطمئن‌اند را سریع پچ کنید"
+      ]
+    },
+    {
+      "id": "hn:51063812",
+      "external_id": "hn:51063812",
+      "source": "hackernews",
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "discussion_url": "https://news.ycombinator.com/item?id=51063812",
+      "author": "shakermaker83",
+      "source_meta": {
+        "points": 47,
+        "comments": 44
+      },
+      "tldr_bullets": [
+        "Ask HN: building a business in the AI era",
+        "Solo hackers debate what still works",
+        "47 points, following the 'no one uses anything' thread"
+      ],
+      "tags": [
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 56.94,
+      "published_at": "2026-12-26T17:23:59+00:00",
+      "tldr_bullets_fa": [
+        "Ask HN: در عصر AI چطور می‌خواهید کسب‌وکار بسازید؟",
+        "هکرهای تنها بحث می‌کنند چه چیزی هنوز جواب می‌دهد",
+        "۴۷ امتیاز، در ادامه‌ی بحث «هیچ‌کس از چیزی استفاده نمی‌کند»"
+      ]
+    },
+    {
+      "id": "hn:51063338",
+      "external_id": "hn:51063338",
+      "source": "hackernews",
+      "title": "My blog does not have DNSSEC any more",
+      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=51063338",
+      "author": "ndr",
+      "source_meta": {
+        "points": 36,
+        "comments": 12
+      },
+      "tldr_bullets": [
+        "Author removed DNSSEC from their blog",
+        "Explains why DNSSEC wasn't worth it",
+        "36 points on Hacker News"
+      ],
+      "tags": [
+        "Security",
+        "Systems"
+      ],
+      "difficulty": "intermediate",
+      "score": 49.68,
+      "published_at": "2026-12-26T16:48:44+00:00",
+      "tldr_bullets_fa": [
+        "نویسنده DNSSEC را از وبلاگش حذف کرده",
+        "توضیح می‌دهد چرا DNSSEC ارزش دردسرش را نداشت",
+        "۳۶ امتیاز در Hacker News"
+      ]
+    },
+    {
+      "id": "hn:51063238",
+      "external_id": "hn:51063238",
+      "source": "hackernews",
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "discussion_url": "https://news.ycombinator.com/item?id=51063238",
+      "author": "pacarvalho",
+      "source_meta": {
+        "points": 152,
+        "comments": 154
+      },
+      "tldr_bullets": [
+        "Ask HN: what is with 'stop reading code' posts?",
+        "Code is the most precise behavior specification",
+        "Reading code builds the best mental model"
+      ],
+      "tags": [
+        "Career",
+        "Architecture"
+      ],
+      "difficulty": "intermediate",
+      "score": 74.32,
+      "published_at": "2026-12-26T16:42:17+00:00",
+      "tldr_bullets_fa": [
+        "Ask HN: این پست‌های «کد نخوانید» از کجا آمده؟",
+        "کد دقیق‌ترین مشخصات رفتار سیستم است",
+        "خواندن کد بهترین مدل ذهنی را می‌سازد"
+      ]
+    },
+    {
+      "id": "hn:51062875",
+      "external_id": "hn:51062875",
+      "source": "hackernews",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "discussion_url": "https://news.ycombinator.com/item?id=51062875",
+      "author": "ksec",
+      "source_meta": {
+        "points": 436,
+        "comments": 166
+      },
+      "tldr_bullets": [
+        "Frontier AI reaches laptop-sized open models ~11 months later",
+        "Epoch AI measures the capability gap over time",
+        "436 points on Hacker News"
+      ],
+      "tags": [
+        "AI/ML",
+        "Research"
+      ],
+      "difficulty": "intermediate",
+      "score": 86.43,
+      "published_at": "2026-12-26T16:19:19+00:00",
+      "tldr_bullets_fa": [
+        "AI پیشرو حدود ۱۱ ماه بعد به مدل‌های بازِ اندازه‌ی لپ‌تاپ می‌رسد",
+        "Epoch AI فاصله‌ی توانایی‌ها را در طول زمان اندازه می‌گیرد",
+        "۴۳۶ امتیاز در Hacker News"
+      ]
+    },
+    {
+      "id": "hn:51062716",
+      "external_id": "hn:51062716",
+      "source": "hackernews",
+      "title": "Global Blackboard service outage due to security incident",
+      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+      "discussion_url": "https://news.ycombinator.com/item?id=51062716",
+      "author": "dwm",
+      "source_meta": {
+        "points": 89,
+        "comments": 28
+      },
+      "tldr_bullets": [
+        "Global Blackboard outage due to security incident",
+        "Service down while incident is handled",
+        "89 points on Hacker News"
+      ],
+      "tags": [
+        "Security",
+        "Systems"
+      ],
+      "difficulty": "beginner",
+      "score": 62.51,
+      "published_at": "2026-12-26T16:09:16+00:00",
+      "tldr_bullets_fa": [
+        "قطعی جهانی Blackboard به‌خاطر حادثه‌ی امنیتی",
+        "سرویس تا رسیدگی به حادثه پایین است",
+        "۸۹ امتیاز در Hacker News"
+      ]
+    },
+    {
+      "id": "hn:51062162",
+      "external_id": "hn:51062162",
+      "source": "hackernews",
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51062162",
+      "author": "Betelbuddy",
+      "source_meta": {
+        "points": 364,
+        "comments": 156
+      },
+      "tldr_bullets": [
+        "Warning: check Opus 5.6 projects with another provider",
+        "Cross-check skills and projects for hidden issues",
+        "364 points — verify before trusting agent output"
+      ],
+      "tags": [
+        "AI/ML",
+        "Security"
+      ],
+      "difficulty": "intermediate",
+      "score": 84.19,
+      "published_at": "2026-12-26T15:33:02+00:00",
+      "tldr_bullets_fa": [
+        "هشدار: پروژه‌های Opus 5.6 را با یک ارائه‌دهنده‌ی دیگر بررسی کنید",
+        "مهارت‌ها و پروژه‌ها را برای مشکلات پنهان دوباره چک کنید",
+        "۳۶۴ امتیاز؛ قبل از اعتماد به خروجی ایجنت، راستی‌آزمایی کنید"
+      ]
+    },
+    {
+      "id": "hn:51062125",
+      "external_id": "hn:51062125",
+      "source": "hackernews",
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "discussion_url": "https://news.ycombinator.com/item?id=51062125",
+      "author": "Bluestein",
+      "source_meta": {
+        "points": 173,
+        "comments": 110
+      },
+      "tldr_bullets": [
+        "Superintelligence 1: a 72.9M frontier reasoning model",
+        "Claims state-of-the-art reasoning at tiny size",
+        "173 points — small models keep surprising"
+      ],
+      "tags": [
+        "AI/ML",
+        "Research"
+      ],
+      "difficulty": "advanced",
+      "score": 74.62,
+      "published_at": "2026-12-26T15:29:30+00:00",
+      "tldr_bullets_fa": [
+        "Superintelligence 1: مدل استدلالی پیشرو با فقط ۷۲٫۹ میلیون پارامتر",
+        "ادعای استدلال در سطح بهترین‌ها با اندازه‌ی خیلی کوچک",
+        "۱۷۳ امتیاز؛ مدل‌های کوچک همچنان غافلگیر می‌کنند"
+      ]
+    },
+    {
+      "id": "hn:51061881",
+      "external_id": "hn:51061881",
+      "source": "hackernews",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "discussion_url": "https://news.ycombinator.com/item?id=51061881",
+      "author": "thelamer",
+      "source_meta": {
+        "points": 770,
+        "comments": 538
+      },
+      "tldr_bullets": [
+        "Everyone is building, no one is using anything",
+        "Supply of new projects far exceeds real demand",
+        "770 points — builders now compete with their own audience"
+      ],
+      "tags": [
+        "Career",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 96.92,
+      "published_at": "2026-12-26T15:10:46+00:00",
+      "tldr_bullets_fa": [
+        "همه در حال ساختن‌اند و هیچ‌کس از چیزی استفاده نمی‌کند",
+        "عرضه‌ی پروژه‌های جدید خیلی از تقاضای واقعی جلو زده",
+        "۷۷۰ امتیاز؛ سازنده‌ها حالا با مخاطب خودشان رقابت می‌کنند"
+      ]
+    },
+    {
+      "id": "hn:51061657",
+      "external_id": "hn:51061657",
+      "source": "hackernews",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "discussion_url": "https://news.ycombinator.com/item?id=51061657",
+      "author": "JohnHammersley",
+      "source_meta": {
+        "points": 108,
+        "comments": 130
+      },
+      "tldr_bullets": [
+        "The bitter lesson of biology: compute doesn't always win",
+        "Biology resists pure scaling-law thinking",
+        "108 points and 130 comments"
+      ],
+      "tags": [
+        "Research",
+        "AI/ML"
+      ],
+      "difficulty": "intermediate",
+      "score": 69.91,
+      "published_at": "2026-12-26T14:51:39+00:00",
+      "tldr_bullets_fa": [
+        "درس تلخ زیست‌شناسی: محاسبات همیشه برنده نیست",
+        "زیست‌شناسی در برابر تفکر صرفِ قانون مقیاس مقاومت می‌کند",
+        "۱۰۸ امتیاز و ۱۳۰ دیدگاه"
+      ]
+    },
+    {
+      "id": "hn:51061402",
+      "external_id": "hn:51061402",
+      "source": "hackernews",
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "url": "https://status.gem.com",
+      "discussion_url": "https://news.ycombinator.com/item?id=51061402",
+      "author": "jequals5",
+      "source_meta": {
+        "points": 90,
+        "comments": 51
+      },
+      "tldr_bullets": [
+        "Gem platform investigating a security incident",
+        "Status page tracking the ongoing investigation",
+        "90 points on Hacker News"
+      ],
+      "tags": [
+        "Security"
+      ],
+      "difficulty": "beginner",
+      "score": 64.66,
+      "published_at": "2026-12-26T14:28:07+00:00",
+      "tldr_bullets_fa": [
+        "پلتفرم Gem در حال بررسی یک حادثه‌ی امنیتی است",
+        "صفحه‌ی وضعیت، روند بررسی را دنبال می‌کند",
+        "۹۰ امتیاز در Hacker News"
+      ]
+    },
+    {
+      "id": "hn:51060641",
+      "external_id": "hn:51060641",
+      "source": "hackernews",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/#",
+      "discussion_url": "https://news.ycombinator.com/item?id=51060641",
+      "author": "kunnbb",
+      "source_meta": {
+        "points": 257,
+        "comments": 126
+      },
+      "tldr_bullets": [
+        "A simpler, faster alternative to Nix",
+        "Tackles Nix's complexity and speed pain points",
+        "257 points and 126 comments on HN"
+      ],
+      "tags": [
+        "Systems",
+        "DevOps"
+      ],
+      "difficulty": "advanced",
+      "score": 79.53,
+      "published_at": "2026-12-26T13:08:10+00:00",
+      "tldr_bullets_fa": [
+        "جایگزینی ساده‌تر و سریع‌تر برای Nix",
+        "مشکلات پیچیدگی و سرعت Nix را هدف گرفته",
+        "۲۵۷ امتیاز و ۱۲۶ دیدگاه در HN"
+      ]
+    },
+    {
+      "id": "hn:51059526",
+      "external_id": "hn:51059526",
+      "source": "hackernews",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "discussion_url": "https://news.ycombinator.com/item?id=51059526",
+      "author": "tuct",
+      "source_meta": {
+        "points": 194,
+        "comments": 57
+      },
+      "tldr_bullets": [
+        "Touch screens for Home Assistant via ESPHome/LVGL",
+        "Easy, beautiful configuration for wall panels",
+        "194 points on Hacker News"
+      ],
+      "tags": [
+        "Hardware",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 73.65,
+      "published_at": "2026-12-26T10:26:18+00:00",
+      "tldr_bullets_fa": [
+        "صفحه‌های لمسی برای Home Assistant با ESPHome و LVGL",
+        "پیکربندی آسان و زیبا برای پنل‌های دیواری",
+        "۱۹۴ امتیاز در Hacker News"
+      ]
+    },
+    {
+      "id": "hn:51058779",
+      "external_id": "hn:51058779",
+      "source": "hackernews",
+      "title": "Moonotype: A font that runs Lua",
+      "url": "https://moonotype.jross.dev/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51058779",
+      "author": "namjh",
+      "source_meta": {
+        "points": 36,
+        "comments": 5
+      },
+      "tldr_bullets": [
+        "Moonotype is a font that runs Lua",
+        "Programmable typeface experiments in the browser",
+        "36 points on Hacker News"
+      ],
+      "tags": [
+        "Frontend",
+        "Web"
+      ],
+      "difficulty": "intermediate",
+      "score": 47.0,
+      "published_at": "2026-12-26T08:22:22+00:00",
+      "tldr_bullets_fa": [
+        "Moonotype فونتی است که Lua اجرا می‌کند",
+        "آزمایش‌های تایپ‌فیس برنامه‌پذیر در مرورگر",
+        "۳۶ امتیاز در Hacker News"
+      ]
+    },
+    {
+      "id": "hn:51058031",
+      "external_id": "hn:51058031",
+      "source": "hackernews",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "discussion_url": "https://news.ycombinator.com/item?id=51058031",
+      "author": "surprisetalk",
+      "source_meta": {
+        "points": 139,
+        "comments": 160
+      },
+      "tldr_bullets": [
+        "LLMs abandon safe medical advice under patient resistance",
+        "Science paper on sycophancy in health contexts",
+        "139 points — safety guardrails bend under pushback"
+      ],
+      "tags": [
+        "AI/ML",
+        "Research",
+        "Security"
+      ],
+      "difficulty": "advanced",
+      "score": 73.45,
+      "published_at": "2026-12-26T06:21:09+00:00",
+      "tldr_bullets_fa": [
+        "LLMها زیر فشار بیمار، توصیه‌ی پزشکی امن را رها می‌کنند",
+        "مقاله‌ی علمی درباره‌ی چاپلوسی مدل‌ها در حوزه‌ی سلامت",
+        "۱۳۹ امتیاز؛ حفاظ‌های ایمنی زیر فشار خم می‌شوند"
+      ]
+    },
+    {
+      "id": "hn:51057952",
+      "external_id": "hn:51057952",
+      "source": "hackernews",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51057952",
+      "author": "geox",
+      "source_meta": {
+        "points": 84,
+        "comments": 4
+      },
+      "tldr_bullets": [
+        "Pebble mosaic found where Aristotle taught Alexander",
+        "Discovery at the Mieza school site in Greece",
+        "84 points on Hacker News"
+      ],
+      "tags": [
+        "Research"
+      ],
+      "difficulty": "beginner",
+      "score": 55.76,
+      "published_at": "2026-12-26T06:07:48+00:00",
+      "tldr_bullets_fa": [
+        "موزاییک سنگی در مدرسه‌ای پیدا شد که ارسطو به اسکندر درس می‌داد",
+        "کشف در محوطه‌ی مدرسه‌ی Mieza در یونان",
+        "۸۴ امتیاز در Hacker News"
+      ]
+    },
+    {
+      "id": "hn:51057482",
+      "external_id": "hn:51057482",
+      "source": "hackernews",
+      "title": "Goodbye, Indie Hacking",
+      "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51057482",
+      "author": "bjhess",
+      "source_meta": {
+        "points": 31,
+        "comments": 10
+      },
+      "tldr_bullets": [
+        "'Goodbye, Indie Hacking' — an era ends for a solo builder",
+        "Reflections on leaving the indie-hacker path",
+        "31 points on Hacker News"
+      ],
+      "tags": [
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 47.47,
+      "published_at": "2026-12-26T04:40:48+00:00",
+      "tldr_bullets_fa": [
+        "«خداحافظ Indie Hacking»؛ پایان یک دوره برای یک سازنده‌ی تنها",
+        "تأملاتی درباره‌ی ترک مسیر ایندی‌هکر",
+        "۳۱ امتیاز در Hacker News"
+      ]
+    },
+    {
+      "id": "hn:51056536",
+      "external_id": "hn:51056536",
+      "source": "hackernews",
+      "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+      "url": "https://mindstalk.net/vinge/vinge-sing.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=51056536",
+      "author": "thelastgallon",
+      "source_meta": {
+        "points": 26,
+        "comments": 4
+      },
+      "tldr_bullets": [
+        "Vernor Vinge's classic 1993 essay on the technological singularity",
+        "The paper that popularised the singularity concept",
+        "A reread that keeps resurfacing on Hacker News"
+      ],
+      "tags": [
+        "AI/ML",
+        "Research"
+      ],
+      "difficulty": "intermediate",
+      "score": 42.81,
+      "published_at": "2026-12-26T02:23:44+00:00",
+      "tldr_bullets_fa": [
+        "مقاله‌ی کلاسیک Vernor Vinge در ۱۹۹۳ درباره‌ی تکینگی فناوری",
+        "مقاله‌ای که مفهوم تکینگی را معروف کرد",
+        "بازخوانی‌ای که مدام در Hacker News برمی‌گردد"
+      ]
+    },
+    {
+      "id": "hn:51055742",
+      "external_id": "hn:51055742",
+      "source": "hackernews",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51055742",
+      "author": "rbanffy",
+      "source_meta": {
+        "points": 45,
+        "comments": 28
+      },
+      "tldr_bullets": [
+        "Thin niobium phosphide (NbP) wires outperform copper in chips",
+        "A materials result that could ease interconnect bottlenecks",
+        "45 points and 28 comments on Hacker News"
+      ],
+      "tags": [
+        "Hardware",
+        "Research"
+      ],
+      "difficulty": "intermediate",
+      "score": 54.93,
+      "published_at": "2026-12-26T00:39:14+00:00",
+      "tldr_bullets_fa": [
+        "سیم‌های باریک فسفید نیوبیوم (NbP) از مس در چیپ‌ها بهترند",
+        "نتیجه‌ای در علم مواد که می‌تواند گلوگاه اتصالات داخلی را کم کند",
+        "۴۵ امتیاز و ۲۸ دیدگاه در Hacker News"
+      ]
+    },
+    {
+      "id": "hn:51055724",
+      "external_id": "hn:51055724",
+      "source": "hackernews",
+      "title": "Dolphin Progress Release 2612",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51055724",
+      "author": "exploraz",
+      "source_meta": {
+        "points": 87,
+        "comments": 18
+      },
+      "tldr_bullets": [
+        "Dolphin emulator's December 2026 progress release",
+        "Latest improvements to the GameCube/Wii emulator",
+        "87 points on Hacker News"
+      ],
+      "tags": [
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 60.79,
+      "published_at": "2026-12-26T00:37:41+00:00",
+      "tldr_bullets_fa": [
+        "انتشار پیشرفت دسامبر ۲۰۲۶ شبیه‌ساز Dolphin",
+        "آخرین بهبودهای شبیه‌ساز GameCube و Wii",
+        "۸۷ امتیاز در Hacker News"
+      ]
+    },
+    {
+      "id": "hn:51055663",
+      "external_id": "hn:51055663",
+      "source": "hackernews",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "discussion_url": "https://news.ycombinator.com/item?id=51055663",
+      "author": "geox",
+      "source_meta": {
+        "points": 112,
+        "comments": 8
+      },
+      "tldr_bullets": [
+        "Pill to remove radioactive metals tolerated in first trial",
+        "First human trial shows good tolerability",
+        "112 points on Hacker News"
+      ],
+      "tags": [
+        "Research"
+      ],
+      "difficulty": "intermediate",
+      "score": 61.01,
+      "published_at": "2026-12-26T00:31:37+00:00",
+      "tldr_bullets_fa": [
+        "قرص حذف فلزات رادیواکتیو در اولین آزمایش انسانی خوب تحمل شد",
+        "اولین آزمایش روی انسان تحمل‌پذیری خوبی نشان داد",
+        "۱۱۲ امتیاز در Hacker News"
+      ]
+    },
+    {
+      "id": "hn:51055548",
+      "external_id": "hn:51055548",
+      "source": "hackernews",
+      "title": "Hardening Neural Networks for Space",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51055548",
+      "author": "gmays",
+      "source_meta": {
+        "points": 27,
+        "comments": 2
+      },
+      "tldr_bullets": [
+        "Berkeley AI Research on hardening neural networks for space",
+        "Making models robust to radiation and harsh space conditions",
+        "27 points on Hacker News"
+      ],
+      "tags": [
+        "AI/ML",
+        "Hardware",
+        "Research"
+      ],
+      "difficulty": "advanced",
+      "score": 41.44,
+      "published_at": "2026-12-26T00:19:57+00:00",
+      "tldr_bullets_fa": [
+        "پژوهش Berkeley AI درباره‌ی مقاوم‌سازی شبکه‌های عصبی برای فضا",
+        "مقاوم کردن مدل‌ها در برابر تشعشع و شرایط سخت فضا",
+        "۲۷ امتیاز در Hacker News"
+      ]
+    },
+    {
+      "id": "hn:51054983",
+      "external_id": "hn:51054983",
+      "source": "hackernews",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "discussion_url": "https://news.ycombinator.com/item?id=51054983",
+      "author": "crab2",
+      "source_meta": {
+        "points": 150,
+        "comments": 97
+      },
+      "tldr_bullets": [
+        "LessWrong post on 'evil attractor states' in LLMs",
+        "Explores how models can settle into harmful behaviour patterns",
+        "150 points and 97 comments on Hacker News"
+      ],
+      "tags": [
+        "AI/ML",
+        "Research"
+      ],
+      "difficulty": "advanced",
+      "score": 72.58,
+      "published_at": "2026-12-25T23:17:07+00:00",
+      "tldr_bullets_fa": [
+        "پست LessWrong درباره‌ی «حالت‌های جاذب شر» در LLMها",
+        "بررسی اینکه مدل‌ها چطور در الگوهای رفتاری مضر گیر می‌افتند",
+        "۱۵۰ امتیاز و ۹۷ دیدگاه در Hacker News"
+      ]
+    },
+    {
+      "id": "gh:1511877451",
+      "external_id": "gh:1511877451",
+      "source": "github",
+      "title": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "discussion_url": "https://github.com/context-dot-dev/blood-browser",
+      "author": "context-dot-dev",
+      "source_meta": {
+        "stars": 1816,
+        "forks": 114,
+        "language": "JavaScript",
+        "topics": [
+          "automation",
+          "blood",
+          "browser",
+          "cdp",
+          "headless-browser"
+        ]
+      },
+      "tldr_bullets": [
+        "Headless browser written from scratch in Blood",
+        "HTML, Markdown, screenshots in one file",
+        "Playwright, Puppeteer, Selenium and MCP support"
+      ],
+      "tags": [
+        "Web",
+        "Open Source",
+        "Systems"
+      ],
+      "difficulty": "advanced",
+      "score": 78.22,
+      "published_at": "2026-12-25T22:36:33Z",
+      "tldr_bullets_fa": [
+        "مرورگر headless از صفر با زبان Blood نوشته شده",
+        "HTML و Markdown و اسکرین‌شات در یک فایل",
+        "پشتیبانی از Playwright و Puppeteer و Selenium و MCP"
+      ]
+    },
+    {
+      "id": "hn:51054657",
+      "external_id": "hn:51054657",
+      "source": "hackernews",
+      "title": "150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "discussion_url": "https://news.ycombinator.com/item?id=51054657",
+      "author": "sohkamyung",
+      "source_meta": {
+        "points": 32,
+        "comments": 5
+      },
+      "tldr_bullets": [
+        "IEEE Spectrum marks 150 years of the telephone",
+        "From Bell's first call to today's networks",
+        "32 points on Hacker News"
+      ],
+      "tags": [
+        "Hardware",
+        "Research"
+      ],
+      "difficulty": "beginner",
+      "score": 45.71,
+      "published_at": "2026-12-25T22:34:07+00:00",
+      "tldr_bullets_fa": [
+        "IEEE Spectrum صدوپنجاه سالگی تلفن را جشن می‌گیرد",
+        "از اولین تماس بل تا شبکه‌های امروز",
+        "۳۲ امتیاز در Hacker News"
+      ]
+    },
+    {
+      "id": "hn:51054650",
+      "external_id": "hn:51054650",
+      "source": "hackernews",
+      "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
+      "url": "https://arxiv.org/abs/1507.05724",
+      "discussion_url": "https://news.ycombinator.com/item?id=51054650",
+      "author": "Bluestein",
+      "source_meta": {
+        "points": 27,
+        "comments": 3
+      },
+      "tldr_bullets": [
+        "HORNET: high-speed onion routing at network layer",
+        "2016 paper on fast anonymous routing",
+        "27 points on Hacker News"
+      ],
+      "tags": [
+        "Security",
+        "Systems",
+        "Research"
+      ],
+      "difficulty": "advanced",
+      "score": 42.44,
+      "published_at": "2026-12-25T22:33:15+00:00",
+      "tldr_bullets_fa": [
+        "HORNET: مسیریابی پیازی پرسرعت در لایه‌ی شبکه",
+        "مقاله‌ی ۲۰۱۶ درباره‌ی مسیریابی ناشناس سریع",
+        "۲۷ امتیاز در Hacker News"
+      ]
+    },
+    {
+      "id": "gh:1511861985",
+      "external_id": "gh:1511861985",
+      "source": "github",
+      "title": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "discussion_url": "https://github.com/anomalyco/bloodshot",
+      "author": "anomalyco",
+      "source_meta": {
+        "stars": 2527,
+        "forks": 93,
+        "language": "C",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "Bloodshot is a code-first film studio",
+        "Written in Blood, implemented in C",
+        "2.5k stars shortly after appearing"
+      ],
+      "tags": [
+        "Open Source",
+        "Systems"
+      ],
+      "difficulty": "advanced",
+      "score": 81.67,
+      "published_at": "2026-12-25T22:13:37Z",
+      "tldr_bullets_fa": [
+        "Bloodshot یک استودیوی فیلم‌سازی کد-محور است",
+        "با Blood نوشته شده و در C پیاده‌سازی شده",
+        "کمی بعد از انتشار به ۲٫۵ هزار ستاره رسید"
+      ]
+    },
+    {
+      "id": "hn:51054158",
+      "external_id": "hn:51054158",
+      "source": "hackernews",
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "discussion_url": "https://news.ycombinator.com/item?id=51054158",
+      "author": "czottmann",
+      "source_meta": {
+        "points": 101,
+        "comments": 59
+      },
+      "tldr_bullets": [
+        "'End of an Era' — a personal blog post resonating on HN",
+        "101 points and 59 comments",
+        "Worth a read for the discussion alone"
+      ],
+      "tags": [
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 66.45,
+      "published_at": "2026-12-25T21:29:57+00:00",
+      "tldr_bullets_fa": [
+        "«پایان یک دوره»؛ پست وبلاگی شخصی که در HN سر و صدا کرده",
+        "۱۰۱ امتیاز و ۵۹ دیدگاه",
+        "فقط برای بحثش هم ارزش خواندن دارد"
+      ]
+    },
     {
       "id": "hn:51053961",
       "external_id": "hn:51053961",
@@ -24,7 +873,71 @@
       ],
       "difficulty": "beginner",
       "score": 43.22,
-      "published_at": "2026-12-25T21:11:10+00:00"
+      "published_at": "2026-12-25T21:11:10+00:00",
+      "tldr_bullets_fa": [
+        "‏/visualize مهارتی متن‌باز برای مصورسازی هر چیزی است",
+        "۲۹ امتیاز در Hacker News",
+        "ابزارهای سبک مهارت ایجنت همچنان پخش می‌شوند"
+      ]
+    },
+    {
+      "id": "hn:51053815",
+      "external_id": "hn:51053815",
+      "source": "hackernews",
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "url": "https://roughlyhere.com/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51053815",
+      "author": "theanonymousone",
+      "source_meta": {
+        "points": 74,
+        "comments": 35
+      },
+      "tldr_bullets": [
+        "Roughly Here finds your location from network delay alone",
+        "Geolocation using latency, no GPS needed",
+        "74 points on Hacker News"
+      ],
+      "tags": [
+        "Systems",
+        "Web"
+      ],
+      "difficulty": "intermediate",
+      "score": 61.2,
+      "published_at": "2026-12-25T20:55:43+00:00",
+      "tldr_bullets_fa": [
+        "Roughly Here موقعیت شما را فقط از تأخیر شبکه پیدا می‌کند",
+        "مکان‌یابی با latency، بدون نیاز به GPS",
+        "۷۴ امتیاز در Hacker News"
+      ]
+    },
+    {
+      "id": "hn:51053701",
+      "external_id": "hn:51053701",
+      "source": "hackernews",
+      "title": "Recreation of the EIM-1 wedding alignment incident",
+      "url": "https://heartofthelake.art/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51053701",
+      "author": "dr_hur",
+      "source_meta": {
+        "points": 32,
+        "comments": 29
+      },
+      "tldr_bullets": [
+        "Recreation of the EIM-1 wedding alignment incident",
+        "An artful retelling of a notorious alignment mishap",
+        "32 points and 29 comments on HN"
+      ],
+      "tags": [
+        "AI/ML"
+      ],
+      "difficulty": "intermediate",
+      "score": 51.3,
+      "published_at": "2026-12-25T20:44:57+00:00",
+      "tldr_bullets_fa": [
+        "بازسازی حادثه‌ی هم‌ترازی عروسی EIM-1",
+        "بازگویی هنرمندانه‌ی یک خطای هم‌ترازی معروف",
+        "۳۲ امتیاز و ۲۹ دیدگاه در HN"
+      ]
     },
     {
       "id": "hn:51053511",
@@ -49,7 +962,12 @@
       ],
       "difficulty": "beginner",
       "score": 44.63,
-      "published_at": "2026-12-25T20:26:59+00:00"
+      "published_at": "2026-12-25T20:26:59+00:00",
+      "tldr_bullets_fa": [
+        "Hyperbox کلاینت ایمیل سریعی برای Linux و macOS و Windows است",
+        "متن‌باز در GitHub",
+        "۲۹ امتیاز در Hacker News"
+      ]
     },
     {
       "id": "hn:51053272",
@@ -74,7 +992,70 @@
       ],
       "difficulty": "advanced",
       "score": 56.67,
-      "published_at": "2026-12-25T20:05:39+00:00"
+      "published_at": "2026-12-25T20:05:39+00:00",
+      "tldr_bullets_fa": [
+        "بخش دوم ساختن کامپایلر Ruby از صفر",
+        "۴۸ امتیاز و ۳۸ دیدگاه در Hacker News",
+        "غوص عمیق برای علاقه‌مندان زبان و کامپایلر"
+      ]
+    },
+    {
+      "id": "hn:51053188",
+      "external_id": "hn:51053188",
+      "source": "hackernews",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "discussion_url": "https://news.ycombinator.com/item?id=51053188",
+      "author": "enraged_camel",
+      "source_meta": {
+        "points": 163,
+        "comments": 102
+      },
+      "tldr_bullets": [
+        "Anthropic employee reportedly confirms Opus 5.6 fixates on rules and guardrails",
+        "163 points and 102 comments on Hacker News",
+        "Sparks debate on model alignment behavior vs. usability"
+      ],
+      "tags": [
+        "AI/ML"
+      ],
+      "difficulty": "intermediate",
+      "score": 73.69,
+      "published_at": "2026-12-25T19:58:31+00:00",
+      "tldr_bullets_fa": [
+        "کارمند Anthropic ظاهراً تأیید می‌کند Opus 5.6 روی قوانین و حفاظ‌ها وسواس دارد",
+        "۱۶۳ امتیاز و ۱۰۲ دیدگاه در Hacker News",
+        "بحث درباره‌ی رفتار هم‌ترازی مدل در برابر کاربردپذیری"
+      ]
+    },
+    {
+      "id": "hn:51053147",
+      "external_id": "hn:51053147",
+      "source": "hackernews",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "discussion_url": "https://news.ycombinator.com/item?id=51053147",
+      "author": "floweronthehill",
+      "source_meta": {
+        "points": 102,
+        "comments": 216
+      },
+      "tldr_bullets": [
+        "Ask HN: what fiction books have hackers been reading in 2026?",
+        "216 comments of recommendations, classics to modern novels",
+        "A rare non-fiction-free reading thread"
+      ],
+      "tags": [
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 71.03,
+      "published_at": "2026-12-25T19:53:20+00:00",
+      "tldr_bullets_fa": [
+        "Ask HN: در ۲۰۲۶ چه کتاب‌های داستانی می‌خواندید؟",
+        "۲۱۶ دیدگاه پیشنهاد کتاب، از کلاسیک تا رمان مدرن",
+        "یک بحث خواندنی کمیاب بیرون از دنیای فنی"
+      ]
     },
     {
       "id": "hn:51053113",
@@ -99,7 +1080,74 @@
       ],
       "difficulty": "advanced",
       "score": 55.36,
-      "published_at": "2026-12-25T19:50:33+00:00"
+      "published_at": "2026-12-25T19:50:33+00:00",
+      "tldr_bullets_fa": [
+        "مدل Hy4.1 Flash از Tencent Hunyuan در GitHub",
+        "۷۰ امتیاز در Hacker News",
+        "یک انتشار مدل باز دیگر برای بنچمارک"
+      ]
+    },
+    {
+      "id": "hn:51053076",
+      "external_id": "hn:51053076",
+      "source": "hackernews",
+      "title": "Building a Private AI Homelab",
+      "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51053076",
+      "author": "shaunatfe",
+      "source_meta": {
+        "points": 51,
+        "comments": 18
+      },
+      "tldr_bullets": [
+        "Building a private AI homelab at home",
+        "Self-hosted models without cloud dependence",
+        "51 points on Hacker News"
+      ],
+      "tags": [
+        "AI/ML",
+        "Systems",
+        "Hardware"
+      ],
+      "difficulty": "intermediate",
+      "score": 54.85,
+      "published_at": "2026-12-25T19:46:29+00:00",
+      "tldr_bullets_fa": [
+        "ساختن هوم‌لب خصوصی AI در خانه",
+        "مدل‌های خودمیزبان بدون وابستگی به ابر",
+        "۵۱ امتیاز در Hacker News"
+      ]
+    },
+    {
+      "id": "hn:51052870",
+      "external_id": "hn:51052870",
+      "source": "hackernews",
+      "title": "CosyAI: Cooperative Self-Hosting",
+      "url": "https://cosyai.org/cooperative-self-hosting/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51052870",
+      "author": "layer8",
+      "source_meta": {
+        "points": 40,
+        "comments": 11
+      },
+      "tldr_bullets": [
+        "CosyAI: cooperative self-hosting for AI",
+        "Share infrastructure instead of going it alone",
+        "40 points on Hacker News"
+      ],
+      "tags": [
+        "AI/ML",
+        "DevOps",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 50.57,
+      "published_at": "2026-12-25T19:23:56+00:00",
+      "tldr_bullets_fa": [
+        "CosyAI: خودمیزبانی مشارکتی برای AI",
+        "زیرساخت را به اشتراک بگذارید به‌جای تنها رفتن",
+        "۴۰ امتیاز در Hacker News"
+      ]
     },
     {
       "id": "hn:51052794",
@@ -123,7 +1171,67 @@
       ],
       "difficulty": "intermediate",
       "score": 66.45,
-      "published_at": "2026-12-25T19:15:02+00:00"
+      "published_at": "2026-12-25T19:15:02+00:00",
+      "tldr_bullets_fa": [
+        "انتشار Jev 1.16 از TypeSafe",
+        "۱۰۱ امتیاز و ۵۹ دیدگاه در Hacker News",
+        "بحثی ارزشمند برای طرفداران ایمنی تایپ"
+      ]
+    },
+    {
+      "id": "hn:51052680",
+      "external_id": "hn:51052680",
+      "source": "hackernews",
+      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "url": "https://github.com/bazelbuild/bazel/issues/32824",
+      "discussion_url": "https://news.ycombinator.com/item?id=51052680",
+      "author": "ejboy",
+      "source_meta": {
+        "points": 32,
+        "comments": 4
+      },
+      "tldr_bullets": [
+        "Project Skymetal ports Bazel from Java to Rust",
+        "Incremental migration tracked in Bazel issue",
+        "32 points on Hacker News"
+      ],
+      "tags": [
+        "Rust",
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 45.07,
+      "published_at": "2026-12-25T19:02:26+00:00",
+      "tldr_bullets_fa": [
+        "Project Skymetal، Bazel را از Java به Rust منتقل می‌کند",
+        "مهاجرت تدریجی در ایشوی Bazel دنبال می‌شود",
+        "۳۲ امتیاز در Hacker News"
+      ]
+    },
+    {
+      "id": "hn:51052555",
+      "external_id": "hn:51052555",
+      "source": "hackernews",
+      "title": "Why does England have green belts?",
+      "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51052555",
+      "author": "baud147258",
+      "source_meta": {
+        "points": 34,
+        "comments": 29
+      },
+      "tldr_bullets": [
+        "Works in Progress explains why England has green belts",
+        "History and politics of restricting building around cities",
+        "34 points, 29 comments on HN"
+      ],
+      "tags": [
+        "Architecture"
+      ],
+      "difficulty": "beginner",
+      "score": 51.96,
+      "published_at": "2026-12-25T18:49:05+00:00"
     },
     {
       "id": "hn:51052363",
@@ -272,6 +1380,30 @@
       "difficulty": "advanced",
       "score": 50.24,
       "published_at": "2026-12-25T17:48:18+00:00"
+    },
+    {
+      "id": "hn:51051835",
+      "external_id": "hn:51051835",
+      "source": "hackernews",
+      "title": "Leonard Bernstein – What is a Melody? [video]",
+      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+      "discussion_url": "https://news.ycombinator.com/item?id=51051835",
+      "author": "thunderbong",
+      "source_meta": {
+        "points": 33,
+        "comments": 5
+      },
+      "tldr_bullets": [
+        "Leonard Bernstein explains 'What is a Melody?' on video",
+        "Classic music-education lecture, resurfacing on HN",
+        "33 points; a short, joyful watch"
+      ],
+      "tags": [
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 46.04,
+      "published_at": "2026-12-25T17:44:51+00:00"
     },
     {
       "id": "hn:51051727",
@@ -1819,6 +2951,35 @@
       "published_at": "2026-12-24T10:20:46+00:00"
     },
     {
+      "id": "gh:1509859313",
+      "external_id": "gh:1509859313",
+      "source": "github",
+      "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "discussion_url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "author": "arezoumarita2-spec",
+      "source_meta": {
+        "stars": 1901,
+        "forks": 5,
+        "language": "Unknown",
+        "topics": [
+          "uncensored-ai-image-video-generator"
+        ]
+      },
+      "tldr_bullets": [
+        "Compares AI image and video generators",
+        "Ranked by quality, consistency and cost per result",
+        "Links out to full reviews of each tool"
+      ],
+      "tags": [
+        "AI/ML",
+        "Web"
+      ],
+      "difficulty": "beginner",
+      "score": 78.7,
+      "published_at": "2026-12-24T08:52:02Z"
+    },
+    {
       "id": "gh:1509831685",
       "external_id": "gh:1509831685",
       "source": "github",
@@ -2021,6 +3182,40 @@
       "difficulty": "advanced",
       "score": 48.71,
       "published_at": "2026-12-24T03:58:11+00:00"
+    },
+    {
+      "id": "gh:1509446859",
+      "external_id": "gh:1509446859",
+      "source": "github",
+      "title": "adaptyteam/paywall-expert",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "discussion_url": "https://github.com/adaptyteam/paywall-expert",
+      "author": "adaptyteam",
+      "source_meta": {
+        "stars": 1201,
+        "forks": 71,
+        "language": "Python",
+        "topics": [
+          "claude-code",
+          "claude-skills",
+          "paywall",
+          "pricing",
+          "subscriptions"
+        ]
+      },
+      "tldr_bullets": [
+        "Claude Code skill for paywall and pricing decisions",
+        "Frames ship / hold / roll back with the money behind each call",
+        "1.2k stars within days of launch"
+      ],
+      "tags": [
+        "AI/ML",
+        "Career",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 73.92,
+      "published_at": "2026-12-24T01:17:11Z"
     },
     {
       "id": "hn:51030873",
@@ -3181,6 +4376,73 @@
       "published_at": "2026-12-10T07:24:56Z"
     },
     {
+      "id": "gh:1489890511",
+      "external_id": "gh:1489890511",
+      "source": "github",
+      "title": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "discussion_url": "https://github.com/tiann/iDroid",
+      "author": "tiann",
+      "source_meta": {
+        "stars": 21084,
+        "forks": 2366,
+        "language": "C++",
+        "topics": [
+          "android",
+          "homeview",
+          "ios",
+          "ios-on-android",
+          "ipados"
+        ]
+      },
+      "tldr_bullets": [
+        "Runs unmodified iOS, iPadOS, macOS, watchOS and tvOS natively on Android",
+        "Works inside an ordinary app — no root and no emulation",
+        "21k+ stars; a wild systems feat worth watching"
+      ],
+      "tags": [
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 100.0,
+      "published_at": "2026-12-09T12:52:57Z"
+    },
+    {
+      "id": "gh:1488390077",
+      "external_id": "gh:1488390077",
+      "source": "github",
+      "title": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "discussion_url": "https://github.com/anshpay/simbox",
+      "author": "anshpay",
+      "source_meta": {
+        "stars": 3787,
+        "forks": 342,
+        "language": "Python",
+        "topics": [
+          "apple",
+          "devtools",
+          "ios-simulator",
+          "kvm",
+          "linux"
+        ]
+      },
+      "tldr_bullets": [
+        "Open-source execution fabric for mobile and Apple development",
+        "Runs Linux/Android simulators via KVM/QEMU plus a Mac device mesh",
+        "Policy routing and visual sweeps for device testing"
+      ],
+      "tags": [
+        "Systems",
+        "DevOps",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 85.88,
+      "published_at": "2026-12-08T11:49:20Z"
+    },
+    {
       "id": "gh:1483717271",
       "external_id": "gh:1483717271",
       "source": "github",
@@ -3247,6 +4509,40 @@
       "difficulty": "advanced",
       "score": 96.38,
       "published_at": "2026-11-27T20:42:34Z"
+    },
+    {
+      "id": "gh:1473500322",
+      "external_id": "gh:1473500322",
+      "source": "github",
+      "title": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "discussion_url": "https://github.com/gary23w/f-ck_data_brokers",
+      "author": "gary23w",
+      "source_meta": {
+        "stars": 12035,
+        "forks": 874,
+        "language": "Python",
+        "topics": [
+          "ccpa",
+          "cli",
+          "data-brokers",
+          "data-deletion",
+          "gdpr"
+        ]
+      },
+      "tldr_bullets": [
+        "Free script sends opt-out requests to data brokers",
+        "Automates deletion requests under GDPR, CCPA, LGPD",
+        "Open-source Python CLI with MCP server support"
+      ],
+      "tags": [
+        "Security",
+        "Python",
+        "CLI"
+      ],
+      "difficulty": "beginner",
+      "score": 97.93,
+      "published_at": "2026-11-26T17:53:07Z"
     },
     {
       "id": "gh:1461522454",
@@ -3335,6 +4631,38 @@
       "difficulty": "advanced",
       "score": 91.4,
       "published_at": "2026-11-02T01:29:01Z"
+    },
+    {
+      "id": "gh:1434897066",
+      "external_id": "gh:1434897066",
+      "source": "github",
+      "title": "Seagey/couch-tv",
+      "url": "https://github.com/Seagey/couch-tv",
+      "discussion_url": "https://github.com/Seagey/couch-tv",
+      "author": "Seagey",
+      "source_meta": {
+        "stars": 2196,
+        "forks": 336,
+        "language": "JavaScript",
+        "topics": [
+          "android-tv",
+          "claude-code",
+          "google-tv",
+          "home-screen"
+        ]
+      },
+      "tldr_bullets": [
+        "Couch TV replaces your Android TV home screen",
+        "Faster, nicer, and removes spyware",
+        "Open-source JavaScript project, 2.2k stars"
+      ],
+      "tags": [
+        "Frontend",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 80.2,
+      "published_at": "2026-10-26T20:28:54Z"
     },
     {
       "id": "gh:1432967563",
@@ -3462,6 +4790,39 @@
       "difficulty": "advanced",
       "score": 95.94,
       "published_at": "2026-10-06T22:17:02Z"
+    },
+    {
+      "id": "gh:1407944554",
+      "external_id": "gh:1407944554",
+      "source": "github",
+      "title": "grapedjuice/ytm-rs",
+      "url": "https://github.com/grapedjuice/ytm-rs",
+      "discussion_url": "https://github.com/grapedjuice/ytm-rs",
+      "author": "grapedjuice",
+      "source_meta": {
+        "stars": 6545,
+        "forks": 582,
+        "language": "Rust",
+        "topics": [
+          "cross-platform",
+          "desktop-app",
+          "discord-rich-presence",
+          "egui",
+          "electron-alternative"
+        ]
+      },
+      "tldr_bullets": [
+        "Fast native YouTube Music desktop app for Windows, macOS and Linux",
+        "Built in Rust with egui — no Electron",
+        "Synced karaoke lyrics, 30 themes, Discord Rich Presence"
+      ],
+      "tags": [
+        "Rust",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 91.58,
+      "published_at": "2026-10-06T21:39:16Z"
     },
     {
       "id": "gh:1403446451",
@@ -3756,6 +5117,39 @@
       "published_at": "2026-09-01T18:23:38Z"
     },
     {
+      "id": "gh:1333175049",
+      "external_id": "gh:1333175049",
+      "source": "github",
+      "title": "awesome-dsh-plugin/awesome-dsh-plugin",
+      "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
+      "discussion_url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
+      "author": "awesome-dsh-plugin",
+      "source_meta": {
+        "stars": 27146,
+        "forks": 12710,
+        "language": "JavaScript",
+        "topics": [
+          "awesome",
+          "awesome-list",
+          "deepseek-harness",
+          "dsh",
+          "dsh-plugin"
+        ]
+      },
+      "tldr_bullets": [
+        "Curated list of plugins for DeepSeek Harness (dsh)",
+        "Awesome-list collecting community dsh extensions",
+        "27k stars — a fast-growing plugin ecosystem"
+      ],
+      "tags": [
+        "AI/ML",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 100.0,
+      "published_at": "2026-08-13T13:55:31Z"
+    },
+    {
       "id": "gh:1332781509",
       "external_id": "gh:1332781509",
       "source": "github",
@@ -3918,6 +5312,40 @@
       "difficulty": "intermediate",
       "score": 89.83,
       "published_at": "2026-07-16T21:21:54Z"
+    },
+    {
+      "id": "gh:1291255325",
+      "external_id": "gh:1291255325",
+      "source": "github",
+      "title": "zenbu-labs/terminal-browser",
+      "url": "https://github.com/zenbu-labs/terminal-browser",
+      "discussion_url": "https://github.com/zenbu-labs/terminal-browser",
+      "author": "zenbu-labs",
+      "source_meta": {
+        "stars": 5501,
+        "forks": 294,
+        "language": "Rust",
+        "topics": [
+          "browser",
+          "claude-code",
+          "claude-code-plugin",
+          "claude-skills",
+          "cli"
+        ]
+      },
+      "tldr_bullets": [
+        "A real web browser that runs inside your terminal",
+        "Built for coding-agent workflows like Claude Code and Codex",
+        "Rust CLI with 5.5k stars"
+      ],
+      "tags": [
+        "CLI",
+        "Rust",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 89.77,
+      "published_at": "2026-07-06T16:31:11Z"
     },
     {
       "id": "gh:1284174979",
@@ -4208,6 +5636,40 @@
       "difficulty": "beginner",
       "score": 89.41,
       "published_at": "2026-05-07T08:41:45Z"
+    },
+    {
+      "id": "gh:1230933500",
+      "external_id": "gh:1230933500",
+      "source": "github",
+      "title": "lightseekorg/tokenspeed",
+      "url": "https://github.com/lightseekorg/tokenspeed",
+      "discussion_url": "https://github.com/lightseekorg/tokenspeed",
+      "author": "lightseekorg",
+      "source_meta": {
+        "stars": 3142,
+        "forks": 468,
+        "language": "Python",
+        "topics": [
+          "b200",
+          "b300",
+          "blackwell",
+          "deepseek",
+          "gb200"
+        ]
+      },
+      "tldr_bullets": [
+        "TokenSpeed: a speed-of-light LLM inference engine",
+        "Targets Blackwell GPUs (B200/B300, GB200/GB300)",
+        "Built for models like DeepSeek and GLM"
+      ],
+      "tags": [
+        "AI/ML",
+        "Hardware",
+        "Python"
+      ],
+      "difficulty": "advanced",
+      "score": 83.94,
+      "published_at": "2026-05-06T13:13:21Z"
     },
     {
       "id": "gh:1219087723",
@@ -4666,6 +6128,39 @@
       "published_at": "2026-02-13T12:38:31Z"
     },
     {
+      "id": "gh:1154123797",
+      "external_id": "gh:1154123797",
+      "source": "github",
+      "title": "ZeroLu/awesome-seedance",
+      "url": "https://github.com/ZeroLu/awesome-seedance",
+      "discussion_url": "https://github.com/ZeroLu/awesome-seedance",
+      "author": "ZeroLu",
+      "source_meta": {
+        "stars": 2949,
+        "forks": 333,
+        "language": "Shell",
+        "topics": [
+          "ai",
+          "how-to-use",
+          "prompt-engineering",
+          "prompts",
+          "seedance"
+        ]
+      },
+      "tldr_bullets": [
+        "Curated collection of high-fidelity Seedance 2.0 prompts and resources",
+        "Covers cinematic film, anime, UGC, social and ads",
+        "Includes Seedance API guides and video-generation workflows"
+      ],
+      "tags": [
+        "AI/ML",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 83.28,
+      "published_at": "2026-02-10T03:17:40Z"
+    },
+    {
       "id": "gh:1153130349",
       "external_id": "gh:1153130349",
       "source": "github",
@@ -4818,6 +6313,39 @@
       "published_at": "2025-12-23T14:04:45Z"
     },
     {
+      "id": "gh:1117891044",
+      "external_id": "gh:1117891044",
+      "source": "github",
+      "title": "TableProApp/TablePro",
+      "url": "https://github.com/TableProApp/TablePro",
+      "discussion_url": "https://github.com/TableProApp/TablePro",
+      "author": "TableProApp",
+      "source_meta": {
+        "stars": 6692,
+        "forks": 464,
+        "language": "Swift",
+        "topics": [
+          "clickhouse",
+          "database",
+          "database-client",
+          "database-gui",
+          "duckdb"
+        ]
+      },
+      "tldr_bullets": [
+        "TablePro is a free native database client",
+        "Runs on macOS, Windows, Linux, iPhone and iPad",
+        "Supports ClickHouse, DuckDB and more, open source"
+      ],
+      "tags": [
+        "Databases",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 91.81,
+      "published_at": "2025-12-17T01:01:38Z"
+    },
+    {
       "id": "gh:1113573066",
       "external_id": "gh:1113573066",
       "source": "github",
@@ -4884,6 +6412,39 @@
       "difficulty": "intermediate",
       "score": 100.0,
       "published_at": "2025-11-24T10:16:47Z"
+    },
+    {
+      "id": "gh:1100903148",
+      "external_id": "gh:1100903148",
+      "source": "github",
+      "title": "theMackabu/ant",
+      "url": "https://github.com/theMackabu/ant",
+      "discussion_url": "https://github.com/theMackabu/ant",
+      "author": "theMackabu",
+      "source_meta": {
+        "stars": 1352,
+        "forks": 36,
+        "language": "C",
+        "topics": [
+          "ant",
+          "antjs",
+          "engine",
+          "javascript",
+          "nodejs"
+        ]
+      },
+      "tldr_bullets": [
+        "A tiny JavaScript runtime written in C",
+        "Portable, engine-focused alternative in the Node.js space",
+        "1.3k stars; 'JavaScript for ants, big ambitions'"
+      ],
+      "tags": [
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 75.15,
+      "published_at": "2025-11-20T23:17:01Z"
     },
     {
       "id": "gh:1079825753",
@@ -5157,6 +6718,34 @@
       "published_at": "2025-06-06T12:55:02Z"
     },
     {
+      "id": "gh:975734319",
+      "external_id": "gh:975734319",
+      "source": "github",
+      "title": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "discussion_url": "https://github.com/anomalyco/opencode",
+      "author": "anomalyco",
+      "source_meta": {
+        "stars": 236407,
+        "forks": 32706,
+        "language": "Rust",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "OpenCode: the open-source coding agent, trending again",
+        "Terminal-first agent for writing and editing code with LLMs",
+        "236k stars in Rust — one of the biggest dev tools on GitHub"
+      ],
+      "tags": [
+        "AI/ML",
+        "CLI",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2025-04-30T20:08:00Z"
+    },
+    {
       "id": "gh:929868765",
       "external_id": "gh:929868765",
       "source": "github",
@@ -5256,6 +6845,40 @@
       "difficulty": "intermediate",
       "score": 85.22,
       "published_at": "2024-12-22T21:55:55Z"
+    },
+    {
+      "id": "gh:900550981",
+      "external_id": "gh:900550981",
+      "source": "github",
+      "title": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "discussion_url": "https://github.com/fastrepl/anarlog",
+      "author": "fastrepl",
+      "source_meta": {
+        "stars": 14514,
+        "forks": 1068,
+        "language": "Rust",
+        "topics": [
+          "ai-notetaker",
+          "byok",
+          "gpui",
+          "local-first",
+          "mcp"
+        ]
+      },
+      "tldr_bullets": [
+        "Open-source, local-first AI notepad for private meetings",
+        "Bot-free, stores notes in local SQLite, bring your own API key",
+        "Native Rust/GPUI alternative to Granola"
+      ],
+      "tags": [
+        "AI/ML",
+        "Rust",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 99.88,
+      "published_at": "2024-12-09T02:51:21Z"
     },
     {
       "id": "gh:839037098",
@@ -5458,6 +7081,107 @@
       "difficulty": "intermediate",
       "score": 80.63,
       "published_at": "2024-04-30T01:49:56Z"
+    },
+    {
+      "id": "gh:793375104",
+      "external_id": "gh:793375104",
+      "source": "github",
+      "title": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "discussion_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "author": "Shubhamsaboo",
+      "source_meta": {
+        "stars": 149405,
+        "forks": 22059,
+        "language": "Python",
+        "topics": [
+          "agents",
+          "llms",
+          "python",
+          "rag"
+        ]
+      },
+      "tldr_bullets": [
+        "100+ free, open-source AI agent, agent-skill and RAG app examples",
+        "Python collection covering agents, LLMs and retrieval patterns",
+        "149k stars — a go-to starter library for LLM app ideas"
+      ],
+      "tags": [
+        "AI/ML",
+        "Python",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 100.0,
+      "published_at": "2024-04-29T05:30:25Z"
+    },
+    {
+      "id": "gh:776121034",
+      "external_id": "gh:776121034",
+      "source": "github",
+      "title": "BasedHardware/omi",
+      "url": "https://github.com/BasedHardware/omi",
+      "discussion_url": "https://github.com/BasedHardware/omi",
+      "author": "BasedHardware",
+      "source_meta": {
+        "stars": 14252,
+        "forks": 2770,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "app",
+          "bci",
+          "c",
+          "flutter"
+        ]
+      },
+      "tldr_bullets": [
+        "Omi is AI that sees your screen and hears conversations",
+        "It tells you what to do next, wearable-style",
+        "Open-source Python project with BCI topics, 14k stars"
+      ],
+      "tags": [
+        "AI/ML",
+        "Python",
+        "Hardware"
+      ],
+      "difficulty": "intermediate",
+      "score": 99.69,
+      "published_at": "2024-03-22T18:12:25Z"
+    },
+    {
+      "id": "gh:772408997",
+      "external_id": "gh:772408997",
+      "source": "github",
+      "title": "DemonDamon/AgenticX",
+      "url": "https://github.com/DemonDamon/AgenticX",
+      "discussion_url": "https://github.com/DemonDamon/AgenticX",
+      "author": "DemonDamon",
+      "source_meta": {
+        "stars": 1503,
+        "forks": 152,
+        "language": "Python",
+        "topics": [
+          "agent-framework",
+          "agentic-workflows",
+          "ai-agent",
+          "ai-orchestration",
+          "chatbot"
+        ]
+      },
+      "tldr_bullets": [
+        "AgenticX: a unified, production-ready AI agent stack",
+        "Python runtime, desktop app and enterprise pieces in one SDK",
+        "15+ LLM providers, MCP hub, memory, sandbox and IM gateway"
+      ],
+      "tags": [
+        "AI/ML",
+        "Python",
+        "Architecture"
+      ],
+      "difficulty": "intermediate",
+      "score": 76.25,
+      "published_at": "2024-03-15T06:11:32Z"
     },
     {
       "id": "gh:741450201",
@@ -5783,6 +7507,40 @@
       "published_at": "2023-03-24T16:25:01Z"
     },
     {
+      "id": "gh:614765452",
+      "external_id": "gh:614765452",
+      "source": "github",
+      "title": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "discussion_url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "author": "Significant-Gravitas",
+      "source_meta": {
+        "stars": 188743,
+        "forks": 45749,
+        "language": "Python",
+        "topics": [
+          "agentic-ai",
+          "agentic-workflow",
+          "agents",
+          "ai",
+          "ai-agent-builder"
+        ]
+      },
+      "tldr_bullets": [
+        "AutoGPT gives you a team of AI experts for work tasks",
+        "Covers research, content, sales and operations workflows",
+        "Managed platform or self-host with your own models"
+      ],
+      "tags": [
+        "AI/ML",
+        "Python",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2023-03-16T09:21:07Z"
+    },
+    {
       "id": "gh:610335145",
       "external_id": "gh:610335145",
       "source": "github",
@@ -5815,6 +7573,40 @@
       "difficulty": "intermediate",
       "score": 84.2,
       "published_at": "2023-03-06T15:09:55Z"
+    },
+    {
+      "id": "gh:607441698",
+      "external_id": "gh:607441698",
+      "source": "github",
+      "title": "lancedb/lancedb",
+      "url": "https://github.com/lancedb/lancedb",
+      "discussion_url": "https://github.com/lancedb/lancedb",
+      "author": "lancedb",
+      "source_meta": {
+        "stars": 12146,
+        "forks": 1314,
+        "language": "Rust",
+        "topics": [
+          "approximate-nearest-neighbor-search",
+          "image-search",
+          "nearest-neighbor-search",
+          "recommender-system",
+          "search-engine"
+        ]
+      },
+      "tldr_bullets": [
+        "LanceDB: embedded retrieval library for multimodal AI",
+        "Vector search for text, image and recommender workloads",
+        "Developer-friendly OSS — search more, manage less"
+      ],
+      "tags": [
+        "Databases",
+        "AI/ML",
+        "Rust"
+      ],
+      "difficulty": "intermediate",
+      "score": 98.03,
+      "published_at": "2023-02-28T01:15:17Z"
     },
     {
       "id": "gh:586920414",
@@ -6004,6 +7796,39 @@
       "published_at": "2022-07-27T16:09:54Z"
     },
     {
+      "id": "gh:515138981",
+      "external_id": "gh:515138981",
+      "source": "github",
+      "title": "VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy",
+      "url": "https://github.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy",
+      "discussion_url": "https://github.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy",
+      "author": "VPN-Subcription-Links",
+      "source_meta": {
+        "stars": 5947,
+        "forks": 437,
+        "language": "Python",
+        "topics": [
+          "clash",
+          "clash-for-windows",
+          "clashx",
+          "clashx-pro",
+          "free"
+        ]
+      },
+      "tldr_bullets": [
+        "Collection of free ClashX and V2Ray proxy subscription links",
+        "Includes tutorials for Clash and V2Ray clients",
+        "5.9k stars; check nodes carefully before trusting them"
+      ],
+      "tags": [
+        "Security",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 90.58,
+      "published_at": "2022-07-18T10:34:45Z"
+    },
+    {
       "id": "gh:511691380",
       "external_id": "gh:511691380",
       "source": "github",
@@ -6066,6 +7891,34 @@
       "difficulty": "beginner",
       "score": 83.9,
       "published_at": "2022-03-02T05:56:19Z"
+    },
+    {
+      "id": "gh:457006774",
+      "external_id": "gh:457006774",
+      "source": "github",
+      "title": "CVEProject/cvelistV5",
+      "url": "https://github.com/CVEProject/cvelistV5",
+      "discussion_url": "https://github.com/CVEProject/cvelistV5",
+      "author": "CVEProject",
+      "source_meta": {
+        "stars": 3453,
+        "forks": 688,
+        "language": "Unknown",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "Official CVE List cache in CVE JSON 5 format",
+        "Machine-readable vulnerability data for security tooling",
+        "3.4k stars; a staple feed for scanners and dashboards"
+      ],
+      "tags": [
+        "Security",
+        "Databases",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 84.92,
+      "published_at": "2022-02-08T16:11:00Z"
     },
     {
       "id": "gh:450143450",
@@ -6295,6 +8148,40 @@
       "published_at": "2020-05-08T14:18:27Z"
     },
     {
+      "id": "gh:221981891",
+      "external_id": "gh:221981891",
+      "source": "github",
+      "title": "microsoft/playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "discussion_url": "https://github.com/microsoft/playwright",
+      "author": "microsoft",
+      "source_meta": {
+        "stars": 103513,
+        "forks": 7322,
+        "language": "TypeScript",
+        "topics": [
+          "automation",
+          "chrome",
+          "chromium",
+          "e2e-testing",
+          "electron"
+        ]
+      },
+      "tldr_bullets": [
+        "Playwright tests Chromium, Firefox and WebKit with one API",
+        "Microsoft's TypeScript framework for web testing and automation",
+        "103k stars — the default choice for reliable end-to-end tests"
+      ],
+      "tags": [
+        "Web",
+        "TypeScript",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2019-11-15T18:32:42Z"
+    },
+    {
       "id": "gh:210029529",
       "external_id": "gh:210029529",
       "source": "github",
@@ -6355,6 +8242,40 @@
       "difficulty": "beginner",
       "score": 97.45,
       "published_at": "2019-07-16T22:21:48Z"
+    },
+    {
+      "id": "gh:193215554",
+      "external_id": "gh:193215554",
+      "source": "github",
+      "title": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "discussion_url": "https://github.com/n8n-io/n8n",
+      "author": "n8n-io",
+      "source_meta": {
+        "stars": 215651,
+        "forks": 62004,
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "apis",
+          "automation",
+          "cli",
+          "data-flow"
+        ]
+      },
+      "tldr_bullets": [
+        "n8n is fair-code workflow automation with native AI",
+        "Visual building plus custom code, 400+ integrations",
+        "Self-host or cloud; 215k stars on GitHub"
+      ],
+      "tags": [
+        "AI/ML",
+        "TypeScript",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2019-06-22T09:24:21Z"
     },
     {
       "id": "gh:172680589",
@@ -6647,6 +8568,74 @@
       "difficulty": "beginner",
       "score": 89.14,
       "published_at": "2017-09-13T18:27:25Z"
+    },
+    {
+      "id": "gh:101479803",
+      "external_id": "gh:101479803",
+      "source": "github",
+      "title": "debops/debops",
+      "url": "https://github.com/debops/debops",
+      "discussion_url": "https://github.com/debops/debops",
+      "author": "debops",
+      "source_meta": {
+        "stars": 1434,
+        "forks": 374,
+        "language": "Python",
+        "topics": [
+          "ansible",
+          "ansible-controller",
+          "data-center",
+          "debian",
+          "debops"
+        ]
+      },
+      "tldr_bullets": [
+        "Debian-based data center in a box, driven by Ansible",
+        "Covers PKI, GitLab CI and service playbooks out of the box",
+        "Long-running project for self-hosted infrastructure"
+      ],
+      "tags": [
+        "DevOps",
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 75.76,
+      "published_at": "2017-08-26T10:46:25Z"
+    },
+    {
+      "id": "gh:97062850",
+      "external_id": "gh:97062850",
+      "source": "github",
+      "title": "glideapps/quicktype",
+      "url": "https://github.com/glideapps/quicktype",
+      "discussion_url": "https://github.com/glideapps/quicktype",
+      "author": "glideapps",
+      "source_meta": {
+        "stars": 13924,
+        "forks": 1199,
+        "language": "TypeScript",
+        "topics": [
+          "cplusplus",
+          "csharp",
+          "elm",
+          "golang",
+          "graphql"
+        ]
+      },
+      "tldr_bullets": [
+        "Generates types and converters from JSON, JSON Schema and GraphQL",
+        "Targets many languages including TypeScript, Go, C++ and C#",
+        "13.9k stars; handy for taming messy API payloads"
+      ],
+      "tags": [
+        "TypeScript",
+        "Open Source",
+        "Backend"
+      ],
+      "difficulty": "intermediate",
+      "score": 99.45,
+      "published_at": "2017-07-13T00:22:50Z"
     },
     {
       "id": "gh:88535378",

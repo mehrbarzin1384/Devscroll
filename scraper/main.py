@@ -22,9 +22,10 @@ Summarized file format (either shape is accepted)::
 
     {"items": [{"external_id": "gh:123", "source": "github", ...,
                 "summary": {"tldr_bullets": ["...", "...", "..."],
+                            "tldr_bullets_fa": ["...", "...", "..."],
                             "tags": ["Python"], "difficulty": "beginner"}}]}
 
-or the same objects with ``tldr_bullets`` / ``tags`` / ``difficulty``
+or the same objects with ``tldr_bullets`` / ``tldr_bullets_fa`` / ``tags`` / ``difficulty``
 at the top level instead of nested under ``summary``.
 """
 
@@ -142,6 +143,14 @@ class ItemSummary(BaseModel):
         min_length=3,
         max_length=3,
     )
+    tldr_bullets_fa: list[str] = Field(
+        description=(
+            "Exactly 3 Persian (Farsi) TL;DR bullets mirroring tldr_bullets: "
+            "natural Persian, keep technical terms/names in English where natural."
+        ),
+        min_length=3,
+        max_length=3,
+    )
     tags: list[str] = Field(
         description=(
             f"1 to 3 standardized engineering tags chosen ONLY from: "
@@ -164,13 +173,20 @@ class ItemSummary(BaseModel):
             )
         return tags
 
-    @field_validator("tldr_bullets")
+    @field_validator("tldr_bullets", "tldr_bullets_fa")
     @classmethod
     def _bullets_must_be_nonempty(cls, bullets: list[str]) -> list[str]:
         cleaned = [b.strip() for b in bullets]
         if any(not b for b in cleaned):
             raise ValueError("tldr_bullets must not contain empty strings")
         return cleaned
+
+    @field_validator("tldr_bullets_fa")
+    @classmethod
+    def _fa_must_be_persian(cls, bullets: list[str]) -> list[str]:
+        if not any(any("\u0600" <= ch <= "\u06ff" for ch in b) for b in bullets):
+            raise ValueError("tldr_bullets_fa must be written in Persian")
+        return bullets
 
 
 class SummarizedItem(BaseModel):
@@ -193,6 +209,7 @@ class SummarizedItem(BaseModel):
         if "summary" not in data:
             data["summary"] = {
                 "tldr_bullets": data.pop("tldr_bullets", None),
+                "tldr_bullets_fa": data.pop("tldr_bullets_fa", None),
                 "tags": data.pop("tags", None),
                 "difficulty": data.pop("difficulty", None),
             }
@@ -210,6 +227,7 @@ class SummarizedItem(BaseModel):
             "author": self.author,
             "source_meta": self.source_meta,
             "tldr_bullets": self.summary.tldr_bullets,
+            "tldr_bullets_fa": self.summary.tldr_bullets_fa,
             "tags": self.summary.tags,
             "difficulty": self.summary.difficulty,
             "score": self.score,
@@ -694,8 +712,10 @@ def cmd_fetch(args: argparse.Namespace) -> int:
         "summarize_first_n": min(args.max_summaries, len(pending)),
         "total_pending": len(pending),
         "instructions": (
-            "Summarize the first summarize_first_n items: exactly 3 TL;DR "
-            "bullets, 1-3 tags from ALLOWED_TAGS, one difficulty. Save as "
+            "Summarize the first summarize_first_n items: exactly 3 English "
+            "TL;DR bullets (tldr_bullets) AND exactly 3 Persian TL;DR bullets "
+            "(tldr_bullets_fa, natural Persian, tech terms kept), 1-3 tags "
+            "from ALLOWED_TAGS, one difficulty. Save as "
             "summarized.json, then run: python scraper/main.py publish "
             "--input summarized.json"
         ),
