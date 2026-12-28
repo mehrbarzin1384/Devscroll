@@ -1,6 +1,95 @@
 {
-  "generated_at": "2026-12-28T09:39:11.970442+00:00",
+  "generated_at": "2026-12-28T10:23:53.829003+00:00",
   "items": [
+    {
+      "id": "hn:51084326",
+      "external_id": "hn:51084326",
+      "source": "hackernews",
+      "title": "US Has Attacked Cuba",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "discussion_url": "https://news.ycombinator.com/item?id=51084326",
+      "author": "illidan1000",
+      "source_meta": {
+        "points": 74,
+        "comments": 20
+      },
+      "tldr_bullets": [
+        "'US Has Attacked Cuba' — live NYT coverage linked on HN",
+        "74 points, 20 comments",
+        "Breaking-news thread; details still developing"
+      ],
+      "tldr_bullets_fa": [
+        "«آمریکا به کوبا حمله کرده»؛ پوشش زندهٔ NYT در HN",
+        "۷۴ امتیاز و ۲۰ کامنت",
+        "خبر در حال توسعه؛ جزئیات هنوز کامل نیست"
+      ],
+      "tags": [
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 59.33,
+      "published_at": "2026-12-28T09:09:05+00:00"
+    },
+    {
+      "id": "hn:51084032",
+      "external_id": "hn:51084032",
+      "source": "hackernews",
+      "title": "Joining Thinking Machines",
+      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "discussion_url": "https://news.ycombinator.com/item?id=51084032",
+      "author": "gwgundersen",
+      "source_meta": {
+        "points": 33,
+        "comments": 7
+      },
+      "tldr_bullets": [
+        "'Joining Thinking Machines' — a personal announcement post",
+        "33 points on HN",
+        "Why the author is joining the AI lab"
+      ],
+      "tldr_bullets_fa": [
+        "«پیوستن به Thinking Machines»؛ پست اعلام شخصی",
+        "۳۳ امتیاز در HN",
+        "چرا نویسنده به این آزمایشگاه AI می‌پیوندد"
+      ],
+      "tags": [
+        "AI/ML",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 47.04,
+      "published_at": "2026-12-28T08:42:48+00:00"
+    },
+    {
+      "id": "hn:51083908",
+      "external_id": "hn:51083908",
+      "source": "hackernews",
+      "title": "Playing Chess with Astra and Fable",
+      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51083908",
+      "author": "NigelTufnel",
+      "source_meta": {
+        "points": 42,
+        "comments": 18
+      },
+      "tldr_bullets": [
+        "Playing Chess with Astra and Fable",
+        "42 points, 18 comments on HN",
+        "A playful experiment pitting named systems over the board"
+      ],
+      "tldr_bullets_fa": [
+        "بازی شطرنج با Astra و Fable",
+        "۴۲ امتیاز و ۱۸ کامنت در HN",
+        "آزمایشی بازیگوشانه روی صفحهٔ شطرنج"
+      ],
+      "tags": [
+        "AI/ML",
+        "Algorithms"
+      ],
+      "difficulty": "intermediate",
+      "score": 52.7,
+      "published_at": "2026-12-28T08:31:20+00:00"
+    },
     {
       "id": "hn:51083345",
       "external_id": "hn:51083345",
@@ -6180,6 +6269,45 @@
       "published_at": "2026-08-11T08:57:04Z"
     },
     {
+      "id": "gh:1310791404",
+      "external_id": "gh:1310791404",
+      "source": "github",
+      "title": "BytePioneer-AI/codex-host",
+      "url": "https://github.com/BytePioneer-AI/codex-host",
+      "discussion_url": "https://github.com/BytePioneer-AI/codex-host",
+      "author": "BytePioneer-AI",
+      "source_meta": {
+        "stars": 4550,
+        "forks": 486,
+        "language": "TypeScript",
+        "topics": [
+          "agent-orchestration",
+          "ai-coding",
+          "antigravity",
+          "claude-code",
+          "codex"
+        ]
+      },
+      "tldr_bullets": [
+        "codex-host is a Codex-grade GUI for multi-agent coding",
+        "Cross-harness delegation, multi-agent group chats, cross-machine collaboration",
+        "4.6k stars; orchestrates Claude Code, Codex and Antigravity style agents"
+      ],
+      "tldr_bullets_fa": [
+        "codex-host یک GUI در سطح Codex برای کدنویسی multi-agent است",
+        "واگذاری بین harnessها، چت گروهی چند agent و همکاری بین ماشین‌ها",
+        "۴٫۶ هزار ستاره؛ agentهایی مثل Claude Code و Codex را هماهنگ می‌کند"
+      ],
+      "tags": [
+        "AI/ML",
+        "CLI",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 87.79,
+      "published_at": "2026-07-24T08:06:43Z"
+    },
+    {
       "id": "gh:1309102418",
       "external_id": "gh:1309102418",
       "source": "github",
@@ -8870,131 +8998,6 @@
       "difficulty": "intermediate",
       "score": 100.0,
       "published_at": "2022-12-07T08:48:02Z"
-    },
-    {
-      "id": "gh:560574903",
-      "external_id": "gh:560574903",
-      "source": "github",
-      "title": "zapplyjobs/New-Grad-Jobs-2027",
-      "url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
-      "discussion_url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
-      "author": "zapplyjobs",
-      "source_meta": {
-        "stars": 1598,
-        "forks": 74,
-        "language": "HTML",
-        "topics": [
-          "2027",
-          "applications",
-          "college",
-          "early-career",
-          "fulltime"
-        ]
-      },
-      "tldr_bullets": [
-        "Tracks 2027 entry-level and new-grad jobs",
-        "Covers tech, finance, healthcare and more, mostly US roles",
-        "Lists internships, full-time roles and interview resources"
-      ],
-      "tags": [
-        "Career"
-      ],
-      "difficulty": "beginner",
-      "score": 76.89,
-      "published_at": "2022-11-01T19:50:22Z"
-    },
-    {
-      "id": "gh:548171339",
-      "external_id": "gh:548171339",
-      "source": "github",
-      "title": "timschneeb/awesome-shizuku",
-      "url": "https://github.com/timschneeb/awesome-shizuku",
-      "discussion_url": "https://github.com/timschneeb/awesome-shizuku",
-      "author": "timschneeb",
-      "source_meta": {
-        "stars": 11400,
-        "forks": 375,
-        "language": "Python",
-        "topics": [
-          "adb",
-          "android",
-          "android-mods",
-          "no-root",
-          "rootless"
-        ]
-      },
-      "tldr_bullets": [
-        "Curated list of Android apps using Shizuku",
-        "Shizuku grants system APIs without root via ADB",
-        "Handy catalogue for rootless Android power users"
-      ],
-      "tags": [
-        "Open Source",
-        "Systems"
-      ],
-      "difficulty": "beginner",
-      "score": 97.37,
-      "published_at": "2022-10-09T03:24:23Z"
-    },
-    {
-      "id": "gh:518527624",
-      "external_id": "gh:518527624",
-      "source": "github",
-      "title": "ripaojiedian/freenode",
-      "url": "https://github.com/ripaojiedian/freenode",
-      "discussion_url": "https://github.com/ripaojiedian/freenode",
-      "author": "ripaojiedian",
-      "source_meta": {
-        "stars": 2495,
-        "forks": 122,
-        "language": "Unknown",
-        "topics": []
-      },
-      "tldr_bullets": [
-        "Collection of free proxy and VPN node subscriptions",
-        "Covers SS, VMess, VLESS, Trojan, Clash formats",
-        "Unvetted third-party nodes carry privacy risks"
-      ],
-      "tags": [
-        "Security",
-        "DevOps"
-      ],
-      "difficulty": "beginner",
-      "score": 81.53,
-      "published_at": "2022-07-27T16:09:54Z"
-    },
-    {
-      "id": "gh:515138981",
-      "external_id": "gh:515138981",
-      "source": "github",
-      "title": "VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy",
-      "url": "https://github.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy",
-      "discussion_url": "https://github.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy",
-      "author": "VPN-Subcription-Links",
-      "source_meta": {
-        "stars": 5947,
-        "forks": 437,
-        "language": "Python",
-        "topics": [
-          "clash",
-          "clash-for-windows",
-          "clashx",
-          "clashx-pro",
-          "free"
-        ]
-      },
-      "tldr_bullets": [
-        "Collection of free ClashX and V2Ray proxy subscription links",
-        "Includes tutorials for Clash and V2Ray clients",
-        "5.9k stars; check nodes carefully before trusting them"
-      ],
-      "tags": [
-        "Security",
-        "Open Source"
-      ],
-      "difficulty": "beginner",
-      "score": 90.58,
-      "published_at": "2022-07-18T10:34:45Z"
     }
   ]
 }
