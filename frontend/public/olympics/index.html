@@ -207,6 +207,7 @@ function render(L){
   const sb=document.getElementById('submitBtn');
   if(sb&&!submitted)sb.onclick=()=>{
     state.submitted[L.date]=new Date().toISOString();save();
+    try{if(tg&&tg.sendData)tg.sendData(JSON.stringify({type:'grading_submission',date:L.date,done:Object.keys(state.done),notes:state.notes,xp:xpEarned}))}catch(e){}
     if(tg&&tg.HapticFeedback)tg.HapticFeedback.notificationOccurred('success');
     render(L);
   };
