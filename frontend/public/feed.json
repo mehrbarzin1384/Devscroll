@@ -1,6 +1,187 @@
 {
-  "generated_at": "2026-12-28T12:26:07.024317+00:00",
+  "generated_at": "2026-12-28T16:23:09.420797+00:00",
   "items": [
+    {
+      "id": "hn:51089303",
+      "external_id": "hn:51089303",
+      "source": "hackernews",
+      "title": "Magic the Gathering and D&D staff have unionized",
+      "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+      "discussion_url": "https://news.ycombinator.com/item?id=51089303",
+      "author": "hackthemack",
+      "source_meta": {
+        "points": 26,
+        "comments": 3
+      },
+      "tldr_bullets": [
+        "Magic: The Gathering and D&D staff have unionized",
+        "A landslide union victory, per Wargamer",
+        "26 points on HN"
+      ],
+      "tldr_bullets_fa": [
+        "کارکنان Magic: The Gathering و D&D اتحادیه تشکیل دادند",
+        "پیروزی قاطع اتحادیه، به گفتهٔ Wargamer",
+        "۲۶ امتیاز در HN"
+      ],
+      "tags": [
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 42.03,
+      "published_at": "2026-12-28T15:43:25+00:00"
+    },
+    {
+      "id": "hn:51087429",
+      "external_id": "hn:51087429",
+      "source": "hackernews",
+      "title": "OpenSSH 10.7 Released",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=51087429",
+      "author": "hellcow",
+      "source_meta": {
+        "points": 251,
+        "comments": 45
+      },
+      "tldr_bullets": [
+        "OpenSSH 10.7 has been released",
+        "251 points and 45 comments on HN",
+        "Check the release notes before upgrading"
+      ],
+      "tldr_bullets_fa": [
+        "OpenSSH 10.7 منتشر شد",
+        "۲۵۱ امتیاز و ۴۵ کامنت در HN",
+        "قبل از ارتقا release noteها را ببینید"
+      ],
+      "tags": [
+        "Security",
+        "Systems"
+      ],
+      "difficulty": "intermediate",
+      "score": 75.74,
+      "published_at": "2026-12-28T13:41:43+00:00"
+    },
+    {
+      "id": "hn:51086990",
+      "external_id": "hn:51086990",
+      "source": "hackernews",
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51086990",
+      "author": "ersinesen",
+      "source_meta": {
+        "points": 105,
+        "comments": 10
+      },
+      "tldr_bullets": [
+        "A SpaceX Odyssey: hacking the Starlink user terminal",
+        "A CCC congress talk",
+        "105 points on HN"
+      ],
+      "tldr_bullets_fa": [
+        "ادیسهٔ SpaceX: هک کردن ترمینال کاربری Starlink",
+        "سخنرانی کنگرهٔ CCC",
+        "۱۰۵ امتیاز در HN"
+      ],
+      "tags": [
+        "Hardware",
+        "Security",
+        "Systems"
+      ],
+      "difficulty": "advanced",
+      "score": 60.99,
+      "published_at": "2026-12-28T13:07:00+00:00"
+    },
+    {
+      "id": "hn:51086720",
+      "external_id": "hn:51086720",
+      "source": "hackernews",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51086720",
+      "author": "tiangolo",
+      "source_meta": {
+        "points": 80,
+        "comments": 22
+      },
+      "tldr_bullets": [
+        "FastAPI now supports MCP, powered by FastMCP",
+        "Official tutorial published",
+        "Expose your API to AI agents via MCP"
+      ],
+      "tldr_bullets_fa": [
+        "FastAPI حالا با FastMCP از MCP پشتیبانی می‌کند",
+        "آموزش رسمی منتشر شده",
+        "API خود را از طریق MCP در اختیار ایجنت‌های AI بگذارید"
+      ],
+      "tags": [
+        "Backend",
+        "Python",
+        "AI/ML"
+      ],
+      "difficulty": "intermediate",
+      "score": 60.51,
+      "published_at": "2026-12-28T12:43:26+00:00"
+    },
+    {
+      "id": "hn:51086663",
+      "external_id": "hn:51086663",
+      "source": "hackernews",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51086663",
+      "author": "djbonka",
+      "source_meta": {
+        "points": 250,
+        "comments": 125
+      },
+      "tldr_bullets": [
+        "SomebodyGPT flips the script: humans replace AI",
+        "250 points and 125 comments on HN",
+        "A playful take on the AI-assistant model"
+      ],
+      "tldr_bullets_fa": [
+        "SomebodyGPT ماجرا را برعکس می‌کند: انسان‌ها جای AI را می‌گیرند",
+        "۲۵۰ امتیاز و ۱۲۵ کامنت در HN",
+        "نگاهی شوخ‌طبعانه به مدل دستیار AI"
+      ],
+      "tags": [
+        "AI/ML",
+        "Web"
+      ],
+      "difficulty": "beginner",
+      "score": 79.19,
+      "published_at": "2026-12-28T12:39:41+00:00"
+    },
+    {
+      "id": "hn:51086611",
+      "external_id": "hn:51086611",
+      "source": "hackernews",
+      "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "discussion_url": "https://news.ycombinator.com/item?id=51086611",
+      "author": "helsinkiandrew",
+      "source_meta": {
+        "points": 644,
+        "comments": 176
+      },
+      "tldr_bullets": [
+        "A viral claim: Anthropic is stealing researchers' work and banning accounts",
+        "644 points and 176 comments on HN",
+        "A heated debate on researcher access and trust"
+      ],
+      "tldr_bullets_fa": [
+        "ادعای پربازدید: Anthropic کار پژوهشگران را می‌دزدد و حساب‌هایشان را می‌بندد",
+        "۶۴۴ امتیاز و ۱۷۶ کامنت در HN",
+        "بحث داغی دربارهٔ دسترسی پژوهشگران و اعتماد"
+      ],
+      "tags": [
+        "AI/ML",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 91.03,
+      "published_at": "2026-12-28T12:36:17+00:00"
+    },
     {
       "id": "hn:51085572",
       "external_id": "hn:51085572",
@@ -32,6 +213,36 @@
       "published_at": "2026-12-28T11:09:37+00:00"
     },
     {
+      "id": "hn:51085553",
+      "external_id": "hn:51085553",
+      "source": "hackernews",
+      "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=51085553",
+      "author": "hannob",
+      "source_meta": {
+        "points": 136,
+        "comments": 14
+      },
+      "tldr_bullets": [
+        "Insecure RSA keys found in China's passport-issuing certificates",
+        "136 points on HN",
+        "A certificate-security cautionary tale"
+      ],
+      "tldr_bullets_fa": [
+        "کلیدهای RSA ناامن در گواهی‌های صدور پاسپورت چین پیدا شد",
+        "۱۳۶ امتیاز در HN",
+        "هشداری دربارهٔ امنیت گواهی‌ها"
+      ],
+      "tags": [
+        "Security",
+        "Research"
+      ],
+      "difficulty": "advanced",
+      "score": 64.96,
+      "published_at": "2026-12-28T11:07:42+00:00"
+    },
+    {
       "id": "hn:51085372",
       "external_id": "hn:51085372",
       "source": "hackernews",
@@ -59,6 +270,37 @@
       "difficulty": "beginner",
       "score": 73.32,
       "published_at": "2026-12-28T10:49:57+00:00"
+    },
+    {
+      "id": "hn:51085152",
+      "external_id": "hn:51085152",
+      "source": "hackernews",
+      "title": "Exploring CPU Caches",
+      "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51085152",
+      "author": "dalvrosa",
+      "source_meta": {
+        "points": 40,
+        "comments": 7
+      },
+      "tldr_bullets": [
+        "Exploring CPU caches, a deep-dive post",
+        "40 points on HN",
+        "How cache levels shape performance"
+      ],
+      "tldr_bullets_fa": [
+        "کاوش در کش‌های CPU، پستی عمیق",
+        "۴۰ امتیاز در HN",
+        "سطوح کش چطور کارایی را شکل می‌دهند"
+      ],
+      "tags": [
+        "Hardware",
+        "Systems",
+        "Architecture"
+      ],
+      "difficulty": "advanced",
+      "score": 49.16,
+      "published_at": "2026-12-28T10:30:31+00:00"
     },
     {
       "id": "hn:51084462",
@@ -1448,6 +1690,45 @@
       ]
     },
     {
+      "id": "gh:1511970976",
+      "external_id": "gh:1511970976",
+      "source": "github",
+      "title": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "discussion_url": "https://github.com/everettjf/PocketNT",
+      "author": "everettjf",
+      "source_meta": {
+        "stars": 1621,
+        "forks": 116,
+        "language": "C++",
+        "topics": [
+          "android",
+          "arm64",
+          "compatibility-layer",
+          "direct3d",
+          "emulation"
+        ]
+      },
+      "tldr_bullets": [
+        "PocketNT runs Windows programs on Android without a VM",
+        "ARM64 natively; x64/x86 via Windows' own translator",
+        "A user-mode NT kernel, in C++"
+      ],
+      "tldr_bullets_fa": [
+        "PocketNT برنامه‌های ویندوز را بدون VM روی Android اجرا می‌کند",
+        "ARM64 به‌صورت native؛ x64/x86 با مترجم خود ویندوز",
+        "یک کرنل NT در user-mode، با C++"
+      ],
+      "tags": [
+        "Systems",
+        "Hardware",
+        "Architecture"
+      ],
+      "difficulty": "advanced",
+      "score": 77.04,
+      "published_at": "2026-12-26T01:02:34Z"
+    },
+    {
       "id": "hn:51055742",
       "external_id": "hn:51055742",
       "source": "hackernews",
@@ -1728,6 +2009,37 @@
         "با Blood نوشته شده و در C پیاده‌سازی شده",
         "کمی بعد از انتشار به ۲٫۵ هزار ستاره رسید"
       ]
+    },
+    {
+      "id": "hn:51054311",
+      "external_id": "hn:51054311",
+      "source": "hackernews",
+      "title": "Fsend – Computer-to-computer file transfer",
+      "url": "https://github.com/polius/fsend",
+      "discussion_url": "https://news.ycombinator.com/item?id=51054311",
+      "author": "rickcarlino",
+      "source_meta": {
+        "points": 43,
+        "comments": 30
+      },
+      "tldr_bullets": [
+        "Fsend: computer-to-computer file transfer",
+        "43 points and 30 comments on HN",
+        "A simple tool for sending files directly"
+      ],
+      "tldr_bullets_fa": [
+        "Fsend: انتقال فایل کامپیوتر به کامپیوتر",
+        "۴۳ امتیاز و ۳۰ کامنت در HN",
+        "ابزاری ساده برای فرستادن مستقیم فایل"
+      ],
+      "tags": [
+        "CLI",
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 54.66,
+      "published_at": "2026-12-25T21:47:00+00:00"
     },
     {
       "id": "hn:51054158",
@@ -3432,6 +3744,36 @@
       "published_at": "2026-12-24T19:48:05+00:00"
     },
     {
+      "id": "hn:51041372",
+      "external_id": "hn:51041372",
+      "source": "hackernews",
+      "title": "Using Codex for echolocation on a Pixel 8",
+      "url": "https://corlin.io/echo-orbit",
+      "discussion_url": "https://news.ycombinator.com/item?id=51041372",
+      "author": "keithgroves",
+      "source_meta": {
+        "points": 68,
+        "comments": 16
+      },
+      "tldr_bullets": [
+        "Using Codex for echolocation on a Pixel 8",
+        "68 points on HN",
+        "An AI coding agent meets phone sensors"
+      ],
+      "tldr_bullets_fa": [
+        "استفاده از Codex برای echolocation روی Pixel 8",
+        "۶۸ امتیاز در HN",
+        "ایجنت کدنویسی AI در کنار حسگرهای گوشی"
+      ],
+      "tags": [
+        "AI/ML",
+        "Hardware"
+      ],
+      "difficulty": "advanced",
+      "score": 57.65,
+      "published_at": "2026-12-24T19:00:05+00:00"
+    },
+    {
       "id": "arxiv:2612.41425",
       "external_id": "arxiv:2612.41425",
       "source": "arxiv",
@@ -3797,6 +4139,36 @@
       "difficulty": "advanced",
       "score": 56.23,
       "published_at": "2026-12-24T13:12:45+00:00"
+    },
+    {
+      "id": "hn:51036649",
+      "external_id": "hn:51036649",
+      "source": "hackernews",
+      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=51036649",
+      "author": "droidjj",
+      "source_meta": {
+        "points": 45,
+        "comments": 20
+      },
+      "tldr_bullets": [
+        "AI found the flash of a nuclear test in a 1968 photo from space",
+        "NYT science report, 45 points on HN",
+        "Machine learning revisiting old imagery"
+      ],
+      "tldr_bullets_fa": [
+        "AI فلش یک آزمایش هسته‌ای را در عکس فضایی ۱۹۶۸ پیدا کرد",
+        "گزارش علمی NYT، ۴۵ امتیاز در HN",
+        "یادگیری ماشین سراغ تصاویر قدیمی می‌رود"
+      ],
+      "tags": [
+        "AI/ML",
+        "Research"
+      ],
+      "difficulty": "intermediate",
+      "score": 53.81,
+      "published_at": "2026-12-24T12:23:51+00:00"
     },
     {
       "id": "gh:1510069953",
@@ -4739,6 +5111,39 @@
       "difficulty": "beginner",
       "score": 82.4,
       "published_at": "2026-12-23T14:07:35Z"
+    },
+    {
+      "id": "gh:1508604490",
+      "external_id": "gh:1508604490",
+      "source": "github",
+      "title": "cihataykas/talktofit-3d-exercises",
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+      "discussion_url": "https://github.com/cihataykas/talktofit-3d-exercises",
+      "author": "cihataykas",
+      "source_meta": {
+        "stars": 1445,
+        "forks": 239,
+        "language": "Python",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "talktofit-3d-exercises: 680 exercises in 3D",
+        "Male and female body models",
+        "Players for web, iPhone and Android"
+      ],
+      "tldr_bullets_fa": [
+        "talktofit-3d-exercises: ۶۸۰ تمرین به‌صورت سه‌بعدی",
+        "مدل بدن زن و مرد",
+        "پخش‌کننده برای وب، iPhone و Android"
+      ],
+      "tags": [
+        "Web",
+        "Frontend",
+        "Python"
+      ],
+      "difficulty": "beginner",
+      "score": 75.84,
+      "published_at": "2026-12-23T12:08:43Z"
     },
     {
       "id": "hn:51021064",
@@ -6563,6 +6968,45 @@
       "published_at": "2026-07-22T17:49:34Z"
     },
     {
+      "id": "gh:1308631234",
+      "external_id": "gh:1308631234",
+      "source": "github",
+      "title": "e2e-inc/e2e",
+      "url": "https://github.com/e2e-inc/e2e",
+      "discussion_url": "https://github.com/e2e-inc/e2e",
+      "author": "e2e-inc",
+      "source_meta": {
+        "stars": 15423,
+        "forks": 916,
+        "language": "TypeScript",
+        "topics": [
+          "agentic-testing",
+          "ai-testing",
+          "automation-testing",
+          "e2e",
+          "e2e-testing"
+        ]
+      },
+      "tldr_bullets": [
+        "e2e is an open-source testing framework for web, mobile and desktop",
+        "Use precise locators, plain-language steps, or mix both in one test",
+        "TypeScript, 15k stars, with agentic/AI testing topics"
+      ],
+      "tldr_bullets_fa": [
+        "e2e یک فریم‌ورک تست متن‌باز برای وب، موبایل و دسکتاپ است",
+        "از locator دقیق، گام‌های زبان ساده، یا ترکیب هر دو در یک تست استفاده کنید",
+        "TypeScript با ۱۵ هزار ستاره و موضوعات تست agentic/AI"
+      ],
+      "tags": [
+        "Open Source",
+        "TypeScript",
+        "AI/ML"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2026-07-22T09:29:04Z"
+    },
+    {
       "id": "gh:1304469751",
       "external_id": "gh:1304469751",
       "source": "github",
@@ -7313,6 +7757,45 @@
       "published_at": "2026-03-20T08:41:59Z"
     },
     {
+      "id": "gh:1185223752",
+      "external_id": "gh:1185223752",
+      "source": "github",
+      "title": "leepokai/Codync",
+      "url": "https://github.com/leepokai/Codync",
+      "discussion_url": "https://github.com/leepokai/Codync",
+      "author": "leepokai",
+      "source_meta": {
+        "stars": 2828,
+        "forks": 312,
+        "language": "Rust",
+        "topics": [
+          "acp",
+          "agent-client-protocol",
+          "ai-agents",
+          "ai-assistant",
+          "claude"
+        ]
+      },
+      "tldr_bullets": [
+        "Codync: message 40+ AI coding agents as bots on your own computer",
+        "Claude Code, Codex, Gemini CLI, Cursor, Copilot and more",
+        "Agent-agnostic, bring your own subscription; built in Rust"
+      ],
+      "tldr_bullets_fa": [
+        "Codync: با بیش از ۴۰ ایجنت کدنویسی AI مثل بات روی کامپیوتر خودتان چت کنید",
+        "Claude Code، Codex، Gemini CLI، Cursor، Copilot و بیشتر",
+        "مستقل از ایجنت، با اشتراک خودتان؛ ساخته‌شده با Rust"
+      ],
+      "tags": [
+        "AI/ML",
+        "Rust",
+        "CLI"
+      ],
+      "difficulty": "intermediate",
+      "score": 82.84,
+      "published_at": "2026-03-18T11:11:05Z"
+    },
+    {
       "id": "gh:1183888342",
       "external_id": "gh:1183888342",
       "source": "github",
@@ -7733,6 +8216,45 @@
       "difficulty": "intermediate",
       "score": 81.15,
       "published_at": "2026-01-21T15:59:32Z"
+    },
+    {
+      "id": "gh:1136941149",
+      "external_id": "gh:1136941149",
+      "source": "github",
+      "title": "guohuiyuan/go-music-dl",
+      "url": "https://github.com/guohuiyuan/go-music-dl",
+      "discussion_url": "https://github.com/guohuiyuan/go-music-dl",
+      "author": "guohuiyuan",
+      "source_meta": {
+        "stars": 7861,
+        "forks": 744,
+        "language": "Go",
+        "topics": [
+          "ai-agent",
+          "apple-music",
+          "bilibili",
+          "cli",
+          "cross-platform"
+        ]
+      },
+      "tldr_bullets": [
+        "go-music-dl is a Go music search and download tool",
+        "CLI and web modes across 10+ Chinese music platforms",
+        "Multi-source concurrent search with lossless audio parsing"
+      ],
+      "tldr_bullets_fa": [
+        "go-music-dl ابزار جستجو و دانلود موسیقی با Go است",
+        "حالت CLI و وب روی بیش از ۱۰ پلتفرم موسیقی چینی",
+        "جستجوی هم‌زمان چندمنبعی با استخراج صدای lossless"
+      ],
+      "tags": [
+        "Go",
+        "CLI",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 93.49,
+      "published_at": "2026-01-18T16:29:10Z"
     },
     {
       "id": "gh:1131202426",
@@ -8196,6 +8718,45 @@
       "published_at": "2025-06-06T12:55:02Z"
     },
     {
+      "id": "gh:979560403",
+      "external_id": "gh:979560403",
+      "source": "github",
+      "title": "superplanehq/superplane",
+      "url": "https://github.com/superplanehq/superplane",
+      "discussion_url": "https://github.com/superplanehq/superplane",
+      "author": "superplanehq",
+      "source_meta": {
+        "stars": 10742,
+        "forks": 780,
+        "language": "Go",
+        "topics": [
+          "agent-orchestration",
+          "agentic-workflows",
+          "ai-agents",
+          "ai-coding",
+          "ai-software-engineering"
+        ]
+      },
+      "tldr_bullets": [
+        "SuperPlane is an open-source workflow engine",
+        "Built for agent orchestration and agentic workflows",
+        "A 'software factory' for AI-assisted engineering; Go, 10k stars"
+      ],
+      "tldr_bullets_fa": [
+        "SuperPlane یک موتور workflow متن‌باز است",
+        "برای orchestration ایجنت‌ها و workflowهای agentic ساخته شده",
+        "یک «کارخانهٔ نرم‌افزار» برای مهندسی با کمک AI؛ Go با ۱۰ هزار ستاره"
+      ],
+      "tags": [
+        "AI/ML",
+        "DevOps",
+        "Go"
+      ],
+      "difficulty": "advanced",
+      "score": 96.75,
+      "published_at": "2025-05-07T17:48:39Z"
+    },
+    {
       "id": "gh:975734319",
       "external_id": "gh:975734319",
       "source": "github",
@@ -8222,6 +8783,45 @@
       "difficulty": "intermediate",
       "score": 100.0,
       "published_at": "2025-04-30T20:08:00Z"
+    },
+    {
+      "id": "gh:962024783",
+      "external_id": "gh:962024783",
+      "source": "github",
+      "title": "snyk/agent-scan",
+      "url": "https://github.com/snyk/agent-scan",
+      "discussion_url": "https://github.com/snyk/agent-scan",
+      "author": "snyk",
+      "source_meta": {
+        "stars": 3404,
+        "forks": 327,
+        "language": "Python",
+        "topics": [
+          "agent",
+          "ai",
+          "mcp",
+          "modelcontextprotocol",
+          "security"
+        ]
+      },
+      "tldr_bullets": [
+        "agent-scan is Snyk's security scanner for AI agents",
+        "Covers MCP servers and agent skills",
+        "Python, 3.4k stars"
+      ],
+      "tldr_bullets_fa": [
+        "agent-scan اسکنر امنیتی Snyk برای ایجنت‌های AI است",
+        "سرورهای MCP و skillهای ایجنت را پوشش می‌دهد",
+        "Python با ۳٫۴ هزار ستاره"
+      ],
+      "tags": [
+        "Security",
+        "AI/ML",
+        "Python"
+      ],
+      "difficulty": "intermediate",
+      "score": 84.77,
+      "published_at": "2025-04-07T14:31:26Z"
     },
     {
       "id": "gh:929868765",
@@ -8391,603 +8991,6 @@
       "difficulty": "intermediate",
       "score": 100.0,
       "published_at": "2024-08-06T20:44:31Z"
-    },
-    {
-      "id": "gh:834615440",
-      "external_id": "gh:834615440",
-      "source": "github",
-      "title": "vanshb03/New-Grad-2027",
-      "url": "https://github.com/vanshb03/New-Grad-2027",
-      "discussion_url": "https://github.com/vanshb03/New-Grad-2027",
-      "author": "vanshb03",
-      "source_meta": {
-        "stars": 2725,
-        "forks": 69,
-        "language": "Unknown",
-        "topics": [
-          "2027",
-          "2027-graduates",
-          "college",
-          "full-time",
-          "full-time-jobs-canada"
-        ]
-      },
-      "tldr_bullets": [
-        "2026 and 2027 new-grad full-time roles",
-        "SWE, Quant and PM listings including Canada",
-        "Handy tracker for early-career job hunting"
-      ],
-      "tags": [
-        "Career"
-      ],
-      "difficulty": "beginner",
-      "score": 82.45,
-      "published_at": "2024-07-27T20:15:42Z"
-    },
-    {
-      "id": "gh:815813101",
-      "external_id": "gh:815813101",
-      "source": "github",
-      "title": "vladkens/macmon",
-      "url": "https://github.com/vladkens/macmon",
-      "discussion_url": "https://github.com/vladkens/macmon",
-      "author": "vladkens",
-      "source_meta": {
-        "stars": 2265,
-        "forks": 110,
-        "language": "Rust",
-        "topics": [
-          "apple-silicon",
-          "cli",
-          "cpu",
-          "cpu-monitoring",
-          "gpu"
-        ]
-      },
-      "tldr_bullets": [
-        "Real-time system monitor for Apple Silicon Macs",
-        "Rust TUI plus JSON and Prometheus metrics, no sudo",
-        "Tracks CPU and GPU from terminal or Grafana"
-      ],
-      "tags": [
-        "Rust",
-        "CLI",
-        "Systems"
-      ],
-      "difficulty": "intermediate",
-      "score": 80.53,
-      "published_at": "2024-06-16T08:34:34Z"
-    },
-    {
-      "id": "gh:799049436",
-      "external_id": "gh:799049436",
-      "source": "github",
-      "title": "gpustack/gpustack",
-      "url": "https://github.com/gpustack/gpustack",
-      "discussion_url": "https://github.com/gpustack/gpustack",
-      "author": "gpustack",
-      "source_meta": {
-        "stars": 6287,
-        "forks": 832,
-        "language": "Python",
-        "topics": [
-          "ascend",
-          "cuda",
-          "deepseek",
-          "distributed-inference",
-          "genai"
-        ]
-      },
-      "tldr_bullets": [
-        "GPU cluster manager for high-performance AI serving",
-        "Runs vLLM and SGLang with distributed inference",
-        "Offers on-demand SSH-accessible GPU instances"
-      ],
-      "tags": [
-        "AI/ML",
-        "DevOps",
-        "Python"
-      ],
-      "difficulty": "advanced",
-      "score": 91.16,
-      "published_at": "2024-05-11T03:41:58Z"
-    },
-    {
-      "id": "gh:795144462",
-      "external_id": "gh:795144462",
-      "source": "github",
-      "title": "CrossGL/crosstl",
-      "url": "https://github.com/CrossGL/crosstl",
-      "discussion_url": "https://github.com/CrossGL/crosstl",
-      "author": "CrossGL",
-      "source_meta": {
-        "stars": 2617,
-        "forks": 190,
-        "language": "Python",
-        "topics": [
-          "compiler",
-          "cuda",
-          "directx",
-          "glsl",
-          "gpu"
-        ]
-      },
-      "tldr_bullets": [
-        "Translates GPU shaders between major shading languages",
-        "Covers GLSL, HLSL, Metal, SPIR-V, CUDA and HIP",
-        "Uses CrossGL IR, including WGSL output"
-      ],
-      "tags": [
-        "Systems",
-        "Architecture",
-        "Open Source"
-      ],
-      "difficulty": "advanced",
-      "score": 82.03,
-      "published_at": "2024-05-02T17:08:27Z"
-    },
-    {
-      "id": "gh:793852040",
-      "external_id": "gh:793852040",
-      "source": "github",
-      "title": "bex-co/bex",
-      "url": "https://github.com/bex-co/bex",
-      "discussion_url": "https://github.com/bex-co/bex",
-      "author": "bex-co",
-      "source_meta": {
-        "stars": 2287,
-        "forks": 218,
-        "language": "Go",
-        "topics": [
-          "ai-agents",
-          "deploy",
-          "deploy-from-git",
-          "gitops",
-          "golang"
-        ]
-      },
-      "tldr_bullets": [
-        "bex is an open-source, AI-native alternative to Render",
-        "Git push to build to deploy on your own infrastructure",
-        "Agents are first-class users; supports GitOps and Kubernetes"
-      ],
-      "tags": [
-        "DevOps",
-        "Go",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 80.63,
-      "published_at": "2024-04-30T01:49:56Z"
-    },
-    {
-      "id": "gh:793375104",
-      "external_id": "gh:793375104",
-      "source": "github",
-      "title": "Shubhamsaboo/awesome-llm-apps",
-      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-      "discussion_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-      "author": "Shubhamsaboo",
-      "source_meta": {
-        "stars": 149405,
-        "forks": 22059,
-        "language": "Python",
-        "topics": [
-          "agents",
-          "llms",
-          "python",
-          "rag"
-        ]
-      },
-      "tldr_bullets": [
-        "100+ free, open-source AI agent, agent-skill and RAG app examples",
-        "Python collection covering agents, LLMs and retrieval patterns",
-        "149k stars — a go-to starter library for LLM app ideas"
-      ],
-      "tags": [
-        "AI/ML",
-        "Python",
-        "Open Source"
-      ],
-      "difficulty": "beginner",
-      "score": 100.0,
-      "published_at": "2024-04-29T05:30:25Z"
-    },
-    {
-      "id": "gh:776121034",
-      "external_id": "gh:776121034",
-      "source": "github",
-      "title": "BasedHardware/omi",
-      "url": "https://github.com/BasedHardware/omi",
-      "discussion_url": "https://github.com/BasedHardware/omi",
-      "author": "BasedHardware",
-      "source_meta": {
-        "stars": 14252,
-        "forks": 2770,
-        "language": "Python",
-        "topics": [
-          "ai",
-          "app",
-          "bci",
-          "c",
-          "flutter"
-        ]
-      },
-      "tldr_bullets": [
-        "Omi is AI that sees your screen and hears conversations",
-        "It tells you what to do next, wearable-style",
-        "Open-source Python project with BCI topics, 14k stars"
-      ],
-      "tags": [
-        "AI/ML",
-        "Python",
-        "Hardware"
-      ],
-      "difficulty": "intermediate",
-      "score": 99.69,
-      "published_at": "2024-03-22T18:12:25Z"
-    },
-    {
-      "id": "gh:772408997",
-      "external_id": "gh:772408997",
-      "source": "github",
-      "title": "DemonDamon/AgenticX",
-      "url": "https://github.com/DemonDamon/AgenticX",
-      "discussion_url": "https://github.com/DemonDamon/AgenticX",
-      "author": "DemonDamon",
-      "source_meta": {
-        "stars": 1503,
-        "forks": 152,
-        "language": "Python",
-        "topics": [
-          "agent-framework",
-          "agentic-workflows",
-          "ai-agent",
-          "ai-orchestration",
-          "chatbot"
-        ]
-      },
-      "tldr_bullets": [
-        "AgenticX: a unified, production-ready AI agent stack",
-        "Python runtime, desktop app and enterprise pieces in one SDK",
-        "15+ LLM providers, MCP hub, memory, sandbox and IM gateway"
-      ],
-      "tags": [
-        "AI/ML",
-        "Python",
-        "Architecture"
-      ],
-      "difficulty": "intermediate",
-      "score": 76.25,
-      "published_at": "2024-03-15T06:11:32Z"
-    },
-    {
-      "id": "gh:741450201",
-      "external_id": "gh:741450201",
-      "source": "github",
-      "title": "Marker-Inc-Korea/AutoRAG",
-      "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
-      "discussion_url": "https://github.com/Marker-Inc-Korea/AutoRAG",
-      "author": "Marker-Inc-Korea",
-      "source_meta": {
-        "stars": 6103,
-        "forks": 576,
-        "language": "TypeScript",
-        "topics": [
-          "agentic-rag",
-          "ai-agents",
-          "claude-code",
-          "document-parser",
-          "embeddings"
-        ]
-      },
-      "tldr_bullets": [
-        "AutoRAG does local RAG over your files, emails and chats",
-        "Fine-tunes small on-device models (LTR + Query-LoRA) to overfit to your data",
-        "Searches PDFs, Office/HWP, audio, Slack, Discord and coding sessions, no Docker"
-      ],
-      "tags": [
-        "AI/ML",
-        "TypeScript",
-        "Open Source"
-      ],
-      "difficulty": "advanced",
-      "score": 90.85,
-      "published_at": "2024-01-10T12:25:00Z"
-    },
-    {
-      "id": "gh:727073288",
-      "external_id": "gh:727073288",
-      "source": "github",
-      "title": "hujingguang/ChinaIPTV",
-      "url": "https://github.com/hujingguang/ChinaIPTV",
-      "discussion_url": "https://github.com/hujingguang/ChinaIPTV",
-      "author": "hujingguang",
-      "source_meta": {
-        "stars": 2208,
-        "forks": 250,
-        "language": "Unknown",
-        "topics": []
-      },
-      "tldr_bullets": [
-        "Live Chinese TV stream sources in m3u format",
-        "Kept updated in real time",
-        "2.2k stars on GitHub"
-      ],
-      "tags": [
-        "Open Source"
-      ],
-      "difficulty": "beginner",
-      "score": 80.26,
-      "published_at": "2023-12-04T05:59:48Z"
-    },
-    {
-      "id": "gh:725205304",
-      "external_id": "gh:725205304",
-      "source": "github",
-      "title": "unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "discussion_url": "https://github.com/unslothai/unsloth",
-      "author": "unslothai",
-      "source_meta": {
-        "stars": 85154,
-        "forks": 7995,
-        "language": "Python",
-        "topics": [
-          "agent",
-          "ai",
-          "chatgpt",
-          "deepseek",
-          "fine-tuning"
-        ]
-      },
-      "tldr_bullets": [
-        "Run and fine-tune LLMs and diffusion models locally",
-        "Supports GGUF, MLX, Qwen, DeepSeek, Gemma and FLUX",
-        "Popular Python toolkit for efficient local AI training"
-      ],
-      "tags": [
-        "AI/ML",
-        "Python",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 100.0,
-      "published_at": "2023-11-29T16:50:09Z"
-    },
-    {
-      "id": "gh:717989581",
-      "external_id": "gh:717989581",
-      "source": "github",
-      "title": "ymyuuu/IPDB",
-      "url": "https://github.com/ymyuuu/IPDB",
-      "discussion_url": "https://github.com/ymyuuu/IPDB",
-      "author": "ymyuuu",
-      "source_meta": {
-        "stars": 2657,
-        "forks": 793,
-        "language": "Unknown",
-        "topics": []
-      },
-      "tldr_bullets": [
-        "IPDB is a curated library of preferred Cloudflare reverse-proxy IPs",
-        "Helps pick faster Cloudflare edge IPs for proxy setups",
-        "Popular utility with 2.6k stars and many forks"
-      ],
-      "tags": [
-        "DevOps",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 82.19,
-      "published_at": "2023-11-13T06:02:16Z"
-    },
-    {
-      "id": "gh:689299900",
-      "external_id": "gh:689299900",
-      "source": "github",
-      "title": "langwatch/langwatch",
-      "url": "https://github.com/langwatch/langwatch",
-      "discussion_url": "https://github.com/langwatch/langwatch",
-      "author": "langwatch",
-      "source_meta": {
-        "stars": 5099,
-        "forks": 467,
-        "language": "TypeScript",
-        "topics": [
-          "agent-testing",
-          "ai",
-          "analytics",
-          "datasets",
-          "dspy"
-        ]
-      },
-      "tldr_bullets": [
-        "LangWatch adds observability and evals for AI agents",
-        "Trace, test, route and govern agents company-wide",
-        "Open-source platform for AI product teams"
-      ],
-      "tags": [
-        "AI/ML",
-        "DevOps",
-        "TypeScript"
-      ],
-      "difficulty": "intermediate",
-      "score": 88.98,
-      "published_at": "2023-09-09T11:33:18Z"
-    },
-    {
-      "id": "gh:687227685",
-      "external_id": "gh:687227685",
-      "source": "github",
-      "title": "perixtar/Tech-OA-Interview-Questions",
-      "url": "https://github.com/perixtar/Tech-OA-Interview-Questions",
-      "discussion_url": "https://github.com/perixtar/Tech-OA-Interview-Questions",
-      "author": "perixtar",
-      "source_meta": {
-        "stars": 7796,
-        "forks": 599,
-        "language": "Python",
-        "topics": [
-          "amazon",
-          "amazon-interview",
-          "amazon-interview-practice",
-          "amazon-interview-preparation",
-          "fulltime"
-        ]
-      },
-      "tldr_bullets": [
-        "Daily-updated list of tech company OA and interview questions",
-        "Collects problems from Amazon and other big tech firms in one place",
-        "Saves hunting across the internet during interview prep"
-      ],
-      "tags": [
-        "Career",
-        "Algorithms"
-      ],
-      "difficulty": "beginner",
-      "score": 93.41,
-      "published_at": "2023-09-04T23:34:24Z"
-    },
-    {
-      "id": "gh:675859069",
-      "external_id": "gh:675859069",
-      "source": "github",
-      "title": "IAHispano/Applio",
-      "url": "https://github.com/IAHispano/Applio",
-      "discussion_url": "https://github.com/IAHispano/Applio",
-      "author": "IAHispano",
-      "source_meta": {
-        "stars": 4236,
-        "forks": 674,
-        "language": "Python",
-        "topics": [
-          "ai",
-          "applio",
-          "pytorch",
-          "rvc",
-          "speech"
-        ]
-      },
-      "tldr_bullets": [
-        "Simple, high-quality voice conversion tool",
-        "Built on RVC and PyTorch for speech-to-speech",
-        "Focuses on ease of use and performance"
-      ],
-      "tags": [
-        "AI/ML",
-        "Python"
-      ],
-      "difficulty": "intermediate",
-      "score": 87.05,
-      "published_at": "2023-08-07T22:42:16Z"
-    },
-    {
-      "id": "gh:671269505",
-      "external_id": "gh:671269505",
-      "source": "github",
-      "title": "BerriAI/litellm",
-      "url": "https://github.com/BerriAI/litellm",
-      "discussion_url": "https://github.com/BerriAI/litellm",
-      "author": "BerriAI",
-      "source_meta": {
-        "stars": 65757,
-        "forks": 14377,
-        "language": "Python",
-        "topics": [
-          "ai-gateway",
-          "anthropic",
-          "azure-openai",
-          "bedrock",
-          "gateway"
-        ]
-      },
-      "tldr_bullets": [
-        "AI gateway calling 100+ LLM APIs in OpenAI format",
-        "Rust core with a Python SDK for speed",
-        "Cost tracking across Anthropic, Azure, Bedrock and more"
-      ],
-      "tags": [
-        "AI/ML",
-        "Python",
-        "Backend"
-      ],
-      "difficulty": "intermediate",
-      "score": 100.0,
-      "published_at": "2023-07-27T00:09:52Z"
-    },
-    {
-      "id": "gh:665848620",
-      "external_id": "gh:665848620",
-      "source": "github",
-      "title": "proxifly/free-proxy-list",
-      "url": "https://github.com/proxifly/free-proxy-list",
-      "discussion_url": "https://github.com/proxifly/free-proxy-list",
-      "author": "proxifly",
-      "source_meta": {
-        "stars": 7266,
-        "forks": 819,
-        "language": "Unknown",
-        "topics": [
-          "anonymity",
-          "free-proxy",
-          "free-proxy-list",
-          "http",
-          "http-proxy"
-        ]
-      },
-      "tldr_bullets": [
-        "Free HTTP, SOCKS4 and SOCKS5 proxy list",
-        "Updated every five minutes across 100+ countries",
-        "Includes rotating proxy API; verify trust before use"
-      ],
-      "tags": [
-        "Security",
-        "Backend",
-        "Open Source"
-      ],
-      "difficulty": "beginner",
-      "score": 92.67,
-      "published_at": "2023-07-13T06:26:22Z"
-    },
-    {
-      "id": "gh:633927609",
-      "external_id": "gh:633927609",
-      "source": "github",
-      "title": "promptfoo/promptfoo",
-      "url": "https://github.com/promptfoo/promptfoo",
-      "discussion_url": "https://github.com/promptfoo/promptfoo",
-      "author": "promptfoo",
-      "source_meta": {
-        "stars": 28941,
-        "forks": 3191,
-        "language": "TypeScript",
-        "topics": [
-          "ci",
-          "ci-cd",
-          "cicd",
-          "evaluation",
-          "evaluation-framework"
-        ]
-      },
-      "tldr_bullets": [
-        "promptfoo tests prompts, agents and RAG pipelines",
-        "Red-teaming and vulnerability scanning for AI apps",
-        "Declarative configs, CLI and CI/CD; used by OpenAI and Anthropic"
-      ],
-      "tldr_bullets_fa": [
-        "promptfoo پرامپت، agent و پایپ‌لاین RAG را تست می‌کند",
-        "Red-teaming و اسکن آسیب‌پذیری برای اپ‌های AI",
-        "کانفیگ declarative، CLI و CI/CD؛ مورد استفادهٔ OpenAI و Anthropic"
-      ],
-      "tags": [
-        "AI/ML",
-        "Security",
-        "DevOps"
-      ],
-      "difficulty": "intermediate",
-      "score": 100.0,
-      "published_at": "2023-04-28T15:48:49Z"
     }
   ]
 }
