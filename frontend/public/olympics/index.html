@@ -65,6 +65,9 @@ h2{font-size:16.5px;margin:0 0 6px;line-height:1.7}
 .week:last-child{border:0}
 .week b{font-size:14px}
 .week p{margin:4px 0 0;color:#a1a1aa;font-size:12.5px;line-height:1.9}
+.practice{border:1px dashed rgba(94,234,212,.4);border-radius:16px;padding:12px;margin-bottom:10px;background:rgba(45,212,191,.05)}
+.practice a{color:#5eead4;text-decoration:none;font-weight:800}
+.rating{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;border:1px solid rgba(94,234,212,.5);color:#5eead4;border-radius:99px;padding:2px 9px;white-space:nowrap}
 .loading{text-align:center;color:#a1a1aa;padding:40px 0;font-size:14px}
 </style>
 </head>
@@ -135,7 +138,7 @@ fetch('data/lessons.json?v='+Date.now(),{cache:'no-store'})
 function render(L){
   const dateFa=new Intl.DateTimeFormat('fa-IR',{timeZone:'Asia/Tehran',weekday:'long',day:'numeric',month:'long'}).format(new Date(L.date+'T12:00:00Z'));
   document.getElementById('dateline').textContent=dateFa+' • '+L.title+' • مجموع '+fa(L.total_minutes)+' دقیقه';
-  const allTasks=L.topics.flatMap(t=>t.tasks.map(x=>({...x,topic:t.id})));
+  const allTasks=L.topics.flatMap(t=>[...t.tasks,...(t.practice||[])].map(x=>({...x,topic:t.id})));
   const doneCount=allTasks.filter(t=>state.done[t.id]).length;
   const xpEarned=allTasks.filter(t=>state.done[t.id]).reduce((a,t)=>a+t.xp,0);
   const pct=allTasks.length?Math.round(doneCount/allTasks.length*100):0;
@@ -156,8 +159,10 @@ function render(L){
     +'</div></div>';
 
   L.topics.forEach(t=>{
-    const td=t.tasks.filter(x=>state.done[x.id]).length;
-    const txp=t.tasks.filter(x=>state.done[x.id]).reduce((a,x)=>a+x.xp,0);
+    const tAll=[...t.tasks,...(t.practice||[])];
+    const td=tAll.filter(x=>state.done[x.id]).length;
+    const txp=tAll.filter(x=>state.done[x.id]).reduce((a,x)=>a+x.xp,0);
+    const tTotalXp=t.xp+(t.practice||[]).reduce((a,x)=>a+x.xp,0);
     h+='<div class="card"><h2>'+t.icon+' '+t.title+'</h2><p class="goal">🎯 '+t.goal+'</p>'
       +'<div class="badges"><span class="badge">LVL '+t.level+'</span><span class="badge">'+txp+'/'+t.xp+' XP</span><span class="badge gray">⏱ '+fa(t.minutes)+' دقیقه</span><span class="badge gray">'+fa(td)+'/'+fa(t.tasks.length)+' تسک</span></div>'
       +'<div class="bar" style="margin:0 0 12px"><i style="width:'+(t.tasks.length?td/t.tasks.length*100:0)+'%"></i></div>'
@@ -171,6 +176,19 @@ function render(L){
         +'<div class="meta">📦 خروجی: <b>'+x.output+'</b><br>✅ معیار قبولی: <b>'+x.pass+'</b></div>'
         +'<textarea class="note" data-note="'+x.id+'" placeholder="✍️ شاهد/یادداشت: چه ساختی؟ لینک یا نتیجه؟ کجا گیر کردی؟">'+(state.notes[x.id]||'')+'</textarea></div>';
     });
+    if(t.practice&&t.practice.length){
+      h+='<h2 style="font-size:14.5px;margin-top:14px">🏋️ تمرین سکوها (Codeforces و…)</h2>'
+        +'<div class="newest" style="color:#a1a1aa;font-size:12.5px;margin-bottom:10px">XP بر اساس ریتینگ: ۸۰۰=۲۰ تا ۱۶۰۰=۸۰. شاهد = لینک سابمیشن Accepted. هر هفته سخت‌تر می‌شود تا تمرین اصلی روی همین سکوها باشد.</div>';
+      t.practice.forEach(x=>{
+        const done=!!state.done[x.id];
+        h+='<div class="practice task'+(done?' done':'')+'" style="margin-bottom:10px"><div class="trow" data-task="'+x.id+'"><div class="check">'+(done?'✓':'')+'</div>'
+          +'<div class="ttext"><a href="'+x.url+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">'+x.platform+' '+x.code+' — '+x.title+' ↗</a>'
+          +'<div style="color:#a1a1aa;font-size:12.5px">'+x.skill+'</div></div>'
+          +'<span class="rating">R '+fa(x.rating)+'</span><div class="xp">+'+x.xp+' XP</div></div>'
+          +'<div class="meta">📦 شاهد: <b>'+x.evidence+'</b><br>✅ معیار قبولی: <b>'+x.pass+'</b></div>'
+          +'<textarea class="note" data-note="'+x.id+'" placeholder="🔗 لینک سابمیشن Accepted یا توضیح تلاشت…">'+(state.notes[x.id]||'')+'</textarea></div>';
+      });
+    }
     h+='<h2 style="font-size:14px;margin-top:6px">📚 منابع</h2><div class="res">'
       +t.resources.map(r=>'<a href="'+r.url+'" target="_blank" rel="noopener">🔗 '+r.title+'</a>').join('')+'</div>';
     if(t.newest){
