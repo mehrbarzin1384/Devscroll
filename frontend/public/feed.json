@@ -1,6 +1,222 @@
 {
-  "generated_at": "2026-12-28T18:24:17.459300+00:00",
+  "generated_at": "2026-12-28T21:10:37.864951+00:00",
   "items": [
+    {
+      "id": "research:memtransistor-perspective-2026",
+      "external_id": "research:memtransistor-perspective-2026",
+      "source": "arxiv",
+      "title": "Memtransistors: a gate terminal turns memristors into brain-like synapses (2026)",
+      "url": "https://pubs.aip.org/aip/apm/article/14/2/020901/3378038/Memtransistor-for-bio-inspired-neuromorphic",
+      "discussion_url": null,
+      "author": "APL Materials perspective",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tldr_bullets": [
+        "Memtransistors add a gate terminal to resistive switching, so programming and readout can be controlled independently",
+        "Ion migration, charge trapping, ferroelectric switching and phase transitions all offer routes to synaptic behavior",
+        "The perspective maps 2D channels, scalable arrays and in-sensor computing toward stable, self-regulated learning"
+      ],
+      "tldr_bullets_fa": [
+        "memtransistorها یک ترمینال گیت به سوئیچینگ مقاومتی اضافه می‌کنند تا برنامه‌ریزی و خواندن مستقل کنترل شوند",
+        "مهاجرت یون، به‌دام‌افتادن بار، سوئیچینگ فروالکتریک و گذار فاز، همه راه‌هایی به رفتار سیناپسی‌اند",
+        "این مقالهٔ مروری کانال‌های دوبعدی، آرایه‌های مقیاس‌پذیر و محاسبات درون‌حسگر را به سوی یادگیری پایدار و خودتنظیم ترسیم می‌کند"
+      ],
+      "tags": [
+        "Research",
+        "Hardware",
+        "Neuroscience"
+      ],
+      "difficulty": "advanced",
+      "score": 97,
+      "published_at": "2026-12-28T21:10:37.864951+00:00"
+    },
+    {
+      "id": "research:organic-synaptic-memristor-2025",
+      "external_id": "research:organic-synaptic-memristor-2025",
+      "source": "arxiv",
+      "title": "An organic artificial synaptic memristor for neuromorphic computing (2025)",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352940725000472",
+      "discussion_url": null,
+      "author": "ScienceDirect / Organic Electronics",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tldr_bullets": [
+        "A flexible Ag/PMMA/SLE/Ti memristor uses cheap organic sodium lignosulfonate as its dielectric layer",
+        "It shows short-term plasticity, spike-number-dependent plasticity and long-term potentiation/depression",
+        "Conductance as synaptic weight reached about 91% accuracy on MNIST, aimed at wearable e-skin"
+      ],
+      "tldr_bullets_fa": [
+        "یک ممریستور انعطاف‌پذیر Ag/PMMA/SLE/Ti از مادهٔ آلی ارزان سدیم لیگنوسولفونات به‌عنوان لایهٔ دی‌الکتریک استفاده می‌کند",
+        "پلاستیسیتهٔ کوتاه‌مدت، پلاستیسیتهٔ وابسته به تعداد اسپایک و تقویت/تضعیف بلندمدت نشان می‌دهد",
+        "رسانایی به‌عنوان وزن سیناپسی روی MNIST به حدود ۹۱٪ دقت رسید؛ با هدف پوست الکترونیکی پوشیدنی"
+      ],
+      "tags": [
+        "Research",
+        "Hardware",
+        "Neuroscience"
+      ],
+      "difficulty": "advanced",
+      "score": 95,
+      "published_at": "2026-12-28T21:09:37.864951+00:00"
+    },
+    {
+      "id": "research:wireless-bmi-speech-2009",
+      "external_id": "research:wireless-bmi-speech-2009",
+      "source": "arxiv",
+      "title": "A wireless brain-machine interface for real-time speech synthesis (2009)",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0008218",
+      "discussion_url": null,
+      "author": "Guenther et al. / PLoS ONE",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tldr_bullets": [
+        "A classic 2009 study: a Neurotrophic Electrode in speech motor cortex drove a speech synthesizer wirelessly",
+        "A Kalman-filter decoder turned attempted-speech neural signals into synthesizer parameters within about 50 ms",
+        "With practice, vowel hit rate rose from 45% to 70% in a locked-in participant"
+      ],
+      "tldr_bullets_fa": [
+        "پژوهشی کلاسیک از ۲۰۰۹: الکترود نوروتروفیک در قشر حرکتی گفتار، بی‌سیم یک سینتی‌سایزر گفتار را راند",
+        "رمزگشای فیلتر کالمن سیگنال‌های عصبیِ تلاش برای گفتار را در حدود ۵۰ میلی‌ثانیه به پارامترهای سینتی‌سایزر تبدیل کرد",
+        "با تمرین، نرخ موفقیت واکه‌ها در شرکت‌کنندهٔ قفل‌شده از ۴۵٪ به ۷۰٪ رسید"
+      ],
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "difficulty": "intermediate",
+      "score": 96,
+      "published_at": "2026-12-28T21:08:37.864951+00:00"
+    },
+    {
+      "id": "hn:51093501",
+      "external_id": "hn:51093501",
+      "source": "hackernews",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51093501",
+      "author": "LawnGnome",
+      "source_meta": {
+        "points": 101,
+        "comments": 44
+      },
+      "tldr_bullets": [
+        "Linux man-pages are reportedly no longer maintained for lack of funding",
+        "The manuals every Linux user relies on depend on unpaid maintenance",
+        "A reminder that critical open-source docs need real funding, not just code"
+      ],
+      "tldr_bullets_fa": [
+        "گفته می‌شود man-pages لینوکس به‌خاطر نبود بودجه دیگر نگهداری نمی‌شوند",
+        "راهنماهایی که هر کاربر لینوکس به آن‌ها تکیه می‌کند به نگهداری بدون دستمزد وابسته‌اند",
+        "یادآوری اینکه مستندات حیاتی متن‌باز بودجهٔ واقعی می‌خواهند، نه فقط کد"
+      ],
+      "tags": [
+        "Open Source",
+        "Systems",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 65.45,
+      "published_at": "2026-12-28T20:16:25+00:00"
+    },
+    {
+      "id": "hn:51092981",
+      "external_id": "hn:51092981",
+      "source": "hackernews",
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51092981",
+      "author": "ChrisArchitect",
+      "source_meta": {
+        "points": 101,
+        "comments": 16
+      },
+      "tldr_bullets": [
+        "Public Domain Review previews what enters the public domain in 2027",
+        "Books, art and works whose copyright expires become free for everyone",
+        "A yearly ritual for archivists, creators and remixers"
+      ],
+      "tldr_bullets_fa": [
+        "Public Domain Review پیش‌نمایش می‌دهد چه چیزهایی در ۲۰۲۷ وارد مالکیت عمومی می‌شوند",
+        "کتاب‌ها، هنر و آثاری که کپی‌رایتشان تمام می‌شود برای همه آزاد می‌شوند",
+        "مراسمی سالانه برای آرشیودارها، سازندگان و ریمیکس‌کننده‌ها"
+      ],
+      "tags": [
+        "Open Source",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 62.07,
+      "published_at": "2026-12-28T19:39:32+00:00"
+    },
+    {
+      "id": "hn:51092939",
+      "external_id": "hn:51092939",
+      "source": "hackernews",
+      "title": "Mosquito biting preferences at a large music festival",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "discussion_url": "https://news.ycombinator.com/item?id=51092939",
+      "author": "bookofjoe",
+      "source_meta": {
+        "points": 29,
+        "comments": 20
+      },
+      "tldr_bullets": [
+        "A PLOS study of mosquito biting preferences at a large music festival",
+        "Who gets bitten at a festival, measured scientifically",
+        "Field epidemiology meets festival crowds: 29 points on HN"
+      ],
+      "tldr_bullets_fa": [
+        "پژوهش PLOS دربارهٔ ترجیح‌های گزش پشه در یک جشنوارهٔ بزرگ موسیقی",
+        "اینکه در جشنواره چه کسی گزیده می‌شود، به‌صورت علمی اندازه‌گیری شده",
+        "اپیدمیولوژی میدانی در دل جمعیت جشنواره: ۲۹ امتیاز در HN"
+      ],
+      "tags": [
+        "Research"
+      ],
+      "difficulty": "beginner",
+      "score": 48.98,
+      "published_at": "2026-12-28T19:36:56+00:00"
+    },
+    {
+      "id": "hn:51092820",
+      "external_id": "hn:51092820",
+      "source": "hackernews",
+      "title": "Tell HN: I am still not convinced",
+      "url": "https://news.ycombinator.com/item?id=51092820",
+      "discussion_url": "https://news.ycombinator.com/item?id=51092820",
+      "author": "Whazzzup",
+      "source_meta": {
+        "points": 178,
+        "comments": 149
+      },
+      "tldr_bullets": [
+        "A Tell HN arguing AI code output still is not that great",
+        "Humans cannot reason about all the code LLMs produce, the poster says",
+        "Not knowing your own codebase is not a sustainable business strategy"
+      ],
+      "tldr_bullets_fa": [
+        "یک Tell HN که می‌گوید خروجی کد AI هنوز آن‌قدرها خوب نیست",
+        "نویسنده می‌گوید انسان‌ها نمی‌توانند دربارهٔ همهٔ کد تولیدی LLMها استدلال کنند",
+        "نشناختن کدبیس خودتان استراتژی پایداری برای یک کسب‌وکار نیست"
+      ],
+      "tags": [
+        "AI/ML",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 75.98,
+      "published_at": "2026-12-28T19:28:44+00:00"
+    },
     {
       "id": "research:brainoware-organoid-2023",
       "external_id": "research:brainoware-organoid-2023",
@@ -96,6 +312,66 @@
       "difficulty": "intermediate",
       "score": 96,
       "published_at": "2026-12-28T18:22:17.459300+00:00"
+    },
+    {
+      "id": "hn:51091554",
+      "external_id": "hn:51091554",
+      "source": "hackernews",
+      "title": "Chemical from car tires might disrupt human brain cells and promote dementia",
+      "url": "https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51091554",
+      "author": "lonelyasacloud",
+      "source_meta": {
+        "points": 53,
+        "comments": 11
+      },
+      "tldr_bullets": [
+        "A common chemical from car tires may disrupt human brain cells",
+        "The study links it to processes that could promote dementia",
+        "PsyPost covers early research: intriguing, not yet proof of harm"
+      ],
+      "tldr_bullets_fa": [
+        "یک مادهٔ شیمیایی رایج از لاستیک خودرو شاید سلول‌های مغز انسان را مختل کند",
+        "پژوهش آن را به فرایندهایی پیوند می‌دهد که می‌توانند زوال عقل را تقویت کنند",
+        "PsyPost پژوهش اولیه را پوشش می‌دهد: جالب است، اما هنوز اثبات آسیب نیست"
+      ],
+      "tags": [
+        "Research",
+        "Neuroscience"
+      ],
+      "difficulty": "intermediate",
+      "score": 53.68,
+      "published_at": "2026-12-28T18:07:30+00:00"
+    },
+    {
+      "id": "hn:51091536",
+      "external_id": "hn:51091536",
+      "source": "hackernews",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51091536",
+      "author": "pluc",
+      "source_meta": {
+        "points": 92,
+        "comments": 17
+      },
+      "tldr_bullets": [
+        "Mistral AI disclosed a breach and asks users to rotate credentials",
+        "The warning targets Vibe sandbox users after the security incident",
+        "Rotate keys and tokens now if you used the affected service"
+      ],
+      "tldr_bullets_fa": [
+        "Mistral AI از یک رخنه خبر داد و از کاربران خواست اعتبارنامه‌ها را عوض کنند",
+        "هشدار متوجه کاربران سندباکس Vibe بعد از این حادثهٔ امنیتی است",
+        "اگر از سرویس آسیب‌دیده استفاده کرده‌اید، همین حالا کلیدها و توکن‌ها را عوض کنید"
+      ],
+      "tags": [
+        "Security",
+        "AI/ML"
+      ],
+      "difficulty": "intermediate",
+      "score": 61.22,
+      "published_at": "2026-12-28T18:06:20+00:00"
     },
     {
       "id": "research:transistor-salty-synapse-2026",
@@ -319,6 +595,36 @@
       "published_at": "2026-12-28T17:23:56.504534+00:00"
     },
     {
+      "id": "hn:51090522",
+      "external_id": "hn:51090522",
+      "source": "hackernews",
+      "title": "File descriptors with strings attached",
+      "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51090522",
+      "author": "chmaynard",
+      "source_meta": {
+        "points": 40,
+        "comments": 7
+      },
+      "tldr_bullets": [
+        "LWN looks at file descriptors with strings attached",
+        "A deep dive into a Linux kernel interface detail most devs never see",
+        "For systems programmers who live close to the syscall layer"
+      ],
+      "tldr_bullets_fa": [
+        "LWN به فایل‌دیسکریپتورهایی با رشته‌های چسبیده نگاه می‌کند",
+        "غواصی عمیق در جزئی از واسط کرنل لینوکس که بیشتر توسعه‌دهنده‌ها نمی‌بینند",
+        "برای برنامه‌نویس‌های سیستمی که نزدیک لایهٔ syscall زندگی می‌کنند"
+      ],
+      "tags": [
+        "Systems",
+        "Architecture"
+      ],
+      "difficulty": "advanced",
+      "score": 49.16,
+      "published_at": "2026-12-28T17:03:47+00:00"
+    },
+    {
       "id": "hn:51090466",
       "external_id": "hn:51090466",
       "source": "hackernews",
@@ -378,6 +684,36 @@
       "difficulty": "intermediate",
       "score": 72.23,
       "published_at": "2026-12-28T16:52:49+00:00"
+    },
+    {
+      "id": "hn:51090253",
+      "external_id": "hn:51090253",
+      "source": "hackernews",
+      "title": "Geoffrey Hinton wants open weights banned",
+      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+      "discussion_url": "https://news.ycombinator.com/item?id=51090253",
+      "author": "baddash",
+      "source_meta": {
+        "points": 192,
+        "comments": 280
+      },
+      "tldr_bullets": [
+        "Geoffrey Hinton argues open-weights AI models should be banned",
+        "The godfather of deep learning compares the risk to a coming AI Chernobyl",
+        "HN is split: 192 points and 280 comments on safety vs openness"
+      ],
+      "tldr_bullets_fa": [
+        "جفری هینتون می‌گوید مدل‌های AI با وزن‌های باز باید ممنوع شوند",
+        "پدرخواندهٔ یادگیری عمیق این خطر را به چرنوبیلِ هوش مصنوعی تشبیه می‌کند",
+        "HN دوپاره است: ۱۹۲ امتیاز و ۲۸۰ کامنت دربارهٔ ایمنی در برابر باز بودن"
+      ],
+      "tags": [
+        "AI/ML",
+        "Security"
+      ],
+      "difficulty": "intermediate",
+      "score": 79.01,
+      "published_at": "2026-12-28T16:47:41+00:00"
     },
     {
       "id": "hn:51089303",
@@ -827,6 +1163,35 @@
       "difficulty": "intermediate",
       "score": 52.7,
       "published_at": "2026-12-28T08:31:20+00:00"
+    },
+    {
+      "id": "hn:51083354",
+      "external_id": "hn:51083354",
+      "source": "hackernews",
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "discussion_url": "https://news.ycombinator.com/item?id=51083354",
+      "author": "flexie",
+      "source_meta": {
+        "points": 661,
+        "comments": 1669
+      },
+      "tldr_bullets": [
+        "AP reports the US launched airstrikes on Cuba, a major breaking-news story",
+        "The HN thread exploded: 661 points and over 1,600 comments",
+        "Links in the thread point to live coverage from Reuters, NYT and CNN"
+      ],
+      "tldr_bullets_fa": [
+        "AP گزارش می‌دهد آمریکا به کوبا حملهٔ هوایی کرده؛ خبری مهم و فوری",
+        "بحث HN منفجر شد: ۶۶۱ امتیاز و بیش از ۱۶۰۰ کامنت",
+        "لینک‌های بحث به پوشش زندهٔ Reuters و NYT و CNN اشاره می‌کنند"
+      ],
+      "tags": [
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 99.12,
+      "published_at": "2026-12-28T07:39:31+00:00"
     },
     {
       "id": "hn:51083345",
@@ -1492,6 +1857,36 @@
       "difficulty": "advanced",
       "score": 88.94,
       "published_at": "2026-12-27T10:13:54+00:00"
+    },
+    {
+      "id": "hn:51065739",
+      "external_id": "hn:51065739",
+      "source": "hackernews",
+      "title": "Biology won't fall to AI the way math did",
+      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=51065739",
+      "author": "riskcomplex",
+      "source_meta": {
+        "points": 33,
+        "comments": 74
+      },
+      "tldr_bullets": [
+        "An essay arguing biology will not fall to AI the way math did",
+        "Wet, messy experimental science resists clean formalization",
+        "74 comments debating where AI progress hits real-world friction"
+      ],
+      "tldr_bullets_fa": [
+        "مقاله‌ای که می‌گوید زیست‌شناسی مثل ریاضی به دست AI نمی‌افتد",
+        "علم تجربیِ خیس و شلوغ در برابر صورت‌بندی تمیز مقاومت می‌کند",
+        "۷۴ کامنت دربارهٔ اینکه پیشرفت AI کجا به اصطکاک دنیای واقعی می‌خورد"
+      ],
+      "tags": [
+        "AI/ML",
+        "Research"
+      ],
+      "difficulty": "intermediate",
+      "score": 54.82,
+      "published_at": "2026-12-26T19:49:28+00:00"
     },
     {
       "id": "gh:1512882431",
@@ -2286,6 +2681,36 @@
         "مقاوم کردن مدل‌ها در برابر تشعشع و شرایط سخت فضا",
         "۲۷ امتیاز در Hacker News"
       ]
+    },
+    {
+      "id": "hn:51055323",
+      "external_id": "hn:51055323",
+      "source": "hackernews",
+      "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+      "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51055323",
+      "author": "Kerrick",
+      "source_meta": {
+        "points": 42,
+        "comments": 6
+      },
+      "tldr_bullets": [
+        "Outfit: a portable Ruby that runs on computers and smartphones",
+        "A Show HN project for carrying Ruby anywhere without a big install",
+        "42 points from developers who like small, portable runtimes"
+      ],
+      "tldr_bullets_fa": [
+        "Outfit: روبیِ قابل‌حمل که روی کامپیوتر و گوشی هوشمند اجرا می‌شود",
+        "پروژهٔ Show HN برای بردن Ruby به همه‌جا بدون نصب سنگین",
+        "۴۲ امتیاز از توسعه‌دهنده‌هایی که ران‌تایم‌های کوچک و قابل‌حمل را دوست دارند"
+      ],
+      "tags": [
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 49.23,
+      "published_at": "2026-12-25T23:54:59+00:00"
     },
     {
       "id": "hn:51054983",
@@ -6590,6 +7015,45 @@
       "published_at": "2026-11-15T15:51:05Z"
     },
     {
+      "id": "gh:1457234559",
+      "external_id": "gh:1457234559",
+      "source": "github",
+      "title": "crafter-station/Muelle",
+      "url": "https://github.com/crafter-station/Muelle",
+      "discussion_url": "https://github.com/crafter-station/Muelle",
+      "author": "crafter-station",
+      "source_meta": {
+        "stars": 1990,
+        "forks": 174,
+        "language": "Rust",
+        "topics": [
+          "app-desktop",
+          "astro",
+          "macos-dock",
+          "macos-dock-for-windows",
+          "muelle"
+        ]
+      },
+      "tldr_bullets": [
+        "A lightweight macOS-style dock for Windows 11, written in Rust",
+        "Glass visuals, smooth magnification and the Genie minimize effect",
+        "Brings the Mac dock feel to Windows without heavy theming tools"
+      ],
+      "tldr_bullets_fa": [
+        "داک سبک به سبک macOS برای ویندوز ۱۱، نوشته‌شده با Rust",
+        "ظاهر شیشه‌ای، بزرگ‌نمایی نرم و افکت Genie هنگام کوچک‌کردن پنجره",
+        "حس داک مک را بدون ابزارهای سنگین تم‌سازی به ویندوز می‌آورد"
+      ],
+      "tags": [
+        "Rust",
+        "Frontend",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 79.18,
+      "published_at": "2026-11-14T00:21:28Z"
+    },
+    {
       "id": "gh:1451419767",
       "external_id": "gh:1451419767",
       "source": "github",
@@ -7384,6 +7848,44 @@
       "published_at": "2026-08-12T21:32:03Z"
     },
     {
+      "id": "gh:1331882604",
+      "external_id": "gh:1331882604",
+      "source": "github",
+      "title": "scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "discussion_url": "https://github.com/scenario-labs/skills",
+      "author": "scenario-labs",
+      "source_meta": {
+        "stars": 6174,
+        "forks": 564,
+        "language": "Python",
+        "topics": [
+          "3d-models",
+          "agent-skills",
+          "ai-agents",
+          "ai-art",
+          "blender"
+        ]
+      },
+      "tldr_bullets": [
+        "Agent skills for production-ready images, video, audio and 3D via Scenario MCP",
+        "Picks the right model, prices before spending, keeps characters and brands consistent",
+        "Expert teams also drive Blender, Maya, ZBrush, Unreal and Unity"
+      ],
+      "tldr_bullets_fa": [
+        "مهارت‌های عامل برای تصویر، ویدیو، صدا و سه‌بعدی آمادهٔ تولید از راه Scenario MCP",
+        "مدل درست را انتخاب می‌کند، قبل از خرج قیمت می‌دهد و شخصیت و برند را ثابت نگه می‌دارد",
+        "تیم‌های متخصص Blender و Maya و ZBrush و Unreal و Unity را هم هدایت می‌کنند"
+      ],
+      "tags": [
+        "AI/ML",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 90.98,
+      "published_at": "2026-08-12T10:08:49Z"
+    },
+    {
       "id": "gh:1330702515",
       "external_id": "gh:1330702515",
       "source": "github",
@@ -7830,6 +8332,39 @@
       "difficulty": "beginner",
       "score": 93.88,
       "published_at": "2026-05-25T01:35:04Z"
+    },
+    {
+      "id": "gh:1239996076",
+      "external_id": "gh:1239996076",
+      "source": "github",
+      "title": "vercel-labs/zerolang",
+      "url": "https://github.com/vercel-labs/zerolang",
+      "discussion_url": "https://github.com/vercel-labs/zerolang",
+      "author": "vercel-labs",
+      "source_meta": {
+        "stars": 6126,
+        "forks": 387,
+        "language": "TypeScript",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "Vercel Labs' toolchain for agent-written machine code",
+        "A new language/tooling bet aimed at code written by AI agents, not humans",
+        "Already 6k+ stars: worth watching how agent-first languages evolve"
+      ],
+      "tldr_bullets_fa": [
+        "زنجیره‌ابزار Vercel Labs برای کد ماشینیِ نوشته‌شده توسط عامل‌ها",
+        "شرط‌بندی تازه‌ای روی زبان و ابزار برای کدی که عامل‌های AI می‌نویسند، نه انسان‌ها",
+        "همین حالا بیش از ۶ هزار ستاره دارد؛ تکامل زبان‌های عامل‌محور را زیر نظر بگیرید"
+      ],
+      "tags": [
+        "AI/ML",
+        "Systems",
+        "TypeScript"
+      ],
+      "difficulty": "advanced",
+      "score": 90.89,
+      "published_at": "2026-05-15T16:55:16Z"
     },
     {
       "id": "gh:1235824690",
@@ -8423,561 +8958,6 @@
       "difficulty": "intermediate",
       "score": 100.0,
       "published_at": "2026-03-17T03:28:57Z"
-    },
-    {
-      "id": "gh:1179264259",
-      "external_id": "gh:1179264259",
-      "source": "github",
-      "title": "garrytan/gstack",
-      "url": "https://github.com/garrytan/gstack",
-      "discussion_url": "https://github.com/garrytan/gstack",
-      "author": "garrytan",
-      "source_meta": {
-        "stars": 145658,
-        "forks": 21517,
-        "language": "TypeScript",
-        "topics": [
-          "agent-skills",
-          "ai-agents",
-          "claude-code",
-          "code-review",
-          "codex"
-        ]
-      },
-      "tldr_bullets": [
-        "Guardrails for shipping agent-written code you can trust",
-        "Review, QA and destructive-command checks for Claude Code",
-        "PRs carry their own evidence for reviewers"
-      ],
-      "tags": [
-        "AI/ML",
-        "DevOps",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 100.0,
-      "published_at": "2026-03-11T21:22:45Z"
-    },
-    {
-      "id": "gh:1177402105",
-      "external_id": "gh:1177402105",
-      "source": "github",
-      "title": "heygen-com/hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "discussion_url": "https://github.com/heygen-com/hyperframes",
-      "author": "heygen-com",
-      "source_meta": {
-        "stars": 113721,
-        "forks": 10761,
-        "language": "TypeScript",
-        "topics": [
-          "agent-skills",
-          "ai",
-          "ai-agents",
-          "ai-video",
-          "ai-video-editor"
-        ]
-      },
-      "tldr_bullets": [
-        "Open-source AI video editor by HeyGen for editing and remaking footage",
-        "Works with Claude Code, Codex, or the HyperFrames Studio app",
-        "Write HTML and render MP4; built in TypeScript with 113k+ stars"
-      ],
-      "tags": [
-        "AI/ML",
-        "TypeScript",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 100.0,
-      "published_at": "2026-03-10T01:51:06Z"
-    },
-    {
-      "id": "gh:1174747993",
-      "external_id": "gh:1174747993",
-      "source": "github",
-      "title": "siddsachar/row-bot",
-      "url": "https://github.com/siddsachar/row-bot",
-      "discussion_url": "https://github.com/siddsachar/row-bot",
-      "author": "siddsachar",
-      "source_meta": {
-        "stars": 1702,
-        "forks": 214,
-        "language": "Python",
-        "topics": [
-          "ai-assistant",
-          "langchain",
-          "langchain-python",
-          "local-llm",
-          "ollama"
-        ]
-      },
-      "tldr_bullets": [
-        "Local-first AI assistant that works in your files and apps",
-        "Remembers context, runs workflows, asks before risky actions",
-        "Supports local models via Ollama or your existing AI plan"
-      ],
-      "tags": [
-        "AI/ML",
-        "Python",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 77.55,
-      "published_at": "2026-03-06T19:50:36Z"
-    },
-    {
-      "id": "gh:1170821064",
-      "external_id": "gh:1170821064",
-      "source": "github",
-      "title": "paperclipai/paperclip",
-      "url": "https://github.com/paperclipai/paperclip",
-      "discussion_url": "https://github.com/paperclipai/paperclip",
-      "author": "paperclipai",
-      "source_meta": {
-        "stars": 124134,
-        "forks": 20730,
-        "language": "TypeScript",
-        "topics": [
-          "acpx",
-          "agent-orchestration",
-          "agent-skills",
-          "agentic-ai",
-          "ai-agents"
-        ]
-      },
-      "tldr_bullets": [
-        "Open-source app for managing AI agents at work",
-        "Focuses on orchestration, skills and governance",
-        "Aimed at teams running many agents in production"
-      ],
-      "tags": [
-        "AI/ML",
-        "TypeScript",
-        "DevOps"
-      ],
-      "difficulty": "intermediate",
-      "score": 100.0,
-      "published_at": "2026-03-02T15:01:51Z"
-    },
-    {
-      "id": "gh:1170291083",
-      "external_id": "gh:1170291083",
-      "source": "github",
-      "title": "xingkongliang/skills-manager",
-      "url": "https://github.com/xingkongliang/skills-manager",
-      "discussion_url": "https://github.com/xingkongliang/skills-manager",
-      "author": "xingkongliang",
-      "source_meta": {
-        "stars": 8241,
-        "forks": 691,
-        "language": "Rust",
-        "topics": [
-          "agent-skills",
-          "agent-skills-manager",
-          "ai-agents",
-          "ai-coding",
-          "claude-code"
-        ]
-      },
-      "tldr_bullets": [
-        "Desktop app managing AI agent skills centrally",
-        "Syncs skills across 50+ coding tools including Claude Code",
-        "Tackles fragmentation as agent ecosystems multiply"
-      ],
-      "tags": [
-        "AI/ML",
-        "Rust",
-        "CLI"
-      ],
-      "difficulty": "beginner",
-      "score": 93.98,
-      "published_at": "2026-03-02T00:38:18Z"
-    },
-    {
-      "id": "gh:1167402829",
-      "external_id": "gh:1167402829",
-      "source": "github",
-      "title": "LingJingMaster/Shadowrocket-Rules",
-      "url": "https://github.com/LingJingMaster/Shadowrocket-Rules",
-      "discussion_url": "https://github.com/LingJingMaster/Shadowrocket-Rules",
-      "author": "LingJingMaster",
-      "source_meta": {
-        "stars": 1649,
-        "forks": 189,
-        "language": "Unknown",
-        "topics": []
-      },
-      "tldr_bullets": [
-        "Shadowrocket rules collection for proxy routing",
-        "1.6k stars despite minimal description",
-        "Handy reference for rule-based traffic splitting"
-      ],
-      "tags": [
-        "Security",
-        "DevOps"
-      ],
-      "difficulty": "beginner",
-      "score": 77.22,
-      "published_at": "2026-02-26T08:58:37Z"
-    },
-    {
-      "id": "gh:1162021647",
-      "external_id": "gh:1162021647",
-      "source": "github",
-      "title": "kenn-io/agentsview",
-      "url": "https://github.com/kenn-io/agentsview",
-      "discussion_url": "https://github.com/kenn-io/agentsview",
-      "author": "kenn-io",
-      "source_meta": {
-        "stars": 6791,
-        "forks": 662,
-        "language": "Go",
-        "topics": []
-      },
-      "tldr_bullets": [
-        "Local-first search and analytics over coding-agent sessions",
-        "Tracks token use across Claude Code, Codex, and 50+ other agents",
-        "Go tool for understanding where your agent budget goes"
-      ],
-      "tags": [
-        "AI/ML",
-        "Go",
-        "CLI"
-      ],
-      "difficulty": "intermediate",
-      "score": 91.97,
-      "published_at": "2026-02-19T19:33:24Z"
-    },
-    {
-      "id": "gh:1157102282",
-      "external_id": "gh:1157102282",
-      "source": "github",
-      "title": "cheaper-inference/OmniRoute",
-      "url": "https://github.com/cheaper-inference/OmniRoute",
-      "discussion_url": "https://github.com/cheaper-inference/OmniRoute",
-      "author": "cheaper-inference",
-      "source_meta": {
-        "stars": 96107,
-        "forks": 15385,
-        "language": "TypeScript",
-        "topics": [
-          "a2a",
-          "ai-agents",
-          "ai-gateway",
-          "anthropic",
-          "claude"
-        ]
-      },
-      "tldr_bullets": [
-        "One OpenAI-compatible endpoint routing to many LLM providers",
-        "Smart routing, quota fallback, caching and token compression",
-        "Claims large free-token pool across free models"
-      ],
-      "tags": [
-        "AI/ML",
-        "TypeScript",
-        "Backend"
-      ],
-      "difficulty": "intermediate",
-      "score": 100.0,
-      "published_at": "2026-02-13T12:38:31Z"
-    },
-    {
-      "id": "gh:1154123797",
-      "external_id": "gh:1154123797",
-      "source": "github",
-      "title": "ZeroLu/awesome-seedance",
-      "url": "https://github.com/ZeroLu/awesome-seedance",
-      "discussion_url": "https://github.com/ZeroLu/awesome-seedance",
-      "author": "ZeroLu",
-      "source_meta": {
-        "stars": 2949,
-        "forks": 333,
-        "language": "Shell",
-        "topics": [
-          "ai",
-          "how-to-use",
-          "prompt-engineering",
-          "prompts",
-          "seedance"
-        ]
-      },
-      "tldr_bullets": [
-        "Curated collection of high-fidelity Seedance 2.0 prompts and resources",
-        "Covers cinematic film, anime, UGC, social and ads",
-        "Includes Seedance API guides and video-generation workflows"
-      ],
-      "tags": [
-        "AI/ML",
-        "Open Source"
-      ],
-      "difficulty": "beginner",
-      "score": 83.28,
-      "published_at": "2026-02-10T03:17:40Z"
-    },
-    {
-      "id": "gh:1153130349",
-      "external_id": "gh:1153130349",
-      "source": "github",
-      "title": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "discussion_url": "https://github.com/pingdotgg/t3code",
-      "author": "pingdotgg",
-      "source_meta": {
-        "stars": 110702,
-        "forks": 18320,
-        "language": "TypeScript",
-        "topics": [
-          "agent-orchestration",
-          "agents",
-          "ai",
-          "chatgpt",
-          "claude"
-        ]
-      },
-      "tldr_bullets": [
-        "Control Claude Code, Codex and other coding agents remotely",
-        "Works from any computer or phone",
-        "Useful for supervising long agent sessions away from desk"
-      ],
-      "tags": [
-        "AI/ML",
-        "TypeScript",
-        "CLI"
-      ],
-      "difficulty": "intermediate",
-      "score": 100.0,
-      "published_at": "2026-02-08T23:46:22Z"
-    },
-    {
-      "id": "gh:1146193768",
-      "external_id": "gh:1146193768",
-      "source": "github",
-      "title": "callstack/agent-device",
-      "url": "https://github.com/callstack/agent-device",
-      "discussion_url": "https://github.com/callstack/agent-device",
-      "author": "callstack",
-      "source_meta": {
-        "stars": 5914,
-        "forks": 496,
-        "language": "TypeScript",
-        "topics": [
-          "adb",
-          "agentic-ai",
-          "agents",
-          "ai-agents",
-          "android-emulator"
-        ]
-      },
-      "tldr_bullets": [
-        "Open-source device layer that lets AI coding agents control real devices and simulators",
-        "CLI, MCP server and typed Node.js API for mobile, web, TV, wearables and desktop",
-        "Agents can test apps on actual hardware, locally or in the cloud"
-      ],
-      "tldr_bullets_fa": [
-        "لایهٔ متن‌باز دستگاه که به ایجنت‌های AI coding اجازهٔ کنترل دستگاه و شبیه‌ساز واقعی می‌دهد",
-        "CLI، سرور MCP و API تایپ‌دار Node.js برای موبایل، وب، TV، پوشیدنی و دسکتاپ",
-        "ایجنت‌ها می‌توانند اپ را روی سخت‌افزار واقعی، محلی یا ابری، تست کنند"
-      ],
-      "tags": [
-        "AI/ML",
-        "TypeScript",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 90.53,
-      "published_at": "2026-01-30T18:41:54Z"
-    },
-    {
-      "id": "gh:1141347470",
-      "external_id": "gh:1141347470",
-      "source": "github",
-      "title": "GuDong2003/xianyu-auto-reply-fix",
-      "url": "https://github.com/GuDong2003/xianyu-auto-reply-fix",
-      "discussion_url": "https://github.com/GuDong2003/xianyu-auto-reply-fix",
-      "author": "GuDong2003",
-      "source_meta": {
-        "stars": 3276,
-        "forks": 645,
-        "language": "Python",
-        "topics": [
-          "ai",
-          "auto-reply",
-          "automation",
-          "goofish",
-          "playwright"
-        ]
-      },
-      "tldr_bullets": [
-        "AI customer-service system for Xianyu (Goofish) sellers",
-        "Multi-account management with AI auto-replies and auto-delivery confirmation",
-        "Multi-channel notifications and a full web admin panel; Python + Playwright"
-      ],
-      "tags": [
-        "AI/ML",
-        "Python",
-        "Backend"
-      ],
-      "difficulty": "intermediate",
-      "score": 84.37,
-      "published_at": "2026-01-24T17:42:19Z"
-    },
-    {
-      "id": "gh:1139168040",
-      "external_id": "gh:1139168040",
-      "source": "github",
-      "title": "supabitapp/supacode",
-      "url": "https://github.com/supabitapp/supacode",
-      "discussion_url": "https://github.com/supabitapp/supacode",
-      "author": "supabitapp",
-      "source_meta": {
-        "stars": 2405,
-        "forks": 275,
-        "language": "Swift",
-        "topics": []
-      },
-      "tldr_bullets": [
-        "Command center for worktree-based coding agents",
-        "Swift app for coordinating parallel agent work",
-        "2.4k stars; built around git worktree workflows"
-      ],
-      "tags": [
-        "AI/ML",
-        "CLI",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 81.15,
-      "published_at": "2026-01-21T15:59:32Z"
-    },
-    {
-      "id": "gh:1136941149",
-      "external_id": "gh:1136941149",
-      "source": "github",
-      "title": "guohuiyuan/go-music-dl",
-      "url": "https://github.com/guohuiyuan/go-music-dl",
-      "discussion_url": "https://github.com/guohuiyuan/go-music-dl",
-      "author": "guohuiyuan",
-      "source_meta": {
-        "stars": 7861,
-        "forks": 744,
-        "language": "Go",
-        "topics": [
-          "ai-agent",
-          "apple-music",
-          "bilibili",
-          "cli",
-          "cross-platform"
-        ]
-      },
-      "tldr_bullets": [
-        "go-music-dl is a Go music search and download tool",
-        "CLI and web modes across 10+ Chinese music platforms",
-        "Multi-source concurrent search with lossless audio parsing"
-      ],
-      "tldr_bullets_fa": [
-        "go-music-dl ابزار جستجو و دانلود موسیقی با Go است",
-        "حالت CLI و وب روی بیش از ۱۰ پلتفرم موسیقی چینی",
-        "جستجوی هم‌زمان چندمنبعی با استخراج صدای lossless"
-      ],
-      "tags": [
-        "Go",
-        "CLI",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 93.49,
-      "published_at": "2026-01-18T16:29:10Z"
-    },
-    {
-      "id": "gh:1131202426",
-      "external_id": "gh:1131202426",
-      "source": "github",
-      "title": "meta/astryx",
-      "url": "https://github.com/meta/astryx",
-      "discussion_url": "https://github.com/meta/astryx",
-      "author": "meta",
-      "source_meta": {
-        "stars": 37480,
-        "forks": 2840,
-        "language": "TypeScript",
-        "topics": []
-      },
-      "tldr_bullets": [
-        "Meta's open-source design system, fully customizable",
-        "Built to be 'agent ready' for AI-assisted UI work",
-        "TypeScript with 37k+ stars"
-      ],
-      "tags": [
-        "Frontend",
-        "TypeScript",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 100.0,
-      "published_at": "2026-01-09T16:20:32Z"
-    },
-    {
-      "id": "gh:1121759870",
-      "external_id": "gh:1121759870",
-      "source": "github",
-      "title": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "discussion_url": "https://github.com/kalil0321/reverse-api-engineer",
-      "author": "kalil0321",
-      "source_meta": {
-        "stars": 9785,
-        "forks": 928,
-        "language": "Python",
-        "topics": []
-      },
-      "tldr_bullets": [
-        "Reverse-engineer any website into a typed API client",
-        "Works with Claude Code, Codex, Cursor and OpenCode",
-        "Turns web traffic into usable programmatic interfaces"
-      ],
-      "tags": [
-        "AI/ML",
-        "Backend",
-        "Python"
-      ],
-      "difficulty": "advanced",
-      "score": 95.77,
-      "published_at": "2025-12-23T14:04:45Z"
-    },
-    {
-      "id": "gh:1117891044",
-      "external_id": "gh:1117891044",
-      "source": "github",
-      "title": "TableProApp/TablePro",
-      "url": "https://github.com/TableProApp/TablePro",
-      "discussion_url": "https://github.com/TableProApp/TablePro",
-      "author": "TableProApp",
-      "source_meta": {
-        "stars": 6692,
-        "forks": 464,
-        "language": "Swift",
-        "topics": [
-          "clickhouse",
-          "database",
-          "database-client",
-          "database-gui",
-          "duckdb"
-        ]
-      },
-      "tldr_bullets": [
-        "TablePro is a free native database client",
-        "Runs on macOS, Windows, Linux, iPhone and iPad",
-        "Supports ClickHouse, DuckDB and more, open source"
-      ],
-      "tags": [
-        "Databases",
-        "Open Source"
-      ],
-      "difficulty": "beginner",
-      "score": 91.81,
-      "published_at": "2025-12-17T01:01:38Z"
     }
   ]
 }
