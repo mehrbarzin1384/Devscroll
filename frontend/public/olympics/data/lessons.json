@@ -5,15 +5,15 @@
   "bands": [
    {
     "label": "عالی 🏆 آماده‌ی روز بعد",
-    "min": 356
+    "min": 400
    },
    {
     "label": "خوب ✅ مرور کوتاه فردا",
-    "min": 276
+    "min": 312
    },
    {
     "label": "متوسط ⚠️ بخش‌های ناقص را فردا جبران کن",
-    "min": 198
+    "min": 222
    },
    {
     "label": "نیاز به تکرار 🔁 با هم برنامه را سبک‌تر می‌کنیم",
@@ -26,8 +26,8 @@
     "points": 150
    },
    {
-    "label": "تمرین سکوها: Accepted با لینک سابمیشن (XP بر اساس ریتینگ: ۸۰۰=۲۰ تا ۱۶۰۰=۸۰)",
-    "points": 95
+    "label": "تمرین سکوها: Accepted با لینک سابمیشن (Codeforces: ریتینگ ۸۰۰=۲۰ تا ۱۶۰۰=۸۰ XP؛ LeetCode: Easy=۱۵، Medium=۳۵، Hard=۷۰)",
+    "points": 145
    },
    {
     "label": "رعایت معیار قبولی هر تسک (نه فقط تیک زدن)",
@@ -42,7 +42,7 @@
     "points": 20
    }
   ],
-  "total_xp": 395
+  "total_xp": 445
  },
  "title": "روز ۱: پایتون برای داده ۱ + آرایه‌ها",
  "topics": [
@@ -243,6 +243,30 @@
      "skill": "چالش امروز: آرایه‌های چندگانه و greedy روی کمینه‌ها",
      "evidence": "لینک سابمیشن Accepted؛ اگر حل نشد، تعداد تلاش و جایی که گیر کردی",
      "pass": "Accepted = XP کامل؛ تلاش مستند حداقل ۲۵ دقیقه بدون editorial = نصف XP در نمره‌دهی شبانه"
+    },
+    {
+     "id": "al1-p5",
+     "platform": "LeetCode",
+     "code": "121",
+     "title": "Best Time to Buy and Sell Stock",
+     "rating": "Easy",
+     "xp": 15,
+     "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+     "skill": "آرایه، یک پیمایش و کمینه‌ی تا اینجا (همان تسک ۱ امروز روی سکوی واقعی)",
+     "evidence": "لینک سابمیشن Accepted در LeetCode یا اسکرین‌شات Accepted",
+     "pass": "Accepted با راه‌حل O(n)"
+    },
+    {
+     "id": "al1-p6",
+     "platform": "LeetCode",
+     "code": "53",
+     "title": "Maximum Subarray",
+     "rating": "Medium",
+     "xp": 35,
+     "url": "https://leetcode.com/problems/maximum-subarray/",
+     "skill": "چالش: الگوریتم Kadane روی آرایه",
+     "evidence": "لینک سابمیشن Accepted؛ اگر حل نشد تعداد تلاش و نقطه‌ی گیر",
+     "pass": "Accepted = XP کامل؛ تلاش مستند حداقل ۲۵ دقیقه بدون editorial = نصف XP"
     }
    ]
   }

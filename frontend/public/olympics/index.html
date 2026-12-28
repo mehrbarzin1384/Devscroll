@@ -178,7 +178,7 @@ function render(L){
     });
     if(t.practice&&t.practice.length){
       h+='<h2 style="font-size:14.5px;margin-top:14px">🏋️ تمرین سکوها (Codeforces و…)</h2>'
-        +'<div class="newest" style="color:#a1a1aa;font-size:12.5px;margin-bottom:10px">XP بر اساس ریتینگ: ۸۰۰=۲۰ تا ۱۶۰۰=۸۰. شاهد = لینک سابمیشن Accepted. هر هفته سخت‌تر می‌شود تا تمرین اصلی روی همین سکوها باشد.</div>';
+        +'<div class="newest" style="color:#a1a1aa;font-size:12.5px;margin-bottom:10px">XP: Codeforces ریتینگ ۸۰۰=۲۰ تا ۱۶۰۰=۸۰؛ LeetCode ‏Easy=۱۵، Medium=۳۵، Hard=۷۰. شاهد = لینک سابمیشن Accepted. هر هفته سخت‌تر می‌شود تا تمرین اصلی روی همین سکوها باشد.</div>';
       t.practice.forEach(x=>{
         const done=!!state.done[x.id];
         h+='<div class="practice task'+(done?' done':'')+'" style="margin-bottom:10px"><div class="trow" data-task="'+x.id+'"><div class="check">'+(done?'✓':'')+'</div>'
