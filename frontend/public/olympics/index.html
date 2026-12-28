@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>المپیک فناوری مهر 🏆</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{overflow-x:hidden}
+body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;background:#09090b;color:#fafafa;min-height:100vh}
+.bg{position:fixed;inset:0;background:radial-gradient(520px 340px at 90% -5%,rgba(52,211,153,.20),transparent 60%),radial-gradient(520px 340px at 0% 25%,rgba(45,212,191,.16),transparent 60%),radial-gradient(640px 460px at 50% 115%,rgba(52,211,153,.12),transparent 60%);pointer-events:none}
+.wrap{position:relative;max-width:560px;margin:0 auto;padding:18px 14px 110px}
+h1{font-size:23px;margin:4px 0 2px}
+.sub{color:#a1a1aa;font-size:12.5px;margin-bottom:14px;line-height:1.8}
+.card{position:relative;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:16px;margin-bottom:14px;overflow:hidden}
+.card:before{content:"";position:absolute;top:0;right:0;left:0;height:2px;background:linear-gradient(90deg,transparent,#34d399,#2dd4bf,transparent)}
+.hero{display:flex;align-items:center;gap:14px}
+.ring{position:relative;width:100px;height:100px;flex:0 0 auto}
+.ring svg{transform:rotate(-90deg)}
+.ring .pct{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:20px}
+.ring .pct small{font-size:10.5px;color:#a1a1aa;font-weight:500}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:9px;flex:1;min-width:0}
+.stat{background:rgba(255,255,255,.045);border-radius:14px;padding:9px 6px;text-align:center}
+.stat b{font-size:18px;display:block}
+.stat span{font-size:10.5px;color:#a1a1aa}
+h2{font-size:16.5px;margin:0 0 6px;line-height:1.7}
+.goal{color:#d4d4d8;font-size:13.5px;line-height:1.9;margin:0 0 10px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.badge{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;border:1px solid rgba(52,211,153,.45);color:#6ee7b7;border-radius:99px;padding:2px 10px}
+.badge.gray{border-color:rgba(255,255,255,.18);color:#d4d4d8}
+.tldr{background:rgba(52,211,153,.08);border:1px solid rgba(52,211,153,.25);border-radius:14px;padding:12px;font-size:13.5px;line-height:2;margin-bottom:10px}
+.tldr b{color:#6ee7b7}
+.enbtn{border:1px solid rgba(255,255,255,.2);background:transparent;color:#e4e4e7;font:inherit;font-size:12px;font-weight:700;border-radius:99px;padding:6px 14px;cursor:pointer;margin-bottom:12px}
+.en{direction:ltr;text-align:left;color:#d4d4d8;font-size:13px;line-height:1.8;background:rgba(255,255,255,.04);border-radius:14px;padding:12px;margin-bottom:12px}
+.task{padding:12px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);margin-bottom:10px}
+.task.done{border-color:rgba(52,211,153,.5)}
+.trow{display:flex;align-items:flex-start;gap:11px;cursor:pointer}
+.check{width:25px;height:25px;border-radius:50%;border:2px solid #34d399;flex:0 0 auto;display:flex;align-items:center;justify-content:center;font-size:14px;color:#052e22;margin-top:2px}
+.task.done .check{background:#34d399}
+.task.done .ttext{opacity:.65;text-decoration:line-through}
+.ttext{flex:1;font-size:14px;line-height:1.9;min-width:0}
+.xp{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;color:#052e22;background:#34d399;border-radius:99px;padding:2px 9px;font-weight:800;white-space:nowrap;margin-top:4px}
+.meta{font-size:12px;color:#a1a1aa;line-height:1.9;margin:8px 36px 0 0}
+.meta b{color:#d4d4d8}
+.note{width:calc(100% - 36px);margin:9px 36px 0 0;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.12);border-radius:12px;color:#fafafa;font:inherit;font-size:13px;padding:9px 11px;resize:vertical;min-height:38px}
+.note:focus{outline:1px solid #34d399}
+.res a{display:block;color:#5eead4;text-decoration:none;font-size:13.5px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.07);line-height:1.8}
+.res a:last-child{border:0}
+.newest{font-size:13px;line-height:2;color:#e4e4e7}
+.newest a{color:#5eead4}
+.bar{height:8px;background:rgba(255,255,255,.09);border-radius:99px;overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#34d399,#2dd4bf);border-radius:99px;transition:.3s}
+.rubric{display:flex;justify-content:space-between;gap:10px;font-size:13px;line-height:1.9;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.rubric:last-of-type{border:0}
+.rubric b{white-space:nowrap;color:#6ee7b7}
+.submit{width:100%;border:0;border-radius:16px;padding:14px;font:inherit;font-size:15px;font-weight:800;background:linear-gradient(135deg,#34d399,#2dd4bf);color:#052e22;cursor:pointer;margin-top:12px}
+.submit[disabled]{background:rgba(255,255,255,.12);color:#a1a1aa}
+.band{text-align:center;font-weight:800;font-size:14.5px;color:#6ee7b7;margin-top:10px;line-height:1.9}
+.nav{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:5px;background:rgba(12,12,14,.9);border:1px solid rgba(255,255,255,.13);border-radius:99px;padding:6px;backdrop-filter:blur(12px);z-index:5;max-width:94vw}
+.nav button{border:0;background:transparent;color:#a1a1aa;font:inherit;font-size:13px;font-weight:700;padding:9px 17px;border-radius:99px;cursor:pointer;white-space:nowrap}
+.nav button.on{background:linear-gradient(135deg,#34d399,#2dd4bf);color:#052e22}
+.hidden{display:none!important}
+.week{padding:12px 2px;border-bottom:1px solid rgba(255,255,255,.07)}
+.week:last-child{border:0}
+.week b{font-size:14px}
+.week p{margin:4px 0 0;color:#a1a1aa;font-size:12.5px;line-height:1.9}
+.practice{border:1px dashed rgba(94,234,212,.4);border-radius:16px;padding:12px;margin-bottom:10px;background:rgba(45,212,191,.05)}
+.practice a{color:#5eead4;text-decoration:none;font-weight:800}
+.rating{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;border:1px solid rgba(94,234,212,.5);color:#5eead4;border-radius:99px;padding:2px 9px;white-space:nowrap}
+.loading{text-align:center;color:#a1a1aa;padding:40px 0;font-size:14px}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<div class="wrap">
+  <h1>🏆 المپیک فناوری و ICPC</h1>
+  <div class="sub" id="dateline">در حال بارگذاری درس امروز…</div>
+  <div id="app"><div class="loading">⏳</div></div>
+
+  <section id="tab-plan" class="hidden">
+    <div class="card"><h2>🗺 نقشه‌ی ۱۲ هفته</h2><div id="planlist"></div></div>
+    <div class="card newest">🎯 مسیر اصلی: هوش مصنوعی (پردازش متن و داده) — روزی ۲ ساعت<br>🧩 مسیر دوم: الگوریتم برای المپیک و ICPC — روزی ۱ ساعت<br>📚 از ماه آینده کنکور ارشد اضافه می‌شود و تمرین مسابقه سبک‌تر (روزی ۱ ساعت نگهدارنده) خواهد شد.</div>
+  </section>
+</div>
+<nav class="nav">
+  <button data-tab="today" class="on">درس امروز</button>
+  <button data-tab="plan">برنامه</button>
+</nav>
+
+<script>
+const tg = window.Telegram && window.Telegram.WebApp;
+if (tg) { tg.ready(); tg.expand(); }
+const fa = n => Number(n).toLocaleString('fa-IR');
+const WEEKS = [
+ ["پایتون برای داده و اولین مدل متن","آرایه، رشته، هش‌مپ، مرتب‌سازی، جستجوی دودویی"],
+ ["یادگیری ماشین کلاسیک: رگرسیون و طبقه‌بندی","پشته، صف، لیست پیوندی"],
+ ["ارزیابی مدل و تنظیم هایپرپارامتر","درخت و پیمایش‌ها (BFS/DFS)"],
+ ["پردازش متن پیشرفته: embedding و Word2Vec","گراف: کوتاه‌ترین مسیر و اتصال"],
+ ["شبکه عصبی با PyTorch از صفر","برنامه‌ریزی پویا (DP) مقدماتی"],
+ ["CNN و پردازش تصویر","DP پیشرفته و کوله‌پشتی"],
+ ["RNN و مدل‌های ترنسفورمر","الگوریتم‌های حریصانه و بازه‌ها"],
+ ["فاین‌تیون مدل‌های زبانی فارسی","ساختمان داده پیشرفته: heap و union-find"],
+ ["پروژه‌ی مسابقه‌ای پردازش متن","مسائل ترکیبی ICPC و مدیریت زمان"],
+ ["کاگل و مسابقه‌ی تمرینی پردازش داده","گراف پیشرفته و درخت پوشا"],
+ ["بهینه‌سازی مدل و ارائه‌ی نتیجه","شبیه‌سازی مسابقه‌ی کامل"],
+ ["مرور، پروژه‌ی نهایی و آماده‌سازی مسابقه","مرور نهایی و مسائل منتخب"]];
+const plan = document.getElementById('planlist');
+WEEKS.forEach((w,i)=>{
+  const el=document.createElement('div'); el.className='week';
+  el.innerHTML='<b>هفته‌ی '+fa(i+1)+'</b><p>🤖 '+w[0]+'<br>🧩 '+w[1]+'</p>';
+  plan.appendChild(el);
+});
+document.querySelectorAll('.nav button').forEach(b=>{
+  b.onclick=()=>{
+    document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('on',x===b));
+    document.getElementById('app').classList.toggle('hidden',b.dataset.tab!=='today');
+    document.getElementById('tab-plan').classList.toggle('hidden',b.dataset.tab!=='plan');
+    if(tg&&tg.HapticFeedback)tg.HapticFeedback.selectionChanged();
+  };
+});
+
+// persistent storage with in-memory fallback
+const mem={};
+const store={
+  get(k){try{return localStorage.getItem(k)}catch(e){return mem[k]||null}},
+  set(k,v){try{localStorage.setItem(k,v)}catch(e){mem[k]=v}}
+};
+let state={done:{},notes:{},submitted:{},days:{}};
+try{state=Object.assign(state,JSON.parse(store.get('mehr_olympics_v2')||'{}'))}catch(e){}
+const save=()=>store.set('mehr_olympics_v2',JSON.stringify(state));
+
+fetch('data/lessons.json?v='+Date.now(),{cache:'no-store'})
+ .then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
+ .then(render)
+ .catch(()=>{document.getElementById('app').innerHTML='<div class="card newest">⚠️ درس امروز بارگذاری نشد. اینترنت را چک کن و مینی‌اپ را دوباره باز کن.</div>'});
+
+function render(L){
+  const dateFa=new Intl.DateTimeFormat('fa-IR',{timeZone:'Asia/Tehran',weekday:'long',day:'numeric',month:'long'}).format(new Date(L.date+'T12:00:00Z'));
+  document.getElementById('dateline').textContent=dateFa+' • '+L.title+' • مجموع '+fa(L.total_minutes)+' دقیقه';
+  const allTasks=L.topics.flatMap(t=>[...t.tasks,...(t.practice||[])].map(x=>({...x,topic:t.id})));
+  const doneCount=allTasks.filter(t=>state.done[t.id]).length;
+  const xpEarned=allTasks.filter(t=>state.done[t.id]).reduce((a,t)=>a+t.xp,0);
+  const pct=allTasks.length?Math.round(doneCount/allTasks.length*100):0;
+  // streak from recorded full days
+  if(doneCount===allTasks.length&&allTasks.length)state.days[L.date]=true;else delete state.days[L.date];
+  save();
+  let streak=0;const d=new Date(L.date+'T12:00:00Z');
+  if(!state.days[L.date])d.setDate(d.getDate()-1);
+  while(state.days[d.toISOString().slice(0,10)]){streak++;d.setDate(d.getDate()-1)}
+  const totalScore=Object.keys(state.done).length; // tasks ever done (ids unique per day)
+  let h='';
+  h+='<div class="card hero"><div class="ring"><svg width="100" height="100"><circle cx="50" cy="50" r="44" stroke="rgba(255,255,255,.1)" stroke-width="10" fill="none"/><circle cx="50" cy="50" r="44" stroke="#34d399" stroke-width="10" fill="none" stroke-linecap="round" stroke-dasharray="276" stroke-dashoffset="'+(276-276*pct/100)+'"/></svg><div class="pct"><span>'+fa(pct)+'٪</span><small>امروز</small></div></div>'
+    +'<div class="stats">'
+    +'<div class="stat"><b>'+fa(streak)+' 🔥</b><span>استریک (روز)</span></div>'
+    +'<div class="stat"><b>'+fa(xpEarned)+' / '+fa(L.grading.total_xp)+'</b><span>امتیاز امروز (XP)</span></div>'
+    +'<div class="stat"><b>روز '+fa(L.day)+'</b><span>از برنامه‌ی ۱۲ هفته‌ای</span></div>'
+    +'<div class="stat"><b>'+fa(totalScore)+'</b><span>تسک انجام‌شده تا امروز</span></div>'
+    +'</div></div>';
+
+  L.topics.forEach(t=>{
+    const tAll=[...t.tasks,...(t.practice||[])];
+    const td=tAll.filter(x=>state.done[x.id]).length;
+    const txp=tAll.filter(x=>state.done[x.id]).reduce((a,x)=>a+x.xp,0);
+    const tTotalXp=t.xp+(t.practice||[]).reduce((a,x)=>a+x.xp,0);
+    h+='<div class="card"><h2>'+t.icon+' '+t.title+'</h2><p class="goal">🎯 '+t.goal+'</p>'
+      +'<div class="badges"><span class="badge">LVL '+t.level+'</span><span class="badge">'+txp+'/'+t.xp+' XP</span><span class="badge gray">⏱ '+fa(t.minutes)+' دقیقه</span><span class="badge gray">'+fa(td)+'/'+fa(t.tasks.length)+' تسک</span></div>'
+      +'<div class="bar" style="margin:0 0 12px"><i style="width:'+(t.tasks.length?td/t.tasks.length*100:0)+'%"></i></div>'
+      +'<div class="tldr"><b>TL;DR</b><br>'+t.summary_fa+'</div>'
+      +'<button class="enbtn" data-en="'+t.id+'">🇬🇧 English summary</button>'
+      +'<div class="en hidden" id="en-'+t.id+'">'+t.summary_en+'</div>';
+    t.tasks.forEach((x,i)=>{
+      const done=!!state.done[x.id];
+      h+='<div class="task'+(done?' done':'')+'"><div class="trow" data-task="'+x.id+'"><div class="check">'+(done?'✓':'')+'</div>'
+        +'<div class="ttext"><b>'+fa(i+1)+'.</b> '+x.text+'</div><div class="xp">+'+x.xp+' XP</div></div>'
+        +'<div class="meta">📦 خروجی: <b>'+x.output+'</b><br>✅ معیار قبولی: <b>'+x.pass+'</b></div>'
+        +'<textarea class="note" data-note="'+x.id+'" placeholder="✍️ شاهد/یادداشت: چه ساختی؟ لینک یا نتیجه؟ کجا گیر کردی؟">'+(state.notes[x.id]||'')+'</textarea></div>';
+    });
+    if(t.practice&&t.practice.length){
+      h+='<h2 style="font-size:14.5px;margin-top:14px">🏋️ تمرین سکوها (Codeforces و…)</h2>'
+        +'<div class="newest" style="color:#a1a1aa;font-size:12.5px;margin-bottom:10px">XP: Codeforces ریتینگ ۸۰۰=۲۰ تا ۱۶۰۰=۸۰؛ LeetCode ‏Easy=۱۵، Medium=۳۵، Hard=۷۰. شاهد = لینک سابمیشن Accepted. هر هفته سخت‌تر می‌شود تا تمرین اصلی روی همین سکوها باشد.</div>';
+      t.practice.forEach(x=>{
+        const done=!!state.done[x.id];
+        h+='<div class="practice task'+(done?' done':'')+'" style="margin-bottom:10px"><div class="trow" data-task="'+x.id+'"><div class="check">'+(done?'✓':'')+'</div>'
+          +'<div class="ttext"><a href="'+x.url+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">'+x.platform+' '+x.code+' — '+x.title+' ↗</a>'
+          +'<div style="color:#a1a1aa;font-size:12.5px">'+x.skill+'</div></div>'
+          +'<span class="rating">R '+fa(x.rating)+'</span><div class="xp">+'+x.xp+' XP</div></div>'
+          +'<div class="meta">📦 شاهد: <b>'+x.evidence+'</b><br>✅ معیار قبولی: <b>'+x.pass+'</b></div>'
+          +'<textarea class="note" data-note="'+x.id+'" placeholder="🔗 لینک سابمیشن Accepted یا توضیح تلاشت…">'+(state.notes[x.id]||'')+'</textarea></div>';
+      });
+    }
+    h+='<h2 style="font-size:14px;margin-top:6px">📚 منابع</h2><div class="res">'
+      +t.resources.map(r=>'<a href="'+r.url+'" target="_blank" rel="noopener">🔗 '+r.title+'</a>').join('')+'</div>';
+    if(t.newest){
+      h+='<h2 style="font-size:14px;margin-top:12px">✨ جدیدترین چیز مفید</h2><div class="newest">'+t.newest.text
+        +(t.newest.url?' <a href="'+t.newest.url+'" target="_blank" rel="noopener">منبع</a>':'')
+        +(t.newest.date?' <span class="badge gray">'+t.newest.date+'</span>':'')+'</div>';
+    }
+    h+='</div>';
+  });
+
+  const submitted=!!state.submitted[L.date];
+  const band=[...L.grading.bands].sort((a,b)=>b.min-a.min).find(b=>xpEarned>=b.min);
+  h+='<div class="card"><h2>🌙 نمره‌دهی پایان روز</h2>'
+    +L.grading.rubric.map(r=>'<div class="rubric"><span>'+r.label+'</span><b>'+fa(r.points)+' امتیاز</b></div>').join('')
+    +'<div class="band">امتیاز فعلی تو: '+fa(xpEarned)+' از '+fa(L.grading.total_xp)+(band?'<br>'+band.label:'')+'</div>'
+    +'<button class="submit" id="submitBtn" '+(submitted?'disabled':'')+'>'+(submitted?'✅ برای نمره‌دهی امشب ارسال شد':'📨 ارسال برای نمره‌دهی امشب')+'</button>'
+    +'<div class="newest" style="text-align:center;margin-top:8px;color:#a1a1aa;font-size:12px">بعد از ارسال، امشب با هم تسک‌ها و شاهدها را بررسی و نمره‌ی نهایی را ثبت می‌کنیم.</div></div>';
+
+  document.getElementById('app').innerHTML=h;
+
+  document.querySelectorAll('[data-en]').forEach(b=>b.onclick=()=>{
+    document.getElementById('en-'+b.dataset.en).classList.toggle('hidden');
+  });
+  document.querySelectorAll('[data-task]').forEach(el=>el.onclick=()=>{
+    const id=el.dataset.task;
+    if(state.done[id])delete state.done[id];else state.done[id]=true;
+    save();
+    if(tg&&tg.HapticFeedback)tg.HapticFeedback.impactOccurred('light');
+    render(L);
+  });
+  document.querySelectorAll('[data-note]').forEach(el=>{
+    el.oninput=()=>{state.notes[el.dataset.note]=el.value;save()};
+  });
+  const sb=document.getElementById('submitBtn');
+  if(sb&&!submitted)sb.onclick=()=>{
+    state.submitted[L.date]=new Date().toISOString();save();
+    try{if(tg&&tg.sendData)tg.sendData(JSON.stringify({type:'grading_submission',date:L.date,done:Object.keys(state.done),notes:state.notes,xp:xpEarned}))}catch(e){}
+    if(tg&&tg.HapticFeedback)tg.HapticFeedback.notificationOccurred('success');
+    render(L);
+  };
+}
+</script>
+</body>
+</html>
