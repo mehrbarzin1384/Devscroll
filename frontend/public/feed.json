@@ -1,6 +1,94 @@
 {
-  "generated_at": "2026-12-28T10:23:53.829003+00:00",
+  "generated_at": "2026-12-28T12:26:07.024317+00:00",
   "items": [
+    {
+      "id": "hn:51085572",
+      "external_id": "hn:51085572",
+      "source": "hackernews",
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "discussion_url": "https://news.ycombinator.com/item?id=51085572",
+      "author": "agos",
+      "source_meta": {
+        "points": 31,
+        "comments": 2
+      },
+      "tldr_bullets": [
+        "Scientists found missing nutrients bees need",
+        "Supplementing them boosted colonies up to 15x, per ScienceDaily",
+        "A notable result for pollinator health"
+      ],
+      "tldr_bullets_fa": [
+        "دانشمندان مواد مغذی گمشدهٔ مورد نیاز زنبورها را پیدا کردند",
+        "به گفتهٔ ScienceDaily افزودن آن‌ها کلونی‌ها را تا ۱۵ برابر تقویت کرد",
+        "نتیجه‌ای مهم برای سلامت گرده‌افشان‌ها"
+      ],
+      "tags": [
+        "Research",
+        "Neuroscience"
+      ],
+      "difficulty": "intermediate",
+      "score": 42.95,
+      "published_at": "2026-12-28T11:09:37+00:00"
+    },
+    {
+      "id": "hn:51085372",
+      "external_id": "hn:51085372",
+      "source": "hackernews",
+      "title": "I Give Up on Games",
+      "url": "https://ivysly.com/blog/i-give-up-on-games",
+      "discussion_url": "https://news.ycombinator.com/item?id=51085372",
+      "author": "Fraterkes",
+      "source_meta": {
+        "points": 150,
+        "comments": 120
+      },
+      "tldr_bullets": [
+        "A personal essay titled 'I Give Up on Games'",
+        "Hit Hacker News with 150 points and 120 comments",
+        "Sparking discussion about quitting games"
+      ],
+      "tldr_bullets_fa": [
+        "جستاری شخصی با عنوان «از بازی‌ها دست می‌کشم»",
+        "در Hacker News به ۱۵۰ امتیاز و ۱۲۰ کامنت رسید",
+        "بحثی دربارهٔ کنار گذاشتن بازی‌ها راه انداخته"
+      ],
+      "tags": [
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 73.32,
+      "published_at": "2026-12-28T10:49:57+00:00"
+    },
+    {
+      "id": "hn:51084462",
+      "external_id": "hn:51084462",
+      "source": "hackernews",
+      "title": "NetHack 5.0.1",
+      "url": "https://www.nethack.org/common/index.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=51084462",
+      "author": "paraiuspau",
+      "source_meta": {
+        "points": 39,
+        "comments": 1
+      },
+      "tldr_bullets": [
+        "NetHack 5.0.1 is out — the classic roguelike lives on",
+        "Posted to Hacker News, 39 points",
+        "A maintenance release of the decades-old dungeon crawler"
+      ],
+      "tldr_bullets_fa": [
+        "NetHack 5.0.1 منتشر شد — روگ‌لایک کلاسیک همچنان زنده است",
+        "در Hacker News منتشر شد و ۳۹ امتیاز گرفت",
+        "نسخهٔ نگهداری از این بازی قدیمیِ سیاه‌چال‌گردی"
+      ],
+      "tags": [
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 44.06,
+      "published_at": "2026-12-28T09:21:31+00:00"
+    },
     {
       "id": "hn:51084326",
       "external_id": "hn:51084326",
@@ -2352,6 +2440,39 @@
       "published_at": "2026-12-25T16:21:01+00:00"
     },
     {
+      "id": "gh:1511554330",
+      "external_id": "gh:1511554330",
+      "source": "github",
+      "title": "rysana-os/ftlc",
+      "url": "https://github.com/rysana-os/ftlc",
+      "discussion_url": "https://github.com/rysana-os/ftlc",
+      "author": "rysana-os",
+      "source_meta": {
+        "stars": 1819,
+        "forks": 110,
+        "language": "C++",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "FTLC is a C and C++ compiler, newly published on Dec 25",
+        "Already at 1.8k stars in days",
+        "Worth watching for compiler nerds"
+      ],
+      "tldr_bullets_fa": [
+        "FTLC یک کامپایلر C و C++ است که ۲۵ دسامبر منتشر شده",
+        "در چند روز به ۱٫۸ هزار ستاره رسیده",
+        "برای علاقه‌مندان کامپایلر ارزش دنبال‌کردن دارد"
+      ],
+      "tags": [
+        "Systems",
+        "Algorithms",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 78.24,
+      "published_at": "2026-12-25T16:00:50Z"
+    },
+    {
       "id": "hn:51050669",
       "external_id": "hn:51050669",
       "source": "hackernews",
@@ -3597,6 +3718,35 @@
       "difficulty": "advanced",
       "score": 77.26,
       "published_at": "2026-12-24T15:42:51+00:00"
+    },
+    {
+      "id": "hn:51038736",
+      "external_id": "hn:51038736",
+      "source": "hackernews",
+      "title": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
+      "url": "https://fabian-kuebler.com/posts/ambitious-christmas-present/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51038736",
+      "author": "FabianCarbonara",
+      "source_meta": {
+        "points": 34,
+        "comments": 12
+      },
+      "tldr_bullets": [
+        "An ambitious Christmas present running on a 13-year-old Kindle",
+        "A hardware-hacking gift project shared on Hacker News",
+        "Old e-reader repurposed into something new"
+      ],
+      "tldr_bullets_fa": [
+        "هدیهٔ کریسمس بلندپروازانه‌ای که روی Kindle سیزده‌ساله اجرا می‌شود",
+        "پروژهٔ هک سخت‌افزاری که در Hacker News به اشتراک گذاشته شده",
+        "کتاب‌خوان قدیمی به چیز تازه‌ای تبدیل شده"
+      ],
+      "tags": [
+        "Hardware"
+      ],
+      "difficulty": "intermediate",
+      "score": 49.06,
+      "published_at": "2026-12-24T15:21:47+00:00"
     },
     {
       "id": "hn:51037898",
@@ -5557,6 +5707,45 @@
       "published_at": "2026-11-17T14:27:06Z"
     },
     {
+      "id": "gh:1458965512",
+      "external_id": "gh:1458965512",
+      "source": "github",
+      "title": "margbug01/MyDouyin",
+      "url": "https://github.com/margbug01/MyDouyin",
+      "discussion_url": "https://github.com/margbug01/MyDouyin",
+      "author": "margbug01",
+      "source_meta": {
+        "stars": 6894,
+        "forks": 684,
+        "language": "Go",
+        "topics": [
+          "apple-silicon",
+          "avfoundation",
+          "cross-platform",
+          "danmaku",
+          "desktop-app"
+        ]
+      },
+      "tldr_bullets": [
+        "MyDouyin is a native Douyin and Hongguo short-drama desktop client for macOS/Windows",
+        "Built with Go, not Electron, no Android emulator needed",
+        "Supports native hardware decoding, streaming decryption and danmaku comments"
+      ],
+      "tldr_bullets_fa": [
+        "MyDouyin کلاینت دسکتاپ بومی Douyin و سریال کوتاه Hongguo برای macOS/Windows است",
+        "با Go ساخته شده، نه Electron و بدون نیاز به شبیه‌ساز Android",
+        "از رمزگشایی سخت‌افزاری بومی، رمزگشایی استریمی و کامنت danmaku پشتیبانی می‌کند"
+      ],
+      "tags": [
+        "Go",
+        "Open Source",
+        "Frontend"
+      ],
+      "difficulty": "intermediate",
+      "score": 92.12,
+      "published_at": "2026-11-15T15:51:05Z"
+    },
+    {
       "id": "gh:1451419767",
       "external_id": "gh:1451419767",
       "source": "github",
@@ -5742,6 +5931,38 @@
       "difficulty": "advanced",
       "score": 85.44,
       "published_at": "2026-10-10T18:45:41Z"
+    },
+    {
+      "id": "gh:1408557215",
+      "external_id": "gh:1408557215",
+      "source": "github",
+      "title": "LoreanXavier/pt-pc",
+      "url": "https://github.com/LoreanXavier/pt-pc",
+      "discussion_url": "https://github.com/LoreanXavier/pt-pc",
+      "author": "LoreanXavier",
+      "source_meta": {
+        "stars": 2686,
+        "forks": 160,
+        "language": "C++",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "A native PC port of P.T., the famous Silent Hills teaser",
+        "Runs from your own PS4 game files, written in C++",
+        "2.7k stars — game-preservation style reverse engineering"
+      ],
+      "tldr_bullets_fa": [
+        "پورت بومی PC از P.T.، تیزر معروف Silent Hills",
+        "از فایل‌های بازی PS4 خودتان اجرا می‌شود و با C++ نوشته شده",
+        "۲٫۷ هزار ستاره — مهندسی معکوس در سبک حفظ بازی‌ها"
+      ],
+      "tags": [
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 82.3,
+      "published_at": "2026-10-07T09:33:31Z"
     },
     {
       "id": "gh:1407972121",
@@ -8767,237 +8988,6 @@
       "difficulty": "intermediate",
       "score": 100.0,
       "published_at": "2023-04-28T15:48:49Z"
-    },
-    {
-      "id": "gh:618514446",
-      "external_id": "gh:618514446",
-      "source": "github",
-      "title": "gptme/gptme",
-      "url": "https://github.com/gptme/gptme",
-      "discussion_url": "https://github.com/gptme/gptme",
-      "author": "gptme",
-      "source_meta": {
-        "stars": 4571,
-        "forks": 542,
-        "language": "Python",
-        "topics": [
-          "agent",
-          "agents",
-          "ai-agents",
-          "ai-assistant",
-          "anthropic"
-        ]
-      },
-      "tldr_bullets": [
-        "Personal AI agent that lives in your terminal with local tools",
-        "Writes code, uses the terminal, and browses the web",
-        "Python framework for building persistent autonomous agents"
-      ],
-      "tags": [
-        "AI/ML",
-        "Python",
-        "CLI"
-      ],
-      "difficulty": "intermediate",
-      "score": 87.84,
-      "published_at": "2023-03-24T16:25:01Z"
-    },
-    {
-      "id": "gh:614765452",
-      "external_id": "gh:614765452",
-      "source": "github",
-      "title": "Significant-Gravitas/AutoGPT",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "discussion_url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "author": "Significant-Gravitas",
-      "source_meta": {
-        "stars": 188743,
-        "forks": 45749,
-        "language": "Python",
-        "topics": [
-          "agentic-ai",
-          "agentic-workflow",
-          "agents",
-          "ai",
-          "ai-agent-builder"
-        ]
-      },
-      "tldr_bullets": [
-        "AutoGPT gives you a team of AI experts for work tasks",
-        "Covers research, content, sales and operations workflows",
-        "Managed platform or self-host with your own models"
-      ],
-      "tags": [
-        "AI/ML",
-        "Python",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 100.0,
-      "published_at": "2023-03-16T09:21:07Z"
-    },
-    {
-      "id": "gh:610335145",
-      "external_id": "gh:610335145",
-      "source": "github",
-      "title": "sveltia/sveltia-cms",
-      "url": "https://github.com/sveltia/sveltia-cms",
-      "discussion_url": "https://github.com/sveltia/sveltia-cms",
-      "author": "sveltia",
-      "source_meta": {
-        "stars": 3224,
-        "forks": 245,
-        "language": "JavaScript",
-        "topics": [
-          "cms",
-          "content-management",
-          "content-management-system",
-          "dam",
-          "dark-mode"
-        ]
-      },
-      "tldr_bullets": [
-        "Git-based headless CMS, successor to Netlify/Decap CMS",
-        "Modern UX, first-class i18n, mobile support, dark mode",
-        "Framework-agnostic, open source and free"
-      ],
-      "tags": [
-        "Web",
-        "Frontend",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 84.2,
-      "published_at": "2023-03-06T15:09:55Z"
-    },
-    {
-      "id": "gh:607441698",
-      "external_id": "gh:607441698",
-      "source": "github",
-      "title": "lancedb/lancedb",
-      "url": "https://github.com/lancedb/lancedb",
-      "discussion_url": "https://github.com/lancedb/lancedb",
-      "author": "lancedb",
-      "source_meta": {
-        "stars": 12146,
-        "forks": 1314,
-        "language": "Rust",
-        "topics": [
-          "approximate-nearest-neighbor-search",
-          "image-search",
-          "nearest-neighbor-search",
-          "recommender-system",
-          "search-engine"
-        ]
-      },
-      "tldr_bullets": [
-        "LanceDB: embedded retrieval library for multimodal AI",
-        "Vector search for text, image and recommender workloads",
-        "Developer-friendly OSS — search more, manage less"
-      ],
-      "tags": [
-        "Databases",
-        "AI/ML",
-        "Rust"
-      ],
-      "difficulty": "intermediate",
-      "score": 98.03,
-      "published_at": "2023-02-28T01:15:17Z"
-    },
-    {
-      "id": "gh:586920414",
-      "external_id": "gh:586920414",
-      "source": "github",
-      "title": "jdx/mise",
-      "url": "https://github.com/jdx/mise",
-      "discussion_url": "https://github.com/jdx/mise",
-      "author": "jdx",
-      "source_meta": {
-        "stars": 37414,
-        "forks": 1584,
-        "language": "Rust",
-        "topics": []
-      },
-      "tldr_bullets": [
-        "One Rust tool for dev tool versions, env vars, and tasks",
-        "Replaces juggling separate version managers and task runners",
-        "37k+ stars, widely adopted in dev workflows"
-      ],
-      "tags": [
-        "CLI",
-        "Rust",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 100.0,
-      "published_at": "2023-01-09T14:44:21Z"
-    },
-    {
-      "id": "gh:576895240",
-      "external_id": "gh:576895240",
-      "source": "github",
-      "title": "mthcht/awesome-lists",
-      "url": "https://github.com/mthcht/awesome-lists",
-      "discussion_url": "https://github.com/mthcht/awesome-lists",
-      "author": "mthcht",
-      "source_meta": {
-        "stars": 2019,
-        "forks": 279,
-        "language": "YARA",
-        "topics": [
-          "awesome-list",
-          "blueteam",
-          "blueteam-tools",
-          "cti",
-          "detection"
-        ]
-      },
-      "tldr_bullets": [
-        "Curated awesome-lists for security teams",
-        "Covers SOC, CERT, CTI, detection engineering, and DFIR",
-        "Handy reference collection for blue-team work"
-      ],
-      "tags": [
-        "Security",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 79.33,
-      "published_at": "2022-12-11T10:45:11Z"
-    },
-    {
-      "id": "gh:575321313",
-      "external_id": "gh:575321313",
-      "source": "github",
-      "title": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "discussion_url": "https://github.com/langbot-app/LangBot",
-      "author": "langbot-app",
-      "source_meta": {
-        "stars": 27018,
-        "forks": 2550,
-        "language": "Python",
-        "topics": [
-          "agent",
-          "coze",
-          "deepseek",
-          "dify",
-          "dingtalk"
-        ]
-      },
-      "tldr_bullets": [
-        "AI agents that work inside your chat apps",
-        "Connects Discord, Slack, Telegram, WhatsApp and more",
-        "Plugs into ChatGPT, Claude, Gemini, Ollama and workflows"
-      ],
-      "tags": [
-        "AI/ML",
-        "Python",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 100.0,
-      "published_at": "2022-12-07T08:48:02Z"
     }
   ]
 }
