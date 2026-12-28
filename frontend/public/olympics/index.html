@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>المپیک فناوری مهر 🏆</title>
+<title>گیم‌دِو مهر 🎮 Unity و Unreal</title>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -74,13 +74,13 @@ h2{font-size:16.5px;margin:0 0 6px;line-height:1.7}
 <body>
 <div class="bg"></div>
 <div class="wrap">
-  <h1>🏆 المپیک فناوری و ICPC</h1>
+  <h1>🎮 گیم‌دِو مهر — Unity و Unreal</h1>
   <div class="sub" id="dateline">در حال بارگذاری درس امروز…</div>
   <div id="app"><div class="loading">⏳</div></div>
 
   <section id="tab-plan" class="hidden">
     <div class="card"><h2>🗺 نقشه‌ی ۱۲ هفته</h2><div id="planlist"></div></div>
-    <div class="card newest">🎯 مسیر اصلی: هوش مصنوعی (پردازش متن و داده) — روزی ۲ ساعت<br>🧩 مسیر دوم: الگوریتم برای المپیک و ICPC — روزی ۱ ساعت<br>📚 از ماه آینده کنکور ارشد اضافه می‌شود و تمرین مسابقه سبک‌تر (روزی ۱ ساعت نگهدارنده) خواهد شد.</div>
+    <div class="card newest">🎮 مسیر: گیم‌دِو از پایه — اول Unity و C# با بازی‌های کوچک قابل بازی، بعد Unreal و Blueprint/C++<br>🤖 هوش مصنوعی داخل بازی: رفتار دشمن، مسیریابی، تولید مرحله و ML-Agents<br>📚 از ماه آینده کنکور ارشد اضافه می‌شود و برنامه سبک‌تر (روزی ۱ ساعت نگهدارنده) خواهد شد.</div>
   </section>
 </div>
 <nav class="nav">
@@ -93,22 +93,22 @@ const tg = window.Telegram && window.Telegram.WebApp;
 if (tg) { tg.ready(); tg.expand(); }
 const fa = n => Number(n).toLocaleString('fa-IR');
 const WEEKS = [
- ["پایتون برای داده و اولین مدل متن","آرایه، رشته، هش‌مپ، مرتب‌سازی، جستجوی دودویی"],
- ["یادگیری ماشین کلاسیک: رگرسیون و طبقه‌بندی","پشته، صف، لیست پیوندی"],
- ["ارزیابی مدل و تنظیم هایپرپارامتر","درخت و پیمایش‌ها (BFS/DFS)"],
- ["پردازش متن پیشرفته: embedding و Word2Vec","گراف: کوتاه‌ترین مسیر و اتصال"],
- ["شبکه عصبی با PyTorch از صفر","برنامه‌ریزی پویا (DP) مقدماتی"],
- ["CNN و پردازش تصویر","DP پیشرفته و کوله‌پشتی"],
- ["RNN و مدل‌های ترنسفورمر","الگوریتم‌های حریصانه و بازه‌ها"],
- ["فاین‌تیون مدل‌های زبانی فارسی","ساختمان داده پیشرفته: heap و union-find"],
- ["پروژه‌ی مسابقه‌ای پردازش متن","مسائل ترکیبی ICPC و مدیریت زمان"],
- ["کاگل و مسابقه‌ی تمرینی پردازش داده","گراف پیشرفته و درخت پوشا"],
- ["بهینه‌سازی مدل و ارائه‌ی نتیجه","شبیه‌سازی مسابقه‌ی کامل"],
- ["مرور، پروژه‌ی نهایی و آماده‌سازی مسابقه","مرور نهایی و مسائل منتخب"]];
+ ["Unity و C# پایه: اولین مینی‌بازی دوبعدی","مینی‌بازی دوبعدی قابل بازی (بازیکن/سکه/دشمن گشتی) روی گیت‌هاب"],
+ ["C# عمیق‌تر در بازی: کلاس، کامپوننت، رویداد و مدیریت صحنه‌ها","بازی دوبعدی چندمرحله‌ای با منو و ذخیره‌ی رکورد"],
+ ["فیزیک و گیم‌پلی: پلتفرمر ساده، انیمیشن و ذرات","پلتفرمر کوتاه با انیمیشن و افکت"],
+ ["هوش مصنوعی بازی ۱: ماشین حالت دشمن (گشت/تعقیب/حمله) و حسگر دید","دشمن هوشمند با FSM در بازی هفته‌های قبل"],
+ ["هوش مصنوعی بازی ۲: مسیریابی A* و NavMesh","NPC که در نقشه‌ی موانع‌دار مسیر پیدا می‌کند"],
+ ["تولید رویه‌ای (Procedural): ساخت مرحله‌ی تصادفی کنترل‌شده","مرحله‌ی تولیدشده‌ی رویه‌ای قابل بازی"],
+ ["ابزار هوش مصنوعی در گردش‌کار: اسپرایت/صدا/دیالوگ با AI","بازی با دارایی‌های ساخته‌شده با AI + مستندات روند"],
+ ["ML-Agents مقدماتی: آموزش عامل ساده با یادگیری تقویتی","عامل ML-Agents که یک کار ساده یاد می‌گیرد"],
+ ["بازی نمونه‌کار Unity: ایده، MVP و پولیش","MVP بازی نمونه‌کار با بیلد قابل دانلود"],
+ ["شروع Unreal: ادیتور، Blueprint و اولین صحنه‌ی سه‌بعدی سبک","صحنه/مینی‌بازی Blueprint در Unreal"],
+ ["Unreal: گیم‌پلی با Blueprint + آشنایی C++ و Behavior Tree","دشمن با Behavior Tree در Unreal"],
+ ["جمع‌بندی و پورتفولیو: پولیش و بیلد نهایی","پورتفولیوی گیت‌هاب مرتب + دو بازی قابل بازی"]];
 const plan = document.getElementById('planlist');
 WEEKS.forEach((w,i)=>{
   const el=document.createElement('div'); el.className='week';
-  el.innerHTML='<b>هفته‌ی '+fa(i+1)+'</b><p>🤖 '+w[0]+'<br>🧩 '+w[1]+'</p>';
+  el.innerHTML='<b>هفته‌ی '+fa(i+1)+'</b><p>🎮 '+w[0]+'<br>🏁 خروجی هفته: '+w[1]+'</p>';
   plan.appendChild(el);
 });
 document.querySelectorAll('.nav button').forEach(b=>{
@@ -177,8 +177,8 @@ function render(L){
         +'<textarea class="note" data-note="'+x.id+'" placeholder="✍️ شاهد/یادداشت: چه ساختی؟ لینک یا نتیجه؟ کجا گیر کردی؟">'+(state.notes[x.id]||'')+'</textarea></div>';
     });
     if(t.practice&&t.practice.length){
-      h+='<h2 style="font-size:14.5px;margin-top:14px">🏋️ تمرین سکوها (Codeforces و…)</h2>'
-        +'<div class="newest" style="color:#a1a1aa;font-size:12.5px;margin-bottom:10px">XP: Codeforces ریتینگ ۸۰۰=۲۰ تا ۱۶۰۰=۸۰؛ LeetCode ‏Easy=۱۵، Medium=۳۵، Hard=۷۰. شاهد = لینک سابمیشن Accepted. هر هفته سخت‌تر می‌شود تا تمرین اصلی روی همین سکوها باشد.</div>';
+      h+='<h2 style="font-size:14.5px;margin-top:14px">🏋️ تمرین اضافه</h2>'
+        +'<div class="newest" style="color:#a1a1aa;font-size:12.5px;margin-bottom:10px">تمرین اضافه اختیاری است و شاهدش را در یادداشت بنویس.</div>';
       t.practice.forEach(x=>{
         const done=!!state.done[x.id];
         h+='<div class="practice task'+(done?' done':'')+'" style="margin-bottom:10px"><div class="trow" data-task="'+x.id+'"><div class="check">'+(done?'✓':'')+'</div>'
