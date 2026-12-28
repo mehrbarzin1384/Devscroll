@@ -7,193 +7,210 @@
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;background:#0b0f1a;color:#eef2ff;min-height:100vh}
-.bg{position:fixed;inset:0;background:radial-gradient(600px 400px at 85% -5%,rgba(52,211,153,.25),transparent 60%),radial-gradient(600px 400px at 0% 20%,rgba(56,189,248,.22),transparent 60%),radial-gradient(700px 500px at 50% 110%,rgba(167,139,250,.22),transparent 60%);pointer-events:none}
-.wrap{position:relative;max-width:560px;margin:0 auto;padding:18px 16px 110px}
-h1{font-size:24px;margin:6px 0 2px}
-.sub{color:#9fb0d0;font-size:13px;margin-bottom:16px}
-.card{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:16px;margin-bottom:14px;backdrop-filter:blur(8px)}
-.hero{display:flex;align-items:center;gap:16px}
-.ring{position:relative;width:104px;height:104px;flex:0 0 auto}
+html,body{overflow-x:hidden}
+body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;background:#09090b;color:#fafafa;min-height:100vh}
+.bg{position:fixed;inset:0;background:radial-gradient(520px 340px at 90% -5%,rgba(52,211,153,.20),transparent 60%),radial-gradient(520px 340px at 0% 25%,rgba(45,212,191,.16),transparent 60%),radial-gradient(640px 460px at 50% 115%,rgba(52,211,153,.12),transparent 60%);pointer-events:none}
+.wrap{position:relative;max-width:560px;margin:0 auto;padding:18px 14px 110px}
+h1{font-size:23px;margin:4px 0 2px}
+.sub{color:#a1a1aa;font-size:12.5px;margin-bottom:14px;line-height:1.8}
+.card{position:relative;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:16px;margin-bottom:14px;overflow:hidden}
+.card:before{content:"";position:absolute;top:0;right:0;left:0;height:2px;background:linear-gradient(90deg,transparent,#34d399,#2dd4bf,transparent)}
+.hero{display:flex;align-items:center;gap:14px}
+.ring{position:relative;width:100px;height:100px;flex:0 0 auto}
 .ring svg{transform:rotate(-90deg)}
-.ring .pct{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:22px}
-.ring .pct small{font-size:11px;color:#9fb0d0;font-weight:500}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;flex:1}
-.stat{background:rgba(255,255,255,.05);border-radius:14px;padding:10px;text-align:center}
-.stat b{font-size:20px;display:block}
-.stat span{font-size:11px;color:#9fb0d0}
-h2{font-size:16px;margin:2px 0 10px}
-.task{display:flex;align-items:flex-start;gap:12px;padding:13px 12px;border-radius:16px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.07);margin-bottom:10px;cursor:pointer;transition:.15s}
-.task:active{transform:scale(.985)}
-.task.done{opacity:.55}
-.task.done .label{text-decoration:line-through}
-.check{width:26px;height:26px;border-radius:50%;border:2px solid #34d399;flex:0 0 auto;display:flex;align-items:center;justify-content:center;font-size:15px;color:#06281c;margin-top:1px}
+.ring .pct{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:20px}
+.ring .pct small{font-size:10.5px;color:#a1a1aa;font-weight:500}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:9px;flex:1;min-width:0}
+.stat{background:rgba(255,255,255,.045);border-radius:14px;padding:9px 6px;text-align:center}
+.stat b{font-size:18px;display:block}
+.stat span{font-size:10.5px;color:#a1a1aa}
+h2{font-size:16.5px;margin:0 0 6px;line-height:1.7}
+.goal{color:#d4d4d8;font-size:13.5px;line-height:1.9;margin:0 0 10px}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.badge{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;border:1px solid rgba(52,211,153,.45);color:#6ee7b7;border-radius:99px;padding:2px 10px}
+.badge.gray{border-color:rgba(255,255,255,.18);color:#d4d4d8}
+.tldr{background:rgba(52,211,153,.08);border:1px solid rgba(52,211,153,.25);border-radius:14px;padding:12px;font-size:13.5px;line-height:2;margin-bottom:10px}
+.tldr b{color:#6ee7b7}
+.enbtn{border:1px solid rgba(255,255,255,.2);background:transparent;color:#e4e4e7;font:inherit;font-size:12px;font-weight:700;border-radius:99px;padding:6px 14px;cursor:pointer;margin-bottom:12px}
+.en{direction:ltr;text-align:left;color:#d4d4d8;font-size:13px;line-height:1.8;background:rgba(255,255,255,.04);border-radius:14px;padding:12px;margin-bottom:12px}
+.task{padding:12px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);margin-bottom:10px}
+.task.done{border-color:rgba(52,211,153,.5)}
+.trow{display:flex;align-items:flex-start;gap:11px;cursor:pointer}
+.check{width:25px;height:25px;border-radius:50%;border:2px solid #34d399;flex:0 0 auto;display:flex;align-items:center;justify-content:center;font-size:14px;color:#052e22;margin-top:2px}
 .task.done .check{background:#34d399}
-.label{flex:1;font-size:14.5px;line-height:1.7}
-.mins{font-size:11px;color:#0b0f1a;background:#38bdf8;border-radius:99px;padding:2px 9px;font-weight:700;white-space:nowrap;margin-top:4px}
-.nav{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:6px;background:rgba(15,20,35,.88);border:1px solid rgba(255,255,255,.12);border-radius:99px;padding:6px;backdrop-filter:blur(12px);z-index:5}
-.nav button{border:0;background:transparent;color:#9fb0d0;font:inherit;font-size:13.5px;font-weight:700;padding:9px 18px;border-radius:99px;cursor:pointer}
-.nav button.on{background:linear-gradient(135deg,#34d399,#38bdf8);color:#06281c}
-.dayrow{display:flex;justify-content:space-between;gap:10px;padding:11px 4px;border-bottom:1px solid rgba(255,255,255,.07);font-size:13.5px}
-.dayrow:last-child{border:0}
-.dayrow.today{color:#34d399;font-weight:800}
-.dayrow .d{color:#9fb0d0;font-size:12px;white-space:nowrap}
-.week{padding:12px 4px;border-bottom:1px solid rgba(255,255,255,.07)}
+.task.done .ttext{opacity:.65;text-decoration:line-through}
+.ttext{flex:1;font-size:14px;line-height:1.9;min-width:0}
+.xp{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;color:#052e22;background:#34d399;border-radius:99px;padding:2px 9px;font-weight:800;white-space:nowrap;margin-top:4px}
+.meta{font-size:12px;color:#a1a1aa;line-height:1.9;margin:8px 36px 0 0}
+.meta b{color:#d4d4d8}
+.note{width:calc(100% - 36px);margin:9px 36px 0 0;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.12);border-radius:12px;color:#fafafa;font:inherit;font-size:13px;padding:9px 11px;resize:vertical;min-height:38px}
+.note:focus{outline:1px solid #34d399}
+.res a{display:block;color:#5eead4;text-decoration:none;font-size:13.5px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.07);line-height:1.8}
+.res a:last-child{border:0}
+.newest{font-size:13px;line-height:2;color:#e4e4e7}
+.newest a{color:#5eead4}
+.bar{height:8px;background:rgba(255,255,255,.09);border-radius:99px;overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#34d399,#2dd4bf);border-radius:99px;transition:.3s}
+.rubric{display:flex;justify-content:space-between;gap:10px;font-size:13px;line-height:1.9;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.rubric:last-of-type{border:0}
+.rubric b{white-space:nowrap;color:#6ee7b7}
+.submit{width:100%;border:0;border-radius:16px;padding:14px;font:inherit;font-size:15px;font-weight:800;background:linear-gradient(135deg,#34d399,#2dd4bf);color:#052e22;cursor:pointer;margin-top:12px}
+.submit[disabled]{background:rgba(255,255,255,.12);color:#a1a1aa}
+.band{text-align:center;font-weight:800;font-size:14.5px;color:#6ee7b7;margin-top:10px;line-height:1.9}
+.nav{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:5px;background:rgba(12,12,14,.9);border:1px solid rgba(255,255,255,.13);border-radius:99px;padding:6px;backdrop-filter:blur(12px);z-index:5;max-width:94vw}
+.nav button{border:0;background:transparent;color:#a1a1aa;font:inherit;font-size:13px;font-weight:700;padding:9px 17px;border-radius:99px;cursor:pointer;white-space:nowrap}
+.nav button.on{background:linear-gradient(135deg,#34d399,#2dd4bf);color:#052e22}
+.hidden{display:none!important}
+.week{padding:12px 2px;border-bottom:1px solid rgba(255,255,255,.07)}
 .week:last-child{border:0}
 .week b{font-size:14px}
-.week p{margin:4px 0 0;color:#9fb0d0;font-size:12.5px;line-height:1.8}
-.bar{height:8px;background:rgba(255,255,255,.09);border-radius:99px;overflow:hidden;margin-top:8px}
-.bar i{display:block;height:100%;background:linear-gradient(90deg,#34d399,#38bdf8);border-radius:99px;transition:.3s}
-.note{font-size:13px;line-height:1.9;color:#c7d2ea}
-.hidden{display:none}
-.celebrate{text-align:center;font-size:15px;font-weight:800;color:#34d399;padding:6px}
+.week p{margin:4px 0 0;color:#a1a1aa;font-size:12.5px;line-height:1.9}
+.loading{text-align:center;color:#a1a1aa;padding:40px 0;font-size:14px}
 </style>
 </head>
 <body>
 <div class="bg"></div>
 <div class="wrap">
   <h1>🏆 المپیک فناوری و ICPC</h1>
-  <div class="sub" id="dateline"></div>
-
-  <section id="tab-today">
-    <div class="card hero">
-      <div class="ring">
-        <svg width="104" height="104"><circle cx="52" cy="52" r="46" stroke="rgba(255,255,255,.1)" stroke-width="10" fill="none"/><circle id="ringfg" cx="52" cy="52" r="46" stroke="#34d399" stroke-width="10" fill="none" stroke-linecap="round" stroke-dasharray="289" stroke-dashoffset="289"/></svg>
-        <div class="pct"><span id="pct">۰٪</span><small>امروز</small></div>
-      </div>
-      <div class="stats">
-        <div class="stat"><b id="streak">۰ 🔥</b><span>استریک (روز)</span></div>
-        <div class="stat"><b id="daynum">روز ۱</b><span>از ۸۴ روز برنامه</span></div>
-        <div class="stat"><b id="totaldone">۰</b><span>تسک انجام‌شده</span></div>
-        <div class="stat"><b id="fulldays">۰</b><span>روز کامل</span></div>
-      </div>
-    </div>
-    <div class="card">
-      <h2 id="todaytitle"></h2>
-      <div id="tasks"></div>
-      <div class="celebrate hidden" id="celebrate">🎉 روز کامل شد مهر! آفرین 🔥</div>
-    </div>
-    <div class="card note">📚 از ماه آینده کنکور ارشد هم اضافه می‌شه؛ اون موقع تمرین مسابقه سبک‌تر می‌شه (روزی ۱ ساعت نگهدارنده) و درس‌های ارشد خودشون خوراک الگوریتم و AI هستن.</div>
-  </section>
-
-  <section id="tab-week" class="hidden">
-    <div class="card"><h2>🗓 برنامه‌ی این هفته</h2><div id="weeklist"></div></div>
-  </section>
+  <div class="sub" id="dateline">در حال بارگذاری درس امروز…</div>
+  <div id="app"><div class="loading">⏳</div></div>
 
   <section id="tab-plan" class="hidden">
     <div class="card"><h2>🗺 نقشه‌ی ۱۲ هفته</h2><div id="planlist"></div></div>
-    <div class="card note">🎯 مسیر اصلی: هوش مصنوعی (پردازش متن و داده) — روزی ۲ ساعت<br>🧩 مسیر دوم: الگوریتم برای المپیک و ICPC — روزی ۱ ساعت</div>
+    <div class="card newest">🎯 مسیر اصلی: هوش مصنوعی (پردازش متن و داده) — روزی ۲ ساعت<br>🧩 مسیر دوم: الگوریتم برای المپیک و ICPC — روزی ۱ ساعت<br>📚 از ماه آینده کنکور ارشد اضافه می‌شود و تمرین مسابقه سبک‌تر (روزی ۱ ساعت نگهدارنده) خواهد شد.</div>
   </section>
 </div>
-
 <nav class="nav">
-  <button data-tab="today" class="on">امروز</button>
-  <button data-tab="week">هفته</button>
+  <button data-tab="today" class="on">درس امروز</button>
   <button data-tab="plan">برنامه</button>
 </nav>
 
 <script>
-const DATA = {"start": "2026-12-28", "days": [{"date": "2026-12-28", "title": "پایتون برای داده ۱", "tasks": [{"id": "ai0", "label": "🤖 مرور پایتون: لیست، دیکشنری، comprehensions و فایل‌ها (تمرین کدنویسی)", "mins": 60}, {"id": "ai1", "label": "🤖 NumPy: آرایه، برش، عملیات برداری و broadcasting", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: آرایه‌ها — ۳ مسئله‌ی آسان/متوسط (کوئرا یا Codeforces)", "mins": 60}]}, {"date": "2026-12-29", "title": "پایتون برای داده ۲", "tasks": [{"id": "ai0", "label": "🤖 Pandas: خواندن CSV، فیلتر، groupby و مرتب‌سازی", "mins": 60}, {"id": "ai1", "label": "🤖 تمیزکاری داده: مقادیر گمشده، تکراری‌ها و تبدیل نوع‌ها", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: رشته‌ها — ۳ مسئله (پالیندروم، شمارش کاراکتر، زیررشته)", "mins": 60}]}, {"date": "2026-12-30", "title": "داده و نمودار", "tasks": [{"id": "ai0", "label": "🤖 مصورسازی با Matplotlib: نمودار خطی، میله‌ای، هیستوگرام", "mins": 60}, {"id": "ai1", "label": "🤖 تحلیل اکتشافی یک دیتاست واقعی و نوشتن ۵ نتیجه‌ی مهم", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: هش‌مپ — ۳ مسئله (Two Sum و مشابه‌ها)", "mins": 60}]}, {"date": "2026-12-31", "title": "شروع یادگیری ماشین", "tasks": [{"id": "ai0", "label": "🤖 مفهوم train/test split و overfitting با مثال عملی", "mins": 60}, {"id": "ai1", "label": "🤖 scikit-learn: اولین مدل طبقه‌بندی روی دیتاست آماده", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: مرتب‌سازی — پیاده‌سازی merge sort و quick sort", "mins": 60}]}, {"date": "2027-01-01", "title": "طبقه‌بندی متن ۱", "tasks": [{"id": "ai0", "label": "🤖 پردازش متن فارسی/انگلیسی: توکن‌سازی و پاک‌سازی", "mins": 60}, {"id": "ai1", "label": "🤖 TF-IDF و ساخت بردار ویژگی از متن", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: جستجوی دودویی — ۳ مسئله‌ی کلاسیک", "mins": 60}]}, {"date": "2027-01-02", "title": "طبقه‌بندی متن ۲", "tasks": [{"id": "ai0", "label": "🤖 مدل Naive Bayes / Logistic Regression روی متن", "mins": 60}, {"id": "ai1", "label": "🤖 ارزیابی مدل: accuracy، precision، recall و confusion matrix", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: مرور هفته + ۲ مسئله‌ی ترکیبی زمان‌دار", "mins": 60}]}, {"date": "2027-01-03", "title": "پروژه و مرور هفته", "tasks": [{"id": "ai0", "label": "🤖 پروژه‌ی کوچک: طبقه‌بند احساسات متن فارسی، از داده تا نتیجه", "mins": 90}, {"id": "ai1", "label": "🤖 ثبت پروژه در گیت‌هاب با README و نتیجه‌ها", "mins": 30}, {"id": "algo0", "label": "🧩 الگوریتم: مسابقه‌ی تمرینی کوتاه (۴۵ دقیقه) + تحلیل اشتباه‌ها", "mins": 60}]}, {"date": "2027-01-04", "title": "هفته‌ی 2: یادگیری ماشین کلاسیک: رگرسیون و طبقه‌بندی", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: یادگیری ماشین کلاسیک: رگرسیون و طبقه‌بندی — یادگیری و تمرین عملی (بخش 1)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: پشته، صف، لیست پیوندی — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-05", "title": "هفته‌ی 2: یادگیری ماشین کلاسیک: رگرسیون و طبقه‌بندی", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: یادگیری ماشین کلاسیک: رگرسیون و طبقه‌بندی — یادگیری و تمرین عملی (بخش 2)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: پشته، صف، لیست پیوندی — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-06", "title": "هفته‌ی 2: یادگیری ماشین کلاسیک: رگرسیون و طبقه‌بندی", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: یادگیری ماشین کلاسیک: رگرسیون و طبقه‌بندی — یادگیری و تمرین عملی (بخش 3)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: پشته، صف، لیست پیوندی — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-07", "title": "هفته‌ی 2: یادگیری ماشین کلاسیک: رگرسیون و طبقه‌بندی", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: یادگیری ماشین کلاسیک: رگرسیون و طبقه‌بندی — یادگیری و تمرین عملی (بخش 4)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: پشته، صف، لیست پیوندی — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-08", "title": "هفته‌ی 2: یادگیری ماشین کلاسیک: رگرسیون و طبقه‌بندی", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: یادگیری ماشین کلاسیک: رگرسیون و طبقه‌بندی — یادگیری و تمرین عملی (بخش 5)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: پشته، صف، لیست پیوندی — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-09", "title": "هفته‌ی 2: یادگیری ماشین کلاسیک: رگرسیون و طبقه‌بندی", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: یادگیری ماشین کلاسیک: رگرسیون و طبقه‌بندی — یادگیری و تمرین عملی (بخش 6)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: پشته، صف، لیست پیوندی — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-10", "title": "هفته‌ی 2: یادگیری ماشین کلاسیک: رگرسیون و طبقه‌بندی", "tasks": [{"id": "ai0", "label": "🤖 پروژه/تمرین هفته و ثبت در گیت‌هاب", "mins": 90}, {"id": "ai1", "label": "🤖 مرور و خلاصه‌نویسی هفته", "mins": 30}, {"id": "algo0", "label": "🧩 مسابقه‌ی تمرینی زمان‌دار + تحلیل اشتباه‌ها", "mins": 60}]}, {"date": "2027-01-11", "title": "هفته‌ی 3: ارزیابی مدل و تنظیم هایپرپارامتر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: ارزیابی مدل و تنظیم هایپرپارامتر — یادگیری و تمرین عملی (بخش 1)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: درخت و پیمایش‌ها (BFS/DFS) — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-12", "title": "هفته‌ی 3: ارزیابی مدل و تنظیم هایپرپارامتر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: ارزیابی مدل و تنظیم هایپرپارامتر — یادگیری و تمرین عملی (بخش 2)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: درخت و پیمایش‌ها (BFS/DFS) — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-13", "title": "هفته‌ی 3: ارزیابی مدل و تنظیم هایپرپارامتر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: ارزیابی مدل و تنظیم هایپرپارامتر — یادگیری و تمرین عملی (بخش 3)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: درخت و پیمایش‌ها (BFS/DFS) — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-14", "title": "هفته‌ی 3: ارزیابی مدل و تنظیم هایپرپارامتر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: ارزیابی مدل و تنظیم هایپرپارامتر — یادگیری و تمرین عملی (بخش 4)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: درخت و پیمایش‌ها (BFS/DFS) — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-15", "title": "هفته‌ی 3: ارزیابی مدل و تنظیم هایپرپارامتر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: ارزیابی مدل و تنظیم هایپرپارامتر — یادگیری و تمرین عملی (بخش 5)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: درخت و پیمایش‌ها (BFS/DFS) — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-16", "title": "هفته‌ی 3: ارزیابی مدل و تنظیم هایپرپارامتر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: ارزیابی مدل و تنظیم هایپرپارامتر — یادگیری و تمرین عملی (بخش 6)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: درخت و پیمایش‌ها (BFS/DFS) — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-17", "title": "هفته‌ی 3: ارزیابی مدل و تنظیم هایپرپارامتر", "tasks": [{"id": "ai0", "label": "🤖 پروژه/تمرین هفته و ثبت در گیت‌هاب", "mins": 90}, {"id": "ai1", "label": "🤖 مرور و خلاصه‌نویسی هفته", "mins": 30}, {"id": "algo0", "label": "🧩 مسابقه‌ی تمرینی زمان‌دار + تحلیل اشتباه‌ها", "mins": 60}]}, {"date": "2027-01-18", "title": "هفته‌ی 4: پردازش متن پیشرفته: embedding و Word2Vec", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: پردازش متن پیشرفته: embedding و Word2Vec — یادگیری و تمرین عملی (بخش 1)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: گراف: کوتاه‌ترین مسیر و اتصال — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-19", "title": "هفته‌ی 4: پردازش متن پیشرفته: embedding و Word2Vec", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: پردازش متن پیشرفته: embedding و Word2Vec — یادگیری و تمرین عملی (بخش 2)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: گراف: کوتاه‌ترین مسیر و اتصال — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-20", "title": "هفته‌ی 4: پردازش متن پیشرفته: embedding و Word2Vec", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: پردازش متن پیشرفته: embedding و Word2Vec — یادگیری و تمرین عملی (بخش 3)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: گراف: کوتاه‌ترین مسیر و اتصال — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-21", "title": "هفته‌ی 4: پردازش متن پیشرفته: embedding و Word2Vec", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: پردازش متن پیشرفته: embedding و Word2Vec — یادگیری و تمرین عملی (بخش 4)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: گراف: کوتاه‌ترین مسیر و اتصال — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-22", "title": "هفته‌ی 4: پردازش متن پیشرفته: embedding و Word2Vec", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: پردازش متن پیشرفته: embedding و Word2Vec — یادگیری و تمرین عملی (بخش 5)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: گراف: کوتاه‌ترین مسیر و اتصال — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-23", "title": "هفته‌ی 4: پردازش متن پیشرفته: embedding و Word2Vec", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: پردازش متن پیشرفته: embedding و Word2Vec — یادگیری و تمرین عملی (بخش 6)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: گراف: کوتاه‌ترین مسیر و اتصال — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-24", "title": "هفته‌ی 4: پردازش متن پیشرفته: embedding و Word2Vec", "tasks": [{"id": "ai0", "label": "🤖 پروژه/تمرین هفته و ثبت در گیت‌هاب", "mins": 90}, {"id": "ai1", "label": "🤖 مرور و خلاصه‌نویسی هفته", "mins": 30}, {"id": "algo0", "label": "🧩 مسابقه‌ی تمرینی زمان‌دار + تحلیل اشتباه‌ها", "mins": 60}]}, {"date": "2027-01-25", "title": "هفته‌ی 5: شبکه عصبی با PyTorch از صفر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: شبکه عصبی با PyTorch از صفر — یادگیری و تمرین عملی (بخش 1)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: برنامه‌ریزی پویا (DP) مقدماتی — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-26", "title": "هفته‌ی 5: شبکه عصبی با PyTorch از صفر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: شبکه عصبی با PyTorch از صفر — یادگیری و تمرین عملی (بخش 2)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: برنامه‌ریزی پویا (DP) مقدماتی — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-27", "title": "هفته‌ی 5: شبکه عصبی با PyTorch از صفر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: شبکه عصبی با PyTorch از صفر — یادگیری و تمرین عملی (بخش 3)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: برنامه‌ریزی پویا (DP) مقدماتی — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-28", "title": "هفته‌ی 5: شبکه عصبی با PyTorch از صفر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: شبکه عصبی با PyTorch از صفر — یادگیری و تمرین عملی (بخش 4)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: برنامه‌ریزی پویا (DP) مقدماتی — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-29", "title": "هفته‌ی 5: شبکه عصبی با PyTorch از صفر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: شبکه عصبی با PyTorch از صفر — یادگیری و تمرین عملی (بخش 5)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: برنامه‌ریزی پویا (DP) مقدماتی — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-30", "title": "هفته‌ی 5: شبکه عصبی با PyTorch از صفر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: شبکه عصبی با PyTorch از صفر — یادگیری و تمرین عملی (بخش 6)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: برنامه‌ریزی پویا (DP) مقدماتی — ۳ مسئله", "mins": 60}]}, {"date": "2027-01-31", "title": "هفته‌ی 5: شبکه عصبی با PyTorch از صفر", "tasks": [{"id": "ai0", "label": "🤖 پروژه/تمرین هفته و ثبت در گیت‌هاب", "mins": 90}, {"id": "ai1", "label": "🤖 مرور و خلاصه‌نویسی هفته", "mins": 30}, {"id": "algo0", "label": "🧩 مسابقه‌ی تمرینی زمان‌دار + تحلیل اشتباه‌ها", "mins": 60}]}, {"date": "2027-02-01", "title": "هفته‌ی 6: CNN و پردازش تصویر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: CNN و پردازش تصویر — یادگیری و تمرین عملی (بخش 1)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: DP پیشرفته و کوله‌پشتی — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-02", "title": "هفته‌ی 6: CNN و پردازش تصویر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: CNN و پردازش تصویر — یادگیری و تمرین عملی (بخش 2)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: DP پیشرفته و کوله‌پشتی — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-03", "title": "هفته‌ی 6: CNN و پردازش تصویر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: CNN و پردازش تصویر — یادگیری و تمرین عملی (بخش 3)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: DP پیشرفته و کوله‌پشتی — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-04", "title": "هفته‌ی 6: CNN و پردازش تصویر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: CNN و پردازش تصویر — یادگیری و تمرین عملی (بخش 4)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: DP پیشرفته و کوله‌پشتی — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-05", "title": "هفته‌ی 6: CNN و پردازش تصویر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: CNN و پردازش تصویر — یادگیری و تمرین عملی (بخش 5)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: DP پیشرفته و کوله‌پشتی — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-06", "title": "هفته‌ی 6: CNN و پردازش تصویر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: CNN و پردازش تصویر — یادگیری و تمرین عملی (بخش 6)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: DP پیشرفته و کوله‌پشتی — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-07", "title": "هفته‌ی 6: CNN و پردازش تصویر", "tasks": [{"id": "ai0", "label": "🤖 پروژه/تمرین هفته و ثبت در گیت‌هاب", "mins": 90}, {"id": "ai1", "label": "🤖 مرور و خلاصه‌نویسی هفته", "mins": 30}, {"id": "algo0", "label": "🧩 مسابقه‌ی تمرینی زمان‌دار + تحلیل اشتباه‌ها", "mins": 60}]}, {"date": "2027-02-08", "title": "هفته‌ی 7: RNN و مدل‌های ترنسفورمر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: RNN و مدل‌های ترنسفورمر — یادگیری و تمرین عملی (بخش 1)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: الگوریتم‌های حریصانه و بازه‌ها — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-09", "title": "هفته‌ی 7: RNN و مدل‌های ترنسفورمر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: RNN و مدل‌های ترنسفورمر — یادگیری و تمرین عملی (بخش 2)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: الگوریتم‌های حریصانه و بازه‌ها — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-10", "title": "هفته‌ی 7: RNN و مدل‌های ترنسفورمر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: RNN و مدل‌های ترنسفورمر — یادگیری و تمرین عملی (بخش 3)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: الگوریتم‌های حریصانه و بازه‌ها — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-11", "title": "هفته‌ی 7: RNN و مدل‌های ترنسفورمر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: RNN و مدل‌های ترنسفورمر — یادگیری و تمرین عملی (بخش 4)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: الگوریتم‌های حریصانه و بازه‌ها — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-12", "title": "هفته‌ی 7: RNN و مدل‌های ترنسفورمر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: RNN و مدل‌های ترنسفورمر — یادگیری و تمرین عملی (بخش 5)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: الگوریتم‌های حریصانه و بازه‌ها — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-13", "title": "هفته‌ی 7: RNN و مدل‌های ترنسفورمر", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: RNN و مدل‌های ترنسفورمر — یادگیری و تمرین عملی (بخش 6)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: الگوریتم‌های حریصانه و بازه‌ها — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-14", "title": "هفته‌ی 7: RNN و مدل‌های ترنسفورمر", "tasks": [{"id": "ai0", "label": "🤖 پروژه/تمرین هفته و ثبت در گیت‌هاب", "mins": 90}, {"id": "ai1", "label": "🤖 مرور و خلاصه‌نویسی هفته", "mins": 30}, {"id": "algo0", "label": "🧩 مسابقه‌ی تمرینی زمان‌دار + تحلیل اشتباه‌ها", "mins": 60}]}, {"date": "2027-02-15", "title": "هفته‌ی 8: فاین‌تیون مدل‌های زبانی فارسی", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: فاین‌تیون مدل‌های زبانی فارسی — یادگیری و تمرین عملی (بخش 1)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: ساختمان داده پیشرفته: heap و union-find — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-16", "title": "هفته‌ی 8: فاین‌تیون مدل‌های زبانی فارسی", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: فاین‌تیون مدل‌های زبانی فارسی — یادگیری و تمرین عملی (بخش 2)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: ساختمان داده پیشرفته: heap و union-find — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-17", "title": "هفته‌ی 8: فاین‌تیون مدل‌های زبانی فارسی", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: فاین‌تیون مدل‌های زبانی فارسی — یادگیری و تمرین عملی (بخش 3)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: ساختمان داده پیشرفته: heap و union-find — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-18", "title": "هفته‌ی 8: فاین‌تیون مدل‌های زبانی فارسی", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: فاین‌تیون مدل‌های زبانی فارسی — یادگیری و تمرین عملی (بخش 4)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: ساختمان داده پیشرفته: heap و union-find — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-19", "title": "هفته‌ی 8: فاین‌تیون مدل‌های زبانی فارسی", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: فاین‌تیون مدل‌های زبانی فارسی — یادگیری و تمرین عملی (بخش 5)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: ساختمان داده پیشرفته: heap و union-find — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-20", "title": "هفته‌ی 8: فاین‌تیون مدل‌های زبانی فارسی", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: فاین‌تیون مدل‌های زبانی فارسی — یادگیری و تمرین عملی (بخش 6)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: ساختمان داده پیشرفته: heap و union-find — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-21", "title": "هفته‌ی 8: فاین‌تیون مدل‌های زبانی فارسی", "tasks": [{"id": "ai0", "label": "🤖 پروژه/تمرین هفته و ثبت در گیت‌هاب", "mins": 90}, {"id": "ai1", "label": "🤖 مرور و خلاصه‌نویسی هفته", "mins": 30}, {"id": "algo0", "label": "🧩 مسابقه‌ی تمرینی زمان‌دار + تحلیل اشتباه‌ها", "mins": 60}]}, {"date": "2027-02-22", "title": "هفته‌ی 9: پروژه‌ی مسابقه‌ای پردازش متن", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: پروژه‌ی مسابقه‌ای پردازش متن — یادگیری و تمرین عملی (بخش 1)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: مسائل ترکیبی ICPC و مدیریت زمان — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-23", "title": "هفته‌ی 9: پروژه‌ی مسابقه‌ای پردازش متن", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: پروژه‌ی مسابقه‌ای پردازش متن — یادگیری و تمرین عملی (بخش 2)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: مسائل ترکیبی ICPC و مدیریت زمان — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-24", "title": "هفته‌ی 9: پروژه‌ی مسابقه‌ای پردازش متن", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: پروژه‌ی مسابقه‌ای پردازش متن — یادگیری و تمرین عملی (بخش 3)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: مسائل ترکیبی ICPC و مدیریت زمان — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-25", "title": "هفته‌ی 9: پروژه‌ی مسابقه‌ای پردازش متن", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: پروژه‌ی مسابقه‌ای پردازش متن — یادگیری و تمرین عملی (بخش 4)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: مسائل ترکیبی ICPC و مدیریت زمان — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-26", "title": "هفته‌ی 9: پروژه‌ی مسابقه‌ای پردازش متن", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: پروژه‌ی مسابقه‌ای پردازش متن — یادگیری و تمرین عملی (بخش 5)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: مسائل ترکیبی ICPC و مدیریت زمان — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-27", "title": "هفته‌ی 9: پروژه‌ی مسابقه‌ای پردازش متن", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: پروژه‌ی مسابقه‌ای پردازش متن — یادگیری و تمرین عملی (بخش 6)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: مسائل ترکیبی ICPC و مدیریت زمان — ۳ مسئله", "mins": 60}]}, {"date": "2027-02-28", "title": "هفته‌ی 9: پروژه‌ی مسابقه‌ای پردازش متن", "tasks": [{"id": "ai0", "label": "🤖 پروژه/تمرین هفته و ثبت در گیت‌هاب", "mins": 90}, {"id": "ai1", "label": "🤖 مرور و خلاصه‌نویسی هفته", "mins": 30}, {"id": "algo0", "label": "🧩 مسابقه‌ی تمرینی زمان‌دار + تحلیل اشتباه‌ها", "mins": 60}]}, {"date": "2027-03-01", "title": "هفته‌ی 10: کاگل و مسابقه‌ی تمرینی پردازش داده", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: کاگل و مسابقه‌ی تمرینی پردازش داده — یادگیری و تمرین عملی (بخش 1)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: گراف پیشرفته و درخت پوشا — ۳ مسئله", "mins": 60}]}, {"date": "2027-03-02", "title": "هفته‌ی 10: کاگل و مسابقه‌ی تمرینی پردازش داده", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: کاگل و مسابقه‌ی تمرینی پردازش داده — یادگیری و تمرین عملی (بخش 2)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: گراف پیشرفته و درخت پوشا — ۳ مسئله", "mins": 60}]}, {"date": "2027-03-03", "title": "هفته‌ی 10: کاگل و مسابقه‌ی تمرینی پردازش داده", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: کاگل و مسابقه‌ی تمرینی پردازش داده — یادگیری و تمرین عملی (بخش 3)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: گراف پیشرفته و درخت پوشا — ۳ مسئله", "mins": 60}]}, {"date": "2027-03-04", "title": "هفته‌ی 10: کاگل و مسابقه‌ی تمرینی پردازش داده", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: کاگل و مسابقه‌ی تمرینی پردازش داده — یادگیری و تمرین عملی (بخش 4)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: گراف پیشرفته و درخت پوشا — ۳ مسئله", "mins": 60}]}, {"date": "2027-03-05", "title": "هفته‌ی 10: کاگل و مسابقه‌ی تمرینی پردازش داده", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: کاگل و مسابقه‌ی تمرینی پردازش داده — یادگیری و تمرین عملی (بخش 5)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: گراف پیشرفته و درخت پوشا — ۳ مسئله", "mins": 60}]}, {"date": "2027-03-06", "title": "هفته‌ی 10: کاگل و مسابقه‌ی تمرینی پردازش داده", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: کاگل و مسابقه‌ی تمرینی پردازش داده — یادگیری و تمرین عملی (بخش 6)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: گراف پیشرفته و درخت پوشا — ۳ مسئله", "mins": 60}]}, {"date": "2027-03-07", "title": "هفته‌ی 10: کاگل و مسابقه‌ی تمرینی پردازش داده", "tasks": [{"id": "ai0", "label": "🤖 پروژه/تمرین هفته و ثبت در گیت‌هاب", "mins": 90}, {"id": "ai1", "label": "🤖 مرور و خلاصه‌نویسی هفته", "mins": 30}, {"id": "algo0", "label": "🧩 مسابقه‌ی تمرینی زمان‌دار + تحلیل اشتباه‌ها", "mins": 60}]}, {"date": "2027-03-08", "title": "هفته‌ی 11: بهینه‌سازی مدل و ارائه‌ی نتیجه", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: بهینه‌سازی مدل و ارائه‌ی نتیجه — یادگیری و تمرین عملی (بخش 1)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: شبیه‌سازی مسابقه‌ی کامل — ۳ مسئله", "mins": 60}]}, {"date": "2027-03-09", "title": "هفته‌ی 11: بهینه‌سازی مدل و ارائه‌ی نتیجه", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: بهینه‌سازی مدل و ارائه‌ی نتیجه — یادگیری و تمرین عملی (بخش 2)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: شبیه‌سازی مسابقه‌ی کامل — ۳ مسئله", "mins": 60}]}, {"date": "2027-03-10", "title": "هفته‌ی 11: بهینه‌سازی مدل و ارائه‌ی نتیجه", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: بهینه‌سازی مدل و ارائه‌ی نتیجه — یادگیری و تمرین عملی (بخش 3)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: شبیه‌سازی مسابقه‌ی کامل — ۳ مسئله", "mins": 60}]}, {"date": "2027-03-11", "title": "هفته‌ی 11: بهینه‌سازی مدل و ارائه‌ی نتیجه", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: بهینه‌سازی مدل و ارائه‌ی نتیجه — یادگیری و تمرین عملی (بخش 4)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: شبیه‌سازی مسابقه‌ی کامل — ۳ مسئله", "mins": 60}]}, {"date": "2027-03-12", "title": "هفته‌ی 11: بهینه‌سازی مدل و ارائه‌ی نتیجه", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: بهینه‌سازی مدل و ارائه‌ی نتیجه — یادگیری و تمرین عملی (بخش 5)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: شبیه‌سازی مسابقه‌ی کامل — ۳ مسئله", "mins": 60}]}, {"date": "2027-03-13", "title": "هفته‌ی 11: بهینه‌سازی مدل و ارائه‌ی نتیجه", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: بهینه‌سازی مدل و ارائه‌ی نتیجه — یادگیری و تمرین عملی (بخش 6)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: شبیه‌سازی مسابقه‌ی کامل — ۳ مسئله", "mins": 60}]}, {"date": "2027-03-14", "title": "هفته‌ی 11: بهینه‌سازی مدل و ارائه‌ی نتیجه", "tasks": [{"id": "ai0", "label": "🤖 پروژه/تمرین هفته و ثبت در گیت‌هاب", "mins": 90}, {"id": "ai1", "label": "🤖 مرور و خلاصه‌نویسی هفته", "mins": 30}, {"id": "algo0", "label": "🧩 مسابقه‌ی تمرینی زمان‌دار + تحلیل اشتباه‌ها", "mins": 60}]}, {"date": "2027-03-15", "title": "هفته‌ی 12: مرور، پروژه‌ی نهایی و آماده‌سازی مسابقه", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: مرور، پروژه‌ی نهایی و آماده‌سازی مسابقه — یادگیری و تمرین عملی (بخش 1)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: مرور نهایی و مسائل منتخب — ۳ مسئله", "mins": 60}]}, {"date": "2027-03-16", "title": "هفته‌ی 12: مرور، پروژه‌ی نهایی و آماده‌سازی مسابقه", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: مرور، پروژه‌ی نهایی و آماده‌سازی مسابقه — یادگیری و تمرین عملی (بخش 2)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: مرور نهایی و مسائل منتخب — ۳ مسئله", "mins": 60}]}, {"date": "2027-03-17", "title": "هفته‌ی 12: مرور، پروژه‌ی نهایی و آماده‌سازی مسابقه", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: مرور، پروژه‌ی نهایی و آماده‌سازی مسابقه — یادگیری و تمرین عملی (بخش 3)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: مرور نهایی و مسائل منتخب — ۳ مسئله", "mins": 60}]}, {"date": "2027-03-18", "title": "هفته‌ی 12: مرور، پروژه‌ی نهایی و آماده‌سازی مسابقه", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: مرور، پروژه‌ی نهایی و آماده‌سازی مسابقه — یادگیری و تمرین عملی (بخش 4)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: مرور نهایی و مسائل منتخب — ۳ مسئله", "mins": 60}]}, {"date": "2027-03-19", "title": "هفته‌ی 12: مرور، پروژه‌ی نهایی و آماده‌سازی مسابقه", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: مرور، پروژه‌ی نهایی و آماده‌سازی مسابقه — یادگیری و تمرین عملی (بخش 5)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: مرور نهایی و مسائل منتخب — ۳ مسئله", "mins": 60}]}, {"date": "2027-03-20", "title": "هفته‌ی 12: مرور، پروژه‌ی نهایی و آماده‌سازی مسابقه", "tasks": [{"id": "ai0", "label": "🤖 هوش مصنوعی: مرور، پروژه‌ی نهایی و آماده‌سازی مسابقه — یادگیری و تمرین عملی (بخش 6)", "mins": 60}, {"id": "ai1", "label": "🤖 تمرین کدنویسی و نمونه‌کار همان مبحث", "mins": 60}, {"id": "algo0", "label": "🧩 الگوریتم: مرور نهایی و مسائل منتخب — ۳ مسئله", "mins": 60}]}, {"date": "2027-03-21", "title": "هفته‌ی 12: مرور، پروژه‌ی نهایی و آماده‌سازی مسابقه", "tasks": [{"id": "ai0", "label": "🤖 پروژه/تمرین هفته و ثبت در گیت‌هاب", "mins": 90}, {"id": "ai1", "label": "🤖 مرور و خلاصه‌نویسی هفته", "mins": 30}, {"id": "algo0", "label": "🧩 مسابقه‌ی تمرینی زمان‌دار + تحلیل اشتباه‌ها", "mins": 60}]}], "weeks": [{"ai": "پایتون برای داده و اولین مدل متن", "algo": "آرایه، رشته، هش‌مپ، مرتب‌سازی، جستجوی دودویی"}, {"ai": "یادگیری ماشین کلاسیک: رگرسیون و طبقه‌بندی", "algo": "پشته، صف، لیست پیوندی"}, {"ai": "ارزیابی مدل و تنظیم هایپرپارامتر", "algo": "درخت و پیمایش‌ها (BFS/DFS)"}, {"ai": "پردازش متن پیشرفته: embedding و Word2Vec", "algo": "گراف: کوتاه‌ترین مسیر و اتصال"}, {"ai": "شبکه عصبی با PyTorch از صفر", "algo": "برنامه‌ریزی پویا (DP) مقدماتی"}, {"ai": "CNN و پردازش تصویر", "algo": "DP پیشرفته و کوله‌پشتی"}, {"ai": "RNN و مدل‌های ترنسفورمر", "algo": "الگوریتم‌های حریصانه و بازه‌ها"}, {"ai": "فاین‌تیون مدل‌های زبانی فارسی", "algo": "ساختمان داده پیشرفته: heap و union-find"}, {"ai": "پروژه‌ی مسابقه‌ای پردازش متن", "algo": "مسائل ترکیبی ICPC و مدیریت زمان"}, {"ai": "کاگل و مسابقه‌ی تمرینی پردازش داده", "algo": "گراف پیشرفته و درخت پوشا"}, {"ai": "بهینه‌سازی مدل و ارائه‌ی نتیجه", "algo": "شبیه‌سازی مسابقه‌ی کامل"}, {"ai": "مرور، پروژه‌ی نهایی و آماده‌سازی مسابقه", "algo": "مرور نهایی و مسائل منتخب"}]};
 const tg = window.Telegram && window.Telegram.WebApp;
 if (tg) { tg.ready(); tg.expand(); }
 const fa = n => Number(n).toLocaleString('fa-IR');
-const KEY = 'mehr_olympics_done_v1';
-let done = {};
-try { done = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch(e) {}
-const save = () => { try { localStorage.setItem(KEY, JSON.stringify(done)); } catch(e) {} };
-
-function tehranToday() {
-  return new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Tehran'}).format(new Date());
-}
-const todayStr = tehranToday();
-let idx = DATA.days.findIndex(d => d.date === todayStr);
-if (idx < 0) idx = todayStr < DATA.start ? 0 : DATA.days.length - 1;
-const today = DATA.days[idx];
-
-document.getElementById('dateline').textContent =
-  new Intl.DateTimeFormat('fa-IR', {timeZone:'Asia/Tehran', weekday:'long', day:'numeric', month:'long'}).format(new Date())
-  + ' • روزی ۳ ساعت: ۲ ساعت AI + ۱ ساعت الگوریتم';
-document.getElementById('todaytitle').textContent = '📌 ' + today.title;
-document.getElementById('daynum').textContent = 'روز ' + fa(idx + 1);
-
-function isDone(date, id) { return (done[date] || []).includes(id); }
-function dayFull(day) { return day.tasks.every(t => isDone(day.date, t.id)); }
-
-function render() {
-  const box = document.getElementById('tasks');
-  box.innerHTML = '';
-  today.tasks.forEach(t => {
-    const el = document.createElement('div');
-    el.className = 'task' + (isDone(today.date, t.id) ? ' done' : '');
-    el.innerHTML = '<div class="check">' + (isDone(today.date, t.id) ? '✓' : '') + '</div>' +
-      '<div class="label"></div><div class="mins">' + fa(t.mins) + ' دقیقه</div>';
-    el.querySelector('.label').textContent = t.label;
-    el.onclick = () => {
-      const arr = done[today.date] || (done[today.date] = []);
-      const i = arr.indexOf(t.id);
-      if (i >= 0) arr.splice(i, 1); else arr.push(t.id);
-      save();
-      if (tg && tg.HapticFeedback) tg.HapticFeedback.impactOccurred('light');
-      render();
-    };
-    box.appendChild(el);
-  });
-  const n = today.tasks.filter(t => isDone(today.date, t.id)).length;
-  const pct = Math.round(n / today.tasks.length * 100);
-  document.getElementById('pct').textContent = fa(pct) + '٪';
-  document.getElementById('ringfg').style.strokeDashoffset = 289 - 289 * pct / 100;
-  document.getElementById('celebrate').classList.toggle('hidden', n < today.tasks.length);
-
-  let streak = 0, i = idx;
-  if (!dayFull(DATA.days[i])) i--;
-  while (i >= 0 && dayFull(DATA.days[i])) { streak++; i--; }
-  document.getElementById('streak').textContent = fa(streak) + ' 🔥';
-  document.getElementById('totaldone').textContent =
-    fa(Object.values(done).reduce((a, v) => a + v.length, 0));
-  document.getElementById('fulldays').textContent =
-    fa(DATA.days.filter(dayFull).length);
-  renderWeek(); renderPlan();
-}
-
-function renderWeek() {
-  const start = Math.floor(idx / 7) * 7;
-  const box = document.getElementById('weeklist');
-  box.innerHTML = '';
-  DATA.days.slice(start, start + 7).forEach(d => {
-    const n = d.tasks.filter(t => isDone(d.date, t.id)).length;
-    const row = document.createElement('div');
-    row.className = 'dayrow' + (d.date === today.date ? ' today' : '');
-    row.innerHTML = '<span></span><span class="d">' + fa(n) + '/' + fa(d.tasks.length) + ' ✅</span>';
-    row.firstChild.textContent = d.title + (d.date === today.date ? ' 👈 امروز' : '');
-    box.appendChild(row);
-  });
-}
-
-function renderPlan() {
-  const box = document.getElementById('planlist');
-  box.innerHTML = '';
-  DATA.weeks.forEach((w, wi) => {
-    const days = DATA.days.slice(wi * 7, wi * 7 + 7);
-    const total = days.reduce((a, d) => a + d.tasks.length, 0);
-    const n = days.reduce((a, d) => a + d.tasks.filter(t => isDone(d.date, t.id)).length, 0);
-    const el = document.createElement('div');
-    el.className = 'week';
-    el.innerHTML = '<b>هفته‌ی ' + fa(wi + 1) + (wi === Math.floor(idx / 7) ? ' 👈' : '') + '</b>' +
-      '<p>🤖 ' + w.ai + '<br>🧩 ' + w.algo + '</p>' +
-      '<div class="bar"><i style="width:' + (total ? n / total * 100 : 0) + '%"></i></div>';
-    box.appendChild(el);
-  });
-}
-
-document.querySelectorAll('.nav button').forEach(b => {
-  b.onclick = () => {
-    document.querySelectorAll('.nav button').forEach(x => x.classList.toggle('on', x === b));
-    ['today', 'week', 'plan'].forEach(t =>
-      document.getElementById('tab-' + t).classList.toggle('hidden', t !== b.dataset.tab));
-    if (tg && tg.HapticFeedback) tg.HapticFeedback.selectionChanged();
+const WEEKS = [
+ ["پایتون برای داده و اولین مدل متن","آرایه، رشته، هش‌مپ، مرتب‌سازی، جستجوی دودویی"],
+ ["یادگیری ماشین کلاسیک: رگرسیون و طبقه‌بندی","پشته، صف، لیست پیوندی"],
+ ["ارزیابی مدل و تنظیم هایپرپارامتر","درخت و پیمایش‌ها (BFS/DFS)"],
+ ["پردازش متن پیشرفته: embedding و Word2Vec","گراف: کوتاه‌ترین مسیر و اتصال"],
+ ["شبکه عصبی با PyTorch از صفر","برنامه‌ریزی پویا (DP) مقدماتی"],
+ ["CNN و پردازش تصویر","DP پیشرفته و کوله‌پشتی"],
+ ["RNN و مدل‌های ترنسفورمر","الگوریتم‌های حریصانه و بازه‌ها"],
+ ["فاین‌تیون مدل‌های زبانی فارسی","ساختمان داده پیشرفته: heap و union-find"],
+ ["پروژه‌ی مسابقه‌ای پردازش متن","مسائل ترکیبی ICPC و مدیریت زمان"],
+ ["کاگل و مسابقه‌ی تمرینی پردازش داده","گراف پیشرفته و درخت پوشا"],
+ ["بهینه‌سازی مدل و ارائه‌ی نتیجه","شبیه‌سازی مسابقه‌ی کامل"],
+ ["مرور، پروژه‌ی نهایی و آماده‌سازی مسابقه","مرور نهایی و مسائل منتخب"]];
+const plan = document.getElementById('planlist');
+WEEKS.forEach((w,i)=>{
+  const el=document.createElement('div'); el.className='week';
+  el.innerHTML='<b>هفته‌ی '+fa(i+1)+'</b><p>🤖 '+w[0]+'<br>🧩 '+w[1]+'</p>';
+  plan.appendChild(el);
+});
+document.querySelectorAll('.nav button').forEach(b=>{
+  b.onclick=()=>{
+    document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('on',x===b));
+    document.getElementById('app').classList.toggle('hidden',b.dataset.tab!=='today');
+    document.getElementById('tab-plan').classList.toggle('hidden',b.dataset.tab!=='plan');
+    if(tg&&tg.HapticFeedback)tg.HapticFeedback.selectionChanged();
   };
 });
-render();
+
+// persistent storage with in-memory fallback
+const mem={};
+const store={
+  get(k){try{return localStorage.getItem(k)}catch(e){return mem[k]||null}},
+  set(k,v){try{localStorage.setItem(k,v)}catch(e){mem[k]=v}}
+};
+let state={done:{},notes:{},submitted:{},days:{}};
+try{state=Object.assign(state,JSON.parse(store.get('mehr_olympics_v2')||'{}'))}catch(e){}
+const save=()=>store.set('mehr_olympics_v2',JSON.stringify(state));
+
+fetch('data/lessons.json?v='+Date.now(),{cache:'no-store'})
+ .then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
+ .then(render)
+ .catch(()=>{document.getElementById('app').innerHTML='<div class="card newest">⚠️ درس امروز بارگذاری نشد. اینترنت را چک کن و مینی‌اپ را دوباره باز کن.</div>'});
+
+function render(L){
+  const dateFa=new Intl.DateTimeFormat('fa-IR',{timeZone:'Asia/Tehran',weekday:'long',day:'numeric',month:'long'}).format(new Date(L.date+'T12:00:00Z'));
+  document.getElementById('dateline').textContent=dateFa+' • '+L.title+' • مجموع '+fa(L.total_minutes)+' دقیقه';
+  const allTasks=L.topics.flatMap(t=>t.tasks.map(x=>({...x,topic:t.id})));
+  const doneCount=allTasks.filter(t=>state.done[t.id]).length;
+  const xpEarned=allTasks.filter(t=>state.done[t.id]).reduce((a,t)=>a+t.xp,0);
+  const pct=allTasks.length?Math.round(doneCount/allTasks.length*100):0;
+  // streak from recorded full days
+  if(doneCount===allTasks.length&&allTasks.length)state.days[L.date]=true;else delete state.days[L.date];
+  save();
+  let streak=0;const d=new Date(L.date+'T12:00:00Z');
+  if(!state.days[L.date])d.setDate(d.getDate()-1);
+  while(state.days[d.toISOString().slice(0,10)]){streak++;d.setDate(d.getDate()-1)}
+  const totalScore=Object.keys(state.done).length; // tasks ever done (ids unique per day)
+  let h='';
+  h+='<div class="card hero"><div class="ring"><svg width="100" height="100"><circle cx="50" cy="50" r="44" stroke="rgba(255,255,255,.1)" stroke-width="10" fill="none"/><circle cx="50" cy="50" r="44" stroke="#34d399" stroke-width="10" fill="none" stroke-linecap="round" stroke-dasharray="276" stroke-dashoffset="'+(276-276*pct/100)+'"/></svg><div class="pct"><span>'+fa(pct)+'٪</span><small>امروز</small></div></div>'
+    +'<div class="stats">'
+    +'<div class="stat"><b>'+fa(streak)+' 🔥</b><span>استریک (روز)</span></div>'
+    +'<div class="stat"><b>'+fa(xpEarned)+' / '+fa(L.grading.total_xp)+'</b><span>امتیاز امروز (XP)</span></div>'
+    +'<div class="stat"><b>روز '+fa(L.day)+'</b><span>از برنامه‌ی ۱۲ هفته‌ای</span></div>'
+    +'<div class="stat"><b>'+fa(totalScore)+'</b><span>تسک انجام‌شده تا امروز</span></div>'
+    +'</div></div>';
+
+  L.topics.forEach(t=>{
+    const td=t.tasks.filter(x=>state.done[x.id]).length;
+    const txp=t.tasks.filter(x=>state.done[x.id]).reduce((a,x)=>a+x.xp,0);
+    h+='<div class="card"><h2>'+t.icon+' '+t.title+'</h2><p class="goal">🎯 '+t.goal+'</p>'
+      +'<div class="badges"><span class="badge">LVL '+t.level+'</span><span class="badge">'+txp+'/'+t.xp+' XP</span><span class="badge gray">⏱ '+fa(t.minutes)+' دقیقه</span><span class="badge gray">'+fa(td)+'/'+fa(t.tasks.length)+' تسک</span></div>'
+      +'<div class="bar" style="margin:0 0 12px"><i style="width:'+(t.tasks.length?td/t.tasks.length*100:0)+'%"></i></div>'
+      +'<div class="tldr"><b>TL;DR</b><br>'+t.summary_fa+'</div>'
+      +'<button class="enbtn" data-en="'+t.id+'">🇬🇧 English summary</button>'
+      +'<div class="en hidden" id="en-'+t.id+'">'+t.summary_en+'</div>';
+    t.tasks.forEach((x,i)=>{
+      const done=!!state.done[x.id];
+      h+='<div class="task'+(done?' done':'')+'"><div class="trow" data-task="'+x.id+'"><div class="check">'+(done?'✓':'')+'</div>'
+        +'<div class="ttext"><b>'+fa(i+1)+'.</b> '+x.text+'</div><div class="xp">+'+x.xp+' XP</div></div>'
+        +'<div class="meta">📦 خروجی: <b>'+x.output+'</b><br>✅ معیار قبولی: <b>'+x.pass+'</b></div>'
+        +'<textarea class="note" data-note="'+x.id+'" placeholder="✍️ شاهد/یادداشت: چه ساختی؟ لینک یا نتیجه؟ کجا گیر کردی؟">'+(state.notes[x.id]||'')+'</textarea></div>';
+    });
+    h+='<h2 style="font-size:14px;margin-top:6px">📚 منابع</h2><div class="res">'
+      +t.resources.map(r=>'<a href="'+r.url+'" target="_blank" rel="noopener">🔗 '+r.title+'</a>').join('')+'</div>';
+    if(t.newest){
+      h+='<h2 style="font-size:14px;margin-top:12px">✨ جدیدترین چیز مفید</h2><div class="newest">'+t.newest.text
+        +(t.newest.url?' <a href="'+t.newest.url+'" target="_blank" rel="noopener">منبع</a>':'')
+        +(t.newest.date?' <span class="badge gray">'+t.newest.date+'</span>':'')+'</div>';
+    }
+    h+='</div>';
+  });
+
+  const submitted=!!state.submitted[L.date];
+  const band=[...L.grading.bands].sort((a,b)=>b.min-a.min).find(b=>xpEarned>=b.min);
+  h+='<div class="card"><h2>🌙 نمره‌دهی پایان روز</h2>'
+    +L.grading.rubric.map(r=>'<div class="rubric"><span>'+r.label+'</span><b>'+fa(r.points)+' امتیاز</b></div>').join('')
+    +'<div class="band">امتیاز فعلی تو: '+fa(xpEarned)+' از '+fa(L.grading.total_xp)+(band?'<br>'+band.label:'')+'</div>'
+    +'<button class="submit" id="submitBtn" '+(submitted?'disabled':'')+'>'+(submitted?'✅ برای نمره‌دهی امشب ارسال شد':'📨 ارسال برای نمره‌دهی امشب')+'</button>'
+    +'<div class="newest" style="text-align:center;margin-top:8px;color:#a1a1aa;font-size:12px">بعد از ارسال، امشب با هم تسک‌ها و شاهدها را بررسی و نمره‌ی نهایی را ثبت می‌کنیم.</div></div>';
+
+  document.getElementById('app').innerHTML=h;
+
+  document.querySelectorAll('[data-en]').forEach(b=>b.onclick=()=>{
+    document.getElementById('en-'+b.dataset.en).classList.toggle('hidden');
+  });
+  document.querySelectorAll('[data-task]').forEach(el=>el.onclick=()=>{
+    const id=el.dataset.task;
+    if(state.done[id])delete state.done[id];else state.done[id]=true;
+    save();
+    if(tg&&tg.HapticFeedback)tg.HapticFeedback.impactOccurred('light');
+    render(L);
+  });
+  document.querySelectorAll('[data-note]').forEach(el=>{
+    el.oninput=()=>{state.notes[el.dataset.note]=el.value;save()};
+  });
+  const sb=document.getElementById('submitBtn');
+  if(sb&&!submitted)sb.onclick=()=>{
+    state.submitted[L.date]=new Date().toISOString();save();
+    if(tg&&tg.HapticFeedback)tg.HapticFeedback.notificationOccurred('success');
+    render(L);
+  };
+}
 </script>
 </body>
 </html>
