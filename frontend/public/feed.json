@@ -1,6 +1,131 @@
 {
- "generated_at": "2026-12-29T20:24:18.900307+00:00",
+ "generated_at": "2026-12-29T22:23:41.397142+00:00",
  "items": [
+  {
+   "id": "research:graphene-blast-synaptic-transistors-2022",
+   "external_id": "research:graphene-blast-synaptic-transistors-2022",
+   "source": "arxiv",
+   "title": "Biocompatible graphene synaptic transistors with metaplasticity (2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9334620/",
+   "discussion_url": null,
+   "author": "Kireev et al., Nature Communications",
+   "score": 99,
+   "published_at": "2026-12-29T22:26:41.397142+00:00",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tldr_bullets": [
+    "BLAST devices: bilayer graphene artificial synaptic transistors with a dry ion-selective Nafion membrane, mimicking synaptic behavior",
+    "Switching energy around 50 aJ/µm² — below the ~1 fJ estimated per biological synapse — with long-term potentiation",
+    "Their metaplasticity beat ideal linear synapses in image classification, a candidate for bio-interfaced online learning bridging artificial and biological networks"
+   ],
+   "tldr_bullets_fa": [
+    "دستگاه‌های BLAST: ترانزیستور سیناپسی مصنوعی گرافن دولایه با غشای خشک یون‌گزین Nafion که رفتار سیناپس را تقلید می‌کند",
+    "انرژی سوئیچینگ حدود ۵۰ آتوژول بر میکرومتر مربع — زیر حدود ۱ فمتوژول برآوردی هر سیناپس زیستی — با تقویت بلندمدت",
+    "متاپلاستیسیته‌شان در طبقه‌بندی تصویر از سیناپس خطی ایده‌آل بهتر بود؛ نامزد یادگیری آنلاین واسط‌زیستی میان شبکه مصنوعی و زیستی"
+   ],
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "difficulty": "advanced"
+  },
+  {
+   "id": "research:igzo-floating-gate-synapse-arrays-2025",
+   "external_id": "research:igzo-floating-gate-synapse-arrays-2025",
+   "source": "arxiv",
+   "title": "High-performance synapse arrays via floating-gate IGZO synaptic transistors (2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12140291/",
+   "discussion_url": null,
+   "author": "Park et al., Advanced Science",
+   "score": 98,
+   "published_at": "2026-12-29T22:25:41.397142+00:00",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tldr_bullets": [
+    "IGZO synaptic transistors with an indium-tin oxide floating gate overcome charge-trapping limits, with CMOS compatibility and low-temperature processing",
+    "An 8×8 synapse array achieved 100% yield and interference-free programming with a half-pulse scheme",
+    "Spiking neural network simulations hit 98.31% on MNIST and 87.76% on Fashion-MNIST despite device variation and retention effects"
+   ],
+   "tldr_bullets_fa": [
+    "ترانزیستورهای سیناپسی IGZO با گیت شناور اکسید ایندیم-قلع بر محدودیت به‌دام‌افتادن بار غلبه می‌کنند، با سازگاری CMOS و فرایند دمای پایین",
+    "آرایهٔ سیناپسی ۸×۸ بازده ۱۰۰٪ و برنامه‌ریزی بدون تداخل با طرح نیم‌پالس داشت",
+    "شبیه‌سازی شبکه عصبی اسپایکی با وجود تغییرات دستگاه به ۹۸٫۳۱٪ در MNIST و ۸۷٫۷۶٪ در Fashion-MNIST رسید"
+   ],
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "difficulty": "advanced"
+  },
+  {
+   "id": "research:programmable-nanofluidic-memristors-2026",
+   "external_id": "research:programmable-nanofluidic-memristors-2026",
+   "source": "arxiv",
+   "title": "Programmable nanofluidic memristors via geometry-controlled ion storage (2026)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43229521/",
+   "discussion_url": null,
+   "author": "Fan et al., Small Methods",
+   "score": 97,
+   "published_at": "2026-12-29T22:24:41.397142+00:00",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tldr_bullets": [
+    "A nanofluidic memristor assembled from nanochannels and microcavities, published 22 Dec 2026 in Small Methods",
+    "Adjusting geometric dimensions and assembly sequence builds multiple memory modes in one device type, regulating memristive dynamics",
+    "Demonstrated in reservoir computing and logic-gate modules — a design paradigm for ionic synapses and programmable neuromorphic architectures"
+   ],
+   "tldr_bullets_fa": [
+    "ممریستور نانوسیالی ساخته‌شده از نانوکانال و میکروحفره، منتشرشده ۲۲ دسامبر ۲۰۲۶ در Small Methods",
+    "تنظیم ابعاد هندسی و ترتیب مونتاژ چند حالت حافظه در یک نوع دستگاه می‌سازد و دینامیک ممریستیو را تنظیم می‌کند",
+    "در رایانش مخزنی و ماژول گیت منطقی نشان داده شد — الگوی طراحی برای سیناپس یونی و معماری نورومورفیک برنامه‌پذیر"
+   ],
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "difficulty": "advanced"
+  },
+  {
+   "id": "hn:51109767",
+   "external_id": "hn:51109767",
+   "source": "hackernews",
+   "title": "Ask HN: Best short but information dense books?",
+   "url": "https://news.ycombinator.com/item?id=51109767",
+   "discussion_url": "https://news.ycombinator.com/item?id=51109767",
+   "author": "ex-aws-dude",
+   "source_meta": {
+    "points": 82,
+    "comments": 63
+   },
+   "tldr_bullets": [
+    "Ask HN: best short but information-dense books? 82 points, 63 comments",
+    "Thread starter praises The Machinery of Life for explaining how proteins are made",
+    "A crowd-sourced reading list of compact, dense nonfiction"
+   ],
+   "tldr_bullets_fa": [
+    "Ask HN: بهترین کتاب‌های کوتاه اما پراطلاعات؟ ۸۲ امتیاز و ۶۳ کامنت",
+    "آغازکنندهٔ بحث The Machinery of Life را برای توضیح ساخت پروتئین ستایش می‌کند",
+    "فهرست خواندنی جمع‌سپاری‌شده از ناداستان‌های فشرده و پرمغز"
+   ],
+   "tags": [
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 64.35,
+   "published_at": "2026-12-29T20:50:58+00:00"
+  },
   {
    "id": "research:electrolyte-gated-organic-synaptic-transistors-2025",
    "external_id": "research:electrolyte-gated-organic-synaptic-transistors-2025",
@@ -98,6 +223,97 @@
    "difficulty": "advanced"
   },
   {
+   "id": "hn:51109304",
+   "external_id": "hn:51109304",
+   "source": "hackernews",
+   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+   "discussion_url": "https://news.ycombinator.com/item?id=51109304",
+   "author": "agusnicco",
+   "source_meta": {
+    "points": 80,
+    "comments": 11
+   },
+   "tldr_bullets": [
+    "ConfusedTCP: Linux remote kernel memory corruption on a default configuration",
+    "Disclosed on oss-security, 80 points on Hacker News",
+    "Remote kernel memory bugs are among the most serious Linux flaws — patch promptly"
+   ],
+   "tldr_bullets_fa": [
+    "ConfusedTCP: خرابی حافظهٔ کرنل Linux از راه دور روی پیکربندی پیش‌فرض",
+    "در oss-security افشا شده، با ۸۰ امتیاز در Hacker News",
+    "باگ حافظهٔ کرنل از راه دور از جدی‌ترین نقص‌های Linux است — سریع وصله کنید"
+   ],
+   "tags": [
+    "Security",
+    "Systems"
+   ],
+   "difficulty": "advanced",
+   "score": 58.25,
+   "published_at": "2026-12-29T20:17:47+00:00"
+  },
+  {
+   "id": "hn:51109261",
+   "external_id": "hn:51109261",
+   "source": "hackernews",
+   "title": "5.4M Solar Panels",
+   "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51109261",
+   "author": "marklit",
+   "source_meta": {
+    "points": 44,
+    "comments": 6
+   },
+   "tldr_bullets": [
+    "5.4 million solar panels — mapping America's solar farms, 44 points on Hacker News",
+    "Data-visualization tour of US solar installations at scale",
+    "Shows how fast utility solar has spread across the landscape"
+   ],
+   "tldr_bullets_fa": [
+    "۵٫۴ میلیون پنل خورشیدی — نقشه‌برداری مزارع خورشیدی آمریکا، ۴۴ امتیاز در Hacker News",
+    "گشت تصویری داده‌محور در تأسیسات خورشیدی آمریکا در مقیاس بزرگ",
+    "نشان می‌دهد خورشیدی صنعتی چقدر سریع در چشم‌انداز پخش شده"
+   ],
+   "tags": [
+    "Hardware",
+    "Research"
+   ],
+   "difficulty": "beginner",
+   "score": 49.74,
+   "published_at": "2026-12-29T20:13:52+00:00"
+  },
+  {
+   "id": "hn:51109070",
+   "external_id": "hn:51109070",
+   "source": "hackernews",
+   "title": "A 26-year-old glibc bug that gives you root without a password",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "discussion_url": "https://news.ycombinator.com/item?id=51109070",
+   "author": "MrFinch",
+   "source_meta": {
+    "points": 363,
+    "comments": 100
+   },
+   "tldr_bullets": [
+    "A 26-year-old glibc bug that reportedly gives root without a password — 363 points on Hacker News",
+    "Local privilege escalation research from Wakefield, with 100 comments debating impact",
+    "If accurate, a decades-old library flaw still threatens unpatched Linux systems"
+   ],
+   "tldr_bullets_fa": [
+    "باگی ۲۶ ساله در glibc که گفته می‌شود بدون رمز root می‌دهد — ۳۶۳ امتیاز در Hacker News",
+    "پژوهش ارتقای دسترسی محلی از Wakefield، با ۱۰۰ کامنت دربارهٔ اثرش",
+    "اگر درست باشد، نقصی چنددهه‌ای هنوز سیستم‌های Linux وصله‌نشده را تهدید می‌کند"
+   ],
+   "tags": [
+    "Security",
+    "Systems",
+    "Research"
+   ],
+   "difficulty": "advanced",
+   "score": 82.62,
+   "published_at": "2026-12-29T20:01:30+00:00"
+  },
+  {
    "id": "hn:51108402",
    "external_id": "hn:51108402",
    "source": "hackernews",
@@ -126,6 +342,65 @@
    "difficulty": "advanced",
    "score": 52.47,
    "published_at": "2026-12-29T19:14:39+00:00"
+  },
+  {
+   "id": "hn:51108394",
+   "external_id": "hn:51108394",
+   "source": "hackernews",
+   "title": "We have forgotten that privacy is a means, not a goal [video]",
+   "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+   "discussion_url": "https://news.ycombinator.com/item?id=51108394",
+   "author": "layer8",
+   "source_meta": {
+    "points": 92,
+    "comments": 32
+   },
+   "tldr_bullets": [
+    "'We have forgotten that privacy is a means, not a goal' — a CCC video talk, 92 points",
+    "Argues privacy should serve freedom and other ends, not be an end in itself",
+    "From media.ccc.de, the Chaos Computer Club's talk archive"
+   ],
+   "tldr_bullets_fa": [
+    "«فراموش کرده‌ایم حریم خصوصی وسیله است نه هدف» — سخنرانی ویدیویی CCC با ۹۲ امتیاز",
+    "می‌گوید حریم خصوصی باید در خدمت آزادی و هدف‌های دیگر باشد، نه خودش هدف باشد",
+    "از media.ccc.de، آرشیو سخنرانی‌های Chaos Computer Club"
+   ],
+   "tags": [
+    "Security"
+   ],
+   "difficulty": "intermediate",
+   "score": 63.33,
+   "published_at": "2026-12-29T19:14:09+00:00"
+  },
+  {
+   "id": "hn:51108351",
+   "external_id": "hn:51108351",
+   "source": "hackernews",
+   "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
+   "url": "https://pentester.ca/blog/troomi",
+   "discussion_url": "https://news.ycombinator.com/item?id=51108351",
+   "author": "usdogu",
+   "source_meta": {
+    "points": 25,
+    "comments": 5
+   },
+   "tldr_bullets": [
+    "Troomi: 'military-grade security' for kids, zero-grade security in practice",
+    "25 points on Hacker News — a security teardown of a kids' phone product",
+    "Marketing claims versus real device security, examined hands-on"
+   ],
+   "tldr_bullets_fa": [
+    "Troomi: «امنیت نظامی» برای بچه‌ها، امنیت صفر در عمل",
+    "۲۵ امتیاز در Hacker News — کالبدشکافی امنیتی یک گوشی کودک",
+    "ادعاهای بازاریابی در برابر امنیت واقعی دستگاه، با بررسی عملی"
+   ],
+   "tags": [
+    "Security",
+    "Hardware"
+   ],
+   "difficulty": "intermediate",
+   "score": 43.01,
+   "published_at": "2026-12-29T19:11:52+00:00"
   },
   {
    "id": "hn:51108219",
@@ -372,6 +647,36 @@
    "difficulty": "advanced",
    "score": 58.11,
    "published_at": "2026-12-29T17:38:47+00:00"
+  },
+  {
+   "id": "hn:51106581",
+   "external_id": "hn:51106581",
+   "source": "hackernews",
+   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+   "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+   "discussion_url": "https://news.ycombinator.com/item?id=51106581",
+   "author": "giuliomagnifico",
+   "source_meta": {
+    "points": 45,
+    "comments": 2
+   },
+   "tldr_bullets": [
+    "Japan engineer behind the QR code drew inspiration from Go board games with his father",
+    "45 points on Hacker News, via Mainichi",
+    "The QR code's finder patterns echo Go stones — a nice origin story"
+   ],
+   "tldr_bullets_fa": [
+    "مهندس ژاپنی پشت QR code از بازی Go با پدرش الهام گرفت",
+    "۴۵ امتیاز در Hacker News، از Mainichi",
+    "الگوهای یابندهٔ QR یادآور مهره‌های Go هستند — داستان خاستگاهی زیبا"
+   ],
+   "tags": [
+    "Hardware",
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 47.05,
+   "published_at": "2026-12-29T17:06:32+00:00"
   },
   {
    "id": "hn:51106419",
@@ -1107,6 +1412,36 @@
    "published_at": "2026-12-29T11:58:22+00:00"
   },
   {
+   "id": "hn:51102346",
+   "external_id": "hn:51102346",
+   "source": "hackernews",
+   "title": "Terry A. Davis",
+   "url": "https://en.wikipedia.org/wiki/Terry_A._Davis",
+   "discussion_url": "https://news.ycombinator.com/item?id=51102346",
+   "author": "Purplestein",
+   "source_meta": {
+    "points": 90,
+    "comments": 43
+   },
+   "tldr_bullets": [
+    "Terry A. Davis — the Wikipedia page trending on Hacker News with 90 points",
+    "Creator of TempleOS, the single-developer operating system written in HolyC",
+    "A reminder of an extraordinary, tragic figure in computing history"
+   ],
+   "tldr_bullets_fa": [
+    "Terry A. Davis — صفحهٔ ویکی‌پدیای او با ۹۰ امتیاز در Hacker News داغ شده",
+    "سازندهٔ TempleOS، سیستم‌عاملی تک‌توسعه‌دهنده نوشته‌شده با HolyC",
+    "یادآوری چهره‌ای خارق‌العاده و تراژیک در تاریخ رایانش"
+   ],
+   "tags": [
+    "Systems",
+    "Career"
+   ],
+   "difficulty": "intermediate",
+   "score": 64.08,
+   "published_at": "2026-12-29T11:56:16+00:00"
+  },
+  {
    "id": "hn:51102198",
    "external_id": "hn:51102198",
    "source": "hackernews",
@@ -1584,6 +1919,66 @@
    "published_at": "2026-12-29T05:21:30+00:00"
   },
   {
+   "id": "hn:51099258",
+   "external_id": "hn:51099258",
+   "source": "hackernews",
+   "title": "EWM – Emacs Wayland Manager",
+   "url": "https://codeberg.org/ezemtsov/ewm",
+   "discussion_url": "https://news.ycombinator.com/item?id=51099258",
+   "author": "long____cat",
+   "source_meta": {
+    "points": 52,
+    "comments": 0
+   },
+   "tldr_bullets": [
+    "EWM — Emacs Wayland Manager, a Wayland compositor built around Emacs",
+    "52 points on Hacker News, code on Codeberg",
+    "For Emacs devotees who want their editor to be their window manager too"
+   ],
+   "tldr_bullets_fa": [
+    "EWM — مدیر Wayland امکس، کامپوزیتوری Wayland حول Emacs",
+    "۵۲ امتیاز در Hacker News، کدش روی Codeberg است",
+    "برای عاشقان Emacs که می‌خواهند ویرایشگرشان مدیر پنجره‌شان هم باشد"
+   ],
+   "tags": [
+    "Open Source",
+    "Systems"
+   ],
+   "difficulty": "advanced",
+   "score": 47.24,
+   "published_at": "2026-12-29T05:16:12+00:00"
+  },
+  {
+   "id": "hn:51099219",
+   "external_id": "hn:51099219",
+   "source": "hackernews",
+   "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+   "url": "https://melb.now/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51099219",
+   "author": "imshuhao",
+   "source_meta": {
+    "points": 31,
+    "comments": 20
+   },
+   "tldr_bullets": [
+    "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+    "31 points — a live 3D city model driven by real transit data",
+    "A playful demo of real-time transport visualization"
+   ],
+   "tldr_bullets_fa": [
+    "Show HN: ملبورن سه‌بعدی، با تراموا و قطار و اتوبوس واقعی‌اش که زنده حرکت می‌کنند",
+    "۳۱ امتیاز — مدل سه‌بعدی زندهٔ شهر با دادهٔ واقعی حمل‌ونقل",
+    "دمویی بازیگوشانه از مصورسازی بلادرنگ حمل‌ونقل"
+   ],
+   "tags": [
+    "Web",
+    "Frontend"
+   ],
+   "difficulty": "intermediate",
+   "score": 49.71,
+   "published_at": "2026-12-29T05:12:17+00:00"
+  },
+  {
    "id": "research:plasma-au-tiox-memristive-synapse-2026",
    "external_id": "research:plasma-au-tiox-memristive-synapse-2026",
    "source": "arxiv",
@@ -1740,6 +2135,35 @@
    "published_at": "2026-12-29T03:48:08+00:00"
   },
   {
+   "id": "hn:51098444",
+   "external_id": "hn:51098444",
+   "source": "hackernews",
+   "title": "A rare look inside the shuttered San Francisco Centre mall",
+   "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51098444",
+   "author": "MrEricSir",
+   "source_meta": {
+    "points": 84,
+    "comments": 70
+   },
+   "tldr_bullets": [
+    "A rare look inside the shuttered San Francisco Centre mall, 84 points on Hacker News",
+    "Photo essay exploring the closed Westfield mall at Christmas",
+    "Urban decay and retail collapse documented from inside"
+   ],
+   "tldr_bullets_fa": [
+    "نگاهی نادر به داخل مرکز خرید تعطیل‌شدهٔ San Francisco Centre، با ۸۴ امتیاز در Hacker News",
+    "مقالهٔ تصویری از گشت در مرکز خرید بستهٔ Westfield در کریسمس",
+    "فرسودگی شهری و فروپاشی خرده‌فروشی از داخل مستند شده"
+   ],
+   "tags": [
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 64.97,
+   "published_at": "2026-12-29T03:28:32+00:00"
+  },
+  {
    "id": "hn:51098063",
    "external_id": "hn:51098063",
    "source": "hackernews",
@@ -1768,6 +2192,35 @@
    "difficulty": "intermediate",
    "score": 51.34,
    "published_at": "2026-12-29T02:34:20+00:00"
+  },
+  {
+   "id": "hn:51098008",
+   "external_id": "hn:51098008",
+   "source": "hackernews",
+   "title": "Portland, OR: Why \"the city that works\" stopped working",
+   "url": "https://mitchellgiesting.substack.com/p/why-the-city-that-works-stopped-working",
+   "discussion_url": "https://news.ycombinator.com/item?id=51098008",
+   "author": "osnium123",
+   "source_meta": {
+    "points": 27,
+    "comments": 19
+   },
+   "tldr_bullets": [
+    "Portland, OR: 'the city that works' stopped working — a Substack essay, 27 points",
+    "Examines Portland's civic decline and what broke its once-praised model",
+    "Opinion and local reporting on urban governance"
+   ],
+   "tldr_bullets_fa": [
+    "پورتلند، اورگن: «شهری که کار می‌کند» از کار افتاد — مقالهٔ Substack با ۲۷ امتیاز",
+    "افول مدنی پورتلند و آنچه مدل زمانی ستوده‌اش را شکست بررسی می‌کند",
+    "نظر و گزارش محلی دربارهٔ حکمرانی شهری"
+   ],
+   "tags": [
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 48.03,
+   "published_at": "2026-12-29T02:29:01+00:00"
   },
   {
    "id": "research:carbon-nanotube-bio-inspired-neuron-2025",
@@ -4132,6 +4585,37 @@
    "difficulty": "beginner",
    "score": 91.03,
    "published_at": "2026-12-28T12:36:17+00:00"
+  },
+  {
+   "id": "hn:51086379",
+   "external_id": "hn:51086379",
+   "source": "hackernews",
+   "title": "Counting large numbers of events in small floating point registers",
+   "url": "https://dotat.at/@/2026-12-02-approx-count.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51086379",
+   "author": "surprisetalk",
+   "source_meta": {
+    "points": 27,
+    "comments": 2
+   },
+   "tldr_bullets": [
+    "Counting large numbers of events in small floating-point registers",
+    "27 points on Hacker News — a clever numeric trick for approximate counting",
+    "Useful when memory is tiny but counts are huge, like in embedded or streaming systems"
+   ],
+   "tldr_bullets_fa": [
+    "شمارش تعداد زیاد رویداد در رجیسترهای ممیز شناور کوچک",
+    "۲۷ امتیاز در Hacker News — ترفند عددی هوشمندانه برای شمارش تقریبی",
+    "وقتی حافظه کم اما شمارش بزرگ است مفید است، مثل سیستم‌های نهفته یا استریمی"
+   ],
+   "tags": [
+    "Algorithms",
+    "Systems",
+    "Research"
+   ],
+   "difficulty": "advanced",
+   "score": 41.44,
+   "published_at": "2026-12-28T12:20:17+00:00"
   },
   {
    "id": "hn:51085572",
@@ -8699,459 +9183,6 @@
    "difficulty": "beginner",
    "score": 47.87,
    "published_at": "2026-12-25T02:49:27+00:00"
-  },
-  {
-   "id": "hn:51045308",
-   "external_id": "hn:51045308",
-   "source": "hackernews",
-   "title": "Everything I know about arithmetic tensor geometry",
-   "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51045308",
-   "author": "u1hcw9nx",
-   "source_meta": {
-    "points": 169,
-    "comments": 43
-   },
-   "tldr_bullets": [
-    "Everything I know about arithmetic tensor geometry",
-    "169 points on HN",
-    "A deep-dive blog post on tensor math"
-   ],
-   "tldr_bullets_fa": [
-    "همهٔ دانسته‌هایم دربارهٔ هندسهٔ تانسوری حسابی",
-    "۱۶۹ امتیاز در HN",
-    "پست عمیقی دربارهٔ ریاضی تانسور"
-   ],
-   "tags": [
-    "Algorithms",
-    "Research"
-   ],
-   "difficulty": "advanced",
-   "score": 71.14,
-   "published_at": "2026-12-25T02:05:02+00:00"
-  },
-  {
-   "id": "hn:51044928",
-   "external_id": "hn:51044928",
-   "source": "hackernews",
-   "title": "Meta's legal exposure for spammy ads isn't going away quickly",
-   "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
-   "discussion_url": "https://news.ycombinator.com/item?id=51044928",
-   "author": "hn_acker",
-   "source_meta": {
-    "points": 27,
-    "comments": 4
-   },
-   "tldr_bullets": [
-    "Analysis of Meta's ongoing legal exposure over spammy ads",
-    "Argues the liability problem won't resolve quickly",
-    "Covers ad-fraud enforcement and platform responsibility"
-   ],
-   "tags": [
-    "Career",
-    "Web"
-   ],
-   "difficulty": "beginner",
-   "score": 43.22,
-   "published_at": "2026-12-25T01:04:56+00:00"
-  },
-  {
-   "id": "hn:51043687",
-   "external_id": "hn:51043687",
-   "source": "hackernews",
-   "title": "Ombrine – a web browser written from scratch in Go",
-   "url": "https://github.com/ombrine/ombrine",
-   "discussion_url": "https://news.ycombinator.com/item?id=51043687",
-   "author": "cde",
-   "source_meta": {
-    "points": 27,
-    "comments": 21
-   },
-   "tldr_bullets": [
-    "Ombrine is a web browser written from scratch",
-    "Implemented in Go as a learning-scale browser",
-    "Explores rendering and networking fundamentals"
-   ],
-   "tags": [
-    "Go",
-    "Web",
-    "Systems"
-   ],
-   "difficulty": "advanced",
-   "score": 48.37,
-   "published_at": "2026-12-24T22:37:23+00:00"
-  },
-  {
-   "id": "gh:1510691550",
-   "external_id": "gh:1510691550",
-   "source": "github",
-   "title": "fursonek/smooth",
-   "url": "https://github.com/fursonek/smooth",
-   "discussion_url": "https://github.com/fursonek/smooth",
-   "author": "fursonek",
-   "source_meta": {
-    "stars": 2418,
-    "forks": 209,
-    "language": "Rust",
-    "topics": []
-   },
-   "tldr_bullets": [
-    "A bar, home panel, Start menu and window switcher for Windows 11",
-    "Written in Rust for speed",
-    "2.4k stars; a fresh take on the Windows shell"
-   ],
-   "tags": [
-    "Rust",
-    "Systems",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 81.21,
-   "published_at": "2026-12-24T22:29:12Z"
-  },
-  {
-   "id": "hn:51043296",
-   "external_id": "hn:51043296",
-   "source": "hackernews",
-   "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-   "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51043296",
-   "author": "DeepLogin",
-   "source_meta": {
-    "points": 93,
-    "comments": 13
-   },
-   "tldr_bullets": [
-    "Report on Amazon pregnant workers' physical strain",
-    "Alleges hoisting and hauling in violation of protections",
-    "Workplace safety and labor-rights story"
-   ],
-   "tags": [
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 60.47,
-   "published_at": "2026-12-24T21:58:46+00:00"
-  },
-  {
-   "id": "hn:51043148",
-   "external_id": "hn:51043148",
-   "source": "hackernews",
-   "title": "A full 0-click AirDrop chain from a TLS bug",
-   "url": "https://calif.io/research/airdrop",
-   "discussion_url": "https://news.ycombinator.com/item?id=51043148",
-   "author": "tech234a",
-   "source_meta": {
-    "points": 84,
-    "comments": 18
-   },
-   "tldr_bullets": [
-    "Full zero-click AirDrop exploit chain disclosed",
-    "Chain starts from a TLS bug",
-    "Shows how small protocol flaws enable remote compromise"
-   ],
-   "tags": [
-    "Security",
-    "Systems"
-   ],
-   "difficulty": "advanced",
-   "score": 60.39,
-   "published_at": "2026-12-24T21:42:31+00:00"
-  },
-  {
-   "id": "hn:51042528",
-   "external_id": "hn:51042528",
-   "source": "hackernews",
-   "title": "Roc is sans-io",
-   "url": "https://arjunbajaj.com/roc-is-sans-io/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51042528",
-   "author": "arjunbajaj",
-   "source_meta": {
-    "points": 70,
-    "comments": 14
-   },
-   "tldr_bullets": [
-    "Roc language adopts a sans-io design",
-    "Separates core logic from actual input/output",
-    "Sans-io aids testing, portability and embedding"
-   ],
-   "tags": [
-    "Architecture",
-    "Systems"
-   ],
-   "difficulty": "intermediate",
-   "score": 57.54,
-   "published_at": "2026-12-24T20:40:16+00:00"
-  },
-  {
-   "id": "hn:51041924",
-   "external_id": "hn:51041924",
-   "source": "hackernews",
-   "title": "Backdoor in upstream anacron since Dec 2025",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-   "discussion_url": "https://news.ycombinator.com/item?id=51041924",
-   "author": "amlweems",
-   "source_meta": {
-    "points": 242,
-    "comments": 49
-   },
-   "tldr_bullets": [
-    "Reported backdoor in upstream anacron since Dec 2025",
-    "Discussed on oss-security with strong HN interest",
-    "Audit cron tooling provenance and installed versions"
-   ],
-   "tags": [
-    "Security",
-    "Systems",
-    "DevOps"
-   ],
-   "difficulty": "advanced",
-   "score": 75.62,
-   "published_at": "2026-12-24T19:48:05+00:00"
-  },
-  {
-   "id": "hn:51041372",
-   "external_id": "hn:51041372",
-   "source": "hackernews",
-   "title": "Using Codex for echolocation on a Pixel 8",
-   "url": "https://corlin.io/echo-orbit",
-   "discussion_url": "https://news.ycombinator.com/item?id=51041372",
-   "author": "keithgroves",
-   "source_meta": {
-    "points": 68,
-    "comments": 16
-   },
-   "tldr_bullets": [
-    "Using Codex for echolocation on a Pixel 8",
-    "68 points on HN",
-    "An AI coding agent meets phone sensors"
-   ],
-   "tldr_bullets_fa": [
-    "استفاده از Codex برای echolocation روی Pixel 8",
-    "۶۸ امتیاز در HN",
-    "ایجنت کدنویسی AI در کنار حسگرهای گوشی"
-   ],
-   "tags": [
-    "AI/ML",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 57.65,
-   "published_at": "2026-12-24T19:00:05+00:00"
-  },
-  {
-   "id": "arxiv:2612.41425",
-   "external_id": "arxiv:2612.41425",
-   "source": "arxiv",
-   "title": "Automating Coherent-Error Compensation with a Learned Quantum Compiler",
-   "url": "https://arxiv.org/abs/2612.41425",
-   "discussion_url": "https://arxiv.org/abs/2612.41425",
-   "author": "Zian Wang, Himanshu Gupta",
-   "source_meta": {
-    "arxiv_id": "2612.41425",
-    "categories": [
-     "quant-ph"
-    ],
-    "authors": [
-     "Zian Wang",
-     "Himanshu Gupta"
-    ]
-   },
-   "tldr_bullets": [
-    "Learned quantum compiler probes hardware, then auto-corrects coherent circuit errors",
-    "Graph neural network picks legal correction actions and angles from probe responses",
-    "Compilers that learn the hardware instead of hand-tuned diagnostics"
-   ],
-   "tags": [
-    "Quantum",
-    "Hardware",
-    "Research"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-24T18:54:45Z"
-  },
-  {
-   "id": "arxiv:2612.41419",
-   "external_id": "arxiv:2612.41419",
-   "source": "arxiv",
-   "title": "Classical Obfuscation of Quantum Channels",
-   "url": "https://arxiv.org/abs/2612.41419",
-   "discussion_url": "https://arxiv.org/abs/2612.41419",
-   "author": "Atul Mantri",
-   "source_meta": {
-    "arxiv_id": "2612.41419",
-    "categories": [
-     "quant-ph",
-     "cs.CR"
-    ],
-    "authors": [
-     "Atul Mantri"
-    ]
-   },
-   "tldr_bullets": [
-    "Reusable classical obfuscator built for general polynomial-size quantum circuits",
-    "Evaluator teleports every gate, even non-Clifford, through Bell pairs",
-    "Quantum programs hidden inside classical strings, no quantum memory needed"
-   ],
-   "tags": [
-    "Quantum",
-    "Research",
-    "Security"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-24T18:51:44Z"
-  },
-  {
-   "id": "arxiv:2612.41417",
-   "external_id": "arxiv:2612.41417",
-   "source": "arxiv",
-   "title": "Continuous Symmetry Breaking and Multi-partite Entanglement Witness",
-   "url": "https://arxiv.org/abs/2612.41417",
-   "discussion_url": "https://arxiv.org/abs/2612.41417",
-   "author": "Fang Xie, Yuan Fang, Michael Arshawsky",
-   "source_meta": {
-    "arxiv_id": "2612.41417",
-    "categories": [
-     "cond-mat.str-el",
-     "quant-ph"
-    ],
-    "authors": [
-     "Fang Xie",
-     "Yuan Fang",
-     "Michael Arshawsky",
-     "Nicolas Pardave",
-     "Xiangyi Meng",
-     "Cameron Cogburn"
-    ]
-   },
-   "tldr_bullets": [
-    "Quantum Fisher information lower bound tied to Goldstone mode dispersion",
-    "Witnesses multipartite entanglement in symmetry-broken ground states",
-    "Tested on antiferromagnetic Heisenberg models, square and comb lattices"
-   ],
-   "tags": [
-    "Quantum",
-    "Research"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-24T18:50:37Z"
-  },
-  {
-   "id": "arxiv:2612.41411",
-   "external_id": "arxiv:2612.41411",
-   "source": "arxiv",
-   "title": "Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies",
-   "url": "https://arxiv.org/abs/2612.41411",
-   "discussion_url": "https://arxiv.org/abs/2612.41411",
-   "author": "Po-Shen Hsin, Ryohei Kobayashi, Guanyu Zhu",
-   "source_meta": {
-    "arxiv_id": "2612.41411",
-    "categories": [
-     "quant-ph",
-     "cond-mat.str-el",
-     "cs.IT",
-     "hep-th",
-     "math-ph"
-    ],
-    "authors": [
-     "Po-Shen Hsin",
-     "Ryohei Kobayashi",
-     "Guanyu Zhu"
-    ]
-   },
-   "tldr_bullets": [
-    "Classifies transversal non-Clifford gates on quantum LDPC codes",
-    "Cohomology operations plus topology determine the logical gate",
-    "Generates full diagonal Clifford hierarchies for fault-tolerant designs"
-   ],
-   "tags": [
-    "Quantum",
-    "Research",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-24T18:45:31Z"
-  },
-  {
-   "id": "hn:51041097",
-   "external_id": "hn:51041097",
-   "source": "hackernews",
-   "title": "An Ode to Header Files",
-   "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51041097",
-   "author": "faresahmed",
-   "source_meta": {
-    "points": 55,
-    "comments": 29
-   },
-   "tldr_bullets": [
-    "An ode to C/C++ header files",
-    "Why explicit headers still matter",
-    "Build systems, interfaces and compilation trade-offs"
-   ],
-   "tags": [
-    "Systems",
-    "Architecture"
-   ],
-   "difficulty": "intermediate",
-   "score": 57.27,
-   "published_at": "2026-12-24T18:33:57+00:00"
-  },
-  {
-   "id": "hn:51041036",
-   "external_id": "hn:51041036",
-   "source": "hackernews",
-   "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
-   "url": "https://github.com/margelo/nitro-ui",
-   "discussion_url": "https://news.ycombinator.com/item?id=51041036",
-   "author": "ksec",
-   "source_meta": {
-    "points": 47,
-    "comments": 22
-   },
-   "tldr_bullets": [
-    "NitroUI builds native iOS and Android apps",
-    "Uses React and TypeScript for native UI",
-    "Another take on cross-platform native development"
-   ],
-   "tags": [
-    "Frontend",
-    "TypeScript",
-    "Web"
-   ],
-   "difficulty": "intermediate",
-   "score": 54.61,
-   "published_at": "2026-12-24T18:29:22+00:00"
-  },
-  {
-   "id": "hn:51040683",
-   "external_id": "hn:51040683",
-   "source": "hackernews",
-   "title": "The App Store and the end of software scarcity",
-   "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51040683",
-   "author": "ingve",
-   "source_meta": {
-    "points": 45,
-    "comments": 37
-   },
-   "tldr_bullets": [
-    "App Store and the end of software scarcity",
-    "How distribution changed software economics",
-    "Reflection on indie development and abundance"
-   ],
-   "tags": [
-    "Career",
-    "Web",
-    "Architecture"
-   ],
-   "difficulty": "beginner",
-   "score": 55.87,
-   "published_at": "2026-12-24T17:56:56+00:00"
   }
  ]
 }
