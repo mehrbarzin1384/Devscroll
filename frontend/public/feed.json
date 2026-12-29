@@ -1,37 +1,133 @@
 {
- "generated_at": "2026-12-29T08:25:50.960465+00:00",
+ "generated_at": "2026-12-29T10:25:00.075088+00:00",
  "items": [
   {
-   "id": "research:single-transistor-organic-electrochemical-neurons-2025",
-   "external_id": "research:single-transistor-organic-electrochemical-neurons-2025",
-   "source": "arxiv",
-   "title": "Single-transistor organic electrochemical neurons (2025)",
-   "url": "http://publications.rwth-aachen.de/record/1027954/files/1027954.pdf?version=1",
+   "author": "Xie et al. / PNAS",
+   "difficulty": "advanced",
    "discussion_url": null,
-   "author": "Ji et al. / Nature Communications",
+   "external_id": "research:ion-shuttling-memristor-ion-selectivity-2025",
+   "id": "research:ion-shuttling-memristor-ion-selectivity-2025",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Bioinspired ion-shuttling memristor with neuromorphic functions and ion selectivity (2025)",
+   "tldr_bullets": [
+    "A fluidic memristor mimics ion channels in biomembranes using organic solvents and artificial carriers",
+    "It shows paired-pulse facilitation/depression and learning-experience behavior, plus real ion selectivity",
+    "Ion selectivity let it emulate resting membrane potential, opening ion-based neuromorphic computing"
+   ],
+   "tldr_bullets_fa": [
+    "یک memristor سیالی کانال‌های یونی غشاهای زیستی را با حلال‌های آلی و حامل‌های مصنوعی تقلید می‌کند",
+    "تسهیل/تضعیف جفت‌پالس و رفتار یادگیری-تجربه نشان می‌دهد، به‌علاوهٔ گزینش‌پذیری یونی واقعی",
+    "گزینش‌پذیری یونی گذاشت پتانسیل استراحت غشا را شبیه‌سازی کند و راه محاسبات neuromorphic یون‌محور را باز کرد"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40042910/",
+   "published_at": "2026-12-29T10:27:00.075088+00:00"
+  },
+  {
+   "author": "HKU / Tsinghua / Nature Electronics",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:memristor-adaptive-neuromorphic-decoder-bci-2025",
+   "id": "research:memristor-adaptive-neuromorphic-decoder-bci-2025",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Memristor-based adaptive neuromorphic decoder for brain-computer interfaces (2025)",
+   "tldr_bullets": [
+    "A 128k-cell memristor chip decodes non-invasive brain signals for a BCI, co-evolving with the user's brain",
+    "It matched software performance at 1643x lower energy than conventional von Neumann platforms",
+    "Real-time drone control across four degrees of freedom; co-evolution boosted accuracy by 20% in ten participants"
+   ],
+   "tldr_bullets_fa": [
+    "تراشهٔ memristor با ۱۲۸ هزار سلول سیگنال‌های مغزی غیرتهاجمی را برای BCI رمزگشایی می‌کند و با مغز کاربر هم‌تکامل می‌یابد",
+    "عملکردی برابر نرم‌افزار داشت با مصرف انرژی ۱۶۴۳ برابر کمتر از پلتفرم‌های متعارف von Neumann",
+    "کنترل بلادرنگ پهپاد در چهار درجهٔ آزادی؛ هم‌تکاملی دقت را در ده شرکت‌کننده ۲۰٪ بالا برد"
+   ],
+   "url": "https://ece.hku.hk/20250218-1",
+   "published_at": "2026-12-29T10:26:00.075088+00:00"
+  },
+  {
+   "author": "MIT / Nature Materials",
+   "difficulty": "intermediate",
+   "discussion_url": null,
+   "external_id": "research:mit-artificial-synapse-brain-on-chip-2018",
+   "id": "research:mit-artificial-synapse-brain-on-chip-2018",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "MIT artificial synapse for brain-on-a-chip hardware (2018)",
+   "tldr_bullets": [
+    "MIT engineers designed an artificial synapse that precisely controls current strength, like ions flowing between neurons",
+    "The silicon-germanium synapses sit on a small chip, avoiding the variability of amorphous switching materials",
+    "In simulations the chip recognized handwriting samples with 95 percent accuracy"
+   ],
+   "tldr_bullets_fa": [
+    "مهندسان MIT سیناپس مصنوعی‌ای طراحی کردند که قدرت جریان را دقیق کنترل می‌کند، مثل جریان یون‌ها بین نورون‌ها",
+    "سیناپس‌های سیلیکون-ژرمانیوم روی تراشه‌ای کوچک نشسته‌اند و از ناپایداری مواد سوئیچینگ آمورف دورند",
+    "در شبیه‌سازی‌ها تراشه نمونه‌های دست‌خط را با دقت ۹۵ درصد شناخت"
+   ],
+   "url": "https://meche.mit.edu/node/1917",
+   "published_at": "2026-12-29T10:25:00.075088+00:00"
+  },
+  {
+   "id": "research:oxide-synaptic-transistor-array-cooptimization-2026",
+   "external_id": "research:oxide-synaptic-transistor-array-cooptimization-2026",
+   "source": "arxiv",
+   "title": "Hardware–algorithm co-optimization of oxide synaptic transistor arrays (2026)",
+   "url": "https://mdpi-res.com/d_attachment/micromachines/micromachines-17-01049/article_deploy/micromachines-17-01049.pdf?version=1788330051",
+   "discussion_url": null,
+   "author": "Cao et al. / Micromachines",
    "source_meta": {
     "categories": [
      "neuromorphic research"
     ]
    },
    "tldr_bullets": [
-    "A single organic electrochemical memtransistor acts as a whole artificial neuron",
-    "Hysteretic switching enables action potentials, dynamic spiking and logic in one device",
-    "About 180 µm² footprint, over 62,500 neurons/cm² on flexible substrates"
+    "An experimentally calibrated simulator for three-terminal synaptic transistor arrays",
+    "Differential conductance-pair mapping with LTP/LTD rules and screening",
+    "Best update strategies reach 0.9208–0.9481 accuracy, validated on a 23,715-weight array"
    ],
    "tldr_bullets_fa": [
-    "یک memtransistor الکتروشیمیایی آلی به‌تنهایی نقش یک نورون مصنوعی کامل را بازی می‌کند",
-    "سوئیچینگ هیسترزیسی پتانسیل عمل، spiking دینامیک و منطق را در یک دستگاه ممکن می‌کند",
-    "مساحت حدود ۱۸۰ میکرومتر مربع و بیش از ۶۲۵۰۰ نورون در هر سانتی‌متر مربع روی زیرلایهٔ منعطف"
+    "یک شبیه‌ساز کالیبره‌شده با آزمایش برای آرایه‌های ترانزیستور سیناپسی سه‌پایانه",
+    "نگاشت جفت رسانایی تفاضلی با قوانین LTP/LTD و غربالگری",
+    "بهترین استراتژی‌های به‌روزرسانی به دقت ۰٫۹۲۰۸ تا ۰٫۹۴۸۱ می‌رسند و روی آرایهٔ ۲۳۷۱۵ وزنی تأیید شده‌اند"
    ],
    "tags": [
     "Research",
-    "Neuroscience",
-    "Hardware"
+    "Hardware",
+    "Neuroscience"
    ],
    "difficulty": "advanced",
-   "score": 98,
-   "published_at": "2026-12-29T08:25:50.960465+00:00"
+   "score": 96,
+   "published_at": "2026-12-29T08:27:50.960465+00:00"
   },
   {
    "id": "research:organic-brain-inspired-neurotransmitter-closed-loop-2024",
@@ -66,36 +162,36 @@
    "published_at": "2026-12-29T08:26:50.960465+00:00"
   },
   {
-   "id": "research:oxide-synaptic-transistor-array-cooptimization-2026",
-   "external_id": "research:oxide-synaptic-transistor-array-cooptimization-2026",
+   "id": "research:single-transistor-organic-electrochemical-neurons-2025",
+   "external_id": "research:single-transistor-organic-electrochemical-neurons-2025",
    "source": "arxiv",
-   "title": "Hardware–algorithm co-optimization of oxide synaptic transistor arrays (2026)",
-   "url": "https://mdpi-res.com/d_attachment/micromachines/micromachines-17-01049/article_deploy/micromachines-17-01049.pdf?version=1788330051",
+   "title": "Single-transistor organic electrochemical neurons (2025)",
+   "url": "http://publications.rwth-aachen.de/record/1027954/files/1027954.pdf?version=1",
    "discussion_url": null,
-   "author": "Cao et al. / Micromachines",
+   "author": "Ji et al. / Nature Communications",
    "source_meta": {
     "categories": [
      "neuromorphic research"
     ]
    },
    "tldr_bullets": [
-    "An experimentally calibrated simulator for three-terminal synaptic transistor arrays",
-    "Differential conductance-pair mapping with LTP/LTD rules and screening",
-    "Best update strategies reach 0.9208–0.9481 accuracy, validated on a 23,715-weight array"
+    "A single organic electrochemical memtransistor acts as a whole artificial neuron",
+    "Hysteretic switching enables action potentials, dynamic spiking and logic in one device",
+    "About 180 µm² footprint, over 62,500 neurons/cm² on flexible substrates"
    ],
    "tldr_bullets_fa": [
-    "یک شبیه‌ساز کالیبره‌شده با آزمایش برای آرایه‌های ترانزیستور سیناپسی سه‌پایانه",
-    "نگاشت جفت رسانایی تفاضلی با قوانین LTP/LTD و غربالگری",
-    "بهترین استراتژی‌های به‌روزرسانی به دقت ۰٫۹۲۰۸ تا ۰٫۹۴۸۱ می‌رسند و روی آرایهٔ ۲۳۷۱۵ وزنی تأیید شده‌اند"
+    "یک memtransistor الکتروشیمیایی آلی به‌تنهایی نقش یک نورون مصنوعی کامل را بازی می‌کند",
+    "سوئیچینگ هیسترزیسی پتانسیل عمل، spiking دینامیک و منطق را در یک دستگاه ممکن می‌کند",
+    "مساحت حدود ۱۸۰ میکرومتر مربع و بیش از ۶۲۵۰۰ نورون در هر سانتی‌متر مربع روی زیرلایهٔ منعطف"
    ],
    "tags": [
     "Research",
-    "Hardware",
-    "Neuroscience"
+    "Neuroscience",
+    "Hardware"
    ],
    "difficulty": "advanced",
-   "score": 96,
-   "published_at": "2026-12-29T08:27:50.960465+00:00"
+   "score": 98,
+   "published_at": "2026-12-29T08:25:50.960465+00:00"
   },
   {
    "id": "research:mit-memristor-brain-on-chip-2020",
@@ -1542,6 +1638,82 @@
    "published_at": "2026-12-28T19:28:44+00:00"
   },
   {
+   "id": "arxiv:2612.45360",
+   "external_id": "arxiv:2612.45360",
+   "source": "arxiv",
+   "title": "Emergence of Programmable Hydrodynamics from Qubit Decoherence",
+   "url": "https://arxiv.org/abs/2612.45360",
+   "discussion_url": "https://arxiv.org/abs/2612.45360",
+   "author": "Xiantao Li",
+   "source_meta": {
+    "arxiv_id": "2612.45360",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Xiantao Li"
+    ]
+   },
+   "tldr_bullets": [
+    "Simulating dissipative flows usually means suppressing dissipation, then faking it back",
+    "Here kinetic transport emerges naturally in a superconducting qubit on IBM Chicago",
+    "Coherent rotations stream, decoherence collides; viscosity varies over 10x at fixed relaxation rates"
+   ],
+   "tldr_bullets_fa": [
+    "شبیه‌سازی جریان‌های اتلافی معمولاً یعنی سرکوب اتلاف و بعد جعل‌کردن دوباره‌اش",
+    "اینجا ترابرد جنبشی به‌طور طبیعی در یک کیوبیت ابررسانا روی IBM Chicago پدید می‌آید",
+    "چرخش‌های همدوس جریان می‌دهند و decoherence برخورد می‌سازد؛ ویسکوزیته با نرخ‌های آرامش ثابت بیش از ۱۰ برابر تغییر می‌کند"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-28T18:50:34Z"
+  },
+  {
+   "id": "arxiv:2612.45339",
+   "external_id": "arxiv:2612.45339",
+   "source": "arxiv",
+   "title": "Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning",
+   "url": "https://arxiv.org/abs/2612.45339",
+   "discussion_url": "https://arxiv.org/abs/2612.45339",
+   "author": "Yassine Hamoudi, Frédéric Magniez, Thomas Vidick",
+   "source_meta": {
+    "arxiv_id": "2612.45339",
+    "categories": [
+     "quant-ph",
+     "cs.CC"
+    ],
+    "authors": [
+     "Yassine Hamoudi",
+     "Frédéric Magniez",
+     "Thomas Vidick",
+     "Pei Wu"
+    ]
+   },
+   "tldr_bullets": [
+    "Learning a hidden parity string from random linear equations needs memory",
+    "Even quantum memory of at most n^2/10 qubits succeeds only with exponentially small probability",
+    "Extends Raz's classical quadratic lower bound to full quantum memory"
+   ],
+   "tldr_bullets_fa": [
+    "یادگیری یک رشتهٔ parity پنهان از معادلات خطی تصادفی به حافظه نیاز دارد",
+    "حتی حافظهٔ کوانتومی حداکثر n^2/10 کیوبیتی فقط با احتمال نمایی‌کوچک موفق می‌شود",
+    "کران پایین درجه‌دوم کلاسیک Raz را به حافظهٔ کاملاً کوانتومی گسترش می‌دهد"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Algorithms"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-28T18:38:36Z"
+  },
+  {
    "id": "research:brainoware-organoid-2023",
    "external_id": "research:brainoware-organoid-2023",
    "source": "arxiv",
@@ -1668,6 +1840,46 @@
    "published_at": "2026-12-28T18:07:30+00:00"
   },
   {
+   "id": "arxiv:2612.45283",
+   "external_id": "arxiv:2612.45283",
+   "source": "arxiv",
+   "title": "MonSobel: Quantum-Assisted Sobel Edge Detection on NISQ Hardware",
+   "url": "https://arxiv.org/abs/2612.45283",
+   "discussion_url": "https://arxiv.org/abs/2612.45283",
+   "author": "Christian Mabasa Pestano, E. Wes Bethel, Jan Balewski",
+   "source_meta": {
+    "arxiv_id": "2612.45283",
+    "categories": [
+     "quant-ph",
+     "cs.CV"
+    ],
+    "authors": [
+     "Christian Mabasa Pestano",
+     "E. Wes Bethel",
+     "Jan Balewski",
+     "Talita Perciano"
+    ]
+   },
+   "tldr_bullets": [
+    "MonSobel does Sobel edge detection with angle-encoded quantum circuits",
+    "Six shifted image copies on parallel qubits compute gradients for all pixels at once",
+    "Tiles larger images to fit noisy NISQ hardware depth"
+   ],
+   "tldr_bullets_fa": [
+    "MonSobel تشخیص لبهٔ Sobel را با مدارهای کوانتومی angle-encoded انجام می‌دهد",
+    "شش کپی جابه‌جاشدهٔ تصویر روی کیوبیت‌های موازی، گرادیان همهٔ پیکسل‌ها را هم‌زمان حساب می‌کنند",
+    "تصاویر بزرگ‌تر را تکه‌تکه می‌کند تا در عمق سخت‌افزار نویزی NISQ جا شوند"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-28T18:07:10Z"
+  },
+  {
    "id": "hn:51091536",
    "external_id": "hn:51091536",
    "source": "hackernews",
@@ -1696,6 +1908,83 @@
    "difficulty": "intermediate",
    "score": 61.22,
    "published_at": "2026-12-28T18:06:20+00:00"
+  },
+  {
+   "id": "arxiv:2612.45264",
+   "external_id": "arxiv:2612.45264",
+   "source": "arxiv",
+   "title": "Quantum thermometry, geometric quantum speed limits, and nonlinear qubits",
+   "url": "https://arxiv.org/abs/2612.45264",
+   "discussion_url": "https://arxiv.org/abs/2612.45264",
+   "author": "Lucas Lucena da Silva, Diego Paiva Pires",
+   "source_meta": {
+    "arxiv_id": "2612.45264",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Lucas Lucena da Silva",
+     "Diego Paiva Pires"
+    ]
+   },
+   "tldr_bullets": [
+    "Quantum thermometry meets geometric quantum speed limits in nonlinear qubits",
+    "For one qubit, past a temperature crossover more nonlinearity stops helping precision",
+    "In two coupled qubits, sensitivity and speed do not simply rise together"
+   ],
+   "tldr_bullets_fa": [
+    "دماسنجی کوانتومی با حدهای سرعت هندسی کوانتومی در کیوبیت‌های غیرخطی روبه‌رو می‌شود",
+    "برای یک کیوبیت، بعد از یک گذر دمایی غیرخطی‌بودن بیشتر دیگر دقت را بهتر نمی‌کند",
+    "در دو کیوبیت جفت‌شده، حساسیت و سرعت لزوماً با هم بالا نمی‌روند"
+   ],
+   "tags": [
+    "Research",
+    "Quantum"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-28T17:58:58Z"
+  },
+  {
+   "id": "arxiv:2612.45233",
+   "external_id": "arxiv:2612.45233",
+   "source": "arxiv",
+   "title": "A Reconfigurable Adaptive-Threshold Analog Winner-Take-All Architecture for Generalized Potts Optimization",
+   "url": "https://arxiv.org/abs/2612.45233",
+   "discussion_url": "https://arxiv.org/abs/2612.45233",
+   "author": "Zhi Huang, Tianchen Wang, Hui Wu",
+   "source_meta": {
+    "arxiv_id": "2612.45233",
+    "categories": [
+     "cs.ET",
+     "cs.AR",
+     "physics.app-ph"
+    ],
+    "authors": [
+     "Zhi Huang",
+     "Tianchen Wang",
+     "Hui Wu",
+     "Michael Huang"
+    ]
+   },
+   "tldr_bullets": [
+    "Ising optimizers only have binary spins; categorical variables need wasteful one-hot encodings",
+    "This analog Potts machine is natively categorical, with winner-take-all channels per node",
+    "Adaptive thresholds and signed resistive couplers in a CMOS-compatible design"
+   ],
+   "tldr_bullets_fa": [
+    "بهینه‌سازهای Ising فقط اسپین دودویی دارند؛ متغیرهای دسته‌ای به کدگذاری پرهزینهٔ one-hot نیاز دارند",
+    "این ماشین آنالوگ Potts ذاتاً دسته‌ای است، با کانال‌های winner-take-all در هر گره",
+    "آستانه‌های تطبیقی و جفت‌کننده‌های مقاومتی علامت‌دار در طراحی سازگار با CMOS"
+   ],
+   "tags": [
+    "Research",
+    "Hardware",
+    "Architecture"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-28T17:45:33Z"
   },
   {
    "id": "research:transistor-salty-synapse-2026",
@@ -3390,6 +3679,37 @@
    "difficulty": "intermediate",
    "score": 86.63,
    "published_at": "2026-12-27T23:05:55+00:00"
+  },
+  {
+   "id": "hn:51079151",
+   "external_id": "hn:51079151",
+   "source": "hackernews",
+   "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+   "url": "https://github.com/kklemon/gpucc",
+   "discussion_url": "https://news.ycombinator.com/item?id=51079151",
+   "author": "kklemon",
+   "source_meta": {
+    "points": 51,
+    "comments": 21
+   },
+   "tldr_bullets": [
+    "Show HN: gpucc, an experimental fully GPU-based C compiler",
+    "51 points and 21 comments on Hacker News",
+    "Compiling C on the GPU instead of the CPU"
+   ],
+   "tldr_bullets_fa": [
+    "Show HN: gpucc، کامپایلر آزمایشی C کاملاً مبتنی بر GPU",
+    "۵۱ امتیاز و ۲۱ کامنت در Hacker News",
+    "کامپایل‌کردن C روی GPU به‌جای CPU"
+   ],
+   "tags": [
+    "Systems",
+    "Hardware",
+    "Open Source"
+   ],
+   "difficulty": "advanced",
+   "score": 55.36,
+   "published_at": "2026-12-27T22:56:12+00:00"
   },
   {
    "id": "hn:51078317",
@@ -8675,272 +8995,6 @@
    "difficulty": "beginner",
    "score": 45.89,
    "published_at": "2026-12-22T17:27:32+00:00"
-  },
-  {
-   "id": "hn:50999769",
-   "external_id": "hn:50999769",
-   "source": "hackernews",
-   "title": "We are entering the software singularity",
-   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=50999769",
-   "author": "carnevalem",
-   "source_meta": {
-    "points": 861,
-    "comments": 1237
-   },
-   "tldr_bullets": [
-    "Essay arguing software is entering a singularity phase",
-    "AI tooling compounding developer output and capability",
-    "Heavily discussed: 861 points, 1237 comments on HN"
-   ],
-   "tags": [
-    "AI/ML",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 100.0,
-   "published_at": "2026-12-22T00:22:44+00:00"
-  },
-  {
-   "id": "gh:1506359328",
-   "external_id": "gh:1506359328",
-   "source": "github",
-   "title": "khang99kl/ai-pentest",
-   "url": "https://github.com/khang99kl/ai-pentest",
-   "discussion_url": "https://github.com/khang99kl/ai-pentest",
-   "author": "khang99kl",
-   "source_meta": {
-    "stars": 1172,
-    "forks": 14,
-    "language": "Python",
-    "topics": [
-     "ai-pentest",
-     "ai-security",
-     "cli",
-     "owasp",
-     "penetration-testing"
-    ]
-   },
-   "tldr_bullets": [
-    "AI pentest toolkit for authorized web assets",
-    "Passive checks, endpoint enumeration, parameter fuzzing",
-    "Exports HTML, JSON, DOCX, SARIF and PDF reports"
-   ],
-   "tags": [
-    "Security",
-    "AI/ML",
-    "Python"
-   ],
-   "difficulty": "advanced",
-   "score": 73.66,
-   "published_at": "2026-12-22T00:14:01Z"
-  },
-  {
-   "id": "gh:1506266957",
-   "external_id": "gh:1506266957",
-   "source": "github",
-   "title": "vunokfertoas/codex-jailbreak",
-   "url": "https://github.com/vunokfertoas/codex-jailbreak",
-   "discussion_url": "https://github.com/vunokfertoas/codex-jailbreak",
-   "author": "vunokfertoas",
-   "source_meta": {
-    "stars": 1555,
-    "forks": 19,
-    "language": "Python",
-    "topics": [
-     "ai-jailbreak",
-     "codex",
-     "codex-cli",
-     "codex-jailbreak",
-     "jailbreak"
-    ]
-   },
-   "tldr_bullets": [
-    "Collection of Codex jailbreak prompts and skills",
-    "Targets LLM safety limits and prompt injection",
-    "Useful mainly for understanding LLM security risks"
-   ],
-   "tags": [
-    "AI/ML",
-    "Security"
-   ],
-   "difficulty": "intermediate",
-   "score": 76.61,
-   "published_at": "2026-12-21T22:18:06Z"
-  },
-  {
-   "id": "hn:50991550",
-   "external_id": "hn:50991550",
-   "source": "hackernews",
-   "title": "Getting Started with Open Models",
-   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-   "discussion_url": "https://news.ycombinator.com/item?id=50991550",
-   "author": "abalashov",
-   "source_meta": {
-    "points": 171,
-    "comments": 20
-   },
-   "tldr_bullets": [
-    "Practical guide to getting started with open models",
-    "Tidied-up notes from an HN comment thread",
-    "Covers running and choosing open-weight LLMs"
-   ],
-   "tags": [
-    "AI/ML",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 68.7,
-   "published_at": "2026-12-21T14:59:51+00:00"
-  },
-  {
-   "id": "gh:1505450793",
-   "external_id": "gh:1505450793",
-   "source": "github",
-   "title": "whstudio123/ChipCell",
-   "url": "https://github.com/whstudio123/ChipCell",
-   "discussion_url": "https://github.com/whstudio123/ChipCell",
-   "author": "whstudio123",
-   "source_meta": {
-    "stars": 1166,
-    "forks": 227,
-    "language": "C",
-    "topics": []
-   },
-   "tldr_bullets": [
-    "Single-chip LTE base station on ESP32-S31",
-    "Authenticates a test SIM, serves page over 4G",
-    "Tested on phones inside a shielded lab"
-   ],
-   "tags": [
-    "Systems",
-    "Architecture"
-   ],
-   "difficulty": "advanced",
-   "score": 73.61,
-   "published_at": "2026-12-21T10:00:52Z"
-  },
-  {
-   "id": "gh:1505220364",
-   "external_id": "gh:1505220364",
-   "source": "github",
-   "title": "21ar/open-ui",
-   "url": "https://github.com/21ar/open-ui",
-   "discussion_url": "https://github.com/21ar/open-ui",
-   "author": "21ar",
-   "source_meta": {
-    "stars": 4120,
-    "forks": 423,
-    "language": "Python",
-    "topics": []
-   },
-   "tldr_bullets": [
-    "Curated collection of real-world UI interactions",
-    "Motion patterns and design guides included",
-    "Practical inspiration for frontend polish"
-   ],
-   "tags": [
-    "Frontend",
-    "Web"
-   ],
-   "difficulty": "beginner",
-   "score": 86.76,
-   "published_at": "2026-12-21T06:15:06Z"
-  },
-  {
-   "id": "gh:1504593201",
-   "external_id": "gh:1504593201",
-   "source": "github",
-   "title": "qybaihe/skyphone",
-   "url": "https://github.com/qybaihe/skyphone",
-   "discussion_url": "https://github.com/qybaihe/skyphone",
-   "author": "qybaihe",
-   "source_meta": {
-    "stars": 1087,
-    "forks": 163,
-    "language": "Rust",
-    "topics": [
-     "adb",
-     "ai-agent",
-     "android",
-     "chatgpt",
-     "cli"
-    ]
-   },
-   "tldr_bullets": [
-    "Skyphone lets you talk to your Android phone",
-    "Single-binary Rust CLI streaming screen over WebRTC",
-    "Executes voice or text commands in real time"
-   ],
-   "tags": [
-    "Rust",
-    "AI/ML",
-    "CLI"
-   ],
-   "difficulty": "intermediate",
-   "score": 72.88,
-   "published_at": "2026-12-20T16:38:28Z"
-  },
-  {
-   "id": "gh:1503764845",
-   "external_id": "gh:1503764845",
-   "source": "github",
-   "title": "PycKamil/skyfall",
-   "url": "https://github.com/PycKamil/skyfall",
-   "discussion_url": "https://github.com/PycKamil/skyfall",
-   "author": "PycKamil",
-   "source_meta": {
-    "stars": 2552,
-    "forks": 157,
-    "language": "Swift",
-    "topics": []
-   },
-   "tldr_bullets": [
-    "Local-first macOS computer-use agent",
-    "Powered by Gemma and Apple Core AI on-device",
-    "Proposes actions without sending data to cloud"
-   ],
-   "tags": [
-    "AI/ML",
-    "Security"
-   ],
-   "difficulty": "advanced",
-   "score": 81.77,
-   "published_at": "2026-12-19T22:45:06Z"
-  },
-  {
-   "id": "gh:1503702522",
-   "external_id": "gh:1503702522",
-   "source": "github",
-   "title": "Sudhendra/pretrain-index",
-   "url": "https://github.com/Sudhendra/pretrain-index",
-   "discussion_url": "https://github.com/Sudhendra/pretrain-index",
-   "author": "Sudhendra",
-   "source_meta": {
-    "stars": 1794,
-    "forks": 470,
-    "language": "TypeScript",
-    "topics": [
-     "ai-agents",
-     "cloudflare-pages",
-     "foundation-models",
-     "knowledge-base",
-     "llm"
-    ]
-   },
-   "tldr_bullets": [
-    "Markdown-first pre-training knowledge base and lite-graph",
-    "354 specs and 1,450 edges on foundation models",
-    "MCP server for querying LLM research knowledge"
-   ],
-   "tags": [
-    "AI/ML",
-    "TypeScript",
-    "Databases"
-   ],
-   "difficulty": "intermediate",
-   "score": 78.1,
-   "published_at": "2026-12-19T21:14:14Z"
   }
  ]
 }
