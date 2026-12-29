@@ -1,6 +1,309 @@
 {
- "generated_at": "2026-12-29T14:24:05.557632+00:00",
+ "generated_at": "2026-12-29T16:24:20.421272+00:00",
  "items": [
+  {
+   "id": "research:nus-single-transistor-neuron-synapse-nsram-2025",
+   "external_id": "research:nus-single-transistor-neuron-synapse-nsram-2025",
+   "source": "arxiv",
+   "title": "One standard silicon transistor acting as both neuron and synapse — NS-RAM (2025)",
+   "url": "https://news.nus.edu.sg/advancing-semiconductor-devices-for-artificial-intelligence/",
+   "discussion_url": null,
+   "author": "National University of Singapore / Nature",
+   "score": 98,
+   "published_at": "2026-12-29T16:26:20.132902+00:00",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tldr_bullets": [
+    "NUS researchers showed a single standard silicon transistor can function like a biological neuron and synapse when operated unconventionally",
+    "Tuning the bulk-terminal resistance switches between punch-through impact ionisation (firing) and charge trapping (synaptic weight)",
+    "Their two-transistor NS-RAM cell uses commercial CMOS, a scalable path to neuromorphic chips"
+   ],
+   "tldr_bullets_fa": [
+    "پژوهشگران NUS نشان دادند یک ترانزیستور سیلیکونی استاندارد وقتی نامتعارف به کار رود می‌تواند مثل نورون و سیناپس زیستی عمل کند",
+    "تنظیم مقاومت ترمینال bulk بین یونش ضربه‌ای punch-through (شلیک) و به‌دام‌افتادن بار (وزن سیناپسی) جابه‌جا می‌شود",
+    "سلول دوترانزیستوری NS-RAM آن‌ها از CMOS تجاری استفاده می‌کند، مسیری مقیاس‌پذیر به تراشه‌های نورومورفیک"
+   ],
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "difficulty": "advanced"
+  },
+  {
+   "id": "research:finalspark-neuroplatform-wetware-2024",
+   "external_id": "research:finalspark-neuroplatform-wetware-2024",
+   "source": "arxiv",
+   "title": "FinalSpark Neuroplatform: remote experiments on living brain organoids (2024)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38756757/",
+   "discussion_url": null,
+   "author": "FinalSpark / Frontiers in Artificial Intelligence",
+   "score": 97,
+   "published_at": "2026-12-29T16:25:20.132902+00:00",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tldr_bullets": [
+    "The Neuroplatform lets researchers run electrophysiology experiments remotely on neural organoids living more than 100 days",
+    "Automated microfluidic medium flow keeps conditions stable; over 1,000 organoids and 18+ TB of data in three years",
+    "A Python API controls stimulation, recording, pumps, cameras and UV uncaging for wetware computing research"
+   ],
+   "tldr_bullets_fa": [
+    "Neuroplatform به پژوهشگران اجازه می‌دهد از راه دور روی ارگانوئیدهای عصبی با عمر بیش از ۱۰۰ روز آزمایش الکتروفیزیولوژی انجام دهند",
+    "جریان خودکار محیط کشت میکروفلوئیدیک شرایط را پایدار نگه می‌دارد؛ بیش از ۱۰۰۰ ارگانوئید و بیش از ۱۸ ترابایت داده در سه سال",
+    "یک API پایتونی تحریک، ثبت، پمپ‌ها، دوربین‌ها و آزادسازی UV را برای پژوهش wetware computing کنترل می‌کند"
+   ],
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "difficulty": "advanced"
+  },
+  {
+   "id": "research:solid-state-oxide-ion-synaptic-transistor-2025",
+   "external_id": "research:solid-state-oxide-ion-synaptic-transistor-2025",
+   "source": "arxiv",
+   "title": "Solid-state oxide-ion synaptic transistor for neuromorphic computing (2025)",
+   "url": "http://www.ncbi.nlm.nih.gov/pubmed/39722152",
+   "discussion_url": null,
+   "author": "Advanced Materials",
+   "score": 96,
+   "published_at": "2026-12-29T16:24:20.132902+00:00",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tldr_bullets": [
+    "An all-solid-state oxide-ion synaptic transistor works as an analog programmable resistor via deterministic ion insertion",
+    "It shows long/short-term potentiation, paired-pulse facilitation and post-tetanic potentiation like biological synapses",
+    "In an ANN simulation it reached 96% MNIST accuracy with linear, symmetric plasticity and low energy per pulse"
+   ],
+   "tldr_bullets_fa": [
+    "یک ترانزیستور سیناپسی اکسید-یونی تمام‌جامد از راه ورود قطعی یون مثل مقاومت آنالوگ قابل برنامه‌ریزی کار می‌کند",
+    "تقویت بلندمدت و کوتاه‌مدت، تسهیل جفت‌پالس و تقویت پس از تتانی را مثل سیناپس‌های زیستی نشان می‌دهد",
+    "در شبیه‌سازی ANN به دقت ۹۶٪ روی MNIST رسید، با پلاستیسیتهٔ خطی و متقارن و انرژی کم به ازای هر پالس"
+   ],
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "difficulty": "advanced"
+  },
+  {
+   "id": "hn:51105330",
+   "external_id": "hn:51105330",
+   "source": "hackernews",
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
+   "discussion_url": "https://news.ycombinator.com/item?id=51105330",
+   "author": "CostasSarantino",
+   "source_meta": {
+    "points": 37,
+    "comments": 4
+   },
+   "tldr_bullets": [
+    "Marlin-4B: a 2.6 GB model claimed to beat Mistral 24B and Gemma 12B at 115 tokens/s",
+    "37 points and 4 comments on Hacker News, linking the GitHub repo",
+    "Small-model efficiency claims worth checking against the benchmarks"
+   ],
+   "tldr_bullets_fa": [
+    "Marlin-4B: مدل ۲٫۶ گیگابایتی با ادعای شکست Mistral 24B و Gemma 12B با سرعت ۱۱۵ توکن بر ثانیه",
+    "۳۷ امتیاز و ۴ کامنت در Hacker News، با لینک به ریپوی GitHub",
+    "ادعاهای کارایی مدل کوچک که ارزش بررسی با بنچمارک‌ها را دارد"
+   ],
+   "tags": [
+    "AI/ML",
+    "Open Source"
+   ],
+   "difficulty": "advanced",
+   "score": 46.67,
+   "published_at": "2026-12-29T15:45:09+00:00"
+  },
+  {
+   "id": "hn:51104987",
+   "external_id": "hn:51104987",
+   "source": "hackernews",
+   "title": "In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.",
+   "url": "https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51104987",
+   "author": "bookofjoe",
+   "source_meta": {
+    "points": 26,
+    "comments": 14
+   },
+   "tldr_bullets": [
+    "In a first, top Asian automakers set to outsell Detroit's Big 3 in the U.S.",
+    "26 points and 14 comments on Hacker News",
+    "A historic shift in the American car market"
+   ],
+   "tldr_bullets_fa": [
+    "برای نخستین بار، خودروسازان برتر آسیایی در آمریکا از سه غول دیترویت جلو می‌زنند",
+    "۲۶ امتیاز و ۱۴ کامنت در Hacker News",
+    "تغییری تاریخی در بازار خودروی آمریکا"
+   ],
+   "tags": [
+    "Web"
+   ],
+   "difficulty": "beginner",
+   "score": 46.62,
+   "published_at": "2026-12-29T15:23:27+00:00"
+  },
+  {
+   "id": "hn:51104927",
+   "external_id": "hn:51104927",
+   "source": "hackernews",
+   "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+   "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51104927",
+   "author": "leephillips",
+   "source_meta": {
+    "points": 71,
+    "comments": 51
+   },
+   "tldr_bullets": [
+    "Be careful: you cannot trust vibe coded projects even if open source",
+    "71 points and 51 comments on Hacker News",
+    "Open source does not automatically mean audited or safe"
+   ],
+   "tldr_bullets_fa": [
+    "مراقب باش: به پروژه‌های vibe coded حتی اگر متن‌باز باشند نمی‌شود اعتماد کرد",
+    "۷۱ امتیاز و ۵۱ کامنت در Hacker News",
+    "متن‌باز بودن خودکار به معنای بررسی‌شده یا امن بودن نیست"
+   ],
+   "tags": [
+    "Security",
+    "Open Source"
+   ],
+   "difficulty": "intermediate",
+   "score": 62.02,
+   "published_at": "2026-12-29T15:20:13+00:00"
+  },
+  {
+   "id": "hn:51104907",
+   "external_id": "hn:51104907",
+   "source": "hackernews",
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51104907",
+   "author": "isoprophlex",
+   "source_meta": {
+    "points": 37,
+    "comments": 6
+   },
+   "tldr_bullets": [
+    "What is \"Glistening Summit\"? Claimed evidence of more fingerprinting inside Claude",
+    "37 points and 6 comments on Hacker News, linking a Reddit thread",
+    "Users probing hidden identifiers in Claude's behavior"
+   ],
+   "tldr_bullets_fa": [
+    "«Glistening Summit» چیست؟ ادعای شواهد fingerprinting بیشتر داخل Claude",
+    "۳۷ امتیاز و ۶ کامنت در Hacker News، با لینک به رشته‌ای در Reddit",
+    "کاربران در حال بررسی شناسه‌های پنهان در رفتار Claude هستند"
+   ],
+   "tags": [
+    "AI/ML",
+    "Security"
+   ],
+   "difficulty": "intermediate",
+   "score": 47.84,
+   "published_at": "2026-12-29T15:18:47+00:00"
+  },
+  {
+   "id": "hn:51104266",
+   "external_id": "hn:51104266",
+   "source": "hackernews",
+   "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+   "url": "https://kantiai.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51104266",
+   "author": "saretup",
+   "source_meta": {
+    "points": 78,
+    "comments": 31
+   },
+   "tldr_bullets": [
+    "Kanti TTS: a 254KB CPU-only open-source neural text-to-speech model",
+    "78 points and 31 comments on Hacker News; Kanti Small is 5.4 MB",
+    "No memory allocation, plain C99, 24 kHz output, size includes engine and dictionary"
+   ],
+   "tldr_bullets_fa": [
+    "Kanti TTS: مدل عصبی متن-به-گفتار متن‌باز ۲۵۴کیلوبایتی فقط با CPU",
+    "۷۸ امتیاز و ۳۱ کامنت در Hacker News؛ نسخهٔ Kanti Small پنج و چهار دهم مگابایت است",
+    "بدون تخصیص حافظه، C99 ساده، خروجی ۲۴ کیلوهرتز، حجم شامل موتور و دیکشنری است"
+   ],
+   "tags": [
+    "AI/ML",
+    "Open Source"
+   ],
+   "difficulty": "advanced",
+   "score": 61.38,
+   "published_at": "2026-12-29T14:34:56+00:00"
+  },
+  {
+   "id": "hn:51104263",
+   "external_id": "hn:51104263",
+   "source": "hackernews",
+   "title": "1700 rave tapes uploaded to the Internet Archive",
+   "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51104263",
+   "author": "cainxinth",
+   "source_meta": {
+    "points": 33,
+    "comments": 8
+   },
+   "tldr_bullets": [
+    "1,700 rave tapes uploaded to the Internet Archive",
+    "33 points and 8 comments on Hacker News",
+    "A huge slice of rave history preserved online"
+   ],
+   "tldr_bullets_fa": [
+    "۱۷۰۰ نوار ریو در Internet Archive آپلود شد",
+    "۳۳ امتیاز و ۸ کامنت در Hacker News",
+    "بخش بزرگی از تاریخ ریو آنلاین حفظ شد"
+   ],
+   "tags": [
+    "Web"
+   ],
+   "difficulty": "beginner",
+   "score": 47.45,
+   "published_at": "2026-12-29T14:34:50+00:00"
+  },
+  {
+   "id": "hn:51104148",
+   "external_id": "hn:51104148",
+   "source": "hackernews",
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "discussion_url": "https://news.ycombinator.com/item?id=51104148",
+   "author": "mudil",
+   "source_meta": {
+    "points": 217,
+    "comments": 87
+   },
+   "tldr_bullets": [
+    "\"I'm starting to feel like I need a lawyer present when talking to Claude\"",
+    "217 points and 87 comments on Hacker News",
+    "A viral take on how carefully people now phrase things to AI assistants"
+   ],
+   "tldr_bullets_fa": [
+    "«کم‌کم حس می‌کنم موقع حرف‌زدن با Claude باید وکیل حاضر باشد»",
+    "۲۱۷ امتیاز و ۸۷ کامنت در Hacker News",
+    "برداشت وایرال از اینکه مردم چقدر با احتیاط با دستیارهای AI حرف می‌زنند"
+   ],
+   "tags": [
+    "AI/ML"
+   ],
+   "difficulty": "beginner",
+   "score": 76.36,
+   "published_at": "2026-12-29T14:26:54+00:00"
+  },
   {
    "id": "research:brainoware-organoid-reservoir-2023",
    "external_id": "research:brainoware-organoid-reservoir-2023",
@@ -96,6 +399,36 @@
     "Neuroscience"
    ],
    "difficulty": "advanced"
+  },
+  {
+   "id": "hn:51104011",
+   "external_id": "hn:51104011",
+   "source": "hackernews",
+   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51104011",
+   "author": "acossta",
+   "source_meta": {
+    "points": 559,
+    "comments": 309
+   },
+   "tldr_bullets": [
+    "Google says an attacker copied Gemini 4 Hydrogen and Carbon code",
+    "559 points and 309 comments on Hacker News, linking Google's own blog",
+    "Unauthorized exfiltration from a testing environment — a major AI security story"
+   ],
+   "tldr_bullets_fa": [
+    "گوگل می‌گوید مهاجمی کد Gemini 4 Hydrogen و Carbon را کپی کرده است",
+    "۵۵۹ امتیاز و ۳۰۹ کامنت در Hacker News، با لینک به وبلاگ خود گوگل",
+    "خروج غیرمجاز داده از محیط تست — داستان مهم امنیت AI"
+   ],
+   "tags": [
+    "AI/ML",
+    "Security"
+   ],
+   "difficulty": "intermediate",
+   "score": 91.38,
+   "published_at": "2026-12-29T14:16:35+00:00"
   },
   {
    "id": "hn:51103319",
@@ -438,6 +771,45 @@
    ],
    "url": "https://meche.mit.edu/node/1917",
    "published_at": "2026-12-29T10:25:00.075088+00:00"
+  },
+  {
+   "id": "gh:1516403733",
+   "external_id": "gh:1516403733",
+   "source": "github",
+   "title": "andrew-babo/gflow4ai",
+   "url": "https://github.com/andrew-babo/gflow4ai",
+   "discussion_url": "https://github.com/andrew-babo/gflow4ai",
+   "author": "andrew-babo",
+   "source_meta": {
+    "stars": 2000,
+    "forks": 37,
+    "language": "TypeScript",
+    "topics": [
+     "ai-agents",
+     "chatgpt",
+     "claude",
+     "cursor",
+     "desktop-app"
+    ]
+   },
+   "tldr_bullets": [
+    "gflow4ai: a free Windows studio for AI agents to create images and videos",
+    "TypeScript, about 2k stars; Claude, ChatGPT, Cursor or any MCP/REST agent",
+    "Uses your own Google Flow accounts for generation"
+   ],
+   "tldr_bullets_fa": [
+    "gflow4ai: استودیوی رایگان Windows برای ساخت تصویر و ویدیو توسط agentهای AI",
+    "با TypeScript و حدود ۲ هزار ستاره؛ Claude و ChatGPT و Cursor یا هر agent با MCP و REST",
+    "از حساب‌های Google Flow خودت برای تولید استفاده می‌کند"
+   ],
+   "tags": [
+    "AI/ML",
+    "TypeScript",
+    "Open Source"
+   ],
+   "difficulty": "intermediate",
+   "score": 79.23,
+   "published_at": "2026-12-29T09:47:29Z"
   },
   {
    "id": "research:oxide-synaptic-transistor-array-cooptimization-2026",
@@ -3629,6 +4001,44 @@
    "published_at": "2026-12-28T04:39:26+00:00"
   },
   {
+   "id": "gh:1514605974",
+   "external_id": "gh:1514605974",
+   "source": "github",
+   "title": "zhinea/tinydroid",
+   "url": "https://github.com/zhinea/tinydroid",
+   "discussion_url": "https://github.com/zhinea/tinydroid",
+   "author": "zhinea",
+   "source_meta": {
+    "stars": 1739,
+    "forks": 223,
+    "language": "C",
+    "topics": [
+     "adb",
+     "android",
+     "android-emulator",
+     "arm64",
+     "emulator"
+    ]
+   },
+   "tldr_bullets": [
+    "tinydroid: an entire Android emulator in 50 MB of RAM",
+    "C, about 1.7k stars; runs Android 11 apps in one process, no virtual machine",
+    "Works on Windows, Linux and in the browser"
+   ],
+   "tldr_bullets_fa": [
+    "tinydroid: یک شبیه‌ساز کامل Android در ۵۰ مگابایت RAM",
+    "با C و حدود ۱٫۷ هزار ستاره؛ اپ‌های Android 11 را در یک پردازه اجرا می‌کند، بدون ماشین مجازی",
+    "روی Windows و Linux و در مرورگر کار می‌کند"
+   ],
+   "tags": [
+    "Systems",
+    "Open Source"
+   ],
+   "difficulty": "advanced",
+   "score": 77.77,
+   "published_at": "2026-12-28T04:20:34Z"
+  },
+  {
    "id": "hn:51081568",
    "external_id": "hn:51081568",
    "source": "hackernews",
@@ -4553,6 +4963,37 @@
    "difficulty": "intermediate",
    "score": 52.4,
    "published_at": "2026-12-27T08:02:30+00:00"
+  },
+  {
+   "id": "hn:51069843",
+   "external_id": "hn:51069843",
+   "source": "hackernews",
+   "title": "PocketNT: Run Windows on ARM64 programs natively on Android",
+   "url": "https://github.com/everettjf/PocketNT",
+   "discussion_url": "https://news.ycombinator.com/item?id=51069843",
+   "author": "thunderbong",
+   "source_meta": {
+    "points": 26,
+    "comments": 5
+   },
+   "tldr_bullets": [
+    "PocketNT: run Windows on ARM64 programs natively on Android",
+    "26 points and 5 comments on Hacker News, linking the GitHub repo",
+    "Windows ARM64 apps on Android without full emulation, per the project"
+   ],
+   "tldr_bullets_fa": [
+    "PocketNT: اجرای بومی برنامه‌های Windows روی ARM64 در Android",
+    "۲۶ امتیاز و ۵ کامنت در Hacker News، با لینک به ریپوی GitHub",
+    "اپ‌های Windows ARM64 روی Android بدون شبیه‌سازی کامل، طبق پروژه"
+   ],
+   "tags": [
+    "Systems",
+    "Hardware",
+    "Open Source"
+   ],
+   "difficulty": "advanced",
+   "score": 43.44,
+   "published_at": "2026-12-27T03:17:23+00:00"
   },
   {
    "id": "hn:51069475",
@@ -8653,401 +9094,6 @@
    "difficulty": "intermediate",
    "score": 62.0,
    "published_at": "2026-12-24T07:03:56Z"
-  },
-  {
-   "id": "arxiv:2612.40432",
-   "external_id": "arxiv:2612.40432",
-   "source": "arxiv",
-   "title": "High-density EEG during imagined and executed vocalization and writing of Chinese strokes and English letters",
-   "url": "https://arxiv.org/abs/2612.40432",
-   "discussion_url": "https://arxiv.org/abs/2612.40432",
-   "author": "Jinfeng Huang, Kangqiao Liu, Zhongjie Li",
-   "source_meta": {
-    "arxiv_id": "2612.40432",
-    "categories": [
-     "cs.HC",
-     "cs.LG",
-     "eess.SP",
-     "q-bio.NC"
-    ],
-    "authors": [
-     "Jinfeng Huang",
-     "Kangqiao Liu",
-     "Zhongjie Li",
-     "Yongdong Jin"
-    ]
-   },
-   "tldr_bullets": [
-    "128-channel EEG dataset of imagined versus executed speech and writing",
-    "30 participants, Chinese strokes and English letters, 15,360 events",
-    "Fuel for non-invasive brain-computer interface research"
-   ],
-   "tags": [
-    "Neuroscience",
-    "Research",
-    "AI/ML"
-   ],
-   "difficulty": "intermediate",
-   "score": 62.0,
-   "published_at": "2026-12-24T06:48:15Z"
-  },
-  {
-   "id": "hn:51033885",
-   "external_id": "hn:51033885",
-   "source": "hackernews",
-   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-   "url": "https://www.fermionresearch.com/research/neutrino-2/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51033885",
-   "author": "thrtythreeforty",
-   "source_meta": {
-    "points": 635,
-    "comments": 297
-   },
-   "tldr_bullets": [
-    "Neutrino-2: 26B reasoning model in 4.8 GB",
-    "Frontier-level reasoning at small footprint",
-    "Relevant for local inference and edge deployment"
-   ],
-   "tags": [
-    "AI/ML",
-    "Systems"
-   ],
-   "difficulty": "advanced",
-   "score": 92.68,
-   "published_at": "2026-12-24T06:01:58+00:00"
-  },
-  {
-   "id": "hn:51032936",
-   "external_id": "hn:51032936",
-   "source": "hackernews",
-   "title": "The IBM mainframe: How it runs and why it survives (2023)",
-   "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51032936",
-   "author": "abixb",
-   "source_meta": {
-    "points": 37,
-    "comments": 8
-   },
-   "tldr_bullets": [
-    "How the IBM mainframe runs and why it survives",
-    "Ars Technica deep dive into mainframe architecture",
-    "Reliability, compatibility and legacy at scale"
-   ],
-   "tags": [
-    "Systems",
-    "Architecture"
-   ],
-   "difficulty": "advanced",
-   "score": 48.71,
-   "published_at": "2026-12-24T03:58:11+00:00"
-  },
-  {
-   "id": "gh:1509446859",
-   "external_id": "gh:1509446859",
-   "source": "github",
-   "title": "adaptyteam/paywall-expert",
-   "url": "https://github.com/adaptyteam/paywall-expert",
-   "discussion_url": "https://github.com/adaptyteam/paywall-expert",
-   "author": "adaptyteam",
-   "source_meta": {
-    "stars": 1201,
-    "forks": 71,
-    "language": "Python",
-    "topics": [
-     "claude-code",
-     "claude-skills",
-     "paywall",
-     "pricing",
-     "subscriptions"
-    ]
-   },
-   "tldr_bullets": [
-    "Claude Code skill for paywall and pricing decisions",
-    "Frames ship / hold / roll back with the money behind each call",
-    "1.2k stars within days of launch"
-   ],
-   "tags": [
-    "AI/ML",
-    "Career",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 73.92,
-   "published_at": "2026-12-24T01:17:11Z"
-  },
-  {
-   "id": "hn:51030873",
-   "external_id": "hn:51030873",
-   "source": "hackernews",
-   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51030873",
-   "author": "seizethecheese",
-   "source_meta": {
-    "points": 615,
-    "comments": 281
-   },
-   "tldr_bullets": [
-    "Humorous benchmark of model condescension: Opus 5.6 vs 5.5",
-    "Measures tone quirks benchmarks usually ignore",
-    "Reminder that UX quality is not just capability"
-   ],
-   "tags": [
-    "AI/ML"
-   ],
-   "difficulty": "beginner",
-   "score": 92.13,
-   "published_at": "2026-12-23T23:53:32+00:00"
-  },
-  {
-   "id": "hn:51030851",
-   "external_id": "hn:51030851",
-   "source": "hackernews",
-   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-   "url": "https://devin.ai/blog/neon-vs-opus",
-   "discussion_url": "https://news.ycombinator.com/item?id=51030851",
-   "author": "gmays",
-   "source_meta": {
-    "points": 483,
-    "comments": 175
-   },
-   "tldr_bullets": [
-    "Neon vs Opus comparison beyond standard benchmarks",
-    "Measures qualities benchmarks cannot capture",
-    "Useful read on real-world model evaluation"
-   ],
-   "tags": [
-    "AI/ML"
-   ],
-   "difficulty": "intermediate",
-   "score": 87.77,
-   "published_at": "2026-12-23T23:51:07+00:00"
-  },
-  {
-   "id": "hn:51030842",
-   "external_id": "hn:51030842",
-   "source": "hackernews",
-   "title": "The hard problem of consciousness doesn't correlate with anything",
-   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-   "discussion_url": "https://news.ycombinator.com/item?id=51030842",
-   "author": "paulpauper",
-   "source_meta": {
-    "points": 55,
-    "comments": 68
-   },
-   "tldr_bullets": [
-    "Hard problem of consciousness under scrutiny",
-    "Argues it may not correlate with anything measurable",
-    "Philosophy-of-mind debate with heavy HN discussion"
-   ],
-   "tags": [
-    "Algorithms",
-    "Career"
-   ],
-   "difficulty": "intermediate",
-   "score": 60.16,
-   "published_at": "2026-12-23T23:50:16+00:00"
-  },
-  {
-   "id": "arxiv:2612.40045",
-   "external_id": "arxiv:2612.40045",
-   "source": "arxiv",
-   "title": "Decoembedder: Simultaneous QUBO Decomposition and Minor-Embedding for Quantum Annealers",
-   "url": "https://arxiv.org/abs/2612.40045",
-   "discussion_url": "https://arxiv.org/abs/2612.40045",
-   "author": "Aitor Gómez-Tejedor, Jose P. Pinilla, Eneko Osaba",
-   "source_meta": {
-    "arxiv_id": "2612.40045",
-    "categories": [
-     "quant-ph",
-     "cs.ET"
-    ],
-    "authors": [
-     "Aitor Gómez-Tejedor",
-     "Jose P. Pinilla",
-     "Eneko Osaba",
-     "Esther Villar-Rodriguez",
-     "Carlos Gorria-Corres"
-    ]
-   },
-   "tldr_bullets": [
-    "Decoembedder splits QUBO problems and embeds them into quantum annealers jointly",
-    "Block sizes adapt to limited hardware connectivity",
-    "Warm starts for optimization problems too big for today's annealers"
-   ],
-   "tags": [
-    "Quantum",
-    "Hardware",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-23T22:32:21Z"
-  },
-  {
-   "id": "arxiv:2612.40014",
-   "external_id": "arxiv:2612.40014",
-   "source": "arxiv",
-   "title": "Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding",
-   "url": "https://arxiv.org/abs/2612.40014",
-   "discussion_url": "https://arxiv.org/abs/2612.40014",
-   "author": "Yuchen Yuan, Alberta Dadeboe, Ramashish Gaurav",
-   "source_meta": {
-    "arxiv_id": "2612.40014",
-    "categories": [
-     "cs.NE",
-     "cs.AR",
-     "cs.DC",
-     "cs.LG"
-    ],
-    "authors": [
-     "Yuchen Yuan",
-     "Alberta Dadeboe",
-     "Ramashish Gaurav",
-     "Youzuo Lin",
-     "Yang Yi",
-     "Lei Yang"
-    ]
-   },
-   "tldr_bullets": [
-    "Neuromorphic spiking encoder cuts edge-sensor energy, not just latency",
-    "Sparse spikes match bandwidth-starved distributed sensing",
-    "Hardware-physics co-design beats shrinking CNNs on CPUs"
-   ],
-   "tags": [
-    "Hardware",
-    "Neuroscience",
-    "Research"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-23T21:40:06Z"
-  },
-  {
-   "id": "hn:51028723",
-   "external_id": "hn:51028723",
-   "source": "hackernews",
-   "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-   "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51028723",
-   "author": "toomuchtodo",
-   "source_meta": {
-    "points": 54,
-    "comments": 29
-   },
-   "tldr_bullets": [
-    "Decades unclogging Mexico City's sewers by hand",
-    "The diver no one wants to replace",
-    "Human story behind critical city infrastructure"
-   ],
-   "tags": [
-    "Career",
-    "Systems"
-   ],
-   "difficulty": "beginner",
-   "score": 57.07,
-   "published_at": "2026-12-23T20:50:59+00:00"
-  },
-  {
-   "id": "hn:51028540",
-   "external_id": "hn:51028540",
-   "source": "hackernews",
-   "title": "Show HN: Say Sans – see how English sounds",
-   "url": "https://adam.am/saysans/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51028540",
-   "author": "adammiribyan",
-   "source_meta": {
-    "points": 69,
-    "comments": 40
-   },
-   "tldr_bullets": [
-    "Say Sans lets you see how English sounds",
-    "Phonetic visualization as a type experiment",
-    "Playful Show HN on language and typography"
-   ],
-   "tags": [
-    "Frontend",
-    "Web"
-   ],
-   "difficulty": "beginner",
-   "score": 60.87,
-   "published_at": "2026-12-23T20:34:29+00:00"
-  },
-  {
-   "id": "hn:51027650",
-   "external_id": "hn:51027650",
-   "source": "hackernews",
-   "title": "The Technobenedictine Way",
-   "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51027650",
-   "author": "magoghm",
-   "source_meta": {
-    "points": 111,
-    "comments": 53
-   },
-   "tldr_bullets": [
-    "Digital monasticism and the Technobenedictine Way",
-    "Long Now essay on technology and contemplative life",
-    "Philosophical take on attention and community"
-   ],
-   "tags": [
-    "Career",
-    "Architecture"
-   ],
-   "difficulty": "beginner",
-   "score": 67.14,
-   "published_at": "2026-12-23T19:21:30+00:00"
-  },
-  {
-   "id": "hn:51027595",
-   "external_id": "hn:51027595",
-   "source": "hackernews",
-   "title": "Open-source AI backers are organizing for a Washington fight",
-   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-   "discussion_url": "https://news.ycombinator.com/item?id=51027595",
-   "author": "jorispeeters",
-   "source_meta": {
-    "points": 390,
-    "comments": 172
-   },
-   "tldr_bullets": [
-    "Open-source AI backers organizing for a Washington policy fight",
-    "Debate over openness, safety and regulation heats up",
-    "High-engagement HN discussion on AI governance"
-   ],
-   "tags": [
-    "AI/ML",
-    "Open Source",
-    "Career"
-   ],
-   "difficulty": "intermediate",
-   "score": 85.3,
-   "published_at": "2026-12-23T19:17:45+00:00"
-  },
-  {
-   "id": "hn:51027263",
-   "external_id": "hn:51027263",
-   "source": "hackernews",
-   "title": "Gorilla Arm Syndrome (2022)",
-   "url": "https://tiller.fyi/gorilla-arms/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51027263",
-   "author": "aragonite",
-   "source_meta": {
-    "points": 35,
-    "comments": 11
-   },
-   "tldr_bullets": [
-    "Gorilla Arm Syndrome and touch interfaces",
-    "Why vertical touchscreens tire your arms",
-    "Ergonomics lesson for UI and hardware design"
-   ],
-   "tags": [
-    "Frontend",
-    "Architecture"
-   ],
-   "difficulty": "beginner",
-   "score": 49.1,
-   "published_at": "2026-12-23T18:55:20+00:00"
   }
  ]
 }
