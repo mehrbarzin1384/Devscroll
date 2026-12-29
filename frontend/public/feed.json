@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-29T02:24:35.302631+00:00",
+ "generated_at": "2026-12-29T04:24:56.933961+00:00",
  "items": [
+  {
+   "id": "research:plasma-au-tiox-memristive-synapse-2026",
+   "external_id": "research:plasma-au-tiox-memristive-synapse-2026",
+   "source": "arxiv",
+   "title": "Plasma-engineered Au/TiOx/Ti memristive synapses with forming-free, tunable plasticity (2026)",
+   "url": "https://pubs.acs.org/aaembp/article-abstract/8/16/7007/5251872/Plasma-Engineered-Au-TiOx-Ti-Memristive-Synapses?redirectedFrom=fulltext",
+   "discussion_url": null,
+   "author": "ACS Applied Electronic Materials",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tldr_bullets": [
+    "Oxygen-plasma ion implantation turns a metallic Ti layer directly into a functional TiOx synaptic layer, engineering oxygen vacancies in one simple step",
+    "The forming-free device shows LTP, LTD, spike-rate-dependent plasticity, short-to-long-term memory transition and the BCM learning rule",
+    "It runs at 0.6-1.2 V with gradual analog conductance, and BCM weight reversal spans 5-71 Hz, like biological plasticity"
+   ],
+   "tldr_bullets_fa": [
+    "کاشت یون پلاسمای اکسیژن لایهٔ فلزی Ti را مستقیم به لایهٔ سیناپسی فعال TiOx تبدیل می‌کند و جای‌خالی‌های اکسیژن را در یک گام ساده مهندسی می‌کند",
+    "این قطعهٔ forming-free رفتارهای LTP و LTD و پلاستیسیتهٔ وابسته به نرخ اسپایک و گذار حافظهٔ کوتاه به بلندمدت و قانون یادگیری BCM را نشان می‌دهد",
+    "با ۰٫۶ تا ۱٫۲ ولت و رسانایی آنالوگ تدریجی کار می‌کند و وارونگی وزن BCM در بازهٔ ۵ تا ۷۱ هرتز است، شبیه پلاستیسیتهٔ زیستی"
+   ],
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "difficulty": "advanced",
+   "score": 98,
+   "published_at": "2026-12-29T04:24:56.933961+00:00"
+  },
+  {
+   "id": "research:dopamine-ionic-cascade-synapse-2026",
+   "external_id": "research:dopamine-ionic-cascade-synapse-2026",
+   "source": "arxiv",
+   "title": "An artificial dopamine-ionic cascade synapse for adaptive neuromorphic attention (2026)",
+   "url": "https://repository.um.edu.mo/handle/10692/151982",
+   "discussion_url": null,
+   "author": "Zhang, Hongjie et al.",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tldr_bullets": [
+    "Biological intelligence uses neurotransmitter chemical gradients to regulate ionic dynamics across synapses",
+    "This artificial synapse couples a dopamine sensor with an ionic-elastomer neuromorphic device: dopamine oxidation creates fields that steer ion migration",
+    "Dopamine concentration becomes tunable synaptic weights, shown controlling a robot in a perception-decision-execution grasping loop"
+   ],
+   "tldr_bullets_fa": [
+    "هوش زیستی از گرادیان‌های شیمیایی نوروترنسمیتر برای تنظیم دینامیک یونی در سیناپس‌ها استفاده می‌کند",
+    "این سیناپس مصنوعی حسگر dopamine را با یک قطعهٔ neuromorphic الاستومر یونی جفت می‌کند: اکسیداسیون dopamine میدان‌هایی می‌سازد که مهاجرت یون را هدایت می‌کنند",
+    "غلظت dopamine به وزن‌های سیناپسی قابل‌تنظیم تبدیل می‌شود و در کنترل ربات در حلقهٔ ادراک-تصمیم-اجرا برای گرفتن اشیا نشان داده شد"
+   ],
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 97,
+   "published_at": "2026-12-29T04:23:56.933961+00:00"
+  },
+  {
+   "id": "research:perovskite-dual-iontronic-synapse-2026",
+   "external_id": "research:perovskite-dual-iontronic-synapse-2026",
+   "source": "arxiv",
+   "title": "A perovskite-electrolyte dual-iontronic synapse for near-sensor tactile computing (2026)",
+   "url": "https://www.cell.com/device/abstract/S2666-9986(26)00253-X",
+   "discussion_url": null,
+   "author": "Device (Cell Press)",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tldr_bullets": [
+    "Iontronic synapses promise low energy and native ion-electron coupling, but fast ion migration fights reliable multilevel weight updates",
+    "A perovskite-electrolyte dual-iontronic synapse resolves the tradeoff via interfacial ion trapping in the MAPbI3 layer",
+    "Built into an iontronic afferent nerve, it hit 100% sliding-pattern recognition and closed-loop sensorimotor reflexes with a robotic hand"
+   ],
+   "tldr_bullets_fa": [
+    "سیناپس‌های iontronic انرژی کم و جفت‌شدن ذاتی یون-الکترون وعده می‌دهند، اما مهاجرت سریع یون با به‌روزرسانی قابل‌اعتماد وزن چندسطحی در جنگ است",
+    "یک سیناپس dual-iontronic پروسکایت-الکترولیت این موازنه را با به‌دام‌انداختن یون در فصل مشترک لایهٔ MAPbI3 حل می‌کند",
+    "در یک عصب آوران iontronic ساخته شد و به شناسایی ۱۰۰٪ الگوی لغزش و رفلکس‌های حسی-حرکتی حلقه‌بسته با دست رباتیک رسید"
+   ],
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "difficulty": "advanced",
+   "score": 96,
+   "published_at": "2026-12-29T04:22:56.933961+00:00"
+  },
   {
    "id": "research:carbon-nanotube-bio-inspired-neuron-2025",
    "external_id": "research:carbon-nanotube-bio-inspired-neuron-2025",
@@ -98,6 +194,36 @@
    "published_at": "2026-12-29T02:25:35.302631+00:00"
   },
   {
+   "id": "hn:51097527",
+   "external_id": "hn:51097527",
+   "source": "hackernews",
+   "title": "OpenRouter for Uncensored Models",
+   "url": "https://openuncensored.com",
+   "discussion_url": "https://news.ycombinator.com/item?id=51097527",
+   "author": "mmh0000",
+   "source_meta": {
+    "points": 39,
+    "comments": 22
+   },
+   "tldr_bullets": [
+    "OpenRouter for Uncensored Models, a site pitched as a router for uncensored LLMs",
+    "39 points and 22 comments on Hacker News",
+    "Check its model list and terms before relying on it"
+   ],
+   "tldr_bullets_fa": [
+    "OpenRouter for Uncensored Models سایتی است که خودش را روتر مدل‌های زبانی بدون سانسور معرفی می‌کند",
+    "۳۹ امتیاز و ۲۲ کامنت در Hacker News گرفته است",
+    "قبل از اتکا، فهرست مدل‌ها و شرایطش را بررسی کنید"
+   ],
+   "tags": [
+    "AI/ML",
+    "Web"
+   ],
+   "difficulty": "beginner",
+   "score": 52.55,
+   "published_at": "2026-12-29T01:30:04+00:00"
+  },
+  {
    "id": "hn:51097445",
    "external_id": "hn:51097445",
    "source": "hackernews",
@@ -126,6 +252,66 @@
    "difficulty": "beginner",
    "score": 53.75,
    "published_at": "2026-12-29T01:18:53+00:00"
+  },
+  {
+   "id": "hn:51097400",
+   "external_id": "hn:51097400",
+   "source": "hackernews",
+   "title": "Humane",
+   "url": "https://www.yanirnulman.com/humane",
+   "discussion_url": "https://news.ycombinator.com/item?id=51097400",
+   "author": "jxmorris12",
+   "source_meta": {
+    "points": 80,
+    "comments": 26
+   },
+   "tldr_bullets": [
+    "A Hacker News story titled Humane, linking to yanirnulman.com/humane",
+    "It drew 80 points and 26 comments",
+    "Worth a look if the title's premise interests you"
+   ],
+   "tldr_bullets_fa": [
+    "یک مطلب Hacker News با عنوان Humane که به yanirnulman.com/humane لینک می‌دهد",
+    "۸۰ امتیاز و ۲۶ کامنت گرفته است",
+    "اگر ایدهٔ عنوانش برایتان جالب است، ارزش نگاه‌کردن دارد"
+   ],
+   "tags": [
+    "Career",
+    "Web"
+   ],
+   "difficulty": "beginner",
+   "score": 61.07,
+   "published_at": "2026-12-29T01:13:50+00:00"
+  },
+  {
+   "id": "hn:51097384",
+   "external_id": "hn:51097384",
+   "source": "hackernews",
+   "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
+   "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
+   "discussion_url": "https://news.ycombinator.com/item?id=51097384",
+   "author": "Fnoord",
+   "source_meta": {
+    "points": 46,
+    "comments": 29
+   },
+   "tldr_bullets": [
+    "A CCC talk video: the future of electronics is European, via a sovereign factory in Hamburg",
+    "46 points and 29 comments on Hacker News",
+    "A hardware-sovereignty angle on European electronics manufacturing"
+   ],
+   "tldr_bullets_fa": [
+    "ویدیوی سخنرانی CCC: آیندهٔ الکترونیک اروپایی است، با یک کارخانهٔ مستقل در هامبورگ",
+    "۴۶ امتیاز و ۲۹ کامنت در Hacker News گرفته است",
+    "نگاهی از زاویهٔ استقلال سخت‌افزاری به تولید الکترونیک اروپا"
+   ],
+   "tags": [
+    "Hardware",
+    "Systems"
+   ],
+   "difficulty": "beginner",
+   "score": 55.29,
+   "published_at": "2026-12-29T01:12:08+00:00"
   },
   {
    "id": "hn:51097345",
@@ -282,6 +468,36 @@
    "difficulty": "intermediate",
    "score": 46.24,
    "published_at": "2026-12-29T00:18:46+00:00"
+  },
+  {
+   "id": "hn:51096046",
+   "external_id": "hn:51096046",
+   "source": "hackernews",
+   "title": "Progress in the slow removal of high memory",
+   "url": "https://lwn.net/Articles/1111617/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51096046",
+   "author": "Jimmc414",
+   "source_meta": {
+    "points": 41,
+    "comments": 4
+   },
+   "tldr_bullets": [
+    "LWN reports progress in the slow removal of high memory from the Linux kernel",
+    "41 points and 4 comments on Hacker News",
+    "A kernel memory-management cleanup worth following for systems readers"
+   ],
+   "tldr_bullets_fa": [
+    "LWN از پیشرفت حذف تدریجی high memory از کرنل Linux گزارش می‌دهد",
+    "۴۱ امتیاز و ۴ کامنت در Hacker News گرفته است",
+    "پاک‌سازی مدیریت حافظهٔ کرنل که برای خوانندگان سیستم‌ها ارزش دنبال‌کردن دارد"
+   ],
+   "tags": [
+    "Systems",
+    "Architecture"
+   ],
+   "difficulty": "advanced",
+   "score": 47.8,
+   "published_at": "2026-12-28T23:09:32+00:00"
   },
   {
    "id": "research:oxide-polymorphic-devices-2026",
@@ -2441,6 +2657,37 @@
    "published_at": "2026-12-27T23:05:55+00:00"
   },
   {
+   "id": "hn:51078317",
+   "external_id": "hn:51078317",
+   "source": "hackernews",
+   "title": "DOS64SMP – x86-64 DOS Extender",
+   "url": "https://github.com/TheWhiteAmbit/dos64smp",
+   "discussion_url": "https://news.ycombinator.com/item?id=51078317",
+   "author": "userbinator",
+   "source_meta": {
+    "points": 34,
+    "comments": 1
+   },
+   "tldr_bullets": [
+    "DOS64SMP is an x86-64 DOS extender on GitHub",
+    "34 points on Hacker News, a retro-systems curiosity",
+    "Interesting if you like DOS, extenders, or low-level x86 work"
+   ],
+   "tldr_bullets_fa": [
+    "DOS64SMP یک DOS extender برای x86-64 روی GitHub است",
+    "۳۴ امتیاز در Hacker News گرفته و یک کنجکاوی سیستم‌های رترو است",
+    "اگر DOS یا extenderها یا کار سطح‌پایین x86 دوست دارید جالب است"
+   ],
+   "tags": [
+    "Systems",
+    "CLI",
+    "Open Source"
+   ],
+   "difficulty": "advanced",
+   "score": 42.55,
+   "published_at": "2026-12-27T21:19:58+00:00"
+  },
+  {
    "id": "hn:51075712",
    "external_id": "hn:51075712",
    "source": "hackernews",
@@ -2753,6 +3000,118 @@
    "published_at": "2026-12-26T18:25:56Z"
   },
   {
+   "id": "arxiv:2612.42962",
+   "external_id": "arxiv:2612.42962",
+   "source": "arxiv",
+   "title": "Suppressing Coherent Errors in Transmon Cluster-State Preparation with Synthetic Gauge Flux",
+   "url": "https://arxiv.org/abs/2612.42962",
+   "discussion_url": "https://arxiv.org/abs/2612.42962",
+   "author": "Sina Soleimanikahnoj",
+   "source_meta": {
+    "arxiv_id": "2612.42962",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Sina Soleimanikahnoj"
+    ]
+   },
+   "tldr_bullets": [
+    "In transmon lattices, four CZ-gate layers can prepare a cluster state, but bond errors accumulate as the lattice grows",
+    "The paper proposes entangling all neighbors simultaneously with exchange and two-mode squeezing",
+    "Shifting drive phases by 180 degrees on selected bonds puts pi flux through each plaquette to suppress coherent errors"
+   ],
+   "tldr_bullets_fa": [
+    "در شبکه‌های transmon چهار لایه گیت CZ حالت cluster می‌سازد، اما خطاهای پیوند با بزرگ‌شدن شبکه انباشته می‌شوند",
+    "مقاله پیشنهاد می‌دهد همهٔ همسایه‌ها هم‌زمان با exchange و two-mode squeezing درهم‌تنیده شوند",
+    "جابه‌جایی فاز درایوها به‌اندازهٔ ۱۸۰ درجه روی پیوندهای منتخب، شار π در هر plaquette می‌گذارد تا خطاهای همدوس سرکوب شوند"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-26T17:53:45Z"
+  },
+  {
+   "id": "arxiv:2612.42953",
+   "external_id": "arxiv:2612.42953",
+   "source": "arxiv",
+   "title": "From Distance Verification to Quantum LDPC Code Design",
+   "url": "https://arxiv.org/abs/2612.42953",
+   "discussion_url": "https://arxiv.org/abs/2612.42953",
+   "author": "Tenka Ogawa, Kenta Kasai",
+   "source_meta": {
+    "arxiv_id": "2612.42953",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Tenka Ogawa",
+     "Kenta Kasai"
+    ]
+   },
+   "tldr_bullets": [
+    "Certifying a high-rate quantum LDPC code's distance means ruling out every lower-weight logical operator",
+    "The authors use short-cycle seeds, symmetry representatives, and target distance to pick seed sizes and cyclic symmetry before constructing the code",
+    "A design route from distance verification to practical qLDPC construction"
+   ],
+   "tldr_bullets_fa": [
+    "تأیید فاصلهٔ یک کد quantum LDPC با نرخ بالا یعنی ردکردن همهٔ عملگرهای منطقی با وزن کمتر",
+    "نویسندگان از seedهای چرخهٔ کوتاه، نماینده‌های تقارن و فاصلهٔ هدف استفاده می‌کنند تا قبل از ساخت کد، اندازهٔ seed و تقارن چرخه‌ای را انتخاب کنند",
+    "مسیری طراحی از تأیید فاصله تا ساخت عملی qLDPC"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Algorithms"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-26T17:45:48Z"
+  },
+  {
+   "id": "arxiv:2612.42949",
+   "external_id": "arxiv:2612.42949",
+   "source": "arxiv",
+   "title": "Learning When to Invoke OSD: Selective Postprocessing for qLDPC Decoding",
+   "url": "https://arxiv.org/abs/2612.42949",
+   "discussion_url": "https://arxiv.org/abs/2612.42949",
+   "author": "Bryan Pan, Yufeng Xin",
+   "source_meta": {
+    "arxiv_id": "2612.42949",
+    "categories": [
+     "cs.IT",
+     "cs.ET",
+     "cs.LG"
+    ],
+    "authors": [
+     "Bryan Pan",
+     "Yufeng Xin"
+    ]
+   },
+   "tldr_bullets": [
+    "BP+OSD is a strong finite-length decoder for qLDPC codes, but higher-order OSD is costly",
+    "Its marginal benefit varies a lot across decoding trials, and that tradeoff was not quantified under a unified budget",
+    "The paper learns when to invoke OSD, selectively postprocessing only when it pays"
+   ],
+   "tldr_bullets_fa": [
+    "BP+OSD رمزگشای قوی طول‌محدود برای کدهای qLDPC است، اما OSD مرتبه‌بالا پرهزینه است",
+    "سود حاشیه‌ای آن بین تلاش‌های رمزگشایی خیلی فرق می‌کند و این موازنه زیر بودجهٔ یکپارچه سنجیده نشده بود",
+    "مقاله یاد می‌گیرد چه‌وقت OSD را صدا بزند و فقط وقتی می‌ارزد پس‌پردازش انتخابی انجام دهد"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "AI/ML"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-26T17:37:00Z"
+  },
+  {
    "id": "hn:51063954",
    "external_id": "hn:51063954",
    "source": "hackernews",
@@ -2964,6 +3323,46 @@
    ]
   },
   {
+   "id": "arxiv:2612.42898",
+   "external_id": "arxiv:2612.42898",
+   "source": "arxiv",
+   "title": "Function optimization based on higher-order quantum genetic algorithm",
+   "url": "https://arxiv.org/abs/2612.42898",
+   "discussion_url": "https://arxiv.org/abs/2612.42898",
+   "author": "Valerii Tkachuk, Mykola Kozlenko, Mykola Kuz",
+   "source_meta": {
+    "arxiv_id": "2612.42898",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Valerii Tkachuk",
+     "Mykola Kozlenko",
+     "Mykola Kuz",
+     "Ihor Lazarovych",
+     "Mariia Dutchak"
+    ]
+   },
+   "tldr_bullets": [
+    "Standard quantum genetic algorithms use independent qubits, wasting entanglement",
+    "This paper implements a higher-order QGA that can use entangled quantum chromosomes",
+    "Efficiency is illustrated on a function-optimization example"
+   ],
+   "tldr_bullets_fa": [
+    "الگوریتم‌های ژنتیک کوانتومی استاندارد از کیوبیت‌های مستقل استفاده می‌کنند و درهم‌تنیدگی را هدر می‌دهند",
+    "این مقاله یک QGA مرتبه‌بالاتر پیاده می‌کند که می‌تواند از کروموزوم‌های کوانتومی درهم‌تنیده استفاده کند",
+    "کارایی آن روی یک مثال بهینه‌سازی تابع نشان داده شده است"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Algorithms"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-26T15:53:52Z"
+  },
+  {
    "id": "hn:51062162",
    "external_id": "hn:51062162",
    "source": "hackernews",
@@ -3113,6 +3512,44 @@
    ]
   },
   {
+   "id": "arxiv:2612.42810",
+   "external_id": "arxiv:2612.42810",
+   "source": "arxiv",
+   "title": "The reconstruction cost of destructive interference with a finite quantum reference",
+   "url": "https://arxiv.org/abs/2612.42810",
+   "discussion_url": "https://arxiv.org/abs/2612.42810",
+   "author": "Carolle Tchodimou, Philippe Djorwé, Serge Guy Nana Engo",
+   "source_meta": {
+    "arxiv_id": "2612.42810",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Carolle Tchodimou",
+     "Philippe Djorwé",
+     "Serge Guy Nana Engo"
+    ]
+   },
+   "tldr_bullets": [
+    "Destructive interference turns small frequency shifts into photons at a dark output",
+    "A finite quantum phase reference can retain path information and reduce that response",
+    "The authors derive an exact identity linking the deficit to the cost of reconstructing the reference, tested on a resonant three-mode sensor"
+   ],
+   "tldr_bullets_fa": [
+    "تداخل ویرانگر جابه‌جایی‌های کوچک فرکانس را به فوتون در خروجی تاریک تبدیل می‌کند",
+    "یک مرجع فاز کوانتومی محدود می‌تواند اطلاعات مسیر را نگه دارد و آن پاسخ را کم کند",
+    "نویسندگان همانی دقیقی استخراج می‌کنند که این کاستی را به هزینهٔ بازسازی مرجع وصل می‌کند و روی حسگر سه‌حالتهٔ تشدیدی آزموده‌اند"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-26T13:51:06Z"
+  },
+  {
    "id": "hn:51060641",
    "external_id": "hn:51060641",
    "source": "hackernews",
@@ -3141,6 +3578,43 @@
     "مشکلات پیچیدگی و سرعت Nix را هدف گرفته",
     "۲۵۷ امتیاز و ۱۲۶ دیدگاه در HN"
    ]
+  },
+  {
+   "id": "arxiv:2612.42728",
+   "external_id": "arxiv:2612.42728",
+   "source": "arxiv",
+   "title": "PDN-Aware Spatio-Temporal Learning for Dynamic IR-Drop Prediction",
+   "url": "https://arxiv.org/abs/2612.42728",
+   "discussion_url": "https://arxiv.org/abs/2612.42728",
+   "author": "Weiran Chen, Jiachen Gao",
+   "source_meta": {
+    "arxiv_id": "2612.42728",
+    "categories": [
+     "cs.ET"
+    ],
+    "authors": [
+     "Weiran Chen",
+     "Jiachen Gao"
+    ]
+   },
+   "tldr_bullets": [
+    "Dynamic IR-drop analysis is essential for power integrity but vector simulation is expensive on large circuits",
+    "Image-based ML often ignores routed power-delivery-network geometry; graph methods model PDN connectivity",
+    "The paper presents a PDN-aware spatio-temporal learning framework for IR-drop prediction"
+   ],
+   "tldr_bullets_fa": [
+    "تحلیل dynamic IR-drop برای سلامت توان ضروری است اما شبیه‌سازی برداری روی مدارهای بزرگ گران است",
+    "ML تصویری اغلب هندسهٔ شبکهٔ توزیع توان (PDN) مسیریابی‌شده را نادیده می‌گیرد؛ روش‌های گرافی اتصال PDN را مدل می‌کنند",
+    "مقاله چارچوب یادگیری مکانی-زمانی آگاه از PDN برای پیش‌بینی IR-drop ارائه می‌دهد"
+   ],
+   "tags": [
+    "Research",
+    "Hardware",
+    "AI/ML"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-26T11:10:54Z"
   },
   {
    "id": "hn:51059526",
@@ -3292,6 +3766,43 @@
    ]
   },
   {
+   "id": "arxiv:2612.42547",
+   "external_id": "arxiv:2612.42547",
+   "source": "arxiv",
+   "title": "The Grand Challenge of NeuroAI: Human Understanding of the Brain, the Mind, and Thinking Machines",
+   "url": "https://arxiv.org/abs/2612.42547",
+   "discussion_url": "https://arxiv.org/abs/2612.42547",
+   "author": "Gabriel A. Silva",
+   "source_meta": {
+    "arxiv_id": "2612.42547",
+    "categories": [
+     "cs.AI",
+     "q-bio.NC"
+    ],
+    "authors": [
+     "Gabriel A. Silva"
+    ]
+   },
+   "tldr_bullets": [
+    "NeuroAI is bidirectional: brain principles inform AI design, and neural networks serve as testable models of brain function",
+    "The thesis: NeuroAI should advance human understanding of the brain, mind and thinking machines",
+    "A grand-challenge framing from Gabriel A. Silva bridging neuroscience and AI"
+   ],
+   "tldr_bullets_fa": [
+    "NeuroAI دوطرفه است: اصول مغز طراحی AI را شکل می‌دهد و شبکه‌های عصبی مدل‌های آزمون‌پذیر عملکرد مغز می‌شوند",
+    "تز مقاله: NeuroAI باید فهم انسان از مغز، ذهن و ماشین‌های متفکر را جلو ببرد",
+    "چارچوب‌بندی یک چالش بزرگ از Gabriel A. Silva که علوم اعصاب و AI را پل می‌زند"
+   ],
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "AI/ML"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-26T05:41:02Z"
+  },
+  {
    "id": "hn:51057482",
    "external_id": "hn:51057482",
    "source": "hackernews",
@@ -3349,6 +3860,48 @@
     "مقاله‌ای که مفهوم تکینگی را معروف کرد",
     "بازخوانی‌ای که مدام در Hacker News برمی‌گردد"
    ]
+  },
+  {
+   "id": "arxiv:2612.42466",
+   "external_id": "arxiv:2612.42466",
+   "source": "arxiv",
+   "title": "From Requirements to Evidence: A Vision for Traceability and Provenance in Quantum Software",
+   "url": "https://arxiv.org/abs/2612.42466",
+   "discussion_url": "https://arxiv.org/abs/2612.42466",
+   "author": "Jialong Li, Shaukat Ali, Paolo Arcaini",
+   "source_meta": {
+    "arxiv_id": "2612.42466",
+    "categories": [
+     "cs.SE",
+     "cs.ET"
+    ],
+    "authors": [
+     "Jialong Li",
+     "Shaukat Ali",
+     "Paolo Arcaini",
+     "Muneera Bano",
+     "Daniela Damian",
+     "Jose Garcia-Alonso"
+    ]
+   },
+   "tldr_bullets": [
+    "Traceability and provenance show how software artifacts are produced and connected, aiding diagnosis and compliance",
+    "Quantum software needs them too, but its lifecycle crosses disciplines and many tools",
+    "The paper lays out a vision for traceability and provenance from requirements to evidence in quantum software"
+   ],
+   "tldr_bullets_fa": [
+    "ردیابی‌پذیری و provenance نشان می‌دهند آرتیفکت‌های نرم‌افزاری چطور ساخته و وصل شده‌اند و به عیب‌یابی و انطباق کمک می‌کنند",
+    "نرم‌افزار کوانتومی هم به آن‌ها نیاز دارد، اما چرخهٔ عمرش از رشته‌ها و ابزارهای زیادی می‌گذرد",
+    "مقاله چشم‌اندازی برای ردیابی‌پذیری و provenance از نیازمندی تا شواهد در نرم‌افزار کوانتومی ترسیم می‌کند"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Architecture"
+   ],
+   "difficulty": "intermediate",
+   "score": 62.0,
+   "published_at": "2026-12-26T01:40:01Z"
   },
   {
    "id": "gh:1511970976",
@@ -8356,536 +8909,6 @@
    "difficulty": "beginner",
    "score": 80.2,
    "published_at": "2026-10-26T20:28:54Z"
-  },
-  {
-   "id": "gh:1432967563",
-   "external_id": "gh:1432967563",
-   "source": "github",
-   "title": "ccch1mneyyy/dsh-Go",
-   "url": "https://github.com/ccch1mneyyy/dsh-Go",
-   "discussion_url": "https://github.com/ccch1mneyyy/dsh-Go",
-   "author": "ccch1mneyyy",
-   "source_meta": {
-    "stars": 75128,
-    "forks": 3084,
-    "language": "Dart",
-    "topics": [
-     "ai-agent",
-     "android",
-     "android-app",
-     "coding-agent",
-     "deepseek"
-    ]
-   },
-   "tldr_bullets": [
-    "Run and remote-control coding agents from your phone",
-    "Supports DeepSeek Harness, Claude Code, Codex, Antigravity",
-    "Pocket-sized agent supervision for Android"
-   ],
-   "tags": [
-    "AI/ML",
-    "Frontend"
-   ],
-   "difficulty": "intermediate",
-   "score": 100.0,
-   "published_at": "2026-10-25T08:09:52Z"
-  },
-  {
-   "id": "gh:1422474621",
-   "external_id": "gh:1422474621",
-   "source": "github",
-   "title": "Revivedx/SavageWindRecomp",
-   "url": "https://github.com/Revivedx/SavageWindRecomp",
-   "discussion_url": "https://github.com/Revivedx/SavageWindRecomp",
-   "author": "Revivedx",
-   "source_meta": {
-    "stars": 6313,
-    "forks": 369,
-    "language": "C",
-    "topics": []
-   },
-   "tldr_bullets": [
-    "SavageWindRecomp is a work-in-progress static recompilation of Zelda: Breath of the Wild (Switch v1.9.0)",
-    "It targets native Windows and Linux builds written in C",
-    "Bring your own dump: no game files, keys or dumping tools are included"
-   ],
-   "tldr_bullets_fa": [
-    "SavageWindRecomp بازکامپایل ایستای در حال توسعهٔ Zelda: Breath of the Wild نسخهٔ Switch v1.9.0 است",
-    "هدفش اجرای نیتیو روی ویندوز و لینوکس با کد C است",
-    "باید دامپ خودتان را بیاورید؛ هیچ فایل بازی، کلید یا ابزار دامپی همراهش نیست"
-   ],
-   "tags": [
-    "Systems",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 91.21,
-   "published_at": "2026-10-16T17:34:55Z"
-  },
-  {
-   "id": "gh:1419211419",
-   "external_id": "gh:1419211419",
-   "source": "github",
-   "title": "longbridge/nsh",
-   "url": "https://github.com/longbridge/nsh",
-   "discussion_url": "https://github.com/longbridge/nsh",
-   "author": "longbridge",
-   "source_meta": {
-    "stars": 5756,
-    "forks": 513,
-    "language": "Rust",
-    "topics": [
-     "cross-platform",
-     "gui",
-     "native",
-     "nsh"
-    ]
-   },
-   "tldr_bullets": [
-    "nsh (Native Shell) is a native UI framework built in Rust",
-    "It targets iOS, Android, macOS, Windows, Linux and the web",
-    "One codebase for cross-platform native interfaces"
-   ],
-   "tldr_bullets_fa": [
-    "nsh یا Native Shell یک فریم‌ورک UI نیتیو ساخته‌شده با Rust است",
-    "iOS، Android، macOS، Windows، Linux و وب را هدف می‌گیرد",
-    "یک کدبیس واحد برای رابط‌های نیتیو چندسکویی"
-   ],
-   "tags": [
-    "Rust",
-    "Frontend",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 90.24,
-   "published_at": "2026-10-14T14:59:36Z"
-  },
-  {
-   "id": "gh:1416502082",
-   "external_id": "gh:1416502082",
-   "source": "github",
-   "title": "seedds/nxnative",
-   "url": "https://github.com/seedds/nxnative",
-   "discussion_url": "https://github.com/seedds/nxnative",
-   "author": "seedds",
-   "source_meta": {
-    "stars": 18199,
-    "forks": 3359,
-    "language": "Objective-C",
-    "topics": []
-   },
-   "tldr_bullets": [
-    "Run Switch games natively on iPhone, iPad and Mac",
-    "Turns an NSP folder into an unsigned IPA via NSO rewriting",
-    "Uses a Horizon HLE host and translates NVN graphics to Metal"
-   ],
-   "tags": [
-    "Systems",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 100.0,
-   "published_at": "2026-10-13T05:20:14Z"
-  },
-  {
-   "id": "gh:1413549354",
-   "external_id": "gh:1413549354",
-   "source": "github",
-   "title": "opengeos/RustGIS",
-   "url": "https://github.com/opengeos/RustGIS",
-   "discussion_url": "https://github.com/opengeos/RustGIS",
-   "author": "opengeos",
-   "source_meta": {
-    "stars": 3629,
-    "forks": 564,
-    "language": "Rust",
-    "topics": [
-     "geospatial",
-     "gis",
-     "remote-sensing",
-     "rust",
-     "rust-lang"
-    ]
-   },
-   "tldr_bullets": [
-    "Fast open-source GIS written in pure Rust",
-    "Geospatial tooling without heavy dependencies",
-    "Promising for performance-sensitive mapping work"
-   ],
-   "tags": [
-    "Rust",
-    "Systems",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 85.44,
-   "published_at": "2026-10-10T18:45:41Z"
-  },
-  {
-   "id": "gh:1408557215",
-   "external_id": "gh:1408557215",
-   "source": "github",
-   "title": "LoreanXavier/pt-pc",
-   "url": "https://github.com/LoreanXavier/pt-pc",
-   "discussion_url": "https://github.com/LoreanXavier/pt-pc",
-   "author": "LoreanXavier",
-   "source_meta": {
-    "stars": 2686,
-    "forks": 160,
-    "language": "C++",
-    "topics": []
-   },
-   "tldr_bullets": [
-    "A native PC port of P.T., the famous Silent Hills teaser",
-    "Runs from your own PS4 game files, written in C++",
-    "2.7k stars — game-preservation style reverse engineering"
-   ],
-   "tldr_bullets_fa": [
-    "پورت بومی PC از P.T.، تیزر معروف Silent Hills",
-    "از فایل‌های بازی PS4 خودتان اجرا می‌شود و با C++ نوشته شده",
-    "۲٫۷ هزار ستاره — مهندسی معکوس در سبک حفظ بازی‌ها"
-   ],
-   "tags": [
-    "Systems",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 82.3,
-   "published_at": "2026-10-07T09:33:31Z"
-  },
-  {
-   "id": "gh:1407972121",
-   "external_id": "gh:1407972121",
-   "source": "github",
-   "title": "jesdga95/basalt",
-   "url": "https://github.com/jesdga95/basalt",
-   "discussion_url": "https://github.com/jesdga95/basalt",
-   "author": "jesdga95",
-   "source_meta": {
-    "stars": 9945,
-    "forks": 1726,
-    "language": "C++",
-    "topics": [
-     "blackwell",
-     "cuda",
-     "llm-inference",
-     "local-llm",
-     "moe"
-    ]
-   },
-   "tldr_bullets": [
-    "Local LLM inference engine optimized for NVIDIA Blackwell GPUs",
-    "C++ and CUDA implementation focused on fast local inference",
-    "Supports MoE models; 9.9k stars from the local-LLM community"
-   ],
-   "tags": [
-    "AI/ML",
-    "Systems"
-   ],
-   "difficulty": "advanced",
-   "score": 95.94,
-   "published_at": "2026-10-06T22:17:02Z"
-  },
-  {
-   "id": "gh:1407944554",
-   "external_id": "gh:1407944554",
-   "source": "github",
-   "title": "grapedjuice/ytm-rs",
-   "url": "https://github.com/grapedjuice/ytm-rs",
-   "discussion_url": "https://github.com/grapedjuice/ytm-rs",
-   "author": "grapedjuice",
-   "source_meta": {
-    "stars": 6545,
-    "forks": 582,
-    "language": "Rust",
-    "topics": [
-     "cross-platform",
-     "desktop-app",
-     "discord-rich-presence",
-     "egui",
-     "electron-alternative"
-    ]
-   },
-   "tldr_bullets": [
-    "Fast native YouTube Music desktop app for Windows, macOS and Linux",
-    "Built in Rust with egui — no Electron",
-    "Synced karaoke lyrics, 30 themes, Discord Rich Presence"
-   ],
-   "tags": [
-    "Rust",
-    "Open Source"
-   ],
-   "difficulty": "beginner",
-   "score": 91.58,
-   "published_at": "2026-10-06T21:39:16Z"
-  },
-  {
-   "id": "gh:1403446451",
-   "external_id": "gh:1403446451",
-   "source": "github",
-   "title": "horizon-rust/horizon",
-   "url": "https://github.com/horizon-rust/horizon",
-   "discussion_url": "https://github.com/horizon-rust/horizon",
-   "author": "horizon-rust",
-   "source_meta": {
-    "stars": 16018,
-    "forks": 2670,
-    "language": "Rust",
-    "topics": [
-     "game-engine",
-     "gamedev",
-     "linux",
-     "minecraft",
-     "minecraft-java"
-    ]
-   },
-   "tldr_bullets": [
-    "Minecraft rewritten from scratch in Rust",
-    "Voxel game engine targeting Linux and Java compatibility",
-    "Ambitious systems and graphics reimplementation"
-   ],
-   "tags": [
-    "Rust",
-    "Systems",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 100.0,
-   "published_at": "2026-10-03T17:08:48Z"
-  },
-  {
-   "id": "gh:1398097510",
-   "external_id": "gh:1398097510",
-   "source": "github",
-   "title": "storytold/vectorcraft",
-   "url": "https://github.com/storytold/vectorcraft",
-   "discussion_url": "https://github.com/storytold/vectorcraft",
-   "author": "storytold",
-   "source_meta": {
-    "stars": 12738,
-    "forks": 5919,
-    "language": "Rust",
-    "topics": [
-     "art",
-     "rust",
-     "rust-lang",
-     "svg",
-     "svg-editor"
-    ]
-   },
-   "tldr_bullets": [
-    "VectorCraft is an open-source vector art editor",
-    "Written from scratch in pure Rust, SVG-focused",
-    "Shows Rust reaching creative desktop tooling"
-   ],
-   "tags": [
-    "Rust",
-    "Frontend",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 98.52,
-   "published_at": "2026-09-30T13:43:03Z"
-  },
-  {
-   "id": "gh:1398080271",
-   "external_id": "gh:1398080271",
-   "source": "github",
-   "title": "storytold/photocraft",
-   "url": "https://github.com/storytold/photocraft",
-   "discussion_url": "https://github.com/storytold/photocraft",
-   "author": "storytold",
-   "source_meta": {
-    "stars": 85911,
-    "forks": 14857,
-    "language": "Rust",
-    "topics": [
-     "art",
-     "image-editing",
-     "image-editing-software",
-     "image-editor",
-     "images"
-    ]
-   },
-   "tldr_bullets": [
-    "Open-source photo editor written from scratch in Rust",
-    "Pure Rust image editing without legacy codebase baggage",
-    "Fast-growing project for art and photo workflows"
-   ],
-   "tags": [
-    "Rust",
-    "Open Source",
-    "Frontend"
-   ],
-   "difficulty": "intermediate",
-   "score": 100.0,
-   "published_at": "2026-09-30T13:37:48Z"
-  },
-  {
-   "id": "gh:1387586059",
-   "external_id": "gh:1387586059",
-   "source": "github",
-   "title": "n8n-io/nod",
-   "url": "https://github.com/n8n-io/nod",
-   "discussion_url": "https://github.com/n8n-io/nod",
-   "author": "n8n-io",
-   "source_meta": {
-    "stars": 8042,
-    "forks": 1212,
-    "language": "TypeScript",
-    "topics": [
-     "agents",
-     "ai-agent",
-     "ai-assistant",
-     "anthropic",
-     "automation"
-    ]
-   },
-   "tldr_bullets": [
-    "Personal AI agent from n8n with its own computer",
-    "Handles invoices, call prep, and trial cancellations on real websites",
-    "Asks before acting; runs locally with your chosen model"
-   ],
-   "tags": [
-    "AI/ML",
-    "TypeScript",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 93.73,
-   "published_at": "2026-09-25T13:46:42Z"
-  },
-  {
-   "id": "gh:1385776214",
-   "external_id": "gh:1385776214",
-   "source": "github",
-   "title": "Droid-Deck/DroidDeck",
-   "url": "https://github.com/Droid-Deck/DroidDeck",
-   "discussion_url": "https://github.com/Droid-Deck/DroidDeck",
-   "author": "Droid-Deck",
-   "source_meta": {
-    "stars": 25759,
-    "forks": 1321,
-    "language": "Kotlin",
-    "topics": []
-   },
-   "tldr_bullets": [
-    "Brings SteamOS-like experience to Android devices",
-    "Kotlin project with rapid community interest",
-    "Interesting for handheld and gaming-focused Android setups"
-   ],
-   "tags": [
-    "Systems",
-    "Frontend"
-   ],
-   "difficulty": "intermediate",
-   "score": 100.0,
-   "published_at": "2026-09-24T15:14:13Z"
-  },
-  {
-   "id": "gh:1383809012",
-   "external_id": "gh:1383809012",
-   "source": "github",
-   "title": "yetone/magpie",
-   "url": "https://github.com/yetone/magpie",
-   "discussion_url": "https://github.com/yetone/magpie",
-   "author": "yetone",
-   "source_meta": {
-    "stars": 52281,
-    "forks": 4995,
-    "language": "Go",
-    "topics": [
-     "ai-agents",
-     "chatgpt",
-     "claude",
-     "claude-code",
-     "codex"
-    ]
-   },
-   "tldr_bullets": [
-    "Pools your Claude, ChatGPT, Copilot, GLM and Kimi plans into one place",
-    "Use any paid plan inside any coding agent",
-    "52k+ stars; Go project trending with AI-agent users"
-   ],
-   "tags": [
-    "AI/ML",
-    "Go",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 100.0,
-   "published_at": "2026-09-23T16:22:35Z"
-  },
-  {
-   "id": "gh:1381093165",
-   "external_id": "gh:1381093165",
-   "source": "github",
-   "title": "Saffsanity/sill",
-   "url": "https://github.com/Saffsanity/sill",
-   "discussion_url": "https://github.com/Saffsanity/sill",
-   "author": "Saffsanity",
-   "source_meta": {
-    "stars": 5635,
-    "forks": 379,
-    "language": "Swift",
-    "topics": [
-     "apple-pencil",
-     "hevc",
-     "ios",
-     "ipad",
-     "ipados"
-    ]
-   },
-   "tldr_bullets": [
-    "Stream any Mac window live to iPhone or iPad",
-    "Supports touch, Apple Pencil, trackpad and keys",
-    "Free, open source, and uses no servers"
-   ],
-   "tags": [
-    "Open Source",
-    "Systems"
-   ],
-   "difficulty": "beginner",
-   "score": 90.02,
-   "published_at": "2026-09-22T08:06:15Z"
-  },
-  {
-   "id": "gh:1360644822",
-   "external_id": "gh:1360644822",
-   "source": "github",
-   "title": "rorygallagher2024/glasshouse",
-   "url": "https://github.com/rorygallagher2024/glasshouse",
-   "discussion_url": "https://github.com/rorygallagher2024/glasshouse",
-   "author": "rorygallagher2024",
-   "source_meta": {
-    "stars": 2912,
-    "forks": 249,
-    "language": "JavaScript",
-    "topics": [
-     "adblock",
-     "adblocker",
-     "home-assistant",
-     "lgtv",
-     "mqtt"
-    ]
-   },
-   "tldr_bullets": [
-    "glasshouse runs on rooted LG webOS TVs as a live dashboard and privacy layer",
-    "It adds ad/telemetry blocking, debloating and a replacement home screen",
-    "An optional Home Assistant MQTT bridge enables smart-home control"
-   ],
-   "tldr_bullets_fa": [
-    "glasshouse روی تلویزیون‌های LG webOS روت‌شده داشبورد زنده و لایهٔ حریم خصوصی می‌آورد",
-    "مسدودسازی تبلیغ و telemetry، debloat و صفحهٔ خانهٔ جایگزین اضافه می‌کند",
-    "پل اختیاری MQTT برای Home Assistant کنترل خانهٔ هوشمند می‌دهد"
-   ],
-   "tags": [
-    "Systems",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 83.14,
-   "published_at": "2026-09-07T20:36:30Z"
   }
  ]
 }
