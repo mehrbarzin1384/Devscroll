@@ -1,6 +1,102 @@
 {
-  "generated_at": "2026-12-28T22:57:30.191799+00:00",
+  "generated_at": "2026-12-29T00:25:27.531444+00:00",
   "items": [
+    {
+      "id": "research:cmos-memristor-hybrid-synapse-2025",
+      "external_id": "research:cmos-memristor-hybrid-synapse-2025",
+      "source": "arxiv",
+      "title": "A CMOS-memristor hybrid synapse for noise-tolerant spiking networks (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11920157/",
+      "discussion_url": null,
+      "author": "Frontiers in Neuroscience",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tldr_bullets": [
+        "A 1T1R synapse pairs a transistor with a memristor, and whether the memristor sits at source or drain changes its behavior",
+        "Using SPICE models from fabricated devices, the team built an SNN inference accelerator and tested it on reduced MNIST",
+        "DPI and LIF neurons replace ADC/DAC blocks, and the DPI low-pass effect makes the chip tolerant to noise"
+      ],
+      "tldr_bullets_fa": [
+        "سیناپس 1T1R یک ترانزیستور را با ممریستور جفت می‌کند و قرارگیری ممریستور در سورس یا درین رفتارش را عوض می‌کند",
+        "تیم با مدل‌های SPICE از قطعات ساخته‌شده، یک شتاب‌دهندهٔ استنتاج SNN ساخت و روی MNIST کوچک آزمود",
+        "نورون‌های DPI و LIF جای بلوک‌های ADC/DAC را می‌گیرند و اثر فیلتر پایین‌گذر DPI تراشه را در برابر نویز مقاوم می‌کند"
+      ],
+      "tags": [
+        "Research",
+        "Hardware",
+        "Neuroscience"
+      ],
+      "difficulty": "advanced",
+      "score": 97,
+      "published_at": "2026-12-29T00:28:20.340137+00:00"
+    },
+    {
+      "id": "research:aln-memristor-electronic-synapse-2020",
+      "external_id": "research:aln-memristor-electronic-synapse-2020",
+      "source": "arxiv",
+      "title": "An aluminum-nitride memristor as an electronic brain synapse (2020)",
+      "url": "https://iopscience.iop.org/article/10.1088/1361-6463/ab7517/meta",
+      "discussion_url": null,
+      "author": "Journal of Physics D",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tldr_bullets": [
+        "Brain-inspired computing promises to beat the von Neumann bottleneck, and the synaptic device is its key component",
+        "An aluminum nitride (AlN) memristor acts as the synaptic weight element in a functional neural network",
+        "MNIST handwritten-digit simulations reached 95% online learning accuracy"
+      ],
+      "tldr_bullets_fa": [
+        "محاسبات الهام‌گرفته از مغز وعده می‌دهد گلوگاه فون‌نویمان را بشکند و قطعهٔ سیناپسی جزء کلیدی آن است",
+        "ممریستور نیترید آلومینیوم (AlN) نقش وزن سیناپسی را در یک شبکهٔ عصبی کارکردی بازی می‌کند",
+        "شبیه‌سازی تشخیص رقم دست‌نویس MNIST به دقت یادگیری آنلاین ۹۵٪ رسید"
+      ],
+      "tags": [
+        "Research",
+        "Hardware",
+        "Neuroscience"
+      ],
+      "difficulty": "advanced",
+      "score": 96,
+      "published_at": "2026-12-29T00:27:20.340137+00:00"
+    },
+    {
+      "id": "research:organoid-intelligence-overview-2023",
+      "external_id": "research:organoid-intelligence-overview-2023",
+      "source": "arxiv",
+      "title": "Organoid intelligence: wetware computing with lab-grown brain cells (field formalized 2023)",
+      "url": "https://en.wikipedia.org/wiki/Organoid_intelligence",
+      "discussion_url": null,
+      "author": "Wikipedia",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tldr_bullets": [
+        "Organoid intelligence builds biological wetware computers from 3D cultures of human brain cells plus brain-machine interfaces",
+        "Brainoware-style systems use high-density electrode arrays for speech recognition and nonlinear prediction via reservoir computing",
+        "It could deepen understanding of brain development and dementia, but raises sentience and donor-ethics questions"
+      ],
+      "tldr_bullets_fa": [
+        "هوش ارگانوئیدی کامپیوترهای وت‌ور زیستی را از کشت سه‌بعدی سلول‌های مغز انسان و رابط مغز-ماشین می‌سازد",
+        "سیستم‌هایی مثل Brainoware با آرایه‌های الکترودی متراکم برای تشخیص گفتار و پیش‌بینی غیرخطی با محاسبات مخزنی کار می‌کنند",
+        "می‌تواند فهم ما از رشد مغز و دمانس را عمیق‌تر کند، اما پرسش‌های اخلاقی دربارهٔ آگاهی و اهداکننده مطرح می‌کند"
+      ],
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "difficulty": "advanced",
+      "score": 95,
+      "published_at": "2026-12-29T00:26:20.340137+00:00"
+    },
     {
       "id": "research:oxide-polymorphic-devices-2026",
       "external_id": "research:oxide-polymorphic-devices-2026",
@@ -96,6 +192,127 @@
       "difficulty": "advanced",
       "score": 94,
       "published_at": "2026-12-28T22:58:23.912726+00:00"
+    },
+    {
+      "id": "hn:51095595",
+      "external_id": "hn:51095595",
+      "source": "hackernews",
+      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+      "url": "https://www.petervijeh.com/projects/cuba-strike",
+      "discussion_url": "https://news.ycombinator.com/item?id=51095595",
+      "author": "p-s-v",
+      "source_meta": {
+        "points": 86,
+        "comments": 26
+      },
+      "tldr_bullets": [
+        "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+        "The analysis suggests fresh accounts piled into the YES side ahead of the event",
+        "A data look at whether prediction-market flows hinted at advance knowledge"
+      ],
+      "tldr_bullets_fa": [
+        "حساب‌های جدید Polymarket پیش از حمله به کوبا سه برابر شدند و به ۳۲.۵٪ خریداران YES رسیدند",
+        "تحلیل نشان می‌دهد حساب‌های تازه پیش از رویداد روی سمت YES جمع شده بودند",
+        "نگاهی داده‌محور به اینکه جریان بازار پیش‌بینی نشانه‌ای از اطلاع قبلی داشته یا نه"
+      ],
+      "tags": [
+        "Algorithms",
+        "Research"
+      ],
+      "difficulty": "intermediate",
+      "score": 61.88,
+      "published_at": "2026-12-28T22:35:04+00:00"
+    },
+    {
+      "id": "hn:51095482",
+      "external_id": "hn:51095482",
+      "source": "hackernews",
+      "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
+      "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
+      "discussion_url": "https://news.ycombinator.com/item?id=51095482",
+      "author": "Jimmc414",
+      "source_meta": {
+        "points": 32,
+        "comments": 27
+      },
+      "tldr_bullets": [
+        "The National Security Archive documents the CIA's covert playbook in Cuba",
+        "It focuses on the 'Amtrunk' precedent from declassified records",
+        "A briefing book on how covert operations were structured and justified"
+      ],
+      "tldr_bullets_fa": [
+        "آرشیو امنیت ملی آمریکا دفترچهٔ عملیات مخفی CIA در کوبا را مستند کرده است",
+        "تمرکزش روی سابقهٔ «Amtrunk» بر اساس اسناد از طبقه‌بندی خارج‌شده است",
+        "مجموعه‌ای دربارهٔ اینکه عملیات مخفی چطور طراحی و توجیه می‌شدند"
+      ],
+      "tags": [
+        "Research",
+        "Security"
+      ],
+      "difficulty": "intermediate",
+      "score": 51.06,
+      "published_at": "2026-12-28T22:25:55+00:00"
+    },
+    {
+      "id": "hn:51095312",
+      "external_id": "hn:51095312",
+      "source": "hackernews",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "discussion_url": "https://news.ycombinator.com/item?id=51095312",
+      "author": "WaluigiBSOD",
+      "source_meta": {
+        "points": 48,
+        "comments": 8
+      },
+      "tldr_bullets": [
+        "Researchers recovered the Morris Worm's original source code after 38 years",
+        "The 1988 worm was one of the first major internet worms and a landmark in security history",
+        "The write-up traces how the long-lost code was hunted down and verified"
+      ],
+      "tldr_bullets_fa": [
+        "پژوهشگران سورس‌کد اصلی کرم Morris را پس از ۳۸ سال بازیابی کردند",
+        "کرم سال ۱۹۸۸ یکی از نخستین کرم‌های بزرگ اینترنت و نقطهٔ عطفی در تاریخ امنیت بود",
+        "مقاله توضیح می‌دهد کد گمشده چطور پیدا و راستی‌آزمایی شد"
+      ],
+      "tags": [
+        "Security",
+        "Research"
+      ],
+      "difficulty": "intermediate",
+      "score": 51.58,
+      "published_at": "2026-12-28T22:13:22+00:00"
+    },
+    {
+      "id": "hn:51094636",
+      "external_id": "hn:51094636",
+      "source": "hackernews",
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "discussion_url": "https://news.ycombinator.com/item?id=51094636",
+      "author": "Reubend",
+      "source_meta": {
+        "points": 30,
+        "comments": 8
+      },
+      "tldr_bullets": [
+        "Stem Fission is a new music source separation model from a Meta research team",
+        "It splits a song into vocals, drums, bass and other instruments",
+        "The team claims a new state-of-the-art result on MUSDB18, beyond the Demucs era"
+      ],
+      "tldr_bullets_fa": [
+        "Stem Fission مدل جدید جداسازی منابع موسیقی از یک تیم پژوهشی Meta است",
+        "آهنگ را به وکال، درام، بیس و سازهای دیگر جدا می‌کند",
+        "تیم سازنده ادعای رکورد جدید state-of-the-art روی MUSDB18 را دارد، فراتر از دوران Demucs"
+      ],
+      "tags": [
+        "AI/ML",
+        "Research",
+        "Python"
+      ],
+      "difficulty": "advanced",
+      "score": 46.41,
+      "published_at": "2026-12-28T21:28:47+00:00"
     },
     {
       "id": "research:memtransistor-perspective-2026",
@@ -7042,6 +7259,45 @@
       "published_at": "2026-12-18T15:11:56Z"
     },
     {
+      "id": "gh:1497050842",
+      "external_id": "gh:1497050842",
+      "source": "github",
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "discussion_url": "https://github.com/walidboulanouar/freefall",
+      "author": "walidboulanouar",
+      "source_meta": {
+        "stars": 46278,
+        "forks": 7573,
+        "language": "Python",
+        "topics": [
+          "ai-agent",
+          "claude",
+          "computer-use",
+          "desktop-agent",
+          "gemini"
+        ]
+      },
+      "tldr_bullets": [
+        "freefall is an open-source voice + screen agent for macOS: talk, and it clicks for you",
+        "It works with any model (Claude, Gemini and others) as a computer-use desktop agent",
+        "Positioned as an open alternative to OpenAI's Skydive-style desktop agent"
+      ],
+      "tldr_bullets_fa": [
+        "freefall یک ایجنت متن‌باز صدا و صفحه برای macOS است: حرف می‌زنید و خودش کلیک می‌کند",
+        "با هر مدلی مثل Claude و Gemini به‌عنوان ایجنت دسکتاپ computer-use کار می‌کند",
+        "به‌عنوان جایگزین متن‌باز ایجنت دسکتاپی شبیه Skydive از OpenAI معرفی شده است"
+      ],
+      "tags": [
+        "AI/ML",
+        "Open Source",
+        "CLI"
+      ],
+      "difficulty": "intermediate",
+      "score": 100.0,
+      "published_at": "2026-12-15T00:03:35Z"
+    },
+    {
       "id": "gh:1496974666",
       "external_id": "gh:1496974666",
       "source": "github",
@@ -7618,6 +7874,38 @@
       "difficulty": "intermediate",
       "score": 100.0,
       "published_at": "2026-10-25T08:09:52Z"
+    },
+    {
+      "id": "gh:1422474621",
+      "external_id": "gh:1422474621",
+      "source": "github",
+      "title": "Revivedx/SavageWindRecomp",
+      "url": "https://github.com/Revivedx/SavageWindRecomp",
+      "discussion_url": "https://github.com/Revivedx/SavageWindRecomp",
+      "author": "Revivedx",
+      "source_meta": {
+        "stars": 6313,
+        "forks": 369,
+        "language": "C",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "SavageWindRecomp is a work-in-progress static recompilation of Zelda: Breath of the Wild (Switch v1.9.0)",
+        "It targets native Windows and Linux builds written in C",
+        "Bring your own dump: no game files, keys or dumping tools are included"
+      ],
+      "tldr_bullets_fa": [
+        "SavageWindRecomp بازکامپایل ایستای در حال توسعهٔ Zelda: Breath of the Wild نسخهٔ Switch v1.9.0 است",
+        "هدفش اجرای نیتیو روی ویندوز و لینوکس با کد C است",
+        "باید دامپ خودتان را بیاورید؛ هیچ فایل بازی، کلید یا ابزار دامپی همراهش نیست"
+      ],
+      "tags": [
+        "Systems",
+        "Open Source"
+      ],
+      "difficulty": "advanced",
+      "score": 91.21,
+      "published_at": "2026-10-16T17:34:55Z"
     },
     {
       "id": "gh:1416502082",
@@ -8592,312 +8880,6 @@
       "difficulty": "advanced",
       "score": 83.56,
       "published_at": "2026-06-25T02:28:37Z"
-    },
-    {
-      "id": "gh:1275465781",
-      "external_id": "gh:1275465781",
-      "source": "github",
-      "title": "derv82/wifit3",
-      "url": "https://github.com/derv82/wifit3",
-      "discussion_url": "https://github.com/derv82/wifit3",
-      "author": "derv82",
-      "source_meta": {
-        "stars": 4319,
-        "forks": 494,
-        "language": "Python",
-        "topics": [
-          "cross-platform",
-          "userland",
-          "wifi-scanner",
-          "wifi-security",
-          "wireless-security"
-        ]
-      },
-      "tldr_bullets": [
-        "Wifit3 reworks Wifite for USB-only use",
-        "Cross-platform, userland Wi-Fi security scanner",
-        "For authorized wireless auditing and learning"
-      ],
-      "tags": [
-        "Security",
-        "Python",
-        "CLI"
-      ],
-      "difficulty": "advanced",
-      "score": 87.25,
-      "published_at": "2026-06-20T18:15:05Z"
-    },
-    {
-      "id": "gh:1274703665",
-      "external_id": "gh:1274703665",
-      "source": "github",
-      "title": "ardia-browser/ardia",
-      "url": "https://github.com/ardia-browser/ardia",
-      "discussion_url": "https://github.com/ardia-browser/ardia",
-      "author": "ardia-browser",
-      "source_meta": {
-        "stars": 6014,
-        "forks": 750,
-        "language": "Rust",
-        "topics": [
-          "arc-alternative",
-          "browser",
-          "browser-automation",
-          "chromium",
-          "claude-code"
-        ]
-      },
-      "tldr_bullets": [
-        "Free open-source Chromium browser with Arc-style sidebar",
-        "Built-in uBlock Origin and a CLI for your own agents",
-        "Runs on Mac, Windows, Linux, iOS, and Android"
-      ],
-      "tags": [
-        "Web",
-        "Rust",
-        "Open Source"
-      ],
-      "difficulty": "beginner",
-      "score": 90.7,
-      "published_at": "2026-06-19T19:56:08Z"
-    },
-    {
-      "id": "gh:1266212515",
-      "external_id": "gh:1266212515",
-      "source": "github",
-      "title": "omnigent-ai/omnigent",
-      "url": "https://github.com/omnigent-ai/omnigent",
-      "discussion_url": "https://github.com/omnigent-ai/omnigent",
-      "author": "omnigent-ai",
-      "source_meta": {
-        "stars": 11961,
-        "forks": 2055,
-        "language": "Python",
-        "topics": [
-          "agent-framework",
-          "agent-governance",
-          "agent-orchestration",
-          "agents",
-          "ai"
-        ]
-      },
-      "tldr_bullets": [
-        "Omnigent is an open-source meta-harness for AI agents",
-        "Orchestrate Claude Code, Codex, Cursor, Pi and custom agents",
-        "Swap harnesses, enforce policies and sandboxing, collaborate live"
-      ],
-      "tldr_bullets_fa": [
-        "Omnigent یک meta-harness اوپن‌سورس برای agentهای AI است",
-        "Claude Code، Codex، Cursor، Pi و agent سفارشی را هماهنگ کنید",
-        "تعویض harness، اعمال policy و sandbox و همکاری زنده"
-      ],
-      "tags": [
-        "AI/ML",
-        "Open Source",
-        "Architecture"
-      ],
-      "difficulty": "advanced",
-      "score": 97.87,
-      "published_at": "2026-06-11T12:18:13Z"
-    },
-    {
-      "id": "gh:1248716248",
-      "external_id": "gh:1248716248",
-      "source": "github",
-      "title": "antigravity-cn-community/Antigravity-Chinese-Localization",
-      "url": "https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization",
-      "discussion_url": "https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization",
-      "author": "antigravity-cn-community",
-      "source_meta": {
-        "stars": 8157,
-        "forks": 174,
-        "language": "JavaScript",
-        "topics": [
-          "antigravity",
-          "antigravity-cn",
-          "chinese",
-          "chinese-localization",
-          "google-antigravity"
-        ]
-      },
-      "tldr_bullets": [
-        "One-click Chinese localization for Antigravity",
-        "Community JavaScript pack translating the IDE interface",
-        "Lowers language barrier for Chinese-speaking developers"
-      ],
-      "tags": [
-        "Open Source",
-        "Frontend"
-      ],
-      "difficulty": "beginner",
-      "score": 93.88,
-      "published_at": "2026-05-25T01:35:04Z"
-    },
-    {
-      "id": "gh:1239996076",
-      "external_id": "gh:1239996076",
-      "source": "github",
-      "title": "vercel-labs/zerolang",
-      "url": "https://github.com/vercel-labs/zerolang",
-      "discussion_url": "https://github.com/vercel-labs/zerolang",
-      "author": "vercel-labs",
-      "source_meta": {
-        "stars": 6126,
-        "forks": 387,
-        "language": "TypeScript",
-        "topics": []
-      },
-      "tldr_bullets": [
-        "Vercel Labs' toolchain for agent-written machine code",
-        "A new language/tooling bet aimed at code written by AI agents, not humans",
-        "Already 6k+ stars: worth watching how agent-first languages evolve"
-      ],
-      "tldr_bullets_fa": [
-        "زنجیره‌ابزار Vercel Labs برای کد ماشینیِ نوشته‌شده توسط عامل‌ها",
-        "شرط‌بندی تازه‌ای روی زبان و ابزار برای کدی که عامل‌های AI می‌نویسند، نه انسان‌ها",
-        "همین حالا بیش از ۶ هزار ستاره دارد؛ تکامل زبان‌های عامل‌محور را زیر نظر بگیرید"
-      ],
-      "tags": [
-        "AI/ML",
-        "Systems",
-        "TypeScript"
-      ],
-      "difficulty": "advanced",
-      "score": 90.89,
-      "published_at": "2026-05-15T16:55:16Z"
-    },
-    {
-      "id": "gh:1235824690",
-      "external_id": "gh:1235824690",
-      "source": "github",
-      "title": "perminder-klair/subwave",
-      "url": "https://github.com/perminder-klair/subwave",
-      "discussion_url": "https://github.com/perminder-klair/subwave",
-      "author": "perminder-klair",
-      "source_meta": {
-        "stars": 1769,
-        "forks": 163,
-        "language": "TypeScript",
-        "topics": []
-      },
-      "tldr_bullets": [
-        "Personal internet radio run by an agentic AI DJ",
-        "TypeScript project with 1.7k stars",
-        "Fun example of agents curating media for one listener"
-      ],
-      "tags": [
-        "AI/ML",
-        "TypeScript",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 77.95,
-      "published_at": "2026-05-11T17:33:56Z"
-    },
-    {
-      "id": "gh:1234968036",
-      "external_id": "gh:1234968036",
-      "source": "github",
-      "title": "jasonkneen/tiny-world-builder",
-      "url": "https://github.com/jasonkneen/tiny-world-builder",
-      "discussion_url": "https://github.com/jasonkneen/tiny-world-builder",
-      "author": "jasonkneen",
-      "source_meta": {
-        "stars": 1674,
-        "forks": 222,
-        "language": "JavaScript",
-        "topics": [
-          "build",
-          "minecraft",
-          "voxel"
-        ]
-      },
-      "tldr_bullets": [
-        "Tiny voxel world builder in JavaScript",
-        "Minecraft-inspired building in the browser",
-        "Lightweight creative sandbox project"
-      ],
-      "tags": [
-        "Frontend",
-        "Web",
-        "Algorithms"
-      ],
-      "difficulty": "beginner",
-      "score": 77.38,
-      "published_at": "2026-05-10T21:45:19Z"
-    },
-    {
-      "id": "gh:1234724745",
-      "external_id": "gh:1234724745",
-      "source": "github",
-      "title": "open-free-llm-api/awesome-freellm-apis",
-      "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
-      "discussion_url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
-      "author": "open-free-llm-api",
-      "source_meta": {
-        "stars": 7029,
-        "forks": 1122,
-        "language": "Unknown",
-        "topics": [
-          "ai-api",
-          "ai-models",
-          "claude",
-          "cli-tool",
-          "free-api"
-        ]
-      },
-      "tldr_bullets": [
-        "Curated list of 296+ free LLM APIs from 21 providers",
-        "Synced daily and probed every 3 days with real rate limits noted",
-        "OpenAI-compatible endpoints with one-click setup for coding tools"
-      ],
-      "tags": [
-        "AI/ML",
-        "CLI",
-        "Open Source"
-      ],
-      "difficulty": "beginner",
-      "score": 92.33,
-      "published_at": "2026-05-10T15:03:43Z"
-    },
-    {
-      "id": "gh:1234537369",
-      "external_id": "gh:1234537369",
-      "source": "github",
-      "title": "Gentleman-Programming/gentle-shell",
-      "url": "https://github.com/Gentleman-Programming/gentle-shell",
-      "discussion_url": "https://github.com/Gentleman-Programming/gentle-shell",
-      "author": "Gentleman-Programming",
-      "source_meta": {
-        "stars": 3577,
-        "forks": 362,
-        "language": "TypeScript",
-        "topics": [
-          "agent-harness",
-          "agent-skills",
-          "ai-agents",
-          "ai-coding",
-          "ai-coding-agent"
-        ]
-      },
-      "tldr_bullets": [
-        "Pi-native terminal workspace for AI-assisted development",
-        "Parallel coding agents, live tasks, Git diffs, persistent memory and permission controls",
-        "One terminal interface for supervising several agents at once"
-      ],
-      "tldr_bullets_fa": [
-        "فضای کاری ترمینالی مبتنی بر Pi برای توسعه با کمک AI",
-        "ایجنت‌های کدنویسی موازی، تسک‌های زنده، diffهای Git، حافظهٔ ماندگار و کنترل مجوز",
-        "یک رابط ترمینالی برای نظارت هم‌زمان بر چند ایجنت"
-      ],
-      "tags": [
-        "AI/ML",
-        "CLI",
-        "TypeScript"
-      ],
-      "difficulty": "intermediate",
-      "score": 85.29,
-      "published_at": "2026-05-10T10:11:33Z"
     }
   ]
 }
