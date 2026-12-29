@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-29T06:24:28.286819+00:00",
+ "generated_at": "2026-12-29T08:25:50.960465+00:00",
  "items": [
+  {
+   "id": "research:single-transistor-organic-electrochemical-neurons-2025",
+   "external_id": "research:single-transistor-organic-electrochemical-neurons-2025",
+   "source": "arxiv",
+   "title": "Single-transistor organic electrochemical neurons (2025)",
+   "url": "http://publications.rwth-aachen.de/record/1027954/files/1027954.pdf?version=1",
+   "discussion_url": null,
+   "author": "Ji et al. / Nature Communications",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tldr_bullets": [
+    "A single organic electrochemical memtransistor acts as a whole artificial neuron",
+    "Hysteretic switching enables action potentials, dynamic spiking and logic in one device",
+    "About 180 µm² footprint, over 62,500 neurons/cm² on flexible substrates"
+   ],
+   "tldr_bullets_fa": [
+    "یک memtransistor الکتروشیمیایی آلی به‌تنهایی نقش یک نورون مصنوعی کامل را بازی می‌کند",
+    "سوئیچینگ هیسترزیسی پتانسیل عمل، spiking دینامیک و منطق را در یک دستگاه ممکن می‌کند",
+    "مساحت حدود ۱۸۰ میکرومتر مربع و بیش از ۶۲۵۰۰ نورون در هر سانتی‌متر مربع روی زیرلایهٔ منعطف"
+   ],
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 98,
+   "published_at": "2026-12-29T08:25:50.960465+00:00"
+  },
+  {
+   "id": "research:organic-brain-inspired-neurotransmitter-closed-loop-2024",
+   "external_id": "research:organic-brain-inspired-neurotransmitter-closed-loop-2024",
+   "source": "arxiv",
+   "title": "Organic brain-inspired platform with neurotransmitter closed-loop control (2024)",
+   "url": "https://pdfs.semanticscholar.org/5d9f/becae158cb43ec45bd29a3f85744ba08513f.pdf",
+   "discussion_url": null,
+   "author": "Bruno et al. / Materials Horizons",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tldr_bullets": [
+    "An organic neuromorphic platform uses dopamine-like signalling for closed-loop learning",
+    "Adaptive synaptic potentiation and depression mimic neurotransmitter-mediated plasticity",
+    "It controlled a robotic hand that learned to grasp differently sized objects autonomously"
+   ],
+   "tldr_bullets_fa": [
+    "یک پلتفرم نورومورفیک آلی از سیگنال‌دهی شبیه دوپامین برای یادگیری حلقه‌بسته استفاده می‌کند",
+    "تقویت و تضعیف سیناپسی تطبیقی، انعطاف‌پذیری واسطه‌شده با انتقال‌دهندهٔ عصبی را تقلید می‌کند",
+    "یک دست رباتیک را کنترل کرد که یاد گرفت اشیای با اندازه‌های مختلف را خودکار بگیرد"
+   ],
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 97,
+   "published_at": "2026-12-29T08:26:50.960465+00:00"
+  },
+  {
+   "id": "research:oxide-synaptic-transistor-array-cooptimization-2026",
+   "external_id": "research:oxide-synaptic-transistor-array-cooptimization-2026",
+   "source": "arxiv",
+   "title": "Hardware–algorithm co-optimization of oxide synaptic transistor arrays (2026)",
+   "url": "https://mdpi-res.com/d_attachment/micromachines/micromachines-17-01049/article_deploy/micromachines-17-01049.pdf?version=1788330051",
+   "discussion_url": null,
+   "author": "Cao et al. / Micromachines",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tldr_bullets": [
+    "An experimentally calibrated simulator for three-terminal synaptic transistor arrays",
+    "Differential conductance-pair mapping with LTP/LTD rules and screening",
+    "Best update strategies reach 0.9208–0.9481 accuracy, validated on a 23,715-weight array"
+   ],
+   "tldr_bullets_fa": [
+    "یک شبیه‌ساز کالیبره‌شده با آزمایش برای آرایه‌های ترانزیستور سیناپسی سه‌پایانه",
+    "نگاشت جفت رسانایی تفاضلی با قوانین LTP/LTD و غربالگری",
+    "بهترین استراتژی‌های به‌روزرسانی به دقت ۰٫۹۲۰۸ تا ۰٫۹۴۸۱ می‌رسند و روی آرایهٔ ۲۳۷۱۵ وزنی تأیید شده‌اند"
+   ],
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "difficulty": "advanced",
+   "score": 96,
+   "published_at": "2026-12-29T08:27:50.960465+00:00"
+  },
   {
    "id": "research:mit-memristor-brain-on-chip-2020",
    "external_id": "research:mit-memristor-brain-on-chip-2020",
@@ -282,6 +378,36 @@
    "difficulty": "beginner",
    "score": 43.22,
    "published_at": "2026-12-29T03:48:08+00:00"
+  },
+  {
+   "id": "hn:51098063",
+   "external_id": "hn:51098063",
+   "source": "hackernews",
+   "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+   "url": "https://facebookresearch.github.io/DeFormer/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51098063",
+   "author": "ChrisArchitect",
+   "source_meta": {
+    "points": 40,
+    "comments": 14
+   },
+   "tldr_bullets": [
+    "DeFormer: latent-based music source separation beyond four stems",
+    "From Facebook Research, 40 points and 14 comments",
+    "Separating more than the usual vocals/drums/bass/other"
+   ],
+   "tldr_bullets_fa": [
+    "DeFormer: جداسازی منابع موسیقی مبتنی بر latent فراتر از چهار stem",
+    "از Facebook Research، با ۴۰ امتیاز و ۱۴ کامنت",
+    "جداکردن بیشتر از چهارتای معمولِ وکال/درام/بیس/بقیه"
+   ],
+   "tags": [
+    "AI/ML",
+    "Research"
+   ],
+   "difficulty": "intermediate",
+   "score": 51.34,
+   "published_at": "2026-12-29T02:34:20+00:00"
   },
   {
    "id": "research:carbon-nanotube-bio-inspired-neuron-2025",
@@ -1793,6 +1919,80 @@
    "published_at": "2026-12-28T17:23:56.504534+00:00"
   },
   {
+   "id": "arxiv:2612.45182",
+   "external_id": "arxiv:2612.45182",
+   "source": "arxiv",
+   "title": "Classical shadows from untrusted devices",
+   "url": "https://arxiv.org/abs/2612.45182",
+   "discussion_url": "https://arxiv.org/abs/2612.45182",
+   "author": "Sudip Chakrabarty",
+   "source_meta": {
+    "arxiv_id": "2612.45182",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Sudip Chakrabarty"
+    ]
+   },
+   "tldr_bullets": [
+    "Classical shadows assume the measuring device is trusted",
+    "Without trust, a shadow is just a Bell experiment record classical devices can fake",
+    "The remedy must change the experiment itself, not just the analysis"
+   ],
+   "tldr_bullets_fa": [
+    "Classical shadowها فرض می‌کنند دستگاه اندازه‌گیری قابل اعتماد است",
+    "بدون اعتماد، shadow فقط رکورد یک آزمایش Bell است که دستگاه‌های کلاسیک می‌توانند جعلش کنند",
+    "راه‌حل باید خود آزمایش را تغییر دهد، نه فقط تحلیل را"
+   ],
+   "tags": [
+    "Research",
+    "Quantum"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-28T17:20:58Z"
+  },
+  {
+   "id": "arxiv:2612.45178",
+   "external_id": "arxiv:2612.45178",
+   "source": "arxiv",
+   "title": "Decoding high-rate quantum LDPC codes by Pauli-frame adjudication",
+   "url": "https://arxiv.org/abs/2612.45178",
+   "discussion_url": "https://arxiv.org/abs/2612.45178",
+   "author": "Yuguo Shao, Zimu Li, Zhengyi Han",
+   "source_meta": {
+    "arxiv_id": "2612.45178",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Yuguo Shao",
+     "Zimu Li",
+     "Zhengyi Han",
+     "Zi-Wen Liu"
+    ]
+   },
+   "tldr_bullets": [
+    "Fast, accurate decoding is the bottleneck for high-rate qLDPC memories",
+    "Pauli-frame adjudication refines candidate errors before comparing their costs",
+    "Combined with lightweight belief propagation, a single training-free decoder"
+   ],
+   "tldr_bullets_fa": [
+    "رمزگشایی سریع و دقیق گلوگاه حافظه‌های qLDPC نرخ‌بالاست",
+    "داوری Pauli-frame خطاهای کاندید را قبل از مقایسهٔ هزینه‌هایشان پالایش می‌کند",
+    "در ترکیب با belief propagation سبک، یک رمزگشای واحد بدون آموزش"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Algorithms"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-28T17:18:02Z"
+  },
+  {
    "id": "hn:51090522",
    "external_id": "hn:51090522",
    "source": "hackernews",
@@ -1884,6 +2084,42 @@
    "published_at": "2026-12-28T16:52:49+00:00"
   },
   {
+   "id": "arxiv:2612.45134",
+   "external_id": "arxiv:2612.45134",
+   "source": "arxiv",
+   "title": "Consciousness in the Light of a Theory of Brain Function",
+   "url": "https://arxiv.org/abs/2612.45134",
+   "discussion_url": "https://arxiv.org/abs/2612.45134",
+   "author": "Christoph von der Malsburg",
+   "source_meta": {
+    "arxiv_id": "2612.45134",
+    "categories": [
+     "q-bio.NC",
+     "cs.AI"
+    ],
+    "authors": [
+     "Christoph von der Malsburg"
+    ]
+   },
+   "tldr_bullets": [
+    "Consistency as a central principle of brain function and consciousness",
+    "Mutually supportive neural patterns stabilize representations across modalities",
+    "Links coherence, intentionality and purpose in one framework"
+   ],
+   "tldr_bullets_fa": [
+    "سازگاری به‌عنوان اصل مرکزی عملکرد مغز و آگاهی",
+    "الگوهای عصبیِ پشتیبانِ متقابل، بازنمایی‌ها را بین مدالیته‌ها پایدار می‌کنند",
+    "انسجام، قصدیت و هدف را در یک چارچوب به هم وصل می‌کند"
+   ],
+   "tags": [
+    "Research",
+    "Neuroscience"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-28T16:48:39Z"
+  },
+  {
    "id": "hn:51090253",
    "external_id": "hn:51090253",
    "source": "hackernews",
@@ -1912,6 +2148,167 @@
    "difficulty": "intermediate",
    "score": 79.01,
    "published_at": "2026-12-28T16:47:41+00:00"
+  },
+  {
+   "id": "arxiv:2612.45120",
+   "external_id": "arxiv:2612.45120",
+   "source": "arxiv",
+   "title": "Photon-scattering suppression in fast multi-atom tweezer imaging",
+   "url": "https://arxiv.org/abs/2612.45120",
+   "discussion_url": "https://arxiv.org/abs/2612.45120",
+   "author": "Ligeng Yu, Chen Xu, Yufei Wang",
+   "source_meta": {
+    "arxiv_id": "2612.45120",
+    "categories": [
+     "cond-mat.quant-gas",
+     "physics.atom-ph",
+     "physics.optics",
+     "quant-ph"
+    ],
+    "authors": [
+     "Ligeng Yu",
+     "Chen Xu",
+     "Yufei Wang",
+     "Jingjie Zhou",
+     "Peng Zhang",
+     "Bo Song"
+    ]
+   },
+   "tldr_bullets": [
+    "Fast imaging matters for neutral-atom quantum computing readout",
+    "The team observes photon-scattering suppression imaging a dense BEC of ~3,000 atoms",
+    "Microsecond fluorescence imaging of multiple atoms at once"
+   ],
+   "tldr_bullets_fa": [
+    "تصویربرداری سریع برای خوانش محاسبات کوانتومی اتم خنثی مهم است",
+    "تیم سرکوب پراکندگی فوتون را هنگام تصویربرداری از BEC متراکم حدود ۳۰۰۰ اتمی مشاهده می‌کند",
+    "تصویربرداری فلورسانس میکروثانیه‌ای از چند اتم به‌طور هم‌زمان"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-28T16:37:57Z"
+  },
+  {
+   "id": "arxiv:2612.45098",
+   "external_id": "arxiv:2612.45098",
+   "source": "arxiv",
+   "title": "There's Something Inside Me: Racing Through a Spiking Language Model",
+   "url": "https://arxiv.org/abs/2612.45098",
+   "discussion_url": "https://arxiv.org/abs/2612.45098",
+   "author": "Vova Zakharov",
+   "source_meta": {
+    "arxiv_id": "2612.45098",
+    "categories": [
+     "cs.AI",
+     "cs.CL",
+     "cs.LG",
+     "cs.NE"
+    ],
+    "authors": [
+     "Vova Zakharov"
+    ]
+   },
+   "tldr_bullets": [
+    "A game where playing changes a spiking language model's weights",
+    "Gemma 3 270M converted to spikes; each player is an intruder spike racing layers",
+    "First across picks the next word, then the run trains the model on it"
+   ],
+   "tldr_bullets_fa": [
+    "بازی‌ای که در آن بازی‌کردن وزن‌های یک مدل زبانی spiking را تغییر می‌دهد",
+    "Gemma 3 270M به spike تبدیل شده؛ هر بازیکن یک spike مزاحم است که بین لایه‌ها مسابقه می‌دهد",
+    "اولین نفر کلمهٔ بعدی را انتخاب می‌کند و بعد آن اجرا مدل را روی همان کلمه آموزش می‌دهد"
+   ],
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "AI/ML"
+   ],
+   "difficulty": "intermediate",
+   "score": 62.0,
+   "published_at": "2026-12-28T16:22:20Z"
+  },
+  {
+   "id": "arxiv:2612.45097",
+   "external_id": "arxiv:2612.45097",
+   "source": "arxiv",
+   "title": "Fire and Forget: Simulating a Spiking GPT-2 Spread Across Unreliable Volunteers",
+   "url": "https://arxiv.org/abs/2612.45097",
+   "discussion_url": "https://arxiv.org/abs/2612.45097",
+   "author": "Vova Zakharov",
+   "source_meta": {
+    "arxiv_id": "2612.45097",
+    "categories": [
+     "cs.AI",
+     "cs.DC",
+     "cs.LG",
+     "cs.NE"
+    ],
+    "authors": [
+     "Vova Zakharov"
+    ]
+   },
+   "tldr_bullets": [
+    "Could a spiking GPT-2 run across unreliable volunteers' home computers?",
+    "Simulated in 720 pieces with machines dying, lying and losing messages",
+    "Local volume adjustment recovers accuracy from 17.1% to 33.4% vs 35.3% baseline"
+   ],
+   "tldr_bullets_fa": [
+    "آیا یک GPT-2 spiking می‌تواند روی کامپیوترهای خانگی داوطلبان غیرقابل‌اعتماد اجرا شود؟",
+    "در ۷۲۰ تکه شبیه‌سازی شده، با ماشین‌هایی که می‌میرند، دروغ می‌گویند و پیام گم می‌کنند",
+    "تنظیم محلی بلندی صدا دقت را از ۱۷٫۱٪ به ۳۳٫۴٪ برمی‌گرداند، در برابر خط مبنای ۳۵٫۳٪"
+   ],
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Systems"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-28T16:22:11Z"
+  },
+  {
+   "id": "arxiv:2612.45084",
+   "external_id": "arxiv:2612.45084",
+   "source": "arxiv",
+   "title": "Nonreciprocal generation of magnon cat states via photon counting",
+   "url": "https://arxiv.org/abs/2612.45084",
+   "discussion_url": "https://arxiv.org/abs/2612.45084",
+   "author": "Jiaxin Yang, Ren-Gang Wan, Hui Sun",
+   "source_meta": {
+    "arxiv_id": "2612.45084",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Jiaxin Yang",
+     "Ren-Gang Wan",
+     "Hui Sun",
+     "Xiao-Tao Xie"
+    ]
+   },
+   "tldr_bullets": [
+    "Nonreciprocal magnon cat states proposed in a torus microwave cavity",
+    "Chiral cavity-magnon coupling makes an YIG sphere couple to one direction only",
+    "One- and two-photon detection heralds odd and even cat states"
+   ],
+   "tldr_bullets_fa": [
+    "حالت‌های گربهٔ magnon غیرمتقابل در یک کاواک مایکروویو چنبره‌ای پیشنهاد شده",
+    "جفت‌شدگی کایرال کاواک-magnon باعث می‌شود کرهٔ YIG فقط به یک جهت جفت شود",
+    "آشکارسازی یک و دو فوتونی حالت‌های گربهٔ فرد و زوج را خبر می‌دهد"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-28T16:13:12Z"
   },
   {
    "id": "hn:51089303",
@@ -8544,360 +8941,6 @@
    "difficulty": "intermediate",
    "score": 78.1,
    "published_at": "2026-12-19T21:14:14Z"
-  },
-  {
-   "id": "gh:1503565304",
-   "external_id": "gh:1503565304",
-   "source": "github",
-   "title": "RitOnchain/opentick",
-   "url": "https://github.com/RitOnchain/opentick",
-   "discussion_url": "https://github.com/RitOnchain/opentick",
-   "author": "RitOnchain",
-   "source_meta": {
-    "stars": 1532,
-    "forks": 208,
-    "language": "HTML",
-    "topics": [
-     "anthropic",
-     "rattle",
-     "self-hosted",
-     "tradingview-alternative"
-    ]
-   },
-   "tldr_bullets": [
-    "OpenTick is an open-source TradingView alternative",
-    "Single native binary, tiny UI, about 8 MB RAM",
-    "No signup or API keys; self-hosted charting"
-   ],
-   "tags": [
-    "Web",
-    "Frontend",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 76.45,
-   "published_at": "2026-12-19T18:23:00Z"
-  },
-  {
-   "id": "gh:1503277210",
-   "external_id": "gh:1503277210",
-   "source": "github",
-   "title": "the-shop/mitnc",
-   "url": "https://github.com/the-shop/mitnc",
-   "discussion_url": "https://github.com/the-shop/mitnc",
-   "author": "the-shop",
-   "source_meta": {
-    "stars": 24015,
-    "forks": 676,
-    "language": "Unknown",
-    "topics": []
-   },
-   "tldr_bullets": [
-    "MIT-style license excluding Anthropic from its permissive terms",
-    "Raises questions about license discrimination and enforceability",
-    "Check compatibility before adopting in open-source projects"
-   ],
-   "tags": [
-    "Open Source",
-    "Career"
-   ],
-   "difficulty": "intermediate",
-   "score": 100.0,
-   "published_at": "2026-12-19T13:24:49Z"
-  },
-  {
-   "id": "gh:1503106147",
-   "external_id": "gh:1503106147",
-   "source": "github",
-   "title": "khanhduytran0/3uFPSync",
-   "url": "https://github.com/khanhduytran0/3uFPSync",
-   "discussion_url": "https://github.com/khanhduytran0/3uFPSync",
-   "author": "khanhduytran0",
-   "source_meta": {
-    "stars": 2148,
-    "forks": 368,
-    "language": "Python",
-    "topics": []
-   },
-   "tldr_bullets": [
-    "Script to install 3uTools FairPlay credentials on device",
-    "Enables permasigning of delisted iOS apps",
-    "Niche iOS signing workaround, use with caution"
-   ],
-   "tags": [
-    "Systems",
-    "Security",
-    "Python"
-   ],
-   "difficulty": "advanced",
-   "score": 79.97,
-   "published_at": "2026-12-19T10:07:18Z"
-  },
-  {
-   "id": "gh:1502548912",
-   "external_id": "gh:1502548912",
-   "source": "github",
-   "title": "Bndrwe/bob",
-   "url": "https://github.com/Bndrwe/bob",
-   "discussion_url": "https://github.com/Bndrwe/bob",
-   "author": "Bndrwe",
-   "source_meta": {
-    "stars": 3793,
-    "forks": 338,
-    "language": "Python",
-    "topics": [
-     "3d",
-     "agents",
-     "ai-agents",
-     "cad",
-     "llm-tools"
-    ]
-   },
-   "tldr_bullets": [
-    "3D modeling and rendering engine built for AI agents",
-    "Single 1.16 MB Python file, no dependencies",
-    "MCP and LLM-tool friendly CAD workflows"
-   ],
-   "tags": [
-    "Python",
-    "AI/ML"
-   ],
-   "difficulty": "advanced",
-   "score": 85.9,
-   "published_at": "2026-12-18T20:56:48Z"
-  },
-  {
-   "id": "gh:1502197773",
-   "external_id": "gh:1502197773",
-   "source": "github",
-   "title": "Taichu-AI/ZDTaichu5.1-4B",
-   "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-   "discussion_url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
-   "author": "Taichu-AI",
-   "source_meta": {
-    "stars": 2517,
-    "forks": 2,
-    "language": "Python",
-    "topics": []
-   },
-   "tldr_bullets": [
-    "4B multimodal foundation model release",
-    "Targets physical-world understanding and embodied action",
-    "Long-horizon action planning for agents/robots"
-   ],
-   "tags": [
-    "AI/ML",
-    "Python"
-   ],
-   "difficulty": "advanced",
-   "score": 81.63,
-   "published_at": "2026-12-18T15:11:56Z"
-  },
-  {
-   "id": "gh:1497050842",
-   "external_id": "gh:1497050842",
-   "source": "github",
-   "title": "walidboulanouar/freefall",
-   "url": "https://github.com/walidboulanouar/freefall",
-   "discussion_url": "https://github.com/walidboulanouar/freefall",
-   "author": "walidboulanouar",
-   "source_meta": {
-    "stars": 46278,
-    "forks": 7573,
-    "language": "Python",
-    "topics": [
-     "ai-agent",
-     "claude",
-     "computer-use",
-     "desktop-agent",
-     "gemini"
-    ]
-   },
-   "tldr_bullets": [
-    "freefall is an open-source voice + screen agent for macOS: talk, and it clicks for you",
-    "It works with any model (Claude, Gemini and others) as a computer-use desktop agent",
-    "Positioned as an open alternative to OpenAI's Skydive-style desktop agent"
-   ],
-   "tldr_bullets_fa": [
-    "freefall یک ایجنت متن‌باز صدا و صفحه برای macOS است: حرف می‌زنید و خودش کلیک می‌کند",
-    "با هر مدلی مثل Claude و Gemini به‌عنوان ایجنت دسکتاپ computer-use کار می‌کند",
-    "به‌عنوان جایگزین متن‌باز ایجنت دسکتاپی شبیه Skydive از OpenAI معرفی شده است"
-   ],
-   "tags": [
-    "AI/ML",
-    "Open Source",
-    "CLI"
-   ],
-   "difficulty": "intermediate",
-   "score": 100.0,
-   "published_at": "2026-12-15T00:03:35Z"
-  },
-  {
-   "id": "gh:1496974666",
-   "external_id": "gh:1496974666",
-   "source": "github",
-   "title": "saadkamal/opensky",
-   "url": "https://github.com/saadkamal/opensky",
-   "discussion_url": "https://github.com/saadkamal/opensky",
-   "author": "saadkamal",
-   "source_meta": {
-    "stars": 8489,
-    "forks": 1273,
-    "language": "JavaScript",
-    "topics": [
-     "ai-agent",
-     "chatgpt",
-     "codex",
-     "computer-use",
-     "desktop-agent"
-    ]
-   },
-   "tldr_bullets": [
-    "Open-source desktop agent for macOS, Windows and Linux",
-    "Computer-use automation in the style of OpenAI's Skydive",
-    "Electron app with 8k+ stars"
-   ],
-   "tags": [
-    "AI/ML",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 94.29,
-   "published_at": "2026-12-14T22:23:08Z"
-  },
-  {
-   "id": "gh:1493371032",
-   "external_id": "gh:1493371032",
-   "source": "github",
-   "title": "anomalyco/blood",
-   "url": "https://github.com/anomalyco/blood",
-   "discussion_url": "https://github.com/anomalyco/blood",
-   "author": "anomalyco",
-   "source_meta": {
-    "stars": 9255,
-    "forks": 315,
-    "language": "C",
-    "topics": [
-     "blood",
-     "cli",
-     "compiler",
-     "programming-language",
-     "refinement-types"
-    ]
-   },
-   "tldr_bullets": [
-    "New C-implemented language promising extreme speed",
-    "Refinement types and systems-programming focus",
-    "Early-stage; watch design tradeoffs and maturity"
-   ],
-   "tags": [
-    "Systems",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 95.19,
-   "published_at": "2026-12-12T01:26:58Z"
-  },
-  {
-   "id": "gh:1490952445",
-   "external_id": "gh:1490952445",
-   "source": "github",
-   "title": "future-agi/omega",
-   "url": "https://github.com/future-agi/omega",
-   "discussion_url": "https://github.com/future-agi/omega",
-   "author": "future-agi",
-   "source_meta": {
-    "stars": 4489,
-    "forks": 113,
-    "language": "TypeScript",
-    "topics": [
-     "agent-framework",
-     "ai-agents",
-     "autonomous-agents",
-     "mcp",
-     "multi-agent"
-    ]
-   },
-   "tldr_bullets": [
-    "Framework for long-running autonomous agent teams",
-    "Self-improving, multi-agent, MCP support",
-    "Apache 2.0; evaluate reliability claims carefully"
-   ],
-   "tags": [
-    "AI/ML",
-    "TypeScript",
-    "Architecture"
-   ],
-   "difficulty": "advanced",
-   "score": 87.65,
-   "published_at": "2026-12-10T07:24:56Z"
-  },
-  {
-   "id": "gh:1489890511",
-   "external_id": "gh:1489890511",
-   "source": "github",
-   "title": "tiann/iDroid",
-   "url": "https://github.com/tiann/iDroid",
-   "discussion_url": "https://github.com/tiann/iDroid",
-   "author": "tiann",
-   "source_meta": {
-    "stars": 21084,
-    "forks": 2366,
-    "language": "C++",
-    "topics": [
-     "android",
-     "homeview",
-     "ios",
-     "ios-on-android",
-     "ipados"
-    ]
-   },
-   "tldr_bullets": [
-    "Runs unmodified iOS, iPadOS, macOS, watchOS and tvOS natively on Android",
-    "Works inside an ordinary app — no root and no emulation",
-    "21k+ stars; a wild systems feat worth watching"
-   ],
-   "tags": [
-    "Systems",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 100.0,
-   "published_at": "2026-12-09T12:52:57Z"
-  },
-  {
-   "id": "gh:1488390077",
-   "external_id": "gh:1488390077",
-   "source": "github",
-   "title": "anshpay/simbox",
-   "url": "https://github.com/anshpay/simbox",
-   "discussion_url": "https://github.com/anshpay/simbox",
-   "author": "anshpay",
-   "source_meta": {
-    "stars": 3787,
-    "forks": 342,
-    "language": "Python",
-    "topics": [
-     "apple",
-     "devtools",
-     "ios-simulator",
-     "kvm",
-     "linux"
-    ]
-   },
-   "tldr_bullets": [
-    "Open-source execution fabric for mobile and Apple development",
-    "Runs Linux/Android simulators via KVM/QEMU plus a Mac device mesh",
-    "Policy routing and visual sweeps for device testing"
-   ],
-   "tags": [
-    "Systems",
-    "DevOps",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 85.88,
-   "published_at": "2026-12-08T11:49:20Z"
   }
  ]
 }
