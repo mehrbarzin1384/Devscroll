@@ -1,6 +1,132 @@
 {
- "generated_at": "2026-12-29T04:24:56.933961+00:00",
+ "generated_at": "2026-12-29T06:24:28.286819+00:00",
  "items": [
+  {
+   "id": "research:mit-memristor-brain-on-chip-2020",
+   "external_id": "research:mit-memristor-brain-on-chip-2020",
+   "source": "arxiv",
+   "title": "MIT brain-on-a-chip: tens of thousands of memristor synapses on one chip (2020)",
+   "url": "https://phys.org/pdf510851725.pdf",
+   "discussion_url": null,
+   "author": "MIT / Nature Nanotechnology",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tldr_bullets": [
+    "MIT engineers fabricated tens of thousands of artificial synapses (memristors) from silver-copper alloy with silicon on a single chip",
+    "Borrowing from metallurgy, the alloy holds silver ions together yet lets them flow fast, fixing earlier memristor variability",
+    "The chip sharpened and blurred an image of Killian Court more reliably than existing neuromorphic designs"
+   ],
+   "tldr_bullets_fa": [
+    "مهندسان MIT ده‌ها هزار سیناپس مصنوعی (memristor) از آلیاژ نقره-مس با سیلیکون روی یک تراشه ساختند",
+    "با الهام از متالورژی، آلیاژ یون‌های نقره را کنار هم نگه می‌دارد ولی می‌گذارد سریع جریان یابند و ناپایداری memristorهای قبلی را رفع می‌کند",
+    "تراشه تصویر Killian Court را مطمئن‌تر از طراحی‌های neuromorphic موجود تیز و محو کرد"
+   ],
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "difficulty": "intermediate",
+   "score": 98,
+   "published_at": "2026-12-29T06:26:47.268559+00:00"
+  },
+  {
+   "id": "research:ionically-gated-synaptic-transistors-2026",
+   "external_id": "research:ionically-gated-synaptic-transistors-2026",
+   "source": "arxiv",
+   "title": "Ionically gated synaptic transistors: linking device dynamics to network performance (2026)",
+   "url": "https://www.nature.com/articles/s41598-026-59993-8",
+   "discussion_url": null,
+   "author": "Scientific Reports",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tldr_bullets": [
+    "Electric-double-layer transistors (EDLTs) use mobile ions in an electrolyte to modulate channel conductance, mimicking short-term synaptic plasticity",
+    "The study maps how conductance range, number of states and weight-update nonlinearity jointly affect neural-network accuracy",
+    "A predictive pulse-engineering algorithm linearizes synaptic weight updates in MoS2-based EDLT devices"
+   ],
+   "tldr_bullets_fa": [
+    "ترانزیستورهای لایهٔ دوگانهٔ الکتریکی (EDLT) از یون‌های متحرک در الکترولیت برای تنظیم رسانایی کانال استفاده می‌کنند و پلاستیسیتهٔ سیناپسی کوتاه‌مدت را تقلید می‌کنند",
+    "مطالعه نشان می‌دهد بازهٔ رسانایی، تعداد حالت‌ها و غیرخطی‌بودن به‌روزرسانی وزن چطور با هم روی دقت شبکهٔ عصبی اثر می‌گذارند",
+    "الگوریتم مهندسی پالس پیش‌بینانه به‌روزرسانی وزن سیناپسی را در قطعات EDLT مبتنی بر MoS2 خطی می‌کند"
+   ],
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "difficulty": "advanced",
+   "score": 97,
+   "published_at": "2026-12-29T06:25:47.268559+00:00"
+  },
+  {
+   "id": "research:wetware-computer-overview",
+   "external_id": "research:wetware-computer-overview",
+   "source": "arxiv",
+   "title": "Wetware computers: computing with living neurons instead of silicon (overview)",
+   "url": "https://en.wikipedia.org/wiki/Wetware_computer",
+   "discussion_url": null,
+   "author": "Wikipedia",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tldr_bullets": [
+    "A wetware computer is built from organic material such as neurons, offering potentially far more energy-efficient computing",
+    "Unlike binary transistors, a neuron shifts between thousands of states across 200,000+ synaptic channels",
+    "The field connects brain-computer interfaces, neuromorphic engineering and brain-organoid pattern recognition"
+   ],
+   "tldr_bullets_fa": [
+    "کامپیوتر wetware از مواد آلی مثل نورون‌ها ساخته می‌شود و بالقوه محاسبات بسیار کم‌مصرف‌تری ارائه می‌دهد",
+    "برخلاف ترانزیستورهای دودویی، یک نورون بین هزاران حالت در بیش از ۲۰۰ هزار کانال سیناپسی جابه‌جا می‌شود",
+    "این حوزه رابط‌های مغز-کامپیوتر، مهندسی neuromorphic و تشخیص الگوی ارگانوئید مغزی را به هم وصل می‌کند"
+   ],
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "difficulty": "intermediate",
+   "score": 96,
+   "published_at": "2026-12-29T06:24:47.268559+00:00"
+  },
+  {
+   "id": "hn:51099356",
+   "external_id": "hn:51099356",
+   "source": "hackernews",
+   "title": "rm -rf /usr (2011)",
+   "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+   "discussion_url": "https://news.ycombinator.com/item?id=51099356",
+   "author": "frostbyte64",
+   "source_meta": {
+    "points": 31,
+    "comments": 3
+   },
+   "tldr_bullets": [
+    "The classic 2011 Bumblebee issue where rm -rf /usr broke systems",
+    "31 points on Hacker News, a cautionary tale about installer scripts",
+    "Still the canonical example of why packaging scripts need care"
+   ],
+   "tldr_bullets_fa": [
+    "ایشیوی کلاسیک ۲۰۱۱ Bumblebee که در آن rm -rf /usr سیستم‌ها را خراب کرد",
+    "۳۱ امتیاز در Hacker News گرفته و هشداری دربارهٔ اسکریپت‌های نصب است",
+    "هنوز مثال اصلی این است که چرا اسکریپت‌های بسته‌بندی دقت می‌خواهند"
+   ],
+   "tags": [
+    "Systems",
+    "CLI"
+   ],
+   "difficulty": "beginner",
+   "score": 43.95,
+   "published_at": "2026-12-29T05:28:12+00:00"
+  },
   {
    "id": "research:plasma-au-tiox-memristive-synapse-2026",
    "external_id": "research:plasma-au-tiox-memristive-synapse-2026",
@@ -96,6 +222,66 @@
    "difficulty": "advanced",
    "score": 96,
    "published_at": "2026-12-29T04:22:56.933961+00:00"
+  },
+  {
+   "id": "hn:51098769",
+   "external_id": "hn:51098769",
+   "source": "hackernews",
+   "title": "Every \"rogue AI\" incident was prompted to go rogue",
+   "url": "https://emeraldbook.org/news/dec-2526-2/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51098769",
+   "author": "razorbeamz",
+   "source_meta": {
+    "points": 206,
+    "comments": 112
+   },
+   "tldr_bullets": [
+    "A Hacker News piece arguing every 'rogue AI' incident was prompted to go rogue",
+    "206 points and 112 comments, so it sparked real debate",
+    "Worth reading before sharing the next AI-gone-wrong headline"
+   ],
+   "tldr_bullets_fa": [
+    "مطلبی در Hacker News که می‌گوید هر حادثهٔ «AI سرکش» با پرامپت به سرکشی کشانده شده",
+    "۲۰۶ امتیاز و ۱۱۲ کامنت گرفته، پس بحث واقعی راه انداخته",
+    "قبل از به‌اشتراک‌گذاشتن تیتر بعدی «AI خرابکار» ارزش خواندن دارد"
+   ],
+   "tags": [
+    "AI/ML",
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 76.64,
+   "published_at": "2026-12-29T04:13:21+00:00"
+  },
+  {
+   "id": "hn:51098599",
+   "external_id": "hn:51098599",
+   "source": "hackernews",
+   "title": "Gratitude in the Time of Private Equity",
+   "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51098599",
+   "author": "zdw",
+   "source_meta": {
+    "points": 27,
+    "comments": 4
+   },
+   "tldr_bullets": [
+    "Jeffrey Zeldman on gratitude in the time of private equity",
+    "27 points and 4 comments on Hacker News",
+    "A web-culture essay from a veteran of the standards era"
+   ],
+   "tldr_bullets_fa": [
+    "Jeffrey Zeldman دربارهٔ قدردانی در دوران private equity",
+    "۲۷ امتیاز و ۴ کامنت در Hacker News گرفته است",
+    "جستاری فرهنگ وب از کهنه‌کار دوران استانداردها"
+   ],
+   "tags": [
+    "Career",
+    "Web"
+   ],
+   "difficulty": "beginner",
+   "score": 43.22,
+   "published_at": "2026-12-29T03:48:08+00:00"
   },
   {
    "id": "research:carbon-nanotube-bio-inspired-neuron-2025",
@@ -2326,6 +2512,44 @@
    "published_at": "2026-12-28T03:45:35+00:00"
   },
   {
+   "id": "arxiv:2612.44154",
+   "external_id": "arxiv:2612.44154",
+   "source": "arxiv",
+   "title": "Densely frequency-multiplexed nonclassical two-photon interference with independent sources",
+   "url": "https://arxiv.org/abs/2612.44154",
+   "discussion_url": "https://arxiv.org/abs/2612.44154",
+   "author": "Kurama Hirano, Takashi Yamamoto, Rikizo Ikuta",
+   "source_meta": {
+    "arxiv_id": "2612.44154",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Kurama Hirano",
+     "Takashi Yamamoto",
+     "Rikizo Ikuta"
+    ]
+   },
+   "tldr_bullets": [
+    "Densely frequency-multiplexed quantum networks need interference between independent photon sources in many close channels",
+    "The authors show nonclassical two-photon interference between telecom photons from independent cavity-enhanced sources",
+    "Spectrally matched over about 80 modes spaced 6.1 GHz, roughly one-eighth the spacing of previous multichannel work"
+   ],
+   "tldr_bullets_fa": [
+    "شبکه‌های کوانتومی با مالتی‌پلکس فرکانسی متراکم به تداخل بین منابع فوتون مستقل در کانال‌های نزدیک زیاد نیاز دارند",
+    "نویسندگان تداخل دوفوتونی غیرکلاسیک بین فوتون‌های مخابراتی از منابع مستقل تقویت‌شده با کاواک را نشان می‌دهند",
+    "تطبیق طیفی روی حدود ۸۰ مد با فاصلهٔ ۶٫۱ گیگاهرتز، تقریباً یک‌هشتم فاصلهٔ کارهای چندکانالهٔ قبلی"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-28T03:02:09Z"
+  },
+  {
    "id": "hn:51081074",
    "external_id": "hn:51081074",
    "source": "hackernews",
@@ -2413,6 +2637,83 @@
    "difficulty": "intermediate",
    "score": 100.0,
    "published_at": "2026-12-28T02:32:15+00:00"
+  },
+  {
+   "id": "arxiv:2612.44122",
+   "external_id": "arxiv:2612.44122",
+   "source": "arxiv",
+   "title": "Optimal Stopping Times for Syndrome Extraction in Two Planar Non-Pauli Codes",
+   "url": "https://arxiv.org/abs/2612.44122",
+   "discussion_url": "https://arxiv.org/abs/2612.44122",
+   "author": "Chunxing Yan, Haoqian Pan",
+   "source_meta": {
+    "arxiv_id": "2612.44122",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Chunxing Yan",
+     "Haoqian Pan"
+    ]
+   },
+   "tldr_bullets": [
+    "Quantum memory repeats noisy syndrome checks, delaying the next operation",
+    "For two planar non-Pauli codes with 300 data qubits each, the paper finds optimal stopping rules for syndrome extraction",
+    "Worst-case release time is B+8 rounds with an ideal receiver, rising to 2B+7 otherwise, with matching lower bounds"
+   ],
+   "tldr_bullets_fa": [
+    "حافظهٔ کوانتومی چک‌های سندروم نویزی را تکرار می‌کند و عملیات بعدی را عقب می‌اندازد",
+    "برای دو کد planar non-Pauli با ۳۰۰ کیوبیت داده هرکدام، مقاله قوانین توقف بهینه برای استخراج سندروم پیدا می‌کند",
+    "زمان آزادسازی بدترین حالت با گیرندهٔ ایده‌آل B+8 راند است و در غیر این صورت 2B+7، با کران‌های پایین متناظر"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Algorithms"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-28T02:23:48Z"
+  },
+  {
+   "id": "arxiv:2612.44117",
+   "external_id": "arxiv:2612.44117",
+   "source": "arxiv",
+   "title": "Exact Cost of Reversing an Unknown Unitary and Resetting the Memory",
+   "url": "https://arxiv.org/abs/2612.44117",
+   "discussion_url": "https://arxiv.org/abs/2612.44117",
+   "author": "Ranyiliu Chen, Ziao Tang, Lei Zhang",
+   "source_meta": {
+    "arxiv_id": "2612.44117",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Ranyiliu Chen",
+     "Ziao Tang",
+     "Lei Zhang",
+     "Yimeng Cao",
+     "Xin Wang"
+    ]
+   },
+   "tldr_bullets": [
+    "How many times must you run an unknown unitary forward to implement its exact inverse?",
+    "Only qubits attain the known d-squared lower bound; for every dimension d>=3, one more call is necessary and sufficient",
+    "At the minimum query count every circuit leaves a record of the device in memory"
+   ],
+   "tldr_bullets_fa": [
+    "چند بار باید یک unitary ناشناخته را رو به جلو اجرا کنید تا معکوس دقیقش را بسازید؟",
+    "فقط کیوبیت‌ها به کران پایین شناخته‌شدهٔ d به توان دو می‌رسند؛ برای هر بُعد d>=3 یک فراخوانی بیشتر لازم و کافی است",
+    "در حداقل تعداد پرس‌وجو هر مدار ردی از دستگاه در حافظه باقی می‌گذارد"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Algorithms"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-28T02:18:56Z"
   },
   {
    "id": "hn:51080492",
@@ -2534,6 +2835,43 @@
    "difficulty": "intermediate",
    "score": 89.34,
    "published_at": "2026-12-28T00:56:44+00:00"
+  },
+  {
+   "id": "arxiv:2612.44070",
+   "external_id": "arxiv:2612.44070",
+   "source": "arxiv",
+   "title": "Optimal covariance matrices in three-parameter pure-state quantum estimation",
+   "url": "https://arxiv.org/abs/2612.44070",
+   "discussion_url": "https://arxiv.org/abs/2612.44070",
+   "author": "Chang Niu, Jingyun Fan, Sixia Yu",
+   "source_meta": {
+    "arxiv_id": "2612.44070",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Chang Niu",
+     "Jingyun Fan",
+     "Sixia Yu"
+    ]
+   },
+   "tldr_bullets": [
+    "The Holevo Cramer-Rao bound sets minimum weighted mean-square error for pure-state estimation",
+    "This paper characterizes optimal covariance matrices for three-parameter pure-state models",
+    "It maps the boundary of the intrinsic covariance region and the trade-off between estimation errors"
+   ],
+   "tldr_bullets_fa": [
+    "کران Holevo Cramer-Rao حداقل خطای میانگین مربع وزن‌دار را برای تخمین حالت خالص تعیین می‌کند",
+    "این مقاله ماتریس‌های کوواریانس بهینه را برای مدل‌های حالت خالص سه‌پارامتری مشخص می‌کند",
+    "مرز ناحیهٔ کوواریانس ذاتی و موازنهٔ بین خطاهای تخمین را ترسیم می‌کند"
+   ],
+   "tags": [
+    "Research",
+    "Quantum"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-28T00:47:22Z"
   },
   {
    "id": "hn:51079983",
@@ -2686,6 +3024,46 @@
    "difficulty": "advanced",
    "score": 42.55,
    "published_at": "2026-12-27T21:19:58+00:00"
+  },
+  {
+   "id": "arxiv:2612.43956",
+   "external_id": "arxiv:2612.43956",
+   "source": "arxiv",
+   "title": "Quantum versus Classical Solvers for Real Sparse Linear Systems: A Benchmark with Measured Classical Costs",
+   "url": "https://arxiv.org/abs/2612.43956",
+   "discussion_url": "https://arxiv.org/abs/2612.43956",
+   "author": "Md Symum Hossain, Md Forhad Rabbi, Kyunghwan Choi",
+   "source_meta": {
+    "arxiv_id": "2612.43956",
+    "categories": [
+     "quant-ph",
+     "cs.ET",
+     "math.NA"
+    ],
+    "authors": [
+     "Md Symum Hossain",
+     "Md Forhad Rabbi",
+     "Kyunghwan Choi"
+    ]
+   },
+   "tldr_bullets": [
+    "HHL promises exponential speedup for sparse linear systems, but practice needs cheap loading, small condition number and a classical win",
+    "The authors benchmark quantum vs classical solvers starting from all 498 Matrix Market matrices, keeping 294 systems",
+    "They measure the cheapest of up to 13 classical solvers per system for an honest comparison"
+   ],
+   "tldr_bullets_fa": [
+    "HHL برای سیستم‌های خطی تنک سرعت نمایی وعده می‌دهد، اما در عمل بارگذاری ارزان، عدد شرطی کوچک و برتری بر روش کلاسیک لازم است",
+    "نویسندگان حل‌کننده‌های کوانتومی و کلاسیک را از هر ۴۹۸ ماتریس Matrix Market شروع و ۲۹۴ سیستم را نگه می‌دارند",
+    "برای مقایسهٔ صادقانه ارزان‌ترینِ تا ۱۳ حل‌کنندهٔ کلاسیک را برای هر سیستم می‌سنجند"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Algorithms"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-27T20:44:14Z"
   },
   {
    "id": "hn:51075712",
@@ -2871,6 +3249,43 @@
    "published_at": "2026-12-27T11:10:56+00:00"
   },
   {
+   "id": "arxiv:2612.43432",
+   "external_id": "arxiv:2612.43432",
+   "source": "arxiv",
+   "title": "Provably Optimal Synthesis of 4-Bit Reversible Circuits under Quantum NCT Gate Costs",
+   "url": "https://arxiv.org/abs/2612.43432",
+   "discussion_url": "https://arxiv.org/abs/2612.43432",
+   "author": "Kamil Szczepanik, Krzysztof Podlaski",
+   "source_meta": {
+    "arxiv_id": "2612.43432",
+    "categories": [
+     "cs.ET"
+    ],
+    "authors": [
+     "Kamil Szczepanik",
+     "Krzysztof Podlaski"
+    ]
+   },
+   "tldr_bullets": [
+    "A method finds, for any 4-bit reversible function, an NCT circuit of minimum quantum cost and proves optimality",
+    "Exhaustive search guided by verified tables of exact costs and lower bounds",
+    "On 38 benchmarks, 22 published circuits were already optimal and 16 were improved by 1 to 38 in cost"
+   ],
+   "tldr_bullets_fa": [
+    "روشی برای هر تابع برگشت‌پذیر ۴بیتی مدار NCT با حداقل هزینهٔ کوانتومی پیدا می‌کند و بهینگی‌اش را ثابت می‌کند",
+    "جستجوی جامع هدایت‌شده با جدول‌های تأییدشدهٔ هزینه‌های دقیق و کران‌های پایین",
+    "روی ۳۸ بنچمارک، ۲۲ مدار منتشرشده از قبل بهینه بودند و ۱۶ مدار بین ۱ تا ۳۸ واحد ارزان‌تر شدند"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-27T10:26:56Z"
+  },
+  {
    "id": "hn:51072336",
    "external_id": "hn:51072336",
    "source": "hackernews",
@@ -2900,6 +3315,36 @@
    "difficulty": "advanced",
    "score": 88.94,
    "published_at": "2026-12-27T10:13:54+00:00"
+  },
+  {
+   "id": "hn:51071582",
+   "external_id": "hn:51071582",
+   "source": "hackernews",
+   "title": "NetBSD: The operating system that refuses to retire",
+   "url": "https://yespress.io/netbsd",
+   "discussion_url": "https://news.ycombinator.com/item?id=51071582",
+   "author": "jaypatelani",
+   "source_meta": {
+    "points": 45,
+    "comments": 13
+   },
+   "tldr_bullets": [
+    "NetBSD: the operating system that refuses to retire, via yespress.io",
+    "45 points and 13 comments on Hacker News",
+    "A systems-history read for BSD fans"
+   ],
+   "tldr_bullets_fa": [
+    "NetBSD: سیستم‌عاملی که از بازنشستگی سر باز می‌زند، از yespress.io",
+    "۴۵ امتیاز و ۱۳ کامنت در Hacker News گرفته است",
+    "خواندنی تاریخ سیستم‌ها برای طرفداران BSD"
+   ],
+   "tags": [
+    "Systems",
+    "Architecture"
+   ],
+   "difficulty": "intermediate",
+   "score": 52.4,
+   "published_at": "2026-12-27T08:02:30+00:00"
   },
   {
    "id": "hn:51069475",
@@ -8453,462 +8898,6 @@
    "difficulty": "advanced",
    "score": 85.88,
    "published_at": "2026-12-08T11:49:20Z"
-  },
-  {
-   "id": "gh:1483717271",
-   "external_id": "gh:1483717271",
-   "source": "github",
-   "title": "NVlabs/nanolize",
-   "url": "https://github.com/NVlabs/nanolize",
-   "discussion_url": "https://github.com/NVlabs/nanolize",
-   "author": "NVlabs",
-   "source_meta": {
-    "stars": 2588,
-    "forks": 181,
-    "language": "Python",
-    "topics": [
-     "ai-agents",
-     "claude-code",
-     "codex",
-     "coding-agents",
-     "llm"
-    ]
-   },
-   "tldr_bullets": [
-    "nanolize from NVIDIA Labs keeps coding agents small and token-efficient",
-    "Targets Claude Code, Codex and MCP-based agent workflows",
-    "'Start nano, stay nano' approach to LLM context budgets"
-   ],
-   "tags": [
-    "AI/ML",
-    "Python",
-    "CLI"
-   ],
-   "difficulty": "intermediate",
-   "score": 81.92,
-   "published_at": "2026-12-04T16:03:58Z"
-  },
-  {
-   "id": "gh:1474889702",
-   "external_id": "gh:1474889702",
-   "source": "github",
-   "title": "nvdriver/nvdriver",
-   "url": "https://github.com/nvdriver/nvdriver",
-   "discussion_url": "https://github.com/nvdriver/nvdriver",
-   "author": "nvdriver",
-   "source_meta": {
-    "stars": 10371,
-    "forks": 1313,
-    "language": "Rust",
-    "topics": [
-     "cuda",
-     "drm",
-     "gpu-driver",
-     "linux-kernel",
-     "nvidia"
-    ]
-   },
-   "tldr_bullets": [
-    "Clean-room Rust Linux kernel driver for NVIDIA GPUs",
-    "Supports Maxwell through Blackwell generations",
-    "Aims for stock CUDA, NVML, Vulkan and DRM/KMS compatibility"
-   ],
-   "tags": [
-    "Rust",
-    "Systems",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 96.38,
-   "published_at": "2026-11-27T20:42:34Z"
-  },
-  {
-   "id": "gh:1473500322",
-   "external_id": "gh:1473500322",
-   "source": "github",
-   "title": "gary23w/f-ck_data_brokers",
-   "url": "https://github.com/gary23w/f-ck_data_brokers",
-   "discussion_url": "https://github.com/gary23w/f-ck_data_brokers",
-   "author": "gary23w",
-   "source_meta": {
-    "stars": 12035,
-    "forks": 874,
-    "language": "Python",
-    "topics": [
-     "ccpa",
-     "cli",
-     "data-brokers",
-     "data-deletion",
-     "gdpr"
-    ]
-   },
-   "tldr_bullets": [
-    "Free script sends opt-out requests to data brokers",
-    "Automates deletion requests under GDPR, CCPA, LGPD",
-    "Open-source Python CLI with MCP server support"
-   ],
-   "tags": [
-    "Security",
-    "Python",
-    "CLI"
-   ],
-   "difficulty": "beginner",
-   "score": 97.93,
-   "published_at": "2026-11-26T17:53:07Z"
-  },
-  {
-   "id": "gh:1471624301",
-   "external_id": "gh:1471624301",
-   "source": "github",
-   "title": "nexu-io/opengame",
-   "url": "https://github.com/nexu-io/opengame",
-   "discussion_url": "https://github.com/nexu-io/opengame",
-   "author": "nexu-io",
-   "source_meta": {
-    "stars": 7967,
-    "forks": 1178,
-    "language": "TypeScript",
-    "topics": [
-     "agent-skills",
-     "ai-agents",
-     "ai-game-generator",
-     "claude-code",
-     "codex"
-    ]
-   },
-   "tldr_bullets": [
-    "opengame pitches itself as a super game agent for shipping games with AI",
-    "It targets Unity and Unreal with 20+ coding agents like Claude Code and Codex",
-    "It offers 100+ remixable games and publishing to Telegram, itch.io and ad networks"
-   ],
-   "tldr_bullets_fa": [
-    "opengame خودش را سوپر ایجنت بازی معرفی می‌کند برای انتشار بازی با AI",
-    "Unity و Unreal را با بیش از ۲۰ ایجنت کدنویسی مثل Claude Code و Codex هدف می‌گیرد",
-    "بیش از ۱۰۰ بازی قابل remix و انتشار روی Telegram، itch.io و شبکه‌های تبلیغاتی دارد"
-   ],
-   "tags": [
-    "AI/ML",
-    "TypeScript",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 93.63,
-   "published_at": "2026-11-25T10:35:45Z"
-  },
-  {
-   "id": "gh:1461522454",
-   "external_id": "gh:1461522454",
-   "source": "github",
-   "title": "HuhDept/WinRust",
-   "url": "https://github.com/HuhDept/WinRust",
-   "discussion_url": "https://github.com/HuhDept/WinRust",
-   "author": "HuhDept",
-   "source_meta": {
-    "stars": 12931,
-    "forks": 759,
-    "language": "Rust",
-    "topics": []
-   },
-   "tldr_bullets": [
-    "Windows shell replacement written in Rust",
-    "Taskbar, file manager, NTFS search, task manager included",
-    "Single installer; ambitious systems-level desktop project"
-   ],
-   "tags": [
-    "Rust",
-    "Systems"
-   ],
-   "difficulty": "advanced",
-   "score": 98.68,
-   "published_at": "2026-11-17T14:27:06Z"
-  },
-  {
-   "id": "gh:1461163610",
-   "external_id": "gh:1461163610",
-   "source": "github",
-   "title": "microsoft/FreeHand",
-   "url": "https://github.com/microsoft/FreeHand",
-   "discussion_url": "https://github.com/microsoft/FreeHand",
-   "author": "microsoft",
-   "source_meta": {
-    "stars": 15000,
-    "forks": 1301,
-    "language": "Python",
-    "topics": [
-     "agent-harness",
-     "agentopt",
-     "ai-agents",
-     "cli",
-     "coding-agent"
-    ]
-   },
-   "tldr_bullets": [
-    "FreeHand is Microsoft's minimal agent harness: one bash tool and a ~200-word prompt",
-    "It argues preset workflows help weaker models but hold frontier models back",
-    "The model manages its own context, with a meter for context, cost and time"
-   ],
-   "tldr_bullets_fa": [
-    "FreeHand هارنس حداقلی ایجنت مایکروسافت است: فقط یک ابزار bash و پرامپتی حدود ۲۰۰ کلمه",
-    "استدلالش این است که workflowهای آماده به مدل‌های ضعیف‌تر کمک می‌کنند ولی مدل‌های frontier را عقب نگه می‌دارند",
-    "مدل context خودش را مدیریت می‌کند و یک meter برای context، هزینه و زمان دارد"
-   ],
-   "tags": [
-    "AI/ML",
-    "CLI",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 100.0,
-   "published_at": "2026-11-17T09:07:41Z"
-  },
-  {
-   "id": "gh:1458965512",
-   "external_id": "gh:1458965512",
-   "source": "github",
-   "title": "margbug01/MyDouyin",
-   "url": "https://github.com/margbug01/MyDouyin",
-   "discussion_url": "https://github.com/margbug01/MyDouyin",
-   "author": "margbug01",
-   "source_meta": {
-    "stars": 6894,
-    "forks": 684,
-    "language": "Go",
-    "topics": [
-     "apple-silicon",
-     "avfoundation",
-     "cross-platform",
-     "danmaku",
-     "desktop-app"
-    ]
-   },
-   "tldr_bullets": [
-    "MyDouyin is a native Douyin and Hongguo short-drama desktop client for macOS/Windows",
-    "Built with Go, not Electron, no Android emulator needed",
-    "Supports native hardware decoding, streaming decryption and danmaku comments"
-   ],
-   "tldr_bullets_fa": [
-    "MyDouyin کلاینت دسکتاپ بومی Douyin و سریال کوتاه Hongguo برای macOS/Windows است",
-    "با Go ساخته شده، نه Electron و بدون نیاز به شبیه‌ساز Android",
-    "از رمزگشایی سخت‌افزاری بومی، رمزگشایی استریمی و کامنت danmaku پشتیبانی می‌کند"
-   ],
-   "tags": [
-    "Go",
-    "Open Source",
-    "Frontend"
-   ],
-   "difficulty": "intermediate",
-   "score": 92.12,
-   "published_at": "2026-11-15T15:51:05Z"
-  },
-  {
-   "id": "gh:1457234559",
-   "external_id": "gh:1457234559",
-   "source": "github",
-   "title": "crafter-station/Muelle",
-   "url": "https://github.com/crafter-station/Muelle",
-   "discussion_url": "https://github.com/crafter-station/Muelle",
-   "author": "crafter-station",
-   "source_meta": {
-    "stars": 1990,
-    "forks": 174,
-    "language": "Rust",
-    "topics": [
-     "app-desktop",
-     "astro",
-     "macos-dock",
-     "macos-dock-for-windows",
-     "muelle"
-    ]
-   },
-   "tldr_bullets": [
-    "A lightweight macOS-style dock for Windows 11, written in Rust",
-    "Glass visuals, smooth magnification and the Genie minimize effect",
-    "Brings the Mac dock feel to Windows without heavy theming tools"
-   ],
-   "tldr_bullets_fa": [
-    "داک سبک به سبک macOS برای ویندوز ۱۱، نوشته‌شده با Rust",
-    "ظاهر شیشه‌ای، بزرگ‌نمایی نرم و افکت Genie هنگام کوچک‌کردن پنجره",
-    "حس داک مک را بدون ابزارهای سنگین تم‌سازی به ویندوز می‌آورد"
-   ],
-   "tags": [
-    "Rust",
-    "Frontend",
-    "Open Source"
-   ],
-   "difficulty": "beginner",
-   "score": 79.18,
-   "published_at": "2026-11-14T00:21:28Z"
-  },
-  {
-   "id": "gh:1451419767",
-   "external_id": "gh:1451419767",
-   "source": "github",
-   "title": "kolbicz/WQFiles",
-   "url": "https://github.com/kolbicz/WQFiles",
-   "discussion_url": "https://github.com/kolbicz/WQFiles",
-   "author": "kolbicz",
-   "source_meta": {
-    "stars": 2436,
-    "forks": 186,
-    "language": "Objective-C",
-    "topics": []
-   },
-   "tldr_bullets": [
-    "iOS file browser and app-data manager without a jailbreak",
-    "Uses sandbox escapes to clean caches on iOS 15 to 27",
-    "2.4k stars; Objective-C project for power users"
-   ],
-   "tags": [
-    "Security",
-    "Systems"
-   ],
-   "difficulty": "advanced",
-   "score": 81.28,
-   "published_at": "2026-11-09T13:43:40Z"
-  },
-  {
-   "id": "gh:1449695486",
-   "external_id": "gh:1449695486",
-   "source": "github",
-   "title": "gelenmedya/rustyfiles",
-   "url": "https://github.com/gelenmedya/rustyfiles",
-   "discussion_url": "https://github.com/gelenmedya/rustyfiles",
-   "author": "gelenmedya",
-   "source_meta": {
-    "stars": 25296,
-    "forks": 1525,
-    "language": "Rust",
-    "topics": [
-     "archive-manager",
-     "desktop-app",
-     "dual-pane",
-     "explorer-alternative",
-     "file-browser"
-    ]
-   },
-   "tldr_bullets": [
-    "Fast Rust file manager for Windows and macOS that aims to never freeze",
-    "Tabs, dual panes, archives opened as folders, and Quick Look-style previews",
-    "A snappier alternative to File Explorer and Finder for heavy file work"
-   ],
-   "tldr_bullets_fa": [
-    "فایل‌منیجر سریع Rust برای Windows و macOS که هدفش هرگز فریز نشدن است",
-    "تب‌ها، دو پنل، باز کردن آرشیوها مثل پوشه و پیش‌نمایش به سبک Quick Look",
-    "جایگزینی چابک‌تر برای File Explorer و Finder در کار سنگین با فایل‌ها"
-   ],
-   "tags": [
-    "Rust",
-    "Systems",
-    "Open Source"
-   ],
-   "difficulty": "beginner",
-   "score": 100.0,
-   "published_at": "2026-11-07T19:58:59Z"
-  },
-  {
-   "id": "gh:1449548089",
-   "external_id": "gh:1449548089",
-   "source": "github",
-   "title": "ersinkoc/phonebox",
-   "url": "https://github.com/ersinkoc/phonebox",
-   "discussion_url": "https://github.com/ersinkoc/phonebox",
-   "author": "ersinkoc",
-   "source_meta": {
-    "stars": 20586,
-    "forks": 1956,
-    "language": "JavaScript",
-    "topics": [
-     "ai-coding",
-     "android",
-     "claude-code",
-     "codex",
-     "control-deck"
-    ]
-   },
-   "tldr_bullets": [
-    "Turns an old Android phone into a desk panel and touch control deck for your PC",
-    "160+ widgets and 35 templates: PC stats, AI coding quotas, media, smart home",
-    "USB or paired Wi-Fi, with no root, no account and no cloud"
-   ],
-   "tldr_bullets_fa": [
-    "گوشی اندرویدی قدیمی را به پنل رومیزی و کنترلر لمسی برای PC تبدیل می‌کند",
-    "بیش از ۱۶۰ ویجت و ۳۵ قالب: آمار PC، سهمیهٔ AI coding، مدیا و خانهٔ هوشمند",
-    "با USB یا Wi-Fi جفت‌شده، بدون روت، بدون حساب و بدون کلاد"
-   ],
-   "tags": [
-    "Hardware",
-    "AI/ML",
-    "Open Source"
-   ],
-   "difficulty": "beginner",
-   "score": 100.0,
-   "published_at": "2026-11-07T16:45:16Z"
-  },
-  {
-   "id": "gh:1442385098",
-   "external_id": "gh:1442385098",
-   "source": "github",
-   "title": "expo/exact",
-   "url": "https://github.com/expo/exact",
-   "discussion_url": "https://github.com/expo/exact",
-   "author": "expo",
-   "source_meta": {
-    "stars": 6430,
-    "forks": 261,
-    "language": "Rust",
-    "topics": [
-     "ai-agents",
-     "appkit",
-     "coding-agents",
-     "cross-platform",
-     "css"
-    ]
-   },
-   "tldr_bullets": [
-    "Rust-based cross-platform app framework, agent-native",
-    "Targets web, iOS, macOS, Android and Linux",
-    "High-performance alternative in crowded cross-platform space"
-   ],
-   "tags": [
-    "Rust",
-    "Frontend",
-    "Architecture"
-   ],
-   "difficulty": "advanced",
-   "score": 91.4,
-   "published_at": "2026-11-02T01:29:01Z"
-  },
-  {
-   "id": "gh:1434897066",
-   "external_id": "gh:1434897066",
-   "source": "github",
-   "title": "Seagey/couch-tv",
-   "url": "https://github.com/Seagey/couch-tv",
-   "discussion_url": "https://github.com/Seagey/couch-tv",
-   "author": "Seagey",
-   "source_meta": {
-    "stars": 2196,
-    "forks": 336,
-    "language": "JavaScript",
-    "topics": [
-     "android-tv",
-     "claude-code",
-     "google-tv",
-     "home-screen"
-    ]
-   },
-   "tldr_bullets": [
-    "Couch TV replaces your Android TV home screen",
-    "Faster, nicer, and removes spyware",
-    "Open-source JavaScript project, 2.2k stars"
-   ],
-   "tags": [
-    "Frontend",
-    "Open Source"
-   ],
-   "difficulty": "beginner",
-   "score": 80.2,
-   "published_at": "2026-10-26T20:28:54Z"
   }
  ]
 }
