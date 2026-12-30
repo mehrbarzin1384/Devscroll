@@ -1,6 +1,132 @@
 {
- "generated_at": "2026-12-30T14:25:00+00:00",
+ "generated_at": "2026-12-30T16:24:00+00:00",
  "items": [
+  {
+   "author": "Michigan Medicine / Paradromics (2026)",
+   "difficulty": "intermediate",
+   "discussion_url": null,
+   "external_id": "research:connexus-bci-speech-2026",
+   "id": "research:connexus-bci-speech-2026",
+   "published_at": "2026-12-30T16:27:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "brain-computer interface research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Connexus BCI turns imagined words into speech for a Michigan woman (2026)",
+   "tldr_bullets": [
+    "A woman losing speech to a motor neuron disease communicates by imagining words, decoded in real time by the Connexus implant",
+    "421 microelectrodes read individual motor neurons; signals pass via a chest transceiver to an external receiver",
+    "First long-term Connexus user in a national trial — a fully implantable, wireless BCI under FDA investigational exemption"
+   ],
+   "tldr_bullets_fa": [
+    "زنی که به‌خاطر بیماری نورون حرکتی گفتارش را از دست می‌دهد، با تصور کلمه‌ها ارتباط برقرار می‌کند و ایمپلنت Connexus آن‌ها را لحظه‌ای رمزگشایی می‌کند",
+    "۴۲۱ میکروالکترود نورون‌های حرکتی منفرد را می‌خوانند؛ سیگنال از فرستندهٔ سینه به گیرندهٔ بیرونی می‌رسد",
+    "نخستین کاربر بلندمدت Connexus در یک کارآزمایی ملی — BCI کاملاً کاشتنی و بی‌سیم با مجوز پژوهشی FDA"
+   ],
+   "url": "https://www.michiganmedicine.org/health-lab/new-brain-implant-helps-michigan-woman-communicate-converting-thoughts-speech"
+  },
+  {
+   "author": "IEEE Trans. Biomedical Circuits and Systems (2017)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:hybrid-cmos-memristor-synapse-2017",
+   "id": "research:hybrid-cmos-memristor-synapse-2017",
+   "published_at": "2026-12-30T16:26:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "A hybrid CMOS-memristor neuromorphic synapse (2017)",
+   "tldr_bullets": [
+    "A nanoscale CMOS-memristor circuit mimicking key learning properties of biological synapses",
+    "Memristance shifts with pre/post spike timing, giving spike-timing-dependent plasticity (STDP), including higher-order interactions",
+    "About 600 µm² in a 0.35 µm process — ten times smaller than prior CMOS designs — ready for crossbar arrays with silicon neurons"
+   ],
+   "tldr_bullets_fa": [
+    "مدار نانومقیاس CMOS-ممریستور که ویژگی‌های کلیدی یادگیری سیناپس‌های زیستی را تقلید می‌کند",
+    "ممریستانس با زمان‌بندی اسپایک‌های قبل و بعد تغییر می‌کند و پلاستیسیتهٔ وابسته به زمان اسپایک (STDP) می‌دهد، از جمله برهم‌کنش‌های مرتبهٔ بالاتر",
+    "حدود ۶۰۰ میکرومتر مربع در فرایند ۰٫۳۵ میکرومتر — ده برابر کوچک‌تر از طرح‌های CMOS قبلی — آماده برای آرایه‌های کراس‌بار با نورون‌های سیلیکونی"
+   ],
+   "url": "https://portfolio.jcu.edu.au/publications/JCU157564"
+  },
+  {
+   "author": "Klawson et al., arXiv:2607.25062 (2026)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:broadband-photonic-trapped-ion-2026",
+   "id": "research:broadband-photonic-trapped-ion-2026",
+   "published_at": "2026-12-30T16:25:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "quantum hardware research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Quantum"
+   ],
+   "title": "Broadband photonic chip addresses individual trapped ions (2026)",
+   "tldr_bullets": [
+    "A photonic integrated circuit combines a planar waveguide lens with a two-photon-polymerized micromirror, made at wafer scale",
+    "It addresses three individual ions across 405–880 nm with -27 dB average crosstalk at 5 µm pitch",
+    "Calcium and barium ions trapped above the chip, with individual repumping shown — monolithic optics for trapped-ion quantum hardware"
+   ],
+   "tldr_bullets_fa": [
+    "مدار مجتمع فوتونیکی، عدسی موجبر تخت را با میکروآینهٔ چاپ‌شده با پلیمریزاسیون دوفوتونی ترکیب می‌کند، در مقیاس ویفر",
+    "سه یون منفرد را در بازهٔ ۴۰۵ تا ۸۸۰ نانومتر با هم‌شنوایی میانگین ‎-27 dB‎ در گام ۵ میکرومتر خطاب می‌کند",
+    "یون‌های کلسیم و باریم بالای تراشه به دام افتادند و بازپمپاژ منفرد نشان داده شد — اپتیک یکپارچه برای سخت‌افزار کوانتومی یون به‌دام‌افتاده"
+   ],
+   "url": "https://arxiv.org/abs/2607.25062v1"
+  },
+  {
+   "id": "hn:51119282",
+   "external_id": "hn:51119282",
+   "source": "hackernews",
+   "title": "Debunking the cats vs. snakes response time myth",
+   "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51119282",
+   "author": "pombo",
+   "source_meta": {
+    "points": 38,
+    "comments": 25
+   },
+   "tldr_bullets": [
+    "Debunking the cats vs. snakes response-time myth",
+    "38 points on Hacker News, 25 comments",
+    "A closer look at those viral reaction-speed comparisons"
+   ],
+   "tldr_bullets_fa": [
+    "رد افسانهٔ زمان واکنش گربه در برابر مار",
+    "با ۳۸ امتیاز در Hacker News و ۲۵ نظر",
+    "نگاهی دقیق‌تر به آن مقایسه‌های وایرال سرعت واکنش"
+   ],
+   "tags": [
+    "Research",
+    "Neuroscience"
+   ],
+   "difficulty": "beginner",
+   "score": 52.69,
+   "published_at": "2026-12-30T14:28:52+00:00"
+  },
   {
    "author": "MIT News / Nature Nanotechnology (2020)",
    "difficulty": "intermediate",
@@ -96,6 +222,66 @@
     "یک تلهٔ کامل در ۱۴ ساعت چاپ می‌شود — یا فقط الکترودها در ۳۰ دقیقه — راهی برای تله‌های زیاد روی یک تراشه"
    ],
    "url": "https://www.nanotechnologyworld.org/post/3d-printed-ion-trap-for-quantum-computing"
+  },
+  {
+   "id": "hn:51119124",
+   "external_id": "hn:51119124",
+   "source": "hackernews",
+   "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+   "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51119124",
+   "author": "cainxinth",
+   "source_meta": {
+    "points": 54,
+    "comments": 38
+   },
+   "tldr_bullets": [
+    "'I'd like to speak to a human' — soon a right in California",
+    "Washington Post, 54 points on Hacker News",
+    "Customers would gain a legal right to reach a person, not just a bot"
+   ],
+   "tldr_bullets_fa": [
+    "«می‌خواهم با یک انسان صحبت کنم» — به‌زودی یک حق در کالیفرنیا",
+    "واشنگتن‌پست، با ۵۴ امتیاز در Hacker News",
+    "مشتری‌ها حق قانونی رسیدن به یک انسان را پیدا می‌کنند، نه فقط یک بات"
+   ],
+   "tags": [
+    "AI/ML",
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 57.98,
+   "published_at": "2026-12-30T14:15:09+00:00"
+  },
+  {
+   "id": "hn:51118740",
+   "external_id": "hn:51118740",
+   "source": "hackernews",
+   "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+   "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+   "discussion_url": "https://news.ycombinator.com/item?id=51118740",
+   "author": "ryan-c",
+   "source_meta": {
+    "points": 70,
+    "comments": 24
+   },
+   "tldr_bullets": [
+    "Fingerprinting the terminally online via TERM=xterm-256color [video]",
+    "CCC talk, 70 points on Hacker News",
+    "How terminal settings can leak a fingerprint of your setup"
+   ],
+   "tldr_bullets_fa": [
+    "شناسایی کاربران همیشه‌آنلاین از راه TERM=xterm-256color [ویدیو]",
+    "سخنرانی CCC با ۷۰ امتیاز در Hacker News",
+    "تنظیمات ترمینال چطور می‌تواند اثر انگشتی از پیکربندی شما لو بدهد"
+   ],
+   "tags": [
+    "Security",
+    "CLI"
+   ],
+   "difficulty": "advanced",
+   "score": 59.32,
+   "published_at": "2026-12-30T13:37:33+00:00"
   },
   {
    "author": "Intel Labs, Hala Point (2024)",
@@ -2484,6 +2670,37 @@
    "published_at": "2026-12-29T15:16:26+00:00"
   },
   {
+   "id": "hn:51104448",
+   "external_id": "hn:51104448",
+   "source": "hackernews",
+   "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+   "url": "https://github.com/xorvoid/sectorc",
+   "discussion_url": "https://news.ycombinator.com/item?id=51104448",
+   "author": "gidellav",
+   "source_meta": {
+    "points": 37,
+    "comments": 3
+   },
+   "tldr_bullets": [
+    "SectorC: a C compiler that fits in a 512-byte boot sector",
+    "37 points on Hacker News",
+    "An entire compiler squeezed into the space of a boot sector"
+   ],
+   "tldr_bullets_fa": [
+    "SectorC: کامپایلر C که در سکتور بوت ۵۱۲ بایتی جا می‌شود",
+    "با ۳۷ امتیاز در Hacker News",
+    "یک کامپایلر کامل فشرده‌شده در فضای یک سکتور بوت"
+   ],
+   "tags": [
+    "Systems",
+    "Algorithms",
+    "Open Source"
+   ],
+   "difficulty": "advanced",
+   "score": 45.89,
+   "published_at": "2026-12-29T14:48:19+00:00"
+  },
+  {
    "id": "hn:51104266",
    "external_id": "hn:51104266",
    "source": "hackernews",
@@ -4658,6 +4875,37 @@
    "difficulty": "intermediate",
    "score": 46.24,
    "published_at": "2026-12-29T00:18:46+00:00"
+  },
+  {
+   "id": "hn:51096515",
+   "external_id": "hn:51096515",
+   "source": "hackernews",
+   "title": "Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp",
+   "url": "https://github.com/jjba23/anansi",
+   "discussion_url": "https://news.ycombinator.com/item?id=51096515",
+   "author": "jjba23",
+   "source_meta": {
+    "points": 57,
+    "comments": 8
+   },
+   "tldr_bullets": [
+    "Anansi: an infinitely extensible, hackable Lisp web browser",
+    "Keyboard+mouse driven, 57 points on Hacker News",
+    "A browser you reshape from inside with Lisp"
+   ],
+   "tldr_bullets_fa": [
+    "Anansi: مرورگر وب Lisp بی‌نهایت توسعه‌پذیر و هک‌پذیر",
+    "با کیبورد و موس، با ۵۷ امتیاز در Hacker News",
+    "مرورگری که از درون، با Lisp، به شکل دلخواه‌تان درمی‌آید"
+   ],
+   "tags": [
+    "Web",
+    "Open Source",
+    "Frontend"
+   ],
+   "difficulty": "advanced",
+   "score": 53.48,
+   "published_at": "2026-12-28T23:45:55+00:00"
   },
   {
    "id": "hn:51096046",
@@ -7943,6 +8191,36 @@
    "published_at": "2026-12-27T20:44:14Z"
   },
   {
+   "id": "hn:51077779",
+   "external_id": "hn:51077779",
+   "source": "hackernews",
+   "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+   "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51077779",
+   "author": "bookofjoe",
+   "source_meta": {
+    "points": 80,
+    "comments": 45
+   },
+   "tldr_bullets": [
+    "A rare portrait of the NYT newsroom the night the Titanic sank",
+    "Interactive piece on 1912 coverage, 80 points on Hacker News",
+    "How the paper reported the disaster as news trickled in that night"
+   ],
+   "tldr_bullets_fa": [
+    "تصویری نادر از تحریریهٔ نیویورک‌تایمز در شب غرق‌شدن تایتانیک",
+    "اثر تعاملی دربارهٔ پوشش خبری ۱۹۱۲، با ۸۰ امتیاز در Hacker News",
+    "روزنامه چطور فاجعه را همان شب، با رسیدن تدریجی خبرها، گزارش کرد"
+   ],
+   "tags": [
+    "Career",
+    "Web"
+   ],
+   "difficulty": "beginner",
+   "score": 62.92,
+   "published_at": "2026-12-27T20:21:44+00:00"
+  },
+  {
    "id": "hn:51076195",
    "external_id": "hn:51076195",
    "source": "hackernews",
@@ -9235,303 +9513,6 @@
     "موزاییک سنگی در مدرسه‌ای پیدا شد که ارسطو به اسکندر درس می‌داد",
     "کشف در محوطه‌ی مدرسه‌ی Mieza در یونان",
     "۸۴ امتیاز در Hacker News"
-   ]
-  },
-  {
-   "id": "arxiv:2612.42547",
-   "external_id": "arxiv:2612.42547",
-   "source": "arxiv",
-   "title": "The Grand Challenge of NeuroAI: Human Understanding of the Brain, the Mind, and Thinking Machines",
-   "url": "https://arxiv.org/abs/2612.42547",
-   "discussion_url": "https://arxiv.org/abs/2612.42547",
-   "author": "Gabriel A. Silva",
-   "source_meta": {
-    "arxiv_id": "2612.42547",
-    "categories": [
-     "cs.AI",
-     "q-bio.NC"
-    ],
-    "authors": [
-     "Gabriel A. Silva"
-    ]
-   },
-   "tldr_bullets": [
-    "NeuroAI is bidirectional: brain principles inform AI design, and neural networks serve as testable models of brain function",
-    "The thesis: NeuroAI should advance human understanding of the brain, mind and thinking machines",
-    "A grand-challenge framing from Gabriel A. Silva bridging neuroscience and AI"
-   ],
-   "tldr_bullets_fa": [
-    "NeuroAI دوطرفه است: اصول مغز طراحی AI را شکل می‌دهد و شبکه‌های عصبی مدل‌های آزمون‌پذیر عملکرد مغز می‌شوند",
-    "تز مقاله: NeuroAI باید فهم انسان از مغز، ذهن و ماشین‌های متفکر را جلو ببرد",
-    "چارچوب‌بندی یک چالش بزرگ از Gabriel A. Silva که علوم اعصاب و AI را پل می‌زند"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "AI/ML"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-26T05:41:02Z"
-  },
-  {
-   "id": "hn:51057482",
-   "external_id": "hn:51057482",
-   "source": "hackernews",
-   "title": "Goodbye, Indie Hacking",
-   "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51057482",
-   "author": "bjhess",
-   "source_meta": {
-    "points": 31,
-    "comments": 10
-   },
-   "tldr_bullets": [
-    "'Goodbye, Indie Hacking' — an era ends for a solo builder",
-    "Reflections on leaving the indie-hacker path",
-    "31 points on Hacker News"
-   ],
-   "tags": [
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 47.47,
-   "published_at": "2026-12-26T04:40:48+00:00",
-   "tldr_bullets_fa": [
-    "«خداحافظ Indie Hacking»؛ پایان یک دوره برای یک سازنده‌ی تنها",
-    "تأملاتی درباره‌ی ترک مسیر ایندی‌هکر",
-    "۳۱ امتیاز در Hacker News"
-   ]
-  },
-  {
-   "id": "hn:51056536",
-   "external_id": "hn:51056536",
-   "source": "hackernews",
-   "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
-   "url": "https://mindstalk.net/vinge/vinge-sing.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51056536",
-   "author": "thelastgallon",
-   "source_meta": {
-    "points": 26,
-    "comments": 4
-   },
-   "tldr_bullets": [
-    "Vernor Vinge's classic 1993 essay on the technological singularity",
-    "The paper that popularised the singularity concept",
-    "A reread that keeps resurfacing on Hacker News"
-   ],
-   "tags": [
-    "AI/ML",
-    "Research"
-   ],
-   "difficulty": "intermediate",
-   "score": 42.81,
-   "published_at": "2026-12-26T02:23:44+00:00",
-   "tldr_bullets_fa": [
-    "مقاله‌ی کلاسیک Vernor Vinge در ۱۹۹۳ درباره‌ی تکینگی فناوری",
-    "مقاله‌ای که مفهوم تکینگی را معروف کرد",
-    "بازخوانی‌ای که مدام در Hacker News برمی‌گردد"
-   ]
-  },
-  {
-   "id": "arxiv:2612.42466",
-   "external_id": "arxiv:2612.42466",
-   "source": "arxiv",
-   "title": "From Requirements to Evidence: A Vision for Traceability and Provenance in Quantum Software",
-   "url": "https://arxiv.org/abs/2612.42466",
-   "discussion_url": "https://arxiv.org/abs/2612.42466",
-   "author": "Jialong Li, Shaukat Ali, Paolo Arcaini",
-   "source_meta": {
-    "arxiv_id": "2612.42466",
-    "categories": [
-     "cs.SE",
-     "cs.ET"
-    ],
-    "authors": [
-     "Jialong Li",
-     "Shaukat Ali",
-     "Paolo Arcaini",
-     "Muneera Bano",
-     "Daniela Damian",
-     "Jose Garcia-Alonso"
-    ]
-   },
-   "tldr_bullets": [
-    "Traceability and provenance show how software artifacts are produced and connected, aiding diagnosis and compliance",
-    "Quantum software needs them too, but its lifecycle crosses disciplines and many tools",
-    "The paper lays out a vision for traceability and provenance from requirements to evidence in quantum software"
-   ],
-   "tldr_bullets_fa": [
-    "ردیابی‌پذیری و provenance نشان می‌دهند آرتیفکت‌های نرم‌افزاری چطور ساخته و وصل شده‌اند و به عیب‌یابی و انطباق کمک می‌کنند",
-    "نرم‌افزار کوانتومی هم به آن‌ها نیاز دارد، اما چرخهٔ عمرش از رشته‌ها و ابزارهای زیادی می‌گذرد",
-    "مقاله چشم‌اندازی برای ردیابی‌پذیری و provenance از نیازمندی تا شواهد در نرم‌افزار کوانتومی ترسیم می‌کند"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Architecture"
-   ],
-   "difficulty": "intermediate",
-   "score": 62.0,
-   "published_at": "2026-12-26T01:40:01Z"
-  },
-  {
-   "id": "gh:1511970976",
-   "external_id": "gh:1511970976",
-   "source": "github",
-   "title": "everettjf/PocketNT",
-   "url": "https://github.com/everettjf/PocketNT",
-   "discussion_url": "https://github.com/everettjf/PocketNT",
-   "author": "everettjf",
-   "source_meta": {
-    "stars": 1621,
-    "forks": 116,
-    "language": "C++",
-    "topics": [
-     "android",
-     "arm64",
-     "compatibility-layer",
-     "direct3d",
-     "emulation"
-    ]
-   },
-   "tldr_bullets": [
-    "PocketNT runs Windows programs on Android without a VM",
-    "ARM64 natively; x64/x86 via Windows' own translator",
-    "A user-mode NT kernel, in C++"
-   ],
-   "tldr_bullets_fa": [
-    "PocketNT برنامه‌های ویندوز را بدون VM روی Android اجرا می‌کند",
-    "ARM64 به‌صورت native؛ x64/x86 با مترجم خود ویندوز",
-    "یک کرنل NT در user-mode، با C++"
-   ],
-   "tags": [
-    "Systems",
-    "Hardware",
-    "Architecture"
-   ],
-   "difficulty": "advanced",
-   "score": 77.04,
-   "published_at": "2026-12-26T01:02:34Z"
-  },
-  {
-   "id": "hn:51055742",
-   "external_id": "hn:51055742",
-   "source": "hackernews",
-   "title": "Thin NbP wires outperform copper in computer chips",
-   "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51055742",
-   "author": "rbanffy",
-   "source_meta": {
-    "points": 45,
-    "comments": 28
-   },
-   "tldr_bullets": [
-    "Thin niobium phosphide (NbP) wires outperform copper in chips",
-    "A materials result that could ease interconnect bottlenecks",
-    "45 points and 28 comments on Hacker News"
-   ],
-   "tags": [
-    "Hardware",
-    "Research"
-   ],
-   "difficulty": "intermediate",
-   "score": 54.93,
-   "published_at": "2026-12-26T00:39:14+00:00",
-   "tldr_bullets_fa": [
-    "سیم‌های باریک فسفید نیوبیوم (NbP) از مس در چیپ‌ها بهترند",
-    "نتیجه‌ای در علم مواد که می‌تواند گلوگاه اتصالات داخلی را کم کند",
-    "۴۵ امتیاز و ۲۸ دیدگاه در Hacker News"
-   ]
-  },
-  {
-   "id": "hn:51055724",
-   "external_id": "hn:51055724",
-   "source": "hackernews",
-   "title": "Dolphin Progress Release 2612",
-   "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51055724",
-   "author": "exploraz",
-   "source_meta": {
-    "points": 87,
-    "comments": 18
-   },
-   "tldr_bullets": [
-    "Dolphin emulator's December 2026 progress release",
-    "Latest improvements to the GameCube/Wii emulator",
-    "87 points on Hacker News"
-   ],
-   "tags": [
-    "Systems",
-    "Open Source"
-   ],
-   "difficulty": "beginner",
-   "score": 60.79,
-   "published_at": "2026-12-26T00:37:41+00:00",
-   "tldr_bullets_fa": [
-    "انتشار پیشرفت دسامبر ۲۰۲۶ شبیه‌ساز Dolphin",
-    "آخرین بهبودهای شبیه‌ساز GameCube و Wii",
-    "۸۷ امتیاز در Hacker News"
-   ]
-  },
-  {
-   "id": "hn:51055663",
-   "external_id": "hn:51055663",
-   "source": "hackernews",
-   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-   "discussion_url": "https://news.ycombinator.com/item?id=51055663",
-   "author": "geox",
-   "source_meta": {
-    "points": 112,
-    "comments": 8
-   },
-   "tldr_bullets": [
-    "Pill to remove radioactive metals tolerated in first trial",
-    "First human trial shows good tolerability",
-    "112 points on Hacker News"
-   ],
-   "tags": [
-    "Research"
-   ],
-   "difficulty": "intermediate",
-   "score": 61.01,
-   "published_at": "2026-12-26T00:31:37+00:00",
-   "tldr_bullets_fa": [
-    "قرص حذف فلزات رادیواکتیو در اولین آزمایش انسانی خوب تحمل شد",
-    "اولین آزمایش روی انسان تحمل‌پذیری خوبی نشان داد",
-    "۱۱۲ امتیاز در Hacker News"
-   ]
-  },
-  {
-   "id": "hn:51055548",
-   "external_id": "hn:51055548",
-   "source": "hackernews",
-   "title": "Hardening Neural Networks for Space",
-   "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51055548",
-   "author": "gmays",
-   "source_meta": {
-    "points": 27,
-    "comments": 2
-   },
-   "tldr_bullets": [
-    "Berkeley AI Research on hardening neural networks for space",
-    "Making models robust to radiation and harsh space conditions",
-    "27 points on Hacker News"
-   ],
-   "tags": [
-    "AI/ML",
-    "Hardware",
-    "Research"
-   ],
-   "difficulty": "advanced",
-   "score": 41.44,
-   "published_at": "2026-12-26T00:19:57+00:00",
-   "tldr_bullets_fa": [
-    "پژوهش Berkeley AI درباره‌ی مقاوم‌سازی شبکه‌های عصبی برای فضا",
-    "مقاوم کردن مدل‌ها در برابر تشعشع و شرایط سخت فضا",
-    "۲۷ امتیاز در Hacker News"
    ]
   }
  ]
