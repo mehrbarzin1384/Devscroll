@@ -1,6 +1,101 @@
 {
- "generated_at": "2026-12-30T08:25:00+00:00",
+ "generated_at": "2026-12-30T10:26:00+00:00",
  "items": [
+  {
+   "author": "Cortical Labs, Melbourne (2025)",
+   "difficulty": "intermediate",
+   "discussion_url": null,
+   "external_id": "research:cortical-labs-cl1-2025",
+   "id": "research:cortical-labs-cl1-2025",
+   "published_at": "2026-12-30T10:30:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "CL1: the first commercial computer made of living human neurons (2025)",
+   "tldr_bullets": [
+    "Cortical Labs' CL1 grows ~800,000 human neurons on a silicon electrode chip — code deployable directly to living cells",
+    "Life-support keeps cultures alive up to 6 months; launched March 2025 at ~$35,000 per unit, cloud access also offered",
+    "Built on DishBrain research where cultured neurons learned to play Pong; early 2026 units even played Doom at beginner level"
+   ],
+   "tldr_bullets_fa": [
+    "CL1 شرکت Cortical Labs حدود ۸۰۰ هزار نورون انسان را روی تراشهٔ الکترودی سیلیکونی رشد می‌دهد — کد مستقیم روی سلول‌های زنده اجرا می‌شود",
+    "سیستم پشتیبانی حیات، کشت‌ها را تا ۶ ماه زنده نگه می‌دارد؛ عرضه در مارس ۲۰۲۵ با قیمت حدود ۳۵ هزار دلار و دسترسی ابری",
+    "بر پایهٔ پژوهش DishBrain که در آن نورون‌های کشت‌شده Pong یاد گرفتند؛ واحدهای اوایل ۲۰۲۶ حتی Doom در سطح مبتدی بازی کردند"
+   ],
+   "url": "https://organoidprogramming.com/blog/cortical-labs-cl1-explained/"
+  },
+  {
+   "author": "Google Quantum AI, Nature (2024)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:google-willow-2024",
+   "id": "research:google-willow-2024",
+   "published_at": "2026-12-30T10:31:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Quantum",
+    "Hardware"
+   ],
+   "title": "Google Willow: quantum error correction below threshold at last (2024)",
+   "tldr_bullets": [
+    "105-qubit superconducting chip: enlarging the surface code from distance 3 to 5 to 7 cut logical errors ~2.14x each step",
+    "Distance-7 logical qubit lived ~291 microseconds, outliving its best physical qubit — beyond break-even",
+    "A 30-year goal since Shor's 1995 codes; Willow also ran a benchmark in under 5 minutes vs an estimated 10 septillion years classically"
+   ],
+   "tldr_bullets_fa": [
+    "تراشهٔ ابررسانای ۱۰۵ کیوبیتی: بزرگ‌کردن کد سطحی از فاصلهٔ ۳ به ۵ به ۷، خطای منطقی را هر بار حدود ۲٫۱۴ برابر کم کرد",
+    "کیوبیت منطقی فاصلهٔ ۷ حدود ۲۹۱ میکروثانیه زنده ماند، بیشتر از بهترین کیوبیت فیزیکی‌اش — فراتر از نقطهٔ سربه‌سر",
+    "هدفی ۳۰ ساله از کدهای Shor در ۱۹۹۵؛ Willow بنچمارکی را هم در کمتر از ۵ دقیقه اجرا کرد در برابر برآورد ۱۰ سپتیلیون سال کلاسیک"
+   ],
+   "url": "https://glorvixs.com/google-willow-chip-explained/"
+  },
+  {
+   "author": "Modha et al., IBM Research, Science (2023)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:ibm-northpole-2023",
+   "id": "research:ibm-northpole-2023",
+   "published_at": "2026-12-30T10:26:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware"
+   ],
+   "title": "IBM NorthPole: brain-inspired chip 25x more energy-efficient than a GPU (2023)",
+   "tldr_bullets": [
+    "All memory lives on-chip, intertwined with compute — no off-chip memory bottleneck, like the brain",
+    "On ResNet-50 it beat a comparable 12nm GPU by 25x in energy efficiency and 22x in latency",
+    "256 cores, 22 billion transistors, low-precision 2/4/8-bit inference; fans are enough for cooling"
+   ],
+   "tldr_bullets_fa": [
+    "همهٔ حافظه روی خود تراشه و درهم‌تنیده با محاسبه است — بدون گلوگاه حافظهٔ بیرونی، مثل مغز",
+    "در ResNet-50 از GPU هم‌ردهٔ ۱۲ نانومتری ۲۵ برابر بهره‌وری انرژی و ۲۲ برابر تأخیر کمتر داشت",
+    "۲۵۶ هسته و ۲۲ میلیارد ترانزیستور با استنتاج کم‌دقت ۲/۴/۸ بیتی؛ فن برای خنک‌کاری کافی است"
+   ],
+   "url": "https://spectrum.ieee.org/neuromorphic-computing-ibm-northpole"
+  },
   {
    "author": "Brosler et al., UCSF / UC Berkeley, Nature Neuroscience (2026)",
    "difficulty": "intermediate",
@@ -64,6 +159,67 @@
     "تصمیم‌های یادگیری تقویتی تقریباً با نرم‌افزار برابر بود: فقط ۱٫۵٪ افت در CartPole و ۲٪ در Pendulum، با ۱٫۳۹ TOPS/W"
    ],
    "url": "https://www.optica.org/about/newsroom/news_releases/2026/photonic_chips_advance_real-time_learning_in_spiking_neural_systems/"
+  },
+  {
+   "id": "hn:51115843",
+   "external_id": "hn:51115843",
+   "source": "hackernews",
+   "title": "A fast, formally verified, and trustworthy Wasm compiler",
+   "url": "https://arxiv.org/abs/2612.42643",
+   "discussion_url": "https://news.ycombinator.com/item?id=51115843",
+   "author": "matt_d",
+   "source_meta": {
+    "points": 53,
+    "comments": 12
+   },
+   "tldr_bullets": [
+    "A fast, formally verified and trustworthy Wasm compiler",
+    "arXiv paper via Hacker News, 53 points, 12 comments",
+    "Formal verification meets WebAssembly compilation speed"
+   ],
+   "tldr_bullets_fa": [
+    "یک کامپایلر Wasm سریع، رسماً راستی‌آزمایی‌شده و قابل اعتماد",
+    "مقالهٔ arXiv از Hacker News، با ۵۳ امتیاز و ۱۲ نظر",
+    "راستی‌آزمایی رسمی در کنار سرعت کامپایل WebAssembly"
+   ],
+   "tags": [
+    "Research",
+    "Systems",
+    "Algorithms"
+   ],
+   "difficulty": "advanced",
+   "score": 53.95,
+   "published_at": "2026-12-30T07:55:12+00:00"
+  },
+  {
+   "id": "hn:51115743",
+   "external_id": "hn:51115743",
+   "source": "hackernews",
+   "title": "Surging electricity investment is transforming life in the global south",
+   "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+   "discussion_url": "https://news.ycombinator.com/item?id=51115743",
+   "author": "andsoitis",
+   "source_meta": {
+    "points": 70,
+    "comments": 67
+   },
+   "tldr_bullets": [
+    "Surging electricity investment is transforming life in the global south",
+    "Economist piece via Hacker News, 70 points, 67 comments",
+    "Cheap power buildout is reshaping daily life and industry"
+   ],
+   "tldr_bullets_fa": [
+    "سرمایه‌گذاری فزاینده در برق، زندگی در جنوب جهانی را دگرگون می‌کند",
+    "مطلب Economist از Hacker News، با ۷۰ امتیاز و ۶۷ نظر",
+    "گسترش برق ارزان، زندگی روزمره و صنعت را بازشکل می‌دهد"
+   ],
+   "tags": [
+    "Hardware",
+    "Research"
+   ],
+   "difficulty": "beginner",
+   "score": 62.79,
+   "published_at": "2026-12-30T07:44:12+00:00"
   },
   {
    "id": "hn:51115249",
@@ -190,6 +346,35 @@
     "۶۲ واژه در دقیقه، ۳٫۴ برابر رکورد قبلی و نزدیک به مکالمهٔ طبیعی حدود ۱۶۰"
    ],
    "url": "https://med.stanford.edu/news/all-news/2023/08/brain-implant-speech-als.html"
+  },
+  {
+   "id": "hn:51114644",
+   "external_id": "hn:51114644",
+   "source": "hackernews",
+   "title": "Beating Super Mario Bros. In Under 1 Minute",
+   "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51114644",
+   "author": "33a",
+   "source_meta": {
+    "points": 43,
+    "comments": 11
+   },
+   "tldr_bullets": [
+    "Beating Super Mario Bros. in under 1 minute",
+    "Finding code execution in World 1-2 of Super Mario Bros.",
+    "43 points, 11 comments — a wild speedrun exploit write-up"
+   ],
+   "tldr_bullets_fa": [
+    "تمام‌کردن Super Mario Bros. در کمتر از یک دقیقه",
+    "پیدا کردن اجرای کد در World 1-2 بازی Super Mario Bros.",
+    "۴۳ امتیاز و ۱۱ نظر — گزارش یک اکسپلویت عجیب اسپیدران"
+   ],
+   "tags": [
+    "Algorithms"
+   ],
+   "difficulty": "intermediate",
+   "score": 51.36,
+   "published_at": "2026-12-30T05:06:33+00:00"
   },
   {
    "id": "hn:51114459",
@@ -5402,6 +5587,36 @@
    "published_at": "2026-12-28T17:45:33Z"
   },
   {
+   "id": "hn:51091116",
+   "external_id": "hn:51091116",
+   "source": "hackernews",
+   "title": "The Usefulness of Useless Knowledge",
+   "url": "https://www.ias.edu/ideas/usefulness-useless-knowledge",
+   "discussion_url": "https://news.ycombinator.com/item?id=51091116",
+   "author": "ferryth",
+   "source_meta": {
+    "points": 41,
+    "comments": 5
+   },
+   "tldr_bullets": [
+    "The Usefulness of Useless Knowledge",
+    "Classic IAS essay, 41 points on Hacker News",
+    "Why curiosity-driven research pays off in the long run"
+   ],
+   "tldr_bullets_fa": [
+    "سودمندی دانش بی‌فایده",
+    "جستار کلاسیک IAS با ۴۱ امتیاز در Hacker News",
+    "چرا پژوهش کنجکاوی‌محور در بلندمدت نتیجه می‌دهد"
+   ],
+   "tags": [
+    "Research",
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 48.43,
+   "published_at": "2026-12-28T17:44:53+00:00"
+  },
+  {
    "id": "research:transistor-salty-synapse-2026",
    "external_id": "research:transistor-salty-synapse-2026",
    "source": "arxiv",
@@ -9318,214 +9533,6 @@
     "Roughly Here موقعیت شما را فقط از تأخیر شبکه پیدا می‌کند",
     "مکان‌یابی با latency، بدون نیاز به GPS",
     "۷۴ امتیاز در Hacker News"
-   ]
-  },
-  {
-   "id": "hn:51053701",
-   "external_id": "hn:51053701",
-   "source": "hackernews",
-   "title": "Recreation of the EIM-1 wedding alignment incident",
-   "url": "https://heartofthelake.art/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51053701",
-   "author": "dr_hur",
-   "source_meta": {
-    "points": 32,
-    "comments": 29
-   },
-   "tldr_bullets": [
-    "Recreation of the EIM-1 wedding alignment incident",
-    "An artful retelling of a notorious alignment mishap",
-    "32 points and 29 comments on HN"
-   ],
-   "tags": [
-    "AI/ML"
-   ],
-   "difficulty": "intermediate",
-   "score": 51.3,
-   "published_at": "2026-12-25T20:44:57+00:00",
-   "tldr_bullets_fa": [
-    "بازسازی حادثه‌ی هم‌ترازی عروسی EIM-1",
-    "بازگویی هنرمندانه‌ی یک خطای هم‌ترازی معروف",
-    "۳۲ امتیاز و ۲۹ دیدگاه در HN"
-   ]
-  },
-  {
-   "id": "hn:51053511",
-   "external_id": "hn:51053511",
-   "source": "hackernews",
-   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-   "url": "https://github.com/daedlock/hyperbox",
-   "discussion_url": "https://news.ycombinator.com/item?id=51053511",
-   "author": "aiNohY6g",
-   "source_meta": {
-    "points": 29,
-    "comments": 5
-   },
-   "tldr_bullets": [
-    "Hyperbox is a fast email client for Linux, macOS and Windows",
-    "Open source on GitHub",
-    "29 points on Hacker News"
-   ],
-   "tags": [
-    "Open Source",
-    "Systems"
-   ],
-   "difficulty": "beginner",
-   "score": 44.63,
-   "published_at": "2026-12-25T20:26:59+00:00",
-   "tldr_bullets_fa": [
-    "Hyperbox کلاینت ایمیل سریعی برای Linux و macOS و Windows است",
-    "متن‌باز در GitHub",
-    "۲۹ امتیاز در Hacker News"
-   ]
-  },
-  {
-   "id": "hn:51053272",
-   "external_id": "hn:51053272",
-   "source": "hackernews",
-   "title": "I Built a Ruby Compiler",
-   "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51053272",
-   "author": "azhenley",
-   "source_meta": {
-    "points": 48,
-    "comments": 38
-   },
-   "tldr_bullets": [
-    "Part two of building a Ruby compiler from scratch",
-    "48 points and 38 comments on Hacker News",
-    "Deep dive for language and compiler enthusiasts"
-   ],
-   "tags": [
-    "Systems",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 56.67,
-   "published_at": "2026-12-25T20:05:39+00:00",
-   "tldr_bullets_fa": [
-    "بخش دوم ساختن کامپایلر Ruby از صفر",
-    "۴۸ امتیاز و ۳۸ دیدگاه در Hacker News",
-    "غوص عمیق برای علاقه‌مندان زبان و کامپایلر"
-   ]
-  },
-  {
-   "id": "hn:51053188",
-   "external_id": "hn:51053188",
-   "source": "hackernews",
-   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-   "discussion_url": "https://news.ycombinator.com/item?id=51053188",
-   "author": "enraged_camel",
-   "source_meta": {
-    "points": 163,
-    "comments": 102
-   },
-   "tldr_bullets": [
-    "Anthropic employee reportedly confirms Opus 5.6 fixates on rules and guardrails",
-    "163 points and 102 comments on Hacker News",
-    "Sparks debate on model alignment behavior vs. usability"
-   ],
-   "tags": [
-    "AI/ML"
-   ],
-   "difficulty": "intermediate",
-   "score": 73.69,
-   "published_at": "2026-12-25T19:58:31+00:00",
-   "tldr_bullets_fa": [
-    "کارمند Anthropic ظاهراً تأیید می‌کند Opus 5.6 روی قوانین و حفاظ‌ها وسواس دارد",
-    "۱۶۳ امتیاز و ۱۰۲ دیدگاه در Hacker News",
-    "بحث درباره‌ی رفتار هم‌ترازی مدل در برابر کاربردپذیری"
-   ]
-  },
-  {
-   "id": "hn:51053147",
-   "external_id": "hn:51053147",
-   "source": "hackernews",
-   "title": "Ask HN: What fiction books have you been reading in 2026?",
-   "url": "https://news.ycombinator.com/item?id=51053147",
-   "discussion_url": "https://news.ycombinator.com/item?id=51053147",
-   "author": "floweronthehill",
-   "source_meta": {
-    "points": 102,
-    "comments": 216
-   },
-   "tldr_bullets": [
-    "Ask HN: what fiction books have hackers been reading in 2026?",
-    "216 comments of recommendations, classics to modern novels",
-    "A rare non-fiction-free reading thread"
-   ],
-   "tags": [
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 71.03,
-   "published_at": "2026-12-25T19:53:20+00:00",
-   "tldr_bullets_fa": [
-    "Ask HN: در ۲۰۲۶ چه کتاب‌های داستانی می‌خواندید؟",
-    "۲۱۶ دیدگاه پیشنهاد کتاب، از کلاسیک تا رمان مدرن",
-    "یک بحث خواندنی کمیاب بیرون از دنیای فنی"
-   ]
-  },
-  {
-   "id": "hn:51053113",
-   "external_id": "hn:51053113",
-   "source": "hackernews",
-   "title": "Hy4.1 Flash",
-   "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-   "discussion_url": "https://news.ycombinator.com/item?id=51053113",
-   "author": "tosh",
-   "source_meta": {
-    "points": 70,
-    "comments": 7
-   },
-   "tldr_bullets": [
-    "Tencent Hunyuan's Hy4.1 Flash model on GitHub",
-    "70 points on Hacker News",
-    "Another open model release to benchmark"
-   ],
-   "tags": [
-    "AI/ML",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 55.36,
-   "published_at": "2026-12-25T19:50:33+00:00",
-   "tldr_bullets_fa": [
-    "مدل Hy4.1 Flash از Tencent Hunyuan در GitHub",
-    "۷۰ امتیاز در Hacker News",
-    "یک انتشار مدل باز دیگر برای بنچمارک"
-   ]
-  },
-  {
-   "id": "hn:51053076",
-   "external_id": "hn:51053076",
-   "source": "hackernews",
-   "title": "Building a Private AI Homelab",
-   "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51053076",
-   "author": "shaunatfe",
-   "source_meta": {
-    "points": 51,
-    "comments": 18
-   },
-   "tldr_bullets": [
-    "Building a private AI homelab at home",
-    "Self-hosted models without cloud dependence",
-    "51 points on Hacker News"
-   ],
-   "tags": [
-    "AI/ML",
-    "Systems",
-    "Hardware"
-   ],
-   "difficulty": "intermediate",
-   "score": 54.85,
-   "published_at": "2026-12-25T19:46:29+00:00",
-   "tldr_bullets_fa": [
-    "ساختن هوم‌لب خصوصی AI در خانه",
-    "مدل‌های خودمیزبان بدون وابستگی به ابر",
-    "۵۱ امتیاز در Hacker News"
    ]
   }
  ]
