@@ -1,6 +1,100 @@
 {
- "generated_at": "2026-12-30T06:23:00+00:00",
+ "generated_at": "2026-12-30T08:25:00+00:00",
  "items": [
+  {
+   "author": "Brosler et al., UCSF / UC Berkeley, Nature Neuroscience (2026)",
+   "difficulty": "intermediate",
+   "discussion_url": null,
+   "external_id": "research:simultaneous-speech-gesture-bci",
+   "id": "research:simultaneous-speech-gesture-bci",
+   "published_at": "2026-12-30T08:28:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "One brain implant decodes speech and gestures at the same time",
+   "tldr_bullets": [
+    "A single high-density electrocorticography implant supported simultaneous decoding of speech and gestures in people with paralysis",
+    "Parallel speech and gesture decoders let participants control a personalized virtual avatar",
+    "Training on both isolated and simultaneous data improved performance across contexts — a step toward natural multimodal BCI communication"
+   ],
+   "tldr_bullets_fa": [
+    "یک ایمپلنت الکتروکورتیکوگرافی با چگالی بالا، رمزگشایی هم‌زمان گفتار و ژست را در افراد دچار فلج ممکن کرد",
+    "رمزگشاهای موازی گفتار و ژست به شرکت‌کننده‌ها اجازه دادند آواتار مجازی شخصی‌شان را کنترل کنند",
+    "آموزش روی داده‌های جدا و هم‌زمان، عملکرد را در همهٔ حالت‌ها بهتر کرد — گامی به‌سوی ارتباط طبیعی چندوجهی با BCI"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov:443/42736415/"
+  },
+  {
+   "author": "Xiang et al., Xidian University, Optica (2026)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:photonic-spiking-neuromorphic-chips",
+   "id": "research:photonic-spiking-neuromorphic-chips",
+   "published_at": "2026-12-30T08:27:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Quantum"
+   ],
+   "title": "Photonic chips learn in real time with light-based spikes",
+   "tldr_bullets": [
+    "Two-chip photonic system does both linear and nonlinear computation in the optical domain — no electronics-based computation needed",
+    "16-channel neuromorphic chip with 272 trainable parameters plus a DFB laser array with saturable absorber for spiking activation",
+    "Reinforcement-learning decisions nearly matched software: only 1.5% drop on CartPole, 2% on Pendulum, at 1.39 TOPS/W"
+   ],
+   "tldr_bullets_fa": [
+    "سیستم فوتونیکی دوتراشه‌ای محاسبهٔ خطی و غیرخطی را هر دو در حوزهٔ نوری انجام می‌دهد — بدون نیاز به محاسبهٔ الکترونیکی",
+    "تراشهٔ نورومورفیک ۱۶ کاناله با ۲۷۲ پارامتر قابل‌آموزش، به‌علاوهٔ آرایهٔ لیزر DFB با جاذب اشباع‌پذیر برای فعال‌سازی اسپایکینگ",
+    "تصمیم‌های یادگیری تقویتی تقریباً با نرم‌افزار برابر بود: فقط ۱٫۵٪ افت در CartPole و ۲٪ در Pendulum، با ۱٫۳۹ TOPS/W"
+   ],
+   "url": "https://www.optica.org/about/newsroom/news_releases/2026/photonic_chips_advance_real-time_learning_in_spiking_neural_systems/"
+  },
+  {
+   "id": "hn:51115249",
+   "external_id": "hn:51115249",
+   "source": "hackernews",
+   "title": "Beating Neural Nets with Code",
+   "url": "https://trinkle23897.github.io/beating-neural-nets/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51115249",
+   "author": "piyh",
+   "source_meta": {
+    "points": 60,
+    "comments": 11
+   },
+   "tldr_bullets": [
+    "Beating Neural Nets with Code — a Hacker News-linked piece",
+    "60 points and 11 comments on Hacker News",
+    "The title's claim: hand-written code can outperform a neural net on the right problem"
+   ],
+   "tldr_bullets_fa": [
+    "غلبه بر شبکه‌های عصبی با کد — مطلبی لینک‌شده در Hacker News",
+    "۶۰ امتیاز و ۱۱ نظر در Hacker News",
+    "ادعای عنوان: کد دست‌نویس روی مسئلهٔ درست می‌تواند از شبکهٔ عصبی بهتر باشد"
+   ],
+   "tags": [
+    "AI/ML",
+    "Algorithms"
+   ],
+   "difficulty": "intermediate",
+   "score": 55.05,
+   "published_at": "2026-12-30T06:35:19+00:00"
+  },
   {
    "author": "Islam et al., University of Tennessee (arXiv:2501.07683)",
    "difficulty": "advanced",
@@ -2998,6 +3092,36 @@
    "published_at": "2026-12-29T06:10:22Z"
   },
   {
+   "id": "hn:51099688",
+   "external_id": "hn:51099688",
+   "source": "hackernews",
+   "title": "An image diffusion model inside a font",
+   "url": "https://glyphs.maxbridgland.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51099688",
+   "author": "mortenjorck",
+   "source_meta": {
+    "points": 27,
+    "comments": 4
+   },
+   "tldr_bullets": [
+    "An image diffusion model inside a font",
+    "A diffusion model packaged into a font file, demoed on the web",
+    "27 points and 4 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "یک مدل دیفیوژن تصویر داخل یک فونت",
+    "مدل دیفیوژنی که داخل فایل فونت بسته‌بندی شده و روی وب نمایش داده می‌شود",
+    "۲۷ امتیاز و ۴ نظر در Hacker News"
+   ],
+   "tags": [
+    "AI/ML",
+    "Web"
+   ],
+   "difficulty": "intermediate",
+   "score": 43.22,
+   "published_at": "2026-12-29T06:07:01+00:00"
+  },
+  {
    "id": "hn:51099356",
    "external_id": "hn:51099356",
    "source": "hackernews",
@@ -5728,6 +5852,36 @@
    "difficulty": "intermediate",
    "score": 79.01,
    "published_at": "2026-12-28T16:47:41+00:00"
+  },
+  {
+   "id": "hn:51090202",
+   "external_id": "hn:51090202",
+   "source": "hackernews",
+   "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+   "url": "https://news.ycombinator.com/item?id=51090202",
+   "discussion_url": "https://news.ycombinator.com/item?id=51090202",
+   "author": "amarlearning",
+   "source_meta": {
+    "points": 55,
+    "comments": 44
+   },
+   "tldr_bullets": [
+    "Ask HN: is requiring Full Disk Access for a coding test normal now?",
+    "A 90-minute HackerRank test demanded Screen Recording, Accessibility and Full Disk Access on macOS before showing any question",
+    "55 points, 44 comments debating broad TCC grants to a closed-source binary"
+   ],
+   "tldr_bullets_fa": [
+    "پرسش HN: خواستن Full Disk Access برای تست کدنویسی حالا عادی شده؟",
+    "یک تست ۹۰ دقیقه‌ای HackerRank پیش از نمایش هر سؤال، روی macOS دسترسی Screen Recording و Accessibility و Full Disk Access خواست",
+    "۵۵ امتیاز و ۴۴ نظر دربارهٔ دادن دسترسی گستردهٔ TCC به یک باینری بسته"
+   ],
+   "tags": [
+    "Security",
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 58.68,
+   "published_at": "2026-12-28T16:44:20+00:00"
   },
   {
    "id": "arxiv:2612.45120",
@@ -9373,145 +9527,6 @@
     "مدل‌های خودمیزبان بدون وابستگی به ابر",
     "۵۱ امتیاز در Hacker News"
    ]
-  },
-  {
-   "id": "hn:51052870",
-   "external_id": "hn:51052870",
-   "source": "hackernews",
-   "title": "CosyAI: Cooperative Self-Hosting",
-   "url": "https://cosyai.org/cooperative-self-hosting/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51052870",
-   "author": "layer8",
-   "source_meta": {
-    "points": 40,
-    "comments": 11
-   },
-   "tldr_bullets": [
-    "CosyAI: cooperative self-hosting for AI",
-    "Share infrastructure instead of going it alone",
-    "40 points on Hacker News"
-   ],
-   "tags": [
-    "AI/ML",
-    "DevOps",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 50.57,
-   "published_at": "2026-12-25T19:23:56+00:00",
-   "tldr_bullets_fa": [
-    "CosyAI: خودمیزبانی مشارکتی برای AI",
-    "زیرساخت را به اشتراک بگذارید به‌جای تنها رفتن",
-    "۴۰ امتیاز در Hacker News"
-   ]
-  },
-  {
-   "id": "hn:51052794",
-   "external_id": "hn:51052794",
-   "source": "hackernews",
-   "title": "Jev 1.16",
-   "url": "https://typesafe.ai/blog/jev-1-16",
-   "discussion_url": "https://news.ycombinator.com/item?id=51052794",
-   "author": "solatic",
-   "source_meta": {
-    "points": 101,
-    "comments": 59
-   },
-   "tldr_bullets": [
-    "Jev 1.16 release from TypeSafe",
-    "101 points and 59 comments on Hacker News",
-    "Discussion worth reading for type-safety fans"
-   ],
-   "tags": [
-    "Systems"
-   ],
-   "difficulty": "intermediate",
-   "score": 66.45,
-   "published_at": "2026-12-25T19:15:02+00:00",
-   "tldr_bullets_fa": [
-    "انتشار Jev 1.16 از TypeSafe",
-    "۱۰۱ امتیاز و ۵۹ دیدگاه در Hacker News",
-    "بحثی ارزشمند برای طرفداران ایمنی تایپ"
-   ]
-  },
-  {
-   "id": "hn:51052680",
-   "external_id": "hn:51052680",
-   "source": "hackernews",
-   "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-   "url": "https://github.com/bazelbuild/bazel/issues/32824",
-   "discussion_url": "https://news.ycombinator.com/item?id=51052680",
-   "author": "ejboy",
-   "source_meta": {
-    "points": 32,
-    "comments": 4
-   },
-   "tldr_bullets": [
-    "Project Skymetal ports Bazel from Java to Rust",
-    "Incremental migration tracked in Bazel issue",
-    "32 points on Hacker News"
-   ],
-   "tags": [
-    "Rust",
-    "Systems",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 45.07,
-   "published_at": "2026-12-25T19:02:26+00:00",
-   "tldr_bullets_fa": [
-    "Project Skymetal، Bazel را از Java به Rust منتقل می‌کند",
-    "مهاجرت تدریجی در ایشوی Bazel دنبال می‌شود",
-    "۳۲ امتیاز در Hacker News"
-   ]
-  },
-  {
-   "id": "hn:51052555",
-   "external_id": "hn:51052555",
-   "source": "hackernews",
-   "title": "Why does England have green belts?",
-   "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51052555",
-   "author": "baud147258",
-   "source_meta": {
-    "points": 34,
-    "comments": 29
-   },
-   "tldr_bullets": [
-    "Works in Progress explains why England has green belts",
-    "History and politics of restricting building around cities",
-    "34 points, 29 comments on HN"
-   ],
-   "tags": [
-    "Architecture"
-   ],
-   "difficulty": "beginner",
-   "score": 51.96,
-   "published_at": "2026-12-25T18:49:05+00:00"
-  },
-  {
-   "id": "hn:51052363",
-   "external_id": "hn:51052363",
-   "source": "hackernews",
-   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51052363",
-   "author": "tosh",
-   "source_meta": {
-    "points": 51,
-    "comments": 0
-   },
-   "tldr_bullets": [
-    "Astronauts did a Christmas Eve spacewalk to repair the ISS",
-    "51 points on Hacker News",
-    "A rare holiday EVA story"
-   ],
-   "tags": [
-    "Systems"
-   ],
-   "difficulty": "beginner",
-   "score": 47.02,
-   "published_at": "2026-12-25T18:32:19+00:00"
   }
  ]
 }
