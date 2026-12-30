@@ -1,138 +1,40 @@
 {
-  "date": "2026-12-29",
-  "day": 1,
-  "title": "روز ۱ گیم‌دِو: نصب Unity و اولین صحنه",
+  "date": "2026-12-30",
+  "day": 2,
+  "title": "روز ۲ گیم‌دِو: متغیر و شرط در C# و حرکت بازیکن",
   "total_minutes": 180,
   "topics": [
     {
-      "id": "unity-install-1",
-      "icon": "🛠️",
-      "title": "نصب Unity و چک سیستم",
-      "goal": "Unity Hub و نسخه‌ی پایدار Unity LTS روی کامپیوترت نصب و آماده‌ی ساخت پروژه شود؛ اگر نصب گیر کرد، خطا و مشخصات سیستم ثبت شود تا با هم حلش کنیم.",
-      "level": 1,
-      "xp": 100,
-      "minutes": 60,
-      "summary_fa": "Unity Hub برنامه‌ی مدیریت نسخه‌های Unity است؛ از داخل آن Unity LTS (نسخه‌ی پایدار و پشتیبانی‌شده) و ماژول‌های لازم را نصب می‌کنی. برای شروع فقط پروژه‌ی دوبعدی سبک می‌سازیم تا روی هر سیستمی روان اجرا شود. اگر دانلود یا نصب خطا داد، متن یا اسکرین‌شات خطا و مشخصات سیستم (RAM و کارت گرافیک) را در یادداشت شاهد بنویس؛ ثبت دقیق خطا خودش پیشرفت حساب می‌شود.",
-      "summary_en": "Unity Hub manages Unity versions; install the stable Unity LTS release through it. We start with lightweight 2D projects so everything runs smoothly on any machine. If installation fails, record the exact error screenshot plus your RAM and GPU specs as evidence.",
-      "tasks": [
-        {
-          "id": "gd1-install-hub",
-          "text": "Unity Hub را از سایت رسمی Unity دانلود و نصب کن و با حساب Unity وارد شو (حساب رایگان Personal کافی است).",
-          "output": "اسکرین‌شات صفحه‌ی اصلی Unity Hub بعد از ورود",
-          "pass": "Unity Hub باز می‌شود و وارد حسابت شده‌ای",
-          "xp": 35
-        },
-        {
-          "id": "gd1-install-lts",
-          "text": "از داخل Unity Hub یک نسخه‌ی Unity LTS نصب کن؛ موقع انتخاب ماژول‌ها، Microsoft Visual Studio یا VS Code و در صورت امکان Windows Build Support را هم تیک بزن.",
-          "output": "اسکرین‌شات لیست Installs در Unity Hub که نسخه‌ی LTS را نشان می‌دهد",
-          "pass": "نسخه‌ی LTS در لیست نصب‌ها دیده می‌شود و بدون خطا باز می‌شود؛ اگر خطا داد، اسکرین‌شات خطا + مشخصات سیستم (RAM/گرافیک) در یادداشت شاهد ثبت شده است",
-          "xp": 45
-        },
-        {
-          "id": "gd1-system-check",
-          "text": "مشخصات سیستمت را در یادداشت شاهد بنویس: مقدار RAM، مدل کارت گرافیک و فضای خالی دیسک. بر اساس آن تصمیم می‌گیریم پروژه‌ها چقدر سبک باشند.",
-          "output": "یادداشت شاهد با RAM، کارت گرافیک و فضای خالی",
-          "pass": "هر سه مورد نوشته شده‌اند",
-          "xp": 20
-        }
-      ],
-      "resources": [
-        {
-          "title": "دانلود رسمی Unity Hub",
-          "url": "https://unity.com/download"
-        },
-        {
-          "title": "مستندات رسمی نصب Unity",
-          "url": "https://docs.unity3d.com/Manual/GettingStartedInstallingUnity.html"
-        }
-      ],
-      "newest": {
-        "text": "برای شروع همیشه نسخه‌ی LTS (پایدار) را انتخاب کن، نه نسخه‌های آزمایشی؛ برای یادگیری و ساخت بازی کوچک، پایداری مهم‌تر از جدیدترین قابلیت‌هاست.",
-        "url": "https://unity.com/download",
-        "date": ""
-      }
-    },
-    {
-      "id": "unity-editor-1",
-      "icon": "🎮",
-      "title": "ادیتور Unity و اولین صحنه‌ی دوبعدی",
-      "goal": "با بخش‌های اصلی ادیتور آشنا شوی و اولین پروژه و صحنه‌ی دوبعدی‌ات را با چند آبجکت بسازی و اجرا کنی.",
-      "level": 1,
-      "xp": 100,
-      "minutes": 60,
-      "summary_fa": "ادیتور Unity چهار بخش اصلی دارد: Scene جایی است که دنیای بازی را می‌سازی، Game همان چیزی است که بازیکن می‌بیند، Hierarchy لیست آبجکت‌های صحنه است و Inspector تنظیمات آبجکت انتخاب‌شده را نشان می‌دهد. هر چیز در بازی یک GameObject است و رفتارش از Componentها می‌آید؛ مثلاً Sprite Renderer عکسش را نشان می‌دهد و Transform جایش را مشخص می‌کند.",
-      "summary_en": "The Unity editor has four key panels: Scene (build the world), Game (player view), Hierarchy (object list) and Inspector (selected object settings). Everything is a GameObject whose behaviour comes from Components, e.g. Sprite Renderer draws it and Transform positions it.",
-      "tasks": [
-        {
-          "id": "gd1-create-project",
-          "text": "در Unity Hub یک پروژه‌ی جدید با قالب 2D بساز و اسمش را MehrGameDev بگذار.",
-          "output": "اسکرین‌شات ادیتور با پروژه‌ی بازشده",
-          "pass": "پروژه بدون خطا باز می‌شود و صحنه‌ی خالی پیش‌فرض دیده می‌شود",
-          "xp": 30
-        },
-        {
-          "id": "gd1-first-scene",
-          "text": "در صحنه حداقل سه آبجکت بساز: یک زمین (مربع کشیده)، یک بازیکن (دایره یا مربع) و یک سکه (دایره‌ی کوچک)؛ برای هرکدام از Inspector رنگ و اندازه‌ی متفاوت بده و جایشان را با Transform تنظیم کن.",
-          "output": "اسکرین‌شات صحنه با زمین، بازیکن و سکه",
-          "pass": "هر سه آبجکت در Hierarchy دیده می‌شوند و در نمای Game درست چیده شده‌اند",
-          "xp": 45
-        },
-        {
-          "id": "gd1-play-mode",
-          "text": "دکمه‌ی Play را بزن، بازی را در نمای Game ببین و بعد Stop کن. در یادداشت شاهد با زبان خودت بنویس Scene و Game چه فرقی دارند.",
-          "output": "یادداشت شاهد با توضیح تفاوت Scene و Game",
-          "pass": "توضیح درست و با زبان خودت نوشته شده است",
-          "xp": 25
-        }
-      ],
-      "resources": [
-        {
-          "title": "آشنایی رسمی با ادیتور Unity",
-          "url": "https://docs.unity3d.com/Manual/UnityOverview.html"
-        },
-        {
-          "title": "Unity Learn — مسیر شروع رسمی",
-          "url": "https://learn.unity.com/"
-        }
-      ],
-      "newest": {
-        "text": "امروز چیز تازه‌ای لازم نیست؛ فقط ادیتور و صحنه. از فردا با C# به همین صحنه حرکت می‌دهیم.",
-        "url": "",
-        "date": ""
-      }
-    },
-    {
-      "id": "csharp-intro-1",
+      "id": "csharp-vars-1",
       "icon": "💻",
-      "title": "اولین اسکریپت C# در Unity",
-      "goal": "اولین اسکریپت C# را بسازی، به بازیکن وصل کنی و با Debug.Log در Console پیام ببینی؛ Start و Update را بفهمی.",
+      "title": "C# به‌اندازه‌ی بازی ۱: متغیر و شرط",
+      "goal": "متغیر و تایپ و if/else را روی آبجکت واقعی بازی بفهمی و استفاده کنی؛ اول هم مطمئن شویم Unity روی سیستمت آماده است.",
       "level": 1,
       "xp": 100,
       "minutes": 60,
-      "summary_fa": "در Unity کد C# داخل کلاسی نوشته می‌شود که از MonoBehaviour ارث می‌برد. متد Start یک بار در ابتدای بازی اجرا می‌شود و Update در هر فریم. Debug.Log پیام را در پنجره‌ی Console چاپ می‌کند و بهترین ابزار فهمیدن این است که کدت واقعاً اجرا شده یا نه. اسکریپت وقتی کار می‌کند که به یک GameObject وصل شده باشد.",
-      "summary_en": "Unity C# scripts are classes deriving from MonoBehaviour. Start runs once at the beginning, Update runs every frame. Debug.Log prints to the Console and proves your code ran. A script only works when attached to a GameObject.",
+      "summary_fa": "متغیر یعنی یک جعبه‌ی اسم‌دار برای نگه‌داشتن مقدار؛ مثلاً int coins = 0; یعنی جعبه‌ای به اسم coins که عدد صحیح نگه می‌دارد و فعلاً صفر است. تایپ‌های امروز: int برای عدد صحیح، float برای عدد اعشاری (مثل سرعت 5.5f) و bool برای درست/غلط. شرط یعنی تصمیم: if (coins >= 10) { Debug.Log(\"بردی!\"); } یعنی اگر سکه‌ها ده یا بیشتر شد، پیام چاپ کن. مثال کوچک: سرعت بازیکن را در float speed = 5f; نگه می‌داریم تا بعداً راحت عوضش کنیم. اگر Unity هنوز نصب نشده، اول تسک چک نصب را انجام بده؛ ثبت خطا و مشخصات سیستم هم پیشرفت حساب می‌شود.",
+      "summary_en": "A variable is a named box holding a value, e.g. int coins = 0;. Today's types: int (whole numbers), float (decimals like speed 5.5f) and bool (true/false). A condition makes a decision: if (coins >= 10) { Debug.Log(\"You win!\"); }. If Unity is not installed yet, do the install-check task first; recording the error and your specs also counts as progress.",
       "tasks": [
         {
-          "id": "gd1-first-script",
-          "text": "یک اسکریپت C# به اسم Player بساز، داخل Start یک Debug.Log با پیام دلخواه بنویس و اسکریپت را به آبجکت بازیکن وصل کن.",
-          "output": "اسکرین‌شات Console که پیامت را بعد از Play نشان می‌دهد",
-          "pass": "پیام دقیقاً یک بار در Console چاپ می‌شود و خطای قرمز نداری",
-          "xp": 45
+          "id": "gd2-install-check",
+          "text": "چک جبرانی نصب: Unity Hub را باز کن و پروژه‌ی MehrGameDev دیروز را باز کن. اگر Unity هنوز نصب نشده یا خطا می‌دهد، همان خطا را اسکرین‌شات بگیر و مشخصات سیستم (RAM و کارت گرافیک) را در یادداشت شاهد بنویس تا با هم حلش کنیم.",
+          "output": "اسکرین‌شات پروژه‌ی بازشده در ادیتور، یا اسکرین‌شات خطا + مشخصات سیستم در یادداشت شاهد",
+          "pass": "پروژه بدون خطای قرمز باز می‌شود، یا خطا و مشخصات سیستم دقیق ثبت شده‌اند",
+          "xp": 20
         },
         {
-          "id": "gd1-update-log",
-          "text": "همان پیام را موقتاً داخل Update بگذار، Play کن و ببین چه اتفاقی می‌افتد؛ بعد پیام را به Start برگردان. در یادداشت شاهد بنویس چرا در Update هزاران بار چاپ شد.",
-          "output": "یادداشت شاهد با توضیح تفاوت Start و Update",
-          "pass": "توضیح درست است: Update هر فریم اجرا می‌شود، Start فقط یک بار",
-          "xp": 30
+          "id": "gd2-variables",
+          "text": "در اسکریپت Player سه متغیر بساز: int coins = 0; و float speed = 5f; و bool isAlive = true; بعد در Start با Debug.Log مقدار هر سه را چاپ کن.",
+          "output": "اسکرین‌شات Console که هر سه مقدار را بعد از Play نشان می‌دهد",
+          "pass": "هر سه مقدار درست چاپ می‌شوند و خطای قرمز نداری",
+          "xp": 40
         },
         {
-          "id": "gd1-explain-code",
-          "text": "هر خط اسکریپت Player را با زبان خودت در یادداشت شاهد توضیح بده؛ هر خطی را نفهمیدی همان‌جا علامت بزن تا فردا با هم بازش کنیم.",
-          "output": "یادداشت شاهد با توضیح خط‌به‌خط اسکریپت",
-          "pass": "برای هر خط توضیح نوشته شده و خط‌های نامفهوم مشخص‌اند",
-          "xp": 25
+          "id": "gd2-condition",
+          "text": "مقدار coins را موقتاً 10 کن و در Start شرط بگذار: اگر coins >= 10 بود پیام «بردی!» وگرنه (else) پیام «ادامه بده» چاپ شود. هر دو حالت را با عوض‌کردن عدد تست کن.",
+          "output": "اسکرین‌شات Console برای هر دو حالت، یا یادداشت شاهد با نتیجه‌ی هر دو تست",
+          "pass": "با coins=10 پیام برد و با عدد کمتر پیام ادامه چاپ می‌شود",
+          "xp": 40
         }
       ],
       "resources": [
@@ -146,9 +48,99 @@
         }
       ],
       "newest": {
-        "text": "فردا همین اسکریپت بازیکن را با ورودی کیبورد حرکت می‌دهیم؛ امروز فقط مطمئن شو کدت اجرا می‌شود و پیامش را می‌بینی.",
+        "text": "امروز چیز تازه‌ای ادعا نمی‌کنیم؛ تمرکز روی متغیر و شرط است، پایه‌ی همه‌ی منطق بازی.",
         "url": "",
-        "date": ""
+        "date": "",
+        "verified": false
+      }
+    },
+    {
+      "id": "player-movement-1",
+      "icon": "🎮",
+      "title": "حرکت بازیکن با کیبورد",
+      "goal": "ورودی کیبورد را بخوانی و بازیکن را با Transform حرکت بدهی؛ سرعت از Inspector قابل تنظیم باشد.",
+      "level": 1,
+      "xp": 120,
+      "minutes": 75,
+      "summary_fa": "Input.GetAxis(\"Horizontal\") عددی بین ‎-1 و 1 می‌دهد: کلید چپ یعنی ‎-1، راست یعنی 1 و هیچ‌کدام یعنی 0. برای حرکت، در Update مکان بازیکن را کمی جابه‌جا می‌کنیم: transform.position += new Vector3(move * speed * Time.deltaTime, 0, 0); ‏Time.deltaTime زمان بین دو فریم است و باعث می‌شود سرعت روی همه‌ی سیستم‌ها یکسان باشد. اگر متغیر speed را public تعریف کنی، در Inspector دیده می‌شود و بدون تغییر کد می‌توانی سرعت را کم‌وزیاد کنی.",
+      "summary_en": "Input.GetAxis(\"Horizontal\") returns -1 (left), 1 (right) or 0 (no key). In Update we shift the player: transform.position += new Vector3(move * speed * Time.deltaTime, 0, 0); Time.deltaTime keeps speed consistent across machines. Making speed public exposes it in the Inspector so you can tune it without editing code.",
+      "tasks": [
+        {
+          "id": "gd2-read-input",
+          "text": "در Update مقدار Input.GetAxis(\"Horizontal\") را در متغیر float move بگیر و با Debug.Log چاپش کن؛ Play کن و کلیدهای چپ و راست را بزن و عددها را ببین. بعد چاپ را حذف یا کامنت کن.",
+          "output": "یادداشت شاهد: چه عددی برای چپ، راست و بدون کلید دیدی",
+          "pass": "عددهای ‎-1 و 1 و 0 را درست ثبت کرده‌ای و چاپ اضافی از Console برداشته شده",
+          "xp": 35
+        },
+        {
+          "id": "gd2-move-player",
+          "text": "با همان move و speed بازیکن را در Update حرکت بده: transform.position += new Vector3(move * speed * Time.deltaTime, 0, 0); ‏Play کن و با چپ/راست بازیکن را روی زمین حرکت بده.",
+          "output": "اسکرین‌شات صحنه بعد از حرکت بازیکن، یا ویدیوی کوتاه گیم‌پلی",
+          "pass": "بازیکن با کلیدهای چپ و راست نرم و بدون پرش حرکت می‌کند",
+          "xp": 50
+        },
+        {
+          "id": "gd2-speed-inspector",
+          "text": "متغیر speed را public کن تا در Inspector دیده شود؛ یک بار سرعت را 2 و یک بار 10 کن و تفاوت را تست کن. در یادداشت شاهد بنویس کدام سرعت برای بازی‌ات بهتر بود و چرا.",
+          "output": "اسکرین‌شات Inspector با فیلد Speed + یادداشت شاهد انتخاب سرعت",
+          "pass": "Speed در Inspector قابل تغییر است و انتخابت با دلیل نوشته شده",
+          "xp": 35
+        }
+      ],
+      "resources": [
+        {
+          "title": "مستندات رسمی Input در Unity",
+          "url": "https://docs.unity3d.com/Manual/Input.html"
+        },
+        {
+          "title": "مستندات رسمی Transform",
+          "url": "https://docs.unity3d.com/Manual/class-Transform.html"
+        }
+      ],
+      "newest": {
+        "text": "امروز چیز تازه‌ای ادعا نمی‌کنیم؛ همین حرکت ساده، هسته‌ی تقریباً همه‌ی بازی‌های دوبعدی است.",
+        "url": "",
+        "date": "",
+        "verified": false
+      }
+    },
+    {
+      "id": "explain-record-1",
+      "icon": "📝",
+      "title": "توضیح کد خودت و ثبت شاهد",
+      "goal": "هر خط اسکریپت حرکت را با زبان خودت توضیح بدهی و شاهد امروز را کامل ثبت کنی.",
+      "level": 1,
+      "xp": 80,
+      "minutes": 45,
+      "summary_fa": "قانون مسیر ما: کدی که نتوانی توضیحش بدهی، هنوز مال تو نیست. امروز اسکریپت Player را خط‌به‌خط با زبان خودت توضیح می‌دهی؛ هر خط نامفهوم را علامت می‌زنی تا فردا بازش کنیم. هوش مصنوعی شتاب‌دهنده است، نه جایگزین فهم تو.",
+      "summary_en": "Our rule: code you cannot explain is not yours yet. Today you explain the Player script line by line in your own words and mark anything unclear for tomorrow. AI is an accelerator, not a replacement for your understanding.",
+      "tasks": [
+        {
+          "id": "gd2-explain-movement",
+          "text": "هر خط اسکریپت Player (متغیرها، شرط و حرکت) را در یادداشت شاهد با زبان خودت توضیح بده؛ خط‌های نامفهوم را مشخص کن.",
+          "output": "یادداشت شاهد با توضیح خط‌به‌خط اسکریپت",
+          "pass": "برای هر خط توضیح هست و نقش move و speed و Time.deltaTime درست گفته شده",
+          "xp": 45
+        },
+        {
+          "id": "gd2-evidence",
+          "text": "شاهد نهایی امروز را جمع کن: اسکرین‌شات صحنه با بازیکنِ جابه‌جاشده و Console بدون خطای قرمز. اگر Unity هنوز نصب نشده، به‌جای آن اسکرین‌شات خطا و مشخصات سیستم را کامل کن.",
+          "output": "اسکرین‌شات نهایی صحنه و Console، یا خطای مستند نصب + مشخصات سیستم",
+          "pass": "شاهد کامل و بدون خطای قرمز ثبت شده است",
+          "xp": 35
+        }
+      ],
+      "resources": [
+        {
+          "title": "Unity Learn — مسیر شروع رسمی",
+          "url": "https://learn.unity.com/"
+        }
+      ],
+      "newest": {
+        "text": "امروز چیز تازه‌ای ادعا نمی‌کنیم؛ فردا به همین صحنه فیزیک و برخورد اضافه می‌کنیم.",
+        "url": "",
+        "date": "",
+        "verified": false
       }
     }
   ],
@@ -156,11 +148,11 @@
     "total_xp": 300,
     "rubric": [
       {
-        "label": "انجام تسک‌ها با خروجی واقعی (اسکرین‌شات صحنه/Console یا خطای مستند نصب)",
+        "label": "انجام تسک‌ها با خروجی واقعی (حرکت بازیکن و اسکرین‌شات، یا خطای مستند نصب + مشخصات سیستم)",
         "points": 150
       },
       {
-        "label": "توضیح با زبان خودت: تفاوت Scene/Game و Start/Update و خط‌به‌خط اسکریپت",
+        "label": "توضیح با زبان خودت: متغیر، شرط و خط‌به‌خط اسکریپت حرکت",
         "points": 80
       },
       {
@@ -174,7 +166,7 @@
     ],
     "bands": [
       {
-        "label": "عالی 🎮 آماده‌ی روز بعد: حرکت بازیکن با C#",
+        "label": "عالی 🎮 آماده‌ی روز بعد: فیزیک دوبعدی و برخورد",
         "min": 270
       },
       {
@@ -191,10 +183,10 @@
       }
     ]
   },
-  "pivot_note_fa": "مسیر جدید: گیم‌دِو از پایه 🎮 اول Unity و C# با بازی‌های کوچک قابل بازی، هوش مصنوعی هم داخل بازی (رفتار دشمن، مسیریابی، تولید مرحله، ML-Agents) و بعدتر Unreal. مسابقات کاملاً حذف شدند.",
+  "pivot_note_fa": "مسیر: گیم‌دِو از پایه 🎮 اول Unity و C# با بازی‌های کوچک قابل بازی، هوش مصنوعی هم داخل بازی (رفتار دشمن، مسیریابی، تولید مرحله، ML-Agents) و بعدتر Unreal. مسابقات کاملاً حذف شدند.",
   "next_day_preview": {
-    "date": "2026-12-30",
-    "title": "C# به‌اندازه‌ی بازی ۱: متغیر، شرط، حرکت بازیکن",
-    "note_fa": "فردا بازیکنت با کیبورد حرکت می‌کند: متغیر و شرط در C# داخل همان صحنه‌ای که امروز ساختی."
+    "date": "2026-12-31",
+    "title": "فیزیک دوبعدی و برخورد",
+    "note_fa": "فردا بازیکنت می‌پرد و سکه جمع می‌کند: Rigidbody2D و Collider2D و تشخیص برخورد."
   }
 }
