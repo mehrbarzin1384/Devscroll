@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-30T20:24:00+00:00",
+ "generated_at": "2026-12-30T22:24:00+00:00",
  "items": [
+  {
+   "author": "CRV Science Wiki (2026)",
+   "difficulty": "intermediate",
+   "discussion_url": null,
+   "external_id": "research:organoid-intelligence-crv-2026",
+   "id": "research:organoid-intelligence-crv-2026",
+   "published_at": "2026-12-30T22:27:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Organoid intelligence: wetware computing with living human brain organoids",
+   "tldr_bullets": [
+    "Formalized in 2023 by Thomas Hartung, Lena Smirnova and a Johns Hopkins consortium, OI interfaces 3D human stem-cell neural organoids with high-density bioelectronics",
+    "Living cortical microcircuits co-localize memory and spike integration in plastic chemical synapses, unlike von Neumann silicon",
+    "Scaling past ~10^7 cells needs microfluidic perfusion or vascularized organoids, since passive diffusion only reaches 200-400 um"
+   ],
+   "tldr_bullets_fa": [
+    "هوش ارگانوئیدی در ۲۰۲۳ توسط Thomas Hartung و Lena Smirnova و کنسرسیومی از Johns Hopkins صورت‌بندی شد و ارگانوئیدهای عصبی سه‌بعدی انسان را به زیست‌الکترونیک چگال وصل می‌کند",
+    "ریزمدارهای زندهٔ قشر مغز حافظه و یکپارچه‌سازی اسپایک را در سیناپس‌های شیمیایی پلاستیک کنار هم می‌گذارند، برخلاف سیلیکون فون‌نویمان",
+    "بزرگ‌شدن از حدود ۱۰^۷ سلول به پرفیوژن ریزسیالی یا ارگانوئیدهای رگ‌دار نیاز دارد، چون نفوذ غیرفعال فقط ۲۰۰ تا ۴۰۰ میکرومتر می‌رسد"
+   ],
+   "url": "https://crvscience.com/wiki/organoid-intelligence"
+  },
+  {
+   "author": "Siegel et al., Neuromorphic Computing and Engineering (2023)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:memristive-crossbar-sequence-2023",
+   "id": "research:memristive-crossbar-sequence-2023",
+   "published_at": "2026-12-30T22:26:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Neuromorphic sequence learning on a memristive crossbar array (2023)",
+   "tldr_bullets": [
+    "A hardware implementation of a biologically plausible Temporal Memory model, built on a memristive crossbar array",
+    "Each synapse is a memristive device (1R) in series with a transistor (1T), using non-volatile device physics instead of separate storage",
+    "Hardware-algorithm co-design aims at maximum energy efficiency for sequence learning versus conventional ML"
+   ],
+   "tldr_bullets_fa": [
+    "پیاده‌سازی سخت‌افزاری مدلی زیست‌پذیر از حافظهٔ زمانی، ساخته‌شده روی آرایهٔ کراس‌بار ممریستیو",
+    "هر سیناپس یک قطعهٔ ممریستیو (1R) سری با یک ترانزیستور (1T) است و از فیزیک غیرفرّار قطعه به‌جای ذخیره‌سازی جدا استفاده می‌کند",
+    "طراحی هم‌زمان سخت‌افزار و الگوریتم، بیشترین بازده انرژی را برای یادگیری توالی در برابر ML معمولی هدف می‌گیرد"
+   ],
+   "url": "https://d-nb.info/1310811849/34"
+  },
+  {
+   "author": "ACS Materials Letters (2026)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:ionotronic-oxide-transistor-arrays-2026",
+   "id": "research:ionotronic-oxide-transistor-arrays-2026",
+   "published_at": "2026-12-30T22:25:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Ionotronic oxide neuromorphic transistor arrays with structural plasticity (2026)",
+   "tldr_bullets": [
+    "A chitosan electrolyte-gated indium zinc oxide (IZO) dual-channel transistor array shows structural plasticity and target learning",
+    "The shared bottom gate emulates one-to-many biological connections, enabling synchronized signal transmission and parallel processing",
+    "Coupled with a triboelectric nanogenerator, it forms an artificial mechano-nociceptive system mimicking peripheral sensitization and analgesia"
+   ],
+   "tldr_bullets_fa": [
+    "آرایهٔ ترانزیستور دوکانالهٔ اکسید ایندیوم روی (IZO) با گیت الکترولیتی کیتوزان، پلاستیسیتهٔ ساختاری و یادگیری هدف را نشان می‌دهد",
+    "گیت پایینی مشترک، اتصال‌های یک‌به‌چند زیستی را تقلید می‌کند و انتقال هم‌زمان سیگنال و پردازش موازی را ممکن می‌سازد",
+    "در ترکیب با نانوژنراتور تریبوالکتریک، سامانه‌ای مصنوعی برای حس درد مکانیکی می‌سازد که حساس‌سازی محیطی و بی‌دردی را تقلید می‌کند"
+   ],
+   "url": "https://pubs.acs.org/amlcef/article-abstract/8/7/1864/5114441/Ionotronic-Oxide-Neuromorphic-Transistor-Arrays?redirectedFrom=fulltext"
+  },
   {
    "author": "Aitsam et al., Frontiers in Neuroscience (2026)",
    "difficulty": "advanced",
@@ -96,6 +192,185 @@
     "به mAP حدود ۰٫۶ در تشخیص چهره رسید، با مصرفی تنها حدود ۲۰ میلی‌وات"
    ],
    "url": "https://arxiv.org/html/2312.14261v1"
+  },
+  {
+   "id": "hn:51123718",
+   "external_id": "hn:51123718",
+   "source": "hackernews",
+   "title": "RSS is the best social media network/platform/protocol, here's why",
+   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51123718",
+   "author": "speckx",
+   "source_meta": {
+    "points": 198,
+    "comments": 70
+   },
+   "tldr_bullets": [
+    "RSS is the best social media network/platform/protocol, here's why",
+    "198 points and 70 comments on Hacker News",
+    "An argument for open feeds over algorithmic platforms"
+   ],
+   "tldr_bullets_fa": [
+    "RSS بهترین شبکه/پلتفرم/پروتکل شبکهٔ اجتماعی است، دلیلش اینجاست",
+    "۱۹۸ امتیاز و ۷۰ کامنت در Hacker News",
+    "استدلالی به نفع فیدهای باز در برابر پلتفرم‌های الگوریتمی"
+   ],
+   "tags": [
+    "Web",
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 74.58,
+   "published_at": "2026-12-30T20:12:23+00:00"
+  },
+  {
+   "id": "hn:51123381",
+   "external_id": "hn:51123381",
+   "source": "hackernews",
+   "title": "Terminal Graphics Kit",
+   "url": "https://www.tgk.dev/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51123381",
+   "author": "Rezo",
+   "source_meta": {
+    "points": 43,
+    "comments": 20
+   },
+   "tldr_bullets": [
+    "Terminal Graphics Kit",
+    "43 points and 20 comments on Hacker News",
+    "A toolkit for graphics in the terminal, via tgk.dev"
+   ],
+   "tldr_bullets_fa": [
+    "Terminal Graphics Kit",
+    "۴۳ امتیاز و ۲۰ کامنت در Hacker News",
+    "ابزاری برای گرافیک در ترمینال، از راه tgk.dev"
+   ],
+   "tags": [
+    "CLI",
+    "Systems"
+   ],
+   "difficulty": "intermediate",
+   "score": 53.31,
+   "published_at": "2026-12-30T19:51:05+00:00"
+  },
+  {
+   "id": "hn:51123175",
+   "external_id": "hn:51123175",
+   "source": "hackernews",
+   "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+   "url": "https://massr.net/maths/two-synthetic-rh/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51123175",
+   "author": "Immediate-Paper",
+   "source_meta": {
+    "points": 57,
+    "comments": 35
+   },
+   "tldr_bullets": [
+    "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+    "57 points and 35 comments on Hacker News",
+    "A maths write-up claiming two synthetic routes to the famous conjecture"
+   ],
+   "tldr_bullets_fa": [
+    "دو اثبات جدا برای فرضیهٔ ریمان در constantterm/gln، بدون Challenge.lean",
+    "۵۷ امتیاز و ۳۵ کامنت در Hacker News",
+    "نوشته‌ای ریاضی که دو مسیر ترکیبی تا این حدس مشهور ادعا می‌کند"
+   ],
+   "tags": [
+    "Research",
+    "Algorithms"
+   ],
+   "difficulty": "advanced",
+   "score": 58.3,
+   "published_at": "2026-12-30T19:38:51+00:00"
+  },
+  {
+   "id": "hn:51122864",
+   "external_id": "hn:51122864",
+   "source": "hackernews",
+   "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+   "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+   "discussion_url": "https://news.ycombinator.com/item?id=51122864",
+   "author": "jjeremycai",
+   "source_meta": {
+    "points": 40,
+    "comments": 14
+   },
+   "tldr_bullets": [
+    "Show HN: Strict – peer-to-peer Mac screen sharing powered by Tailscale",
+    "40 points and 14 comments on Hacker News",
+    "Direct Mac-to-Mac screen sharing over a Tailscale mesh"
+   ],
+   "tldr_bullets_fa": [
+    "نمایش HN: Strict – اشتراک صفحهٔ مک همتا‌به‌همتا با قدرت Tailscale",
+    "۴۰ امتیاز و ۱۴ کامنت در Hacker News",
+    "اشتراک مستقیم صفحهٔ مک‌به‌مک روی شبکهٔ مش Tailscale"
+   ],
+   "tags": [
+    "Systems",
+    "Security"
+   ],
+   "difficulty": "intermediate",
+   "score": 51.34,
+   "published_at": "2026-12-30T19:16:35+00:00"
+  },
+  {
+   "id": "hn:51122861",
+   "external_id": "hn:51122861",
+   "source": "hackernews",
+   "title": "My Dinner with Rasputin (1924)",
+   "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51122861",
+   "author": "firefax",
+   "source_meta": {
+    "points": 40,
+    "comments": 10
+   },
+   "tldr_bullets": [
+    "My Dinner with Rasputin (1924)",
+    "40 points and 10 comments on Hacker News, via Longreads",
+    "A 2016 Longreads piece revisiting a 1924 encounter with Rasputin"
+   ],
+   "tldr_bullets_fa": [
+    "شام من با راسپوتین (۱۹۲۴)",
+    "۴۰ امتیاز و ۱۰ کامنت در Hacker News، از راه Longreads",
+    "نوشته‌ای از Longreads در ۲۰۱۶ دربارهٔ دیداری در ۱۹۲۴ با راسپوتین"
+   ],
+   "tags": [
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 50.26,
+   "published_at": "2026-12-30T19:16:23+00:00"
+  },
+  {
+   "id": "hn:51122670",
+   "external_id": "hn:51122670",
+   "source": "hackernews",
+   "title": "Ask HN: Which Linux distros are your favs?",
+   "url": "https://news.ycombinator.com/item?id=51122670",
+   "discussion_url": "https://news.ycombinator.com/item?id=51122670",
+   "author": "herokaizer",
+   "source_meta": {
+    "points": 32,
+    "comments": 62
+   },
+   "tldr_bullets": [
+    "Ask HN: Which Linux distros are your favs?",
+    "32 points and 62 comments; poster uses CachyOS and Linux Mint, eyeing Arch",
+    "A community thread of distro recommendations and trade-offs"
+   ],
+   "tldr_bullets_fa": [
+    "از HN بپرس: توزیع‌های لینوکس محبوب‌تان کدام‌اند؟",
+    "۳۲ امتیاز و ۶۲ کامنت؛ نویسنده از CachyOS و Linux Mint استفاده می‌کند و به Arch فکر می‌کند",
+    "رشته‌ای انجمنی از پیشنهادهای توزیع و بده‌بستان‌هایشان"
+   ],
+   "tags": [
+    "Systems",
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 53.88,
+   "published_at": "2026-12-30T19:03:14+00:00"
   },
   {
    "author": "UNIST / Advanced Science (2026)",
@@ -5086,6 +5361,36 @@
    "published_at": "2026-12-29T02:25:35.302631+00:00"
   },
   {
+   "id": "hn:51097614",
+   "external_id": "hn:51097614",
+   "source": "hackernews",
+   "title": "Marjorie Rice’s Secret Pentagons (2017)",
+   "url": "https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51097614",
+   "author": "nailer",
+   "source_meta": {
+    "points": 26,
+    "comments": 2
+   },
+   "tldr_bullets": [
+    "Marjorie Rice's Secret Pentagons (2017)",
+    "26 points and 2 comments on Hacker News, via Quanta Magazine",
+    "How an amateur mathematician found new pentagon tilings"
+   ],
+   "tldr_bullets_fa": [
+    "پنج‌ضلعی‌های مخفی مارجوری رایس (۲۰۱۷)",
+    "۲۶ امتیاز و ۲ کامنت در Hacker News، از راه Quanta Magazine",
+    "یک ریاضی‌دان آماتور چطور کاشی‌کاری‌های جدید پنج‌ضلعی پیدا کرد"
+   ],
+   "tags": [
+    "Research",
+    "Algorithms"
+   ],
+   "difficulty": "intermediate",
+   "score": 41.03,
+   "published_at": "2026-12-29T01:40:34+00:00"
+  },
+  {
    "id": "hn:51097527",
    "external_id": "hn:51097527",
    "source": "hackernews",
@@ -5114,6 +5419,36 @@
    "difficulty": "beginner",
    "score": 52.55,
    "published_at": "2026-12-29T01:30:04+00:00"
+  },
+  {
+   "id": "hn:51097477",
+   "external_id": "hn:51097477",
+   "source": "hackernews",
+   "title": "Why you can't have more than 2,322,868 similarly‐named files in a Windows dir",
+   "url": "https://dreamstation.systems/personal/win83names.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51097477",
+   "author": "robinpie",
+   "source_meta": {
+    "points": 57,
+    "comments": 17
+   },
+   "tldr_bullets": [
+    "Why you can't have more than 2,322,868 similarly-named files in a Windows dir",
+    "57 points and 17 comments on Hacker News",
+    "The 8.3 short-name arithmetic behind a very specific Windows limit"
+   ],
+   "tldr_bullets_fa": [
+    "چرا در یک پوشهٔ ویندوز بیش از ۲٬۳۲۲٬۸۶۸ فایل هم‌نام نمی‌توانید داشته باشید",
+    "۵۷ امتیاز و ۱۷ کامنت در Hacker News",
+    "حساب نام‌های کوتاه ۸٫۳ پشت یک محدودیت بسیار مشخص ویندوز"
+   ],
+   "tags": [
+    "Systems",
+    "Architecture"
+   ],
+   "difficulty": "intermediate",
+   "score": 55.89,
+   "published_at": "2026-12-29T01:24:31+00:00"
   },
   {
    "id": "arxiv:2612.45740",
@@ -9141,366 +9476,6 @@
    "difficulty": "intermediate",
    "score": 52.4,
    "published_at": "2026-12-27T08:02:30+00:00"
-  },
-  {
-   "id": "hn:51069843",
-   "external_id": "hn:51069843",
-   "source": "hackernews",
-   "title": "PocketNT: Run Windows on ARM64 programs natively on Android",
-   "url": "https://github.com/everettjf/PocketNT",
-   "discussion_url": "https://news.ycombinator.com/item?id=51069843",
-   "author": "thunderbong",
-   "source_meta": {
-    "points": 26,
-    "comments": 5
-   },
-   "tldr_bullets": [
-    "PocketNT: run Windows on ARM64 programs natively on Android",
-    "26 points and 5 comments on Hacker News, linking the GitHub repo",
-    "Windows ARM64 apps on Android without full emulation, per the project"
-   ],
-   "tldr_bullets_fa": [
-    "PocketNT: اجرای بومی برنامه‌های Windows روی ARM64 در Android",
-    "۲۶ امتیاز و ۵ کامنت در Hacker News، با لینک به ریپوی GitHub",
-    "اپ‌های Windows ARM64 روی Android بدون شبیه‌سازی کامل، طبق پروژه"
-   ],
-   "tags": [
-    "Systems",
-    "Hardware",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 43.44,
-   "published_at": "2026-12-27T03:17:23+00:00"
-  },
-  {
-   "id": "hn:51069475",
-   "external_id": "hn:51069475",
-   "source": "hackernews",
-   "title": "Lockfree Programming: A Mental Model",
-   "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51069475",
-   "author": "ibobev",
-   "source_meta": {
-    "points": 50,
-    "comments": 11
-   },
-   "tldr_bullets": [
-    "A mental-model guide to lockfree programming",
-    "It explains how to think about concurrent code without locks",
-    "Popular on Hacker News among systems programmers"
-   ],
-   "tldr_bullets_fa": [
-    "راهنمای مدل ذهنی برای برنامه‌نویسی lockfree",
-    "توضیح می‌دهد چطور دربارهٔ کد هم‌روند بدون lock فکر کنیم",
-    "میان برنامه‌نویسان سیستم در Hacker News محبوب شد"
-   ],
-   "tags": [
-    "Systems",
-    "Algorithms",
-    "Architecture"
-   ],
-   "difficulty": "advanced",
-   "score": 53.03,
-   "published_at": "2026-12-27T02:22:32+00:00"
-  },
-  {
-   "id": "hn:51065739",
-   "external_id": "hn:51065739",
-   "source": "hackernews",
-   "title": "Biology won't fall to AI the way math did",
-   "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51065739",
-   "author": "riskcomplex",
-   "source_meta": {
-    "points": 33,
-    "comments": 74
-   },
-   "tldr_bullets": [
-    "An essay arguing biology will not fall to AI the way math did",
-    "Wet, messy experimental science resists clean formalization",
-    "74 comments debating where AI progress hits real-world friction"
-   ],
-   "tldr_bullets_fa": [
-    "مقاله‌ای که می‌گوید زیست‌شناسی مثل ریاضی به دست AI نمی‌افتد",
-    "علم تجربیِ خیس و شلوغ در برابر صورت‌بندی تمیز مقاومت می‌کند",
-    "۷۴ کامنت دربارهٔ اینکه پیشرفت AI کجا به اصطکاک دنیای واقعی می‌خورد"
-   ],
-   "tags": [
-    "AI/ML",
-    "Research"
-   ],
-   "difficulty": "intermediate",
-   "score": 54.82,
-   "published_at": "2026-12-26T19:49:28+00:00"
-  },
-  {
-   "id": "hn:51064980",
-   "external_id": "hn:51064980",
-   "source": "hackernews",
-   "title": "Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%",
-   "url": "https://nypost.com/2026/12/25/business/brides-to-be-eye-5-carat-diamonds-for-under-5k-as-lab-grown-prices-plunge-30-report/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51064980",
-   "author": "bookofjoe",
-   "source_meta": {
-    "points": 72,
-    "comments": 90
-   },
-   "tldr_bullets": [
-    "Brides-to-be eye 5-carat diamonds under $5K as lab-grown prices plunge 30%",
-    "72 points and 90 comments on Hacker News, linking the New York Post",
-    "Lab-grown diamond prices keep collapsing, reshaping the jewelry market"
-   ],
-   "tldr_bullets_fa": [
-    "عروس‌ها الماس ۵ قیراطی زیر ۵ هزار دلار می‌خرند چون قیمت الماس آزمایشگاهی ۳۰٪ افت کرده",
-    "۷۲ امتیاز و ۹۰ کامنت در Hacker News، با لینک به New York Post",
-    "قیمت الماس آزمایشگاهی همچنان سقوط می‌کند و بازار جواهر را تغییر می‌دهد"
-   ],
-   "tags": [
-    "Web"
-   ],
-   "difficulty": "beginner",
-   "score": 64.12,
-   "published_at": "2026-12-26T18:51:14+00:00"
-  },
-  {
-   "id": "gh:1512882431",
-   "external_id": "gh:1512882431",
-   "source": "github",
-   "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
-   "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-   "discussion_url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-   "author": "User-fpj",
-   "source_meta": {
-    "stars": 2615,
-    "forks": 4,
-    "language": "Unknown",
-    "topics": [
-     "ai-chatbot",
-     "ai-futa-generator",
-     "ai-futanari-generator",
-     "ai-generated-futa",
-     "ai-image-generator-free"
-    ]
-   },
-   "tldr_bullets": [
-    "A repo comparing AI image/video generator platforms",
-    "Reviews, pricing and feature comparisons",
-    "Trending with 2.6k stars"
-   ],
-   "tldr_bullets_fa": [
-    "ریپویی برای مقایسهٔ پلتفرم‌های تولید تصویر/ویدیوی AI",
-    "بررسی، قیمت و مقایسهٔ قابلیت‌ها",
-    "با ۲٫۶ هزار ستاره در حال ترند"
-   ],
-   "tags": [
-    "AI/ML"
-   ],
-   "difficulty": "beginner",
-   "score": 82.02,
-   "published_at": "2026-12-26T18:25:56Z"
-  },
-  {
-   "id": "arxiv:2612.42962",
-   "external_id": "arxiv:2612.42962",
-   "source": "arxiv",
-   "title": "Suppressing Coherent Errors in Transmon Cluster-State Preparation with Synthetic Gauge Flux",
-   "url": "https://arxiv.org/abs/2612.42962",
-   "discussion_url": "https://arxiv.org/abs/2612.42962",
-   "author": "Sina Soleimanikahnoj",
-   "source_meta": {
-    "arxiv_id": "2612.42962",
-    "categories": [
-     "quant-ph"
-    ],
-    "authors": [
-     "Sina Soleimanikahnoj"
-    ]
-   },
-   "tldr_bullets": [
-    "In transmon lattices, four CZ-gate layers can prepare a cluster state, but bond errors accumulate as the lattice grows",
-    "The paper proposes entangling all neighbors simultaneously with exchange and two-mode squeezing",
-    "Shifting drive phases by 180 degrees on selected bonds puts pi flux through each plaquette to suppress coherent errors"
-   ],
-   "tldr_bullets_fa": [
-    "در شبکه‌های transmon چهار لایه گیت CZ حالت cluster می‌سازد، اما خطاهای پیوند با بزرگ‌شدن شبکه انباشته می‌شوند",
-    "مقاله پیشنهاد می‌دهد همهٔ همسایه‌ها هم‌زمان با exchange و two-mode squeezing درهم‌تنیده شوند",
-    "جابه‌جایی فاز درایوها به‌اندازهٔ ۱۸۰ درجه روی پیوندهای منتخب، شار π در هر plaquette می‌گذارد تا خطاهای همدوس سرکوب شوند"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-26T17:53:45Z"
-  },
-  {
-   "id": "arxiv:2612.42953",
-   "external_id": "arxiv:2612.42953",
-   "source": "arxiv",
-   "title": "From Distance Verification to Quantum LDPC Code Design",
-   "url": "https://arxiv.org/abs/2612.42953",
-   "discussion_url": "https://arxiv.org/abs/2612.42953",
-   "author": "Tenka Ogawa, Kenta Kasai",
-   "source_meta": {
-    "arxiv_id": "2612.42953",
-    "categories": [
-     "quant-ph"
-    ],
-    "authors": [
-     "Tenka Ogawa",
-     "Kenta Kasai"
-    ]
-   },
-   "tldr_bullets": [
-    "Certifying a high-rate quantum LDPC code's distance means ruling out every lower-weight logical operator",
-    "The authors use short-cycle seeds, symmetry representatives, and target distance to pick seed sizes and cyclic symmetry before constructing the code",
-    "A design route from distance verification to practical qLDPC construction"
-   ],
-   "tldr_bullets_fa": [
-    "تأیید فاصلهٔ یک کد quantum LDPC با نرخ بالا یعنی ردکردن همهٔ عملگرهای منطقی با وزن کمتر",
-    "نویسندگان از seedهای چرخهٔ کوتاه، نماینده‌های تقارن و فاصلهٔ هدف استفاده می‌کنند تا قبل از ساخت کد، اندازهٔ seed و تقارن چرخه‌ای را انتخاب کنند",
-    "مسیری طراحی از تأیید فاصله تا ساخت عملی qLDPC"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-26T17:45:48Z"
-  },
-  {
-   "id": "arxiv:2612.42949",
-   "external_id": "arxiv:2612.42949",
-   "source": "arxiv",
-   "title": "Learning When to Invoke OSD: Selective Postprocessing for qLDPC Decoding",
-   "url": "https://arxiv.org/abs/2612.42949",
-   "discussion_url": "https://arxiv.org/abs/2612.42949",
-   "author": "Bryan Pan, Yufeng Xin",
-   "source_meta": {
-    "arxiv_id": "2612.42949",
-    "categories": [
-     "cs.IT",
-     "cs.ET",
-     "cs.LG"
-    ],
-    "authors": [
-     "Bryan Pan",
-     "Yufeng Xin"
-    ]
-   },
-   "tldr_bullets": [
-    "BP+OSD is a strong finite-length decoder for qLDPC codes, but higher-order OSD is costly",
-    "Its marginal benefit varies a lot across decoding trials, and that tradeoff was not quantified under a unified budget",
-    "The paper learns when to invoke OSD, selectively postprocessing only when it pays"
-   ],
-   "tldr_bullets_fa": [
-    "BP+OSD رمزگشای قوی طول‌محدود برای کدهای qLDPC است، اما OSD مرتبه‌بالا پرهزینه است",
-    "سود حاشیه‌ای آن بین تلاش‌های رمزگشایی خیلی فرق می‌کند و این موازنه زیر بودجهٔ یکپارچه سنجیده نشده بود",
-    "مقاله یاد می‌گیرد چه‌وقت OSD را صدا بزند و فقط وقتی می‌ارزد پس‌پردازش انتخابی انجام دهد"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "AI/ML"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-26T17:37:00Z"
-  },
-  {
-   "id": "hn:51063954",
-   "external_id": "hn:51063954",
-   "source": "hackernews",
-   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-   "discussion_url": "https://news.ycombinator.com/item?id=51063954",
-   "author": "acossta",
-   "source_meta": {
-    "points": 70,
-    "comments": 19
-   },
-   "tldr_bullets": [
-    "Proxmox VE flaw: container console users get host root",
-    "SPICE term console escape, CVE-2026-157312",
-    "Patch hypervisors exposed to untrusted users"
-   ],
-   "tags": [
-    "Security",
-    "Systems",
-    "DevOps"
-   ],
-   "difficulty": "advanced",
-   "score": 58.54,
-   "published_at": "2026-12-26T17:35:31+00:00",
-   "tldr_bullets_fa": [
-    "آسیب‌پذیری Proxmox VE: کاربران کنسول کانتینر به root هاست می‌رسند",
-    "فرار از کنسول SPICE term، با شناسه‌ی CVE-2026-157312",
-    "هایپروایزرهایی که در معرض کاربران نامطمئن‌اند را سریع پچ کنید"
-   ]
-  },
-  {
-   "id": "hn:51063812",
-   "external_id": "hn:51063812",
-   "source": "hackernews",
-   "title": "Ask HN: How are you hoping to build a business in the AI era?",
-   "url": "https://news.ycombinator.com/item?id=51063812",
-   "discussion_url": "https://news.ycombinator.com/item?id=51063812",
-   "author": "shakermaker83",
-   "source_meta": {
-    "points": 47,
-    "comments": 44
-   },
-   "tldr_bullets": [
-    "Ask HN: building a business in the AI era",
-    "Solo hackers debate what still works",
-    "47 points, following the 'no one uses anything' thread"
-   ],
-   "tags": [
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 56.94,
-   "published_at": "2026-12-26T17:23:59+00:00",
-   "tldr_bullets_fa": [
-    "Ask HN: در عصر AI چطور می‌خواهید کسب‌وکار بسازید؟",
-    "هکرهای تنها بحث می‌کنند چه چیزی هنوز جواب می‌دهد",
-    "۴۷ امتیاز، در ادامه‌ی بحث «هیچ‌کس از چیزی استفاده نمی‌کند»"
-   ]
-  },
-  {
-   "id": "hn:51063549",
-   "external_id": "hn:51063549",
-   "source": "hackernews",
-   "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-   "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51063549",
-   "author": "tosh",
-   "source_meta": {
-    "points": 58,
-    "comments": 5
-   },
-   "tldr_bullets": [
-    "Taming reward seeking in Thinking Machines' Inkling 2 Small and Mini models",
-    "58 points and 5 comments on Hacker News",
-    "How they stop small models from gaming their reward signal"
-   ],
-   "tldr_bullets_fa": [
-    "مهار پاداش‌جویی در مدل‌های Inkling 2 Small و Mini شرکت Thinking Machines",
-    "۵۸ امتیاز و ۵ کامنت در Hacker News",
-    "چطور جلوی بازی‌دادن سیگنال پاداش توسط مدل‌های کوچک را می‌گیرند"
-   ],
-   "tags": [
-    "AI/ML",
-    "Research"
-   ],
-   "difficulty": "advanced",
-   "score": 52.27,
-   "published_at": "2026-12-26T17:03:18+00:00"
   }
  ]
 }
