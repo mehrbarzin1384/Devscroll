@@ -1,6 +1,132 @@
 {
- "generated_at": "2026-12-30T02:26:00+00:00",
+ "generated_at": "2026-12-30T04:25:00+00:00",
  "items": [
+  {
+   "author": "Northwestern Engineering / University of Hong Kong, Nature Communications (2021)",
+   "difficulty": "intermediate",
+   "discussion_url": null,
+   "external_id": "research:synaptic-transistor-associative-learning-2021",
+   "id": "research:synaptic-transistor-associative-learning-2021",
+   "published_at": "2026-12-30T04:28:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Synaptic transistors learn by association, Pavlov-style (2021)",
+   "tldr_bullets": [
+    "Organic electrochemical synaptic transistors process and store information at once, like a brain synapse",
+    "Ions trapped in the plastic material act like neurotransmitters, giving short- and long-term plasticity",
+    "Wired to light and pressure sensors, the circuit learned to associate the two after five training cycles"
+   ],
+   "tldr_bullets_fa": [
+    "ترانزیستورهای سیناپسی الکتروشیمیایی آلی اطلاعات را هم‌زمان پردازش و ذخیره می‌کنند، مثل سیناپس مغز",
+    "یون‌های به‌دام‌افتاده در مادهٔ پلاستیکی مثل ناقل عصبی عمل می‌کنند و پلاستیسیتهٔ کوتاه و بلندمدت می‌دهند",
+    "مدار که به حسگر نور و فشار وصل شد، پس از پنج چرخهٔ آموزش یاد گرفت آن دو را به هم ربط دهد"
+   ],
+   "url": "https://www.mccormick.northwestern.edu/news/articles/2021/04/new-brain-like-computing-device-simulates-human-learning/"
+  },
+  {
+   "author": "Wairagkar et al., Nature (2025)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:instantaneous-voice-synthesis-bci-2025",
+   "id": "research:instantaneous-voice-synthesis-bci-2025",
+   "published_at": "2026-12-30T04:27:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Brain-to-voice BCI synthesizes speech instantly, with intonation (2025)",
+   "tldr_bullets": [
+    "256 microelectrodes in ventral precentral gyrus decode attempted speech from a man with ALS and severe dysarthria",
+    "Voice is synthesized instantaneously with closed-loop audio feedback, without ground-truth speech for training",
+    "Paralinguistic features decode too: he could change intonation, emphasize words and sing short melodies"
+   ],
+   "tldr_bullets_fa": [
+    "۲۵۶ میکروالکترود در شکنج پیش‌مرکزی شکمی، گفتار تلاش‌شدهٔ مردی مبتلا به ALS و دیس‌آرتری شدید را رمزگشایی می‌کنند",
+    "صدا بی‌درنگ با بازخورد صوتی حلقه‌بسته سنتز می‌شود، بدون گفتار مرجع برای آموزش",
+    "ویژگی‌های فرازبانی هم رمزگشایی می‌شوند: می‌توانست لحن را عوض کند، روی واژه‌ها تأکید کند و ملودی کوتاه بخواند"
+   ],
+   "url": "https://www.ncbi.nlm.nih.gov/pubmed/40506548"
+  },
+  {
+   "author": "Nature Electronics (2022)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:multimode-ion-dynamic-transistors-2022",
+   "id": "research:multimode-ion-dynamic-transistors-2022",
+   "published_at": "2026-12-30T04:26:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Multimode transistors: ion-dynamic capacitance switches a device between modes (2022)",
+   "tldr_bullets": [
+    "In electrolyte-gated transistors, ions driven by gate bias emulate paired-pulse facilitation and short/long-term memory",
+    "A compact theory of ion-dynamic capacitance: plasticity, high mobility, sharp switching and memristive conductance on demand in one transistor",
+    "Validated with indium-oxide / aluminium-oxide thin films; multimode devices could run neural networks in different modes as needed"
+   ],
+   "tldr_bullets_fa": [
+    "در ترانزیستورهای گیت‌الکترولیتی، یون‌های رانده‌شده با بایاس گیت تسهیل جفت‌پالس و حافظهٔ کوتاه/بلندمدت را تقلید می‌کنند",
+    "نظریه‌ای فشرده از خازن دینامیک یونی: پلاستیسیته، تحرک بالا، کلیدزنی تیز و رسانایی ممریستیو به‌دلخواه در یک ترانزیستور",
+    "با فیلم‌های نازک اکسید ایندیوم / اکسید آلومینیوم اعتبارسنجی شد؛ دستگاه‌های چندحالته می‌توانند شبکهٔ عصبی را در حالت‌های مختلف برانند"
+   ],
+   "url": "https://www.nature.com/articles/s41928-022-00876-x"
+  },
+  {
+   "id": "hn:51113632",
+   "external_id": "hn:51113632",
+   "source": "hackernews",
+   "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+   "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+   "discussion_url": "https://news.ycombinator.com/item?id=51113632",
+   "author": "graylien",
+   "source_meta": {
+    "points": 38,
+    "comments": 37
+   },
+   "tldr_bullets": [
+    "Spotify's biggest AI acts lost 68% of their listeners in six months",
+    "An 'AI artist crash' tracked across the platform's top AI acts",
+    "38 points and 37 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "بزرگ‌ترین هنرمندان AI اسپاتیفای در شش ماه ۶۸٪ شنونده‌هایشان را از دست دادند",
+    "«سقوط هنرمند AI» در میان برترین اکت‌های AI پلتفرم ردیابی شده",
+    "۳۸ امتیاز و ۳۷ نظر در Hacker News"
+   ],
+   "tags": [
+    "AI/ML",
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 54.01,
+   "published_at": "2026-12-30T02:47:06+00:00"
+  },
   {
    "author": "CORDIS / EU IoN project (imec coordinator)",
    "difficulty": "advanced",
@@ -960,6 +1086,81 @@
    "difficulty": "advanced"
   },
   {
+   "id": "arxiv:2612.47071",
+   "external_id": "arxiv:2612.47071",
+   "source": "arxiv",
+   "title": "Exponential Predictive Advantage of Qubits over Bits",
+   "url": "https://arxiv.org/abs/2612.47071",
+   "discussion_url": "https://arxiv.org/abs/2612.47071",
+   "author": "Anubhav Chaturvedi",
+   "source_meta": {
+    "arxiv_id": "2612.47071",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Anubhav Chaturvedi"
+    ]
+   },
+   "tldr_bullets": [
+    "A learner keeping q qubits can outscore the best learner with 2^(q/2) classical bits",
+    "Exponentially many more correct answers on average, though each step's gain is exponentially small",
+    "Four classical bits per qubit keep the per-step accuracy gain below one third"
+   ],
+   "tldr_bullets_fa": [
+    "یادگیرنده‌ای با q کیوبیت می‌تواند از بهترین یادگیرنده با 2^(q/2) بیت کلاسیک جلو بزند",
+    "به‌طور میانگین پاسخ درستِ نمایی بیشتر، هرچند سود هر گام نمایی کوچک است",
+    "چهار بیت کلاسیک به‌ازای هر کیوبیت سود دقت هر گام را زیر یک‌سوم نگه می‌دارد"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Algorithms"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-29T18:03:00Z"
+  },
+  {
+   "id": "arxiv:2612.47042",
+   "external_id": "arxiv:2612.47042",
+   "source": "arxiv",
+   "title": "Universal Exact Unitary Synthesis with Programmable Multi-Qubit Gates",
+   "url": "https://arxiv.org/abs/2612.47042",
+   "discussion_url": "https://arxiv.org/abs/2612.47042",
+   "author": "Taiqi Zhou, Chen Huang, Zhiding Liang",
+   "source_meta": {
+    "arxiv_id": "2612.47042",
+    "categories": [
+     "quant-ph",
+     "cs.CC"
+    ],
+    "authors": [
+     "Taiqi Zhou",
+     "Chen Huang",
+     "Zhiding Liang"
+    ]
+   },
+   "tldr_bullets": [
+    "Exact three-qubit unitary synthesis in eight entangling steps instead of eleven",
+    "Simultaneous tunable ZZ couplings on all three pairs do the trick",
+    "Coplanar-ZZ decomposition realizes every SU(8) unitary without ancillas"
+   ],
+   "tldr_bullets_fa": [
+    "سنتز یکانی دقیق سه‌کیوبیتی در هشت گام درهم‌تننده به‌جای یازده گام",
+    "جفت‌شدگی‌های ZZ هم‌زمان و تنظیم‌پذیر روی هر سه جفت کار را انجام می‌دهند",
+    "تجزیهٔ Coplanar-ZZ هر یکانی SU(8) را بدون کیوبیت کمکی محقق می‌کند"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Algorithms"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-29T17:50:36Z"
+  },
+  {
    "id": "hn:51107070",
    "external_id": "hn:51107070",
    "source": "hackernews",
@@ -989,6 +1190,80 @@
    "difficulty": "advanced",
    "score": 58.11,
    "published_at": "2026-12-29T17:38:47+00:00"
+  },
+  {
+   "id": "arxiv:2612.46996",
+   "external_id": "arxiv:2612.46996",
+   "source": "arxiv",
+   "title": "Quantum Networks in Time",
+   "url": "https://arxiv.org/abs/2612.46996",
+   "discussion_url": "https://arxiv.org/abs/2612.46996",
+   "author": "Sudip Chakrabarty, Amit Kundu",
+   "source_meta": {
+    "arxiv_id": "2612.46996",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Sudip Chakrabarty",
+     "Amit Kundu"
+    ]
+   },
+   "tldr_bullets": [
+    "Quantum networks whose links run through time, not space",
+    "Particles are measured once, stored, then measured together later",
+    "Extends network nonlocality to correlations between measurements at different times"
+   ],
+   "tldr_bullets_fa": [
+    "شبکه‌های کوانتومی که پیوندهایشان در زمان می‌دود نه در فضا",
+    "ذره‌ها یک بار اندازه‌گیری، ذخیره و بعداً با هم اندازه‌گیری می‌شوند",
+    "ناموضعیت شبکه‌ای را به همبستگی بین اندازه‌گیری‌ها در زمان‌های مختلف گسترش می‌دهد"
+   ],
+   "tags": [
+    "Research",
+    "Quantum"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-29T17:28:12Z"
+  },
+  {
+   "id": "arxiv:2612.46988",
+   "external_id": "arxiv:2612.46988",
+   "source": "arxiv",
+   "title": "Quantum key distribution using high-dimensional photonic entanglement in the presence of broadband noise",
+   "url": "https://arxiv.org/abs/2612.46988",
+   "discussion_url": "https://arxiv.org/abs/2612.46988",
+   "author": "Vera Uzunova, Konrad Banaszek, Marcin Jarzyna",
+   "source_meta": {
+    "arxiv_id": "2612.46988",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Vera Uzunova",
+     "Konrad Banaszek",
+     "Marcin Jarzyna"
+    ]
+   },
+   "tldr_bullets": [
+    "High-dimensional photonic entanglement for quantum key distribution under broadband noise",
+    "Qudits extract multiple secret-key bits per detected photon pair",
+    "Especially relevant for photon-starved satellite communication"
+   ],
+   "tldr_bullets_fa": [
+    "درهم‌تنیدگی فوتونیکی بُعدبالا برای توزیع کلید کوانتومی زیر نویز پهن‌باند",
+    "کیودیت‌ها از هر جفت فوتون آشکارشده چند بیت کلید مخفی بیرون می‌کشند",
+    "به‌ویژه برای ارتباط ماهواره‌ای کم‌فوتون مهم است"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-29T17:20:15Z"
   },
   {
    "id": "hn:51106701",
@@ -1716,6 +1991,37 @@
    "difficulty": "advanced",
    "score": 47.22,
    "published_at": "2026-12-29T13:22:29+00:00"
+  },
+  {
+   "id": "hn:51103200",
+   "external_id": "hn:51103200",
+   "source": "hackernews",
+   "title": "Building a Statically Typed Shell",
+   "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51103200",
+   "author": "crowdhailer",
+   "source_meta": {
+    "points": 41,
+    "comments": 9
+   },
+   "tldr_bullets": [
+    "Building a statically typed shell",
+    "41 points and 9 comments on Hacker News",
+    "What changes when shell pipelines get compile-time types"
+   ],
+   "tldr_bullets_fa": [
+    "ساختن یک پوستهٔ (shell) با تایپ ایستا",
+    "۴۱ امتیاز و ۹ نظر در Hacker News",
+    "وقتی خط لوله‌های shell تایپ زمان کامپایل می‌گیرند چه عوض می‌شود"
+   ],
+   "tags": [
+    "Systems",
+    "CLI",
+    "Algorithms"
+   ],
+   "difficulty": "intermediate",
+   "score": 50.2,
+   "published_at": "2026-12-29T13:15:33+00:00"
   },
   {
    "author": "Frontiers in Neuroscience",
@@ -2677,6 +2983,36 @@
    "difficulty": "beginner",
    "score": 76.64,
    "published_at": "2026-12-29T04:13:21+00:00"
+  },
+  {
+   "id": "hn:51098743",
+   "external_id": "hn:51098743",
+   "source": "hackernews",
+   "title": "Scientists turned fish cells into lasers",
+   "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51098743",
+   "author": "santiagovela",
+   "source_meta": {
+    "points": 26,
+    "comments": 3
+   },
+   "tldr_bullets": [
+    "Scientists turned fish cells into lasers, reports Ars Technica",
+    "Living cells made to lase: biology meets photonics",
+    "26 points on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "دانشمندان سلول‌های ماهی را به لیزر تبدیل کردند، به گزارش Ars Technica",
+    "سلول زنده وادار به تابش لیزری شد: زیست‌شناسی با فوتونیک دیدار می‌کند",
+    "۲۶ امتیاز در Hacker News"
+   ],
+   "tags": [
+    "Research",
+    "Hardware"
+   ],
+   "difficulty": "intermediate",
+   "score": 42.03,
+   "published_at": "2026-12-29T04:10:38+00:00"
   },
   {
    "id": "arxiv:2612.45880",
@@ -5781,6 +6117,38 @@
    "difficulty": "intermediate",
    "score": 52.7,
    "published_at": "2026-12-28T08:31:20+00:00"
+  },
+  {
+   "id": "gh:1514814516",
+   "external_id": "gh:1514814516",
+   "source": "github",
+   "title": "NarYuki/Droidmony",
+   "url": "https://github.com/NarYuki/Droidmony",
+   "discussion_url": "https://github.com/NarYuki/Droidmony",
+   "author": "NarYuki",
+   "source_meta": {
+    "stars": 1750,
+    "forks": 154,
+    "language": "Kotlin",
+    "topics": []
+   },
+   "tldr_bullets": [
+    "Droidmony: HarmonyOS running as an ordinary app on arm64 Android phones",
+    "No virtual machine and no root required, in Kotlin",
+    "A very new experiment, ~1.8k stars already"
+   ],
+   "tldr_bullets_fa": [
+    "Droidmony: اجرای HarmonyOS به‌عنوان یک اپ معمولی روی گوشی‌های اندرویدی arm64",
+    "بدون ماشین مجازی و بدون روت، با Kotlin",
+    "آزمایشی بسیار تازه که همین حالا حدود ۱٫۸ هزار ستاره دارد"
+   ],
+   "tags": [
+    "Systems",
+    "Open Source"
+   ],
+   "difficulty": "advanced",
+   "score": 77.84,
+   "published_at": "2026-12-28T08:05:24Z"
   },
   {
    "id": "hn:51083354",
@@ -9047,289 +9415,6 @@
    "difficulty": "beginner",
    "score": 44.39,
    "published_at": "2026-12-25T16:21:01+00:00"
-  },
-  {
-   "id": "gh:1511554330",
-   "external_id": "gh:1511554330",
-   "source": "github",
-   "title": "rysana-os/ftlc",
-   "url": "https://github.com/rysana-os/ftlc",
-   "discussion_url": "https://github.com/rysana-os/ftlc",
-   "author": "rysana-os",
-   "source_meta": {
-    "stars": 1819,
-    "forks": 110,
-    "language": "C++",
-    "topics": []
-   },
-   "tldr_bullets": [
-    "FTLC is a C and C++ compiler, newly published on Dec 25",
-    "Already at 1.8k stars in days",
-    "Worth watching for compiler nerds"
-   ],
-   "tldr_bullets_fa": [
-    "FTLC یک کامپایلر C و C++ است که ۲۵ دسامبر منتشر شده",
-    "در چند روز به ۱٫۸ هزار ستاره رسیده",
-    "برای علاقه‌مندان کامپایلر ارزش دنبال‌کردن دارد"
-   ],
-   "tags": [
-    "Systems",
-    "Algorithms",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 78.24,
-   "published_at": "2026-12-25T16:00:50Z"
-  },
-  {
-   "id": "hn:51050669",
-   "external_id": "hn:51050669",
-   "source": "hackernews",
-   "title": "Inference Cooperative is AI under users' control",
-   "url": "https://docs.inference.coop/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51050669",
-   "author": "ntnsndr",
-   "source_meta": {
-    "points": 103,
-    "comments": 29
-   },
-   "tldr_bullets": [
-    "Inference Cooperative pitches AI under users' control",
-    "HN discussion with 103 points and 29 comments",
-    "Explores cooperative ownership for AI inference"
-   ],
-   "tags": [
-    "AI/ML",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 64.26,
-   "published_at": "2026-12-25T15:49:54+00:00"
-  },
-  {
-   "id": "hn:51050528",
-   "external_id": "hn:51050528",
-   "source": "hackernews",
-   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-   "url": "https://news.ycombinator.com/item?id=51050528",
-   "discussion_url": "https://news.ycombinator.com/item?id=51050528",
-   "author": "dmitriisn",
-   "source_meta": {
-    "points": 30,
-    "comments": 13
-   },
-   "tldr_bullets": [
-    "Ask HN questions Anthropic's use of opted-out Claude traces",
-    "Privacy policy allows research use excluding model training",
-    "Asks whether traces can still build RL environments"
-   ],
-   "tags": [
-    "AI/ML",
-    "Security"
-   ],
-   "difficulty": "intermediate",
-   "score": 47.94,
-   "published_at": "2026-12-25T15:34:21+00:00"
-  },
-  {
-   "id": "hn:51050386",
-   "external_id": "hn:51050386",
-   "source": "hackernews",
-   "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
-   "url": "https://news.ycombinator.com/item?id=51050386",
-   "discussion_url": "https://news.ycombinator.com/item?id=51050386",
-   "author": "fandorin",
-   "source_meta": {
-    "points": 41,
-    "comments": 37
-   },
-   "tldr_bullets": [
-    "Ask HN: how people respond to cyberattacks and breaches",
-    "Thread asks about removing unused accounts and apps",
-    "41 points and active discussion on personal security habits"
-   ],
-   "tags": [
-    "Security",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 54.84,
-   "published_at": "2026-12-25T15:19:36+00:00"
-  },
-  {
-   "id": "hn:51050198",
-   "external_id": "hn:51050198",
-   "source": "hackernews",
-   "title": "The Grug Brained AI-Developer: An LLM Appendix",
-   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-   "discussion_url": "https://news.ycombinator.com/item?id=51050198",
-   "author": "st_goliath",
-   "source_meta": {
-    "points": 34,
-    "comments": 4
-   },
-   "tldr_bullets": [
-    "LLM-era appendix to the Grug Brained Developer philosophy",
-    "Applies simplicity-first thinking to AI-assisted development",
-    "Timely companion piece as the original essay trends again"
-   ],
-   "tags": [
-    "AI/ML",
-    "Architecture",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 45.74,
-   "published_at": "2026-12-25T14:59:14+00:00"
-  },
-  {
-   "id": "hn:51050196",
-   "external_id": "hn:51050196",
-   "source": "hackernews",
-   "title": "Found a backdoor on my NixOS laptop",
-   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-   "discussion_url": "https://news.ycombinator.com/item?id=51050196",
-   "author": "aendruk",
-   "source_meta": {
-    "points": 154,
-    "comments": 50
-   },
-   "tldr_bullets": [
-    "NixOS user found a backdoor disguised as a Nix update service",
-    "Report posted on the NixOS Discourse forum for investigation",
-    "154 HN points highlight supply-chain and update-trust risks"
-   ],
-   "tags": [
-    "Security",
-    "Systems"
-   ],
-   "difficulty": "intermediate",
-   "score": 70.61,
-   "published_at": "2026-12-25T14:59:10+00:00"
-  },
-  {
-   "id": "hn:51049880",
-   "external_id": "hn:51049880",
-   "source": "hackernews",
-   "title": "Coinbase Hack – $80M+ Stolen",
-   "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51049880",
-   "author": "frostbyte64",
-   "source_meta": {
-    "points": 91,
-    "comments": 11
-   },
-   "tldr_bullets": [
-    "Coinbase confirms theft of corporate funds exceeding $80M",
-    "Incident reported via crypto.news and discussed on HN",
-    "Raises questions about exchange security and insider controls"
-   ],
-   "tags": [
-    "Security"
-   ],
-   "difficulty": "beginner",
-   "score": 59.69,
-   "published_at": "2026-12-25T14:24:43+00:00"
-  },
-  {
-   "id": "hn:51049767",
-   "external_id": "hn:51049767",
-   "source": "hackernews",
-   "title": "Post-Millennium Problem 1",
-   "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51049767",
-   "author": "lokicik",
-   "source_meta": {
-    "points": 43,
-    "comments": 5
-   },
-   "tldr_bullets": [
-    "John Baez poses a new post-millennium math problem",
-    "43 points on Hacker News",
-    "For readers who enjoy hard open problems"
-   ],
-   "tags": [
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 48.95,
-   "published_at": "2026-12-25T14:11:51+00:00"
-  },
-  {
-   "id": "hn:51049698",
-   "external_id": "hn:51049698",
-   "source": "hackernews",
-   "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
-   "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
-   "discussion_url": "https://news.ycombinator.com/item?id=51049698",
-   "author": "vegetable",
-   "source_meta": {
-    "points": 46,
-    "comments": 7
-   },
-   "tldr_bullets": [
-    "Ladybird browser alpha 2026.52.0 released",
-    "Includes password manager improvements",
-    "Independent browser engine continues weekly alphas"
-   ],
-   "tags": [
-    "Web",
-    "Systems",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 50.7,
-   "published_at": "2026-12-25T14:05:26+00:00"
-  },
-  {
-   "id": "hn:51049676",
-   "external_id": "hn:51049676",
-   "source": "hackernews",
-   "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
-   "url": "https://github.com/cl3m/swift-native",
-   "discussion_url": "https://news.ycombinator.com/item?id=51049676",
-   "author": "cl3m",
-   "source_meta": {
-    "points": 34,
-    "comments": 8
-   },
-   "tldr_bullets": [
-    "Show HN: build iOS and Android apps in Swift",
-    "SwiftUI-like framework using React Native's Fabric renderer",
-    "Proof of concept with hot reload, built with Claude Code"
-   ],
-   "tags": [
-    "Frontend",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 47.78,
-   "published_at": "2026-12-25T14:02:29+00:00"
-  },
-  {
-   "id": "hn:51049653",
-   "external_id": "hn:51049653",
-   "source": "hackernews",
-   "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
-   "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51049653",
-   "author": "drchiu",
-   "source_meta": {
-    "points": 48,
-    "comments": 5
-   },
-   "tldr_bullets": [
-    "What's new in Ruby 4.1 versus 4.0 and 3.4",
-    "Comparison of language and runtime changes",
-    "Useful upgrade guide for Ruby developers"
-   ],
-   "tags": [
-    "Backend",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 50.17,
-   "published_at": "2026-12-25T14:00:12+00:00"
   }
  ]
 }
