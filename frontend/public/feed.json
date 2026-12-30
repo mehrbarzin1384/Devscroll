@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-30T10:26:00+00:00",
+ "generated_at": "2026-12-30T12:24:00+00:00",
  "items": [
   {
-   "author": "Cortical Labs, Melbourne (2025)",
+   "author": "Intel Labs, Hala Point (2024)",
    "difficulty": "intermediate",
    "discussion_url": null,
-   "external_id": "research:cortical-labs-cl1-2025",
-   "id": "research:cortical-labs-cl1-2025",
-   "published_at": "2026-12-30T10:30:00+00:00",
+   "external_id": "research:intel-hala-point-2024",
+   "id": "research:intel-hala-point-2024",
+   "published_at": "2026-12-30T12:27:00+00:00",
    "score": 99,
    "source": "arxiv",
    "source_meta": {
@@ -17,21 +17,114 @@
    },
    "tags": [
     "Research",
-    "Neuroscience",
-    "Hardware"
+    "Hardware",
+    "Neuroscience"
    ],
-   "title": "CL1: the first commercial computer made of living human neurons (2025)",
+   "title": "Intel Hala Point: 1.15 billion neurons, the largest neuromorphic system (2024)",
    "tldr_bullets": [
-    "Cortical Labs' CL1 grows ~800,000 human neurons on a silicon electrode chip — code deployable directly to living cells",
-    "Life-support keeps cultures alive up to 6 months; launched March 2025 at ~$35,000 per unit, cloud access also offered",
-    "Built on DishBrain research where cultured neurons learned to play Pong; early 2026 units even played Doom at beginner level"
+    "1,152 Loihi 2 processors in a microwave-sized chassis: 1.15 billion neurons and 128 billion synapses, roughly an owl brain",
+    "Up to 20 petaops at over 15 TOPS/W on mainstream AI workloads, max 2,600 watts",
+    "Deployed at Sandia National Laboratories as a research prototype for brain-inspired, continuously learning AI"
    ],
    "tldr_bullets_fa": [
-    "CL1 شرکت Cortical Labs حدود ۸۰۰ هزار نورون انسان را روی تراشهٔ الکترودی سیلیکونی رشد می‌دهد — کد مستقیم روی سلول‌های زنده اجرا می‌شود",
-    "سیستم پشتیبانی حیات، کشت‌ها را تا ۶ ماه زنده نگه می‌دارد؛ عرضه در مارس ۲۰۲۵ با قیمت حدود ۳۵ هزار دلار و دسترسی ابری",
-    "بر پایهٔ پژوهش DishBrain که در آن نورون‌های کشت‌شده Pong یاد گرفتند؛ واحدهای اوایل ۲۰۲۶ حتی Doom در سطح مبتدی بازی کردند"
+    "۱٬۱۵۲ پردازندهٔ Loihi 2 در بدنه‌ای به اندازهٔ مایکروویو: ۱٫۱۵ میلیارد نورون و ۱۲۸ میلیارد سیناپس، تقریباً یک مغز جغد",
+    "تا ۲۰ پتااپس با بیش از ۱۵ TOPS/W در بارهای رایج AI و حداکثر ۲٬۶۰۰ وات",
+    "در آزمایشگاه ملی Sandia به‌عنوان نمونهٔ پژوهشی AI مغزالهام و همیشه‌درحال‌یادگیری مستقر شد"
    ],
-   "url": "https://organoidprogramming.com/blog/cortical-labs-cl1-explained/"
+   "url": "https://venturebeat.com/ai/intel-unveils-hala-point-its-second-generation-neuromorphic-computing-system"
+  },
+  {
+   "author": "McGarrity & Zhao, IEEE Trans. Electron Devices (2026)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:honey-gated-synaptic-transistor-2026",
+   "id": "research:honey-gated-synaptic-transistor-2026",
+   "published_at": "2026-12-30T12:26:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "A synaptic transistor gated by plain honey (2026)",
+   "tldr_bullets": [
+    "Unmodified clover honey as the gate electrolyte in a laterally coupled electrolyte-gated transistor with an ITO channel",
+    "Inhibitory synaptic behavior: postsynaptic currents recover in ~1 second, paired-pulse facilitation reaches ~170%",
+    "Potentiation, depression and spike-number/voltage/rate plasticity — honey's viscosity gives biologically relevant timescales"
+   ],
+   "tldr_bullets_fa": [
+    "عسل شبدرِ دست‌نخورده به‌عنوان الکترولیت گیت در یک ترانزیستور الکترولیت‌گیت با کانال ITO",
+    "رفتار سیناپسی مهاری: جریان‌های پس‌سیناپسی در حدود ۱ ثانیه بازیابی می‌شوند و تسهیل جفت‌پالس به حدود ۱۷۰٪ می‌رسد",
+    "تقویت، تضعیف و پلاستیسیتهٔ وابسته به تعداد/ولتاژ/نرخ اسپایک — گرانروی عسل مقیاس زمانی زیست‌شناختی می‌دهد"
+   ],
+   "url": "https://scholarsmine.mst.edu/ele_comeng_facwork/7500"
+  },
+  {
+   "author": "Mohanty et al., ACS Appl. Mater. Interfaces (2023)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:proton-gated-nafion-synaptic-transistor-2023",
+   "id": "research:proton-gated-nafion-synaptic-transistor-2023",
+   "published_at": "2026-12-30T12:25:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware"
+   ],
+   "title": "Proton-gated synaptic transistors with a Nafion electrolyte (2023)",
+   "tldr_bullets": [
+    "Gate pulses inject or extract protons between a Nafion electrolyte film and an indium-zinc-oxide channel, changing conductance like a synapse",
+    "Shows short/long-term plasticity, paired-pulse effects, Hebbian STDP and even Pavlovian associative learning",
+    "A network built from these transistors recognized handwritten digits at ~84% accuracy"
+   ],
+   "tldr_bullets_fa": [
+    "پالس‌های گیت پروتون‌ها را بین فیلم الکترولیت Nafion و کانال اکسید ایندیم-روی وارد یا خارج می‌کنند و رسانایی را مثل سیناپس تغییر می‌دهند",
+    "پلاستیسیتهٔ کوتاه/بلندمدت، اثر جفت‌پالس، STDP هبی و حتی یادگیری تداعی پاولوفی نشان می‌دهد",
+    "شبکه‌ای از این ترانزیستورها ارقام دست‌نویس را با دقت حدود ۸۴٪ شناخت"
+   ],
+   "url": "https://pubs.acs.org/aamick/article-abstract/15/15/19279/1226129/Proton-Gated-Synaptic-Transistors-Based-on-an?redirectedFrom=fulltext"
+  },
+  {
+   "id": "hn:51117176",
+   "external_id": "hn:51117176",
+   "source": "hackernews",
+   "title": "Show HN: Websites that closed for the holidays for security reasons",
+   "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51117176",
+   "author": "hubraumhugo",
+   "source_meta": {
+    "points": 67,
+    "comments": 40
+   },
+   "tldr_bullets": [
+    "Websites that closed for the holidays for security reasons",
+    "Show HN, 67 points, 40 comments",
+    "Some sites shut down over holidays to cut attack surface"
+   ],
+   "tldr_bullets_fa": [
+    "وب‌سایت‌هایی که تعطیلات را به دلایل امنیتی بستند",
+    "Show HN با ۶۷ امتیاز و ۴۰ نظر",
+    "بعضی سایت‌ها تعطیلات را برای کم‌کردن سطح حمله خاموش می‌شوند"
+   ],
+   "tags": [
+    "Security",
+    "Web"
+   ],
+   "difficulty": "beginner",
+   "score": 60.55,
+   "published_at": "2026-12-30T10:37:45+00:00"
   },
   {
    "author": "Google Quantum AI, Nature (2024)",
@@ -64,6 +157,38 @@
     "هدفی ۳۰ ساله از کدهای Shor در ۱۹۹۵؛ Willow بنچمارکی را هم در کمتر از ۵ دقیقه اجرا کرد در برابر برآورد ۱۰ سپتیلیون سال کلاسیک"
    ],
    "url": "https://glorvixs.com/google-willow-chip-explained/"
+  },
+  {
+   "author": "Cortical Labs, Melbourne (2025)",
+   "difficulty": "intermediate",
+   "discussion_url": null,
+   "external_id": "research:cortical-labs-cl1-2025",
+   "id": "research:cortical-labs-cl1-2025",
+   "published_at": "2026-12-30T10:30:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "CL1: the first commercial computer made of living human neurons (2025)",
+   "tldr_bullets": [
+    "Cortical Labs' CL1 grows ~800,000 human neurons on a silicon electrode chip — code deployable directly to living cells",
+    "Life-support keeps cultures alive up to 6 months; launched March 2025 at ~$35,000 per unit, cloud access also offered",
+    "Built on DishBrain research where cultured neurons learned to play Pong; early 2026 units even played Doom at beginner level"
+   ],
+   "tldr_bullets_fa": [
+    "CL1 شرکت Cortical Labs حدود ۸۰۰ هزار نورون انسان را روی تراشهٔ الکترودی سیلیکونی رشد می‌دهد — کد مستقیم روی سلول‌های زنده اجرا می‌شود",
+    "سیستم پشتیبانی حیات، کشت‌ها را تا ۶ ماه زنده نگه می‌دارد؛ عرضه در مارس ۲۰۲۵ با قیمت حدود ۳۵ هزار دلار و دسترسی ابری",
+    "بر پایهٔ پژوهش DishBrain که در آن نورون‌های کشت‌شده Pong یاد گرفتند؛ واحدهای اوایل ۲۰۲۶ حتی Doom در سطح مبتدی بازی کردند"
+   ],
+   "url": "https://organoidprogramming.com/blog/cortical-labs-cl1-explained/"
   },
   {
    "author": "Modha et al., IBM Research, Science (2023)",
@@ -174,12 +299,12 @@
    },
    "tldr_bullets": [
     "A fast, formally verified and trustworthy Wasm compiler",
-    "arXiv paper via Hacker News, 53 points, 12 comments",
+    "arXiv via Hacker News, 53 points",
     "Formal verification meets WebAssembly compilation speed"
    ],
    "tldr_bullets_fa": [
-    "یک کامپایلر Wasm سریع، رسماً راستی‌آزمایی‌شده و قابل اعتماد",
-    "مقالهٔ arXiv از Hacker News، با ۵۳ امتیاز و ۱۲ نظر",
+    "کامپایلر Wasm سریع، رسماً راستی‌آزمایی‌شده و قابل اعتماد",
+    "مقالهٔ arXiv از Hacker News با ۵۳ امتیاز",
     "راستی‌آزمایی رسمی در کنار سرعت کامپایل WebAssembly"
    ],
    "tags": [
@@ -205,13 +330,13 @@
    },
    "tldr_bullets": [
     "Surging electricity investment is transforming life in the global south",
-    "Economist piece via Hacker News, 70 points, 67 comments",
-    "Cheap power buildout is reshaping daily life and industry"
+    "Economist via Hacker News, 70 points",
+    "Cheap power buildout reshapes daily life and industry"
    ],
    "tldr_bullets_fa": [
     "سرمایه‌گذاری فزاینده در برق، زندگی در جنوب جهانی را دگرگون می‌کند",
-    "مطلب Economist از Hacker News، با ۷۰ امتیاز و ۶۷ نظر",
-    "گسترش برق ارزان، زندگی روزمره و صنعت را بازشکل می‌دهد"
+    "مطلب Economist از Hacker News با ۷۰ امتیاز",
+    "گسترش برق ارزان زندگی روزمره و صنعت را بازشکل می‌دهد"
    ],
    "tags": [
     "Hardware",
@@ -361,13 +486,13 @@
    },
    "tldr_bullets": [
     "Beating Super Mario Bros. in under 1 minute",
-    "Finding code execution in World 1-2 of Super Mario Bros.",
-    "43 points, 11 comments — a wild speedrun exploit write-up"
+    "Code execution found in World 1-2, 43 points",
+    "A wild arbitrary-code-execution speedrun write-up"
    ],
    "tldr_bullets_fa": [
     "تمام‌کردن Super Mario Bros. در کمتر از یک دقیقه",
-    "پیدا کردن اجرای کد در World 1-2 بازی Super Mario Bros.",
-    "۴۳ امتیاز و ۱۱ نظر — گزارش یک اکسپلویت عجیب اسپیدران"
+    "اجرای کد در World 1-2 پیدا شده، با ۴۳ امتیاز",
+    "گزارش عجیب یک اکسپلویت اجرای کد دلخواه در اسپیدران"
    ],
    "tags": [
     "Algorithms"
@@ -5600,12 +5725,12 @@
    },
    "tldr_bullets": [
     "The Usefulness of Useless Knowledge",
-    "Classic IAS essay, 41 points on Hacker News",
-    "Why curiosity-driven research pays off in the long run"
+    "Classic IAS essay, 41 points",
+    "Why curiosity-driven research pays off long-term"
    ],
    "tldr_bullets_fa": [
     "سودمندی دانش بی‌فایده",
-    "جستار کلاسیک IAS با ۴۱ امتیاز در Hacker News",
+    "جستار کلاسیک IAS با ۴۱ امتیاز",
     "چرا پژوهش کنجکاوی‌محور در بلندمدت نتیجه می‌دهد"
    ],
    "tags": [
@@ -7692,6 +7817,36 @@
    "published_at": "2026-12-27T20:44:14Z"
   },
   {
+   "id": "hn:51076195",
+   "external_id": "hn:51076195",
+   "source": "hackernews",
+   "title": "ARMing Java: digging into an obscure hardware JVM",
+   "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51076195",
+   "author": "mands",
+   "source_meta": {
+    "points": 32,
+    "comments": 5
+   },
+   "tldr_bullets": [
+    "ARMing Java: digging into an obscure hardware JVM",
+    "Jazelle — Java bytecode executed in ARM hardware, 32 points",
+    "A deep dive into a forgotten hardware acceleration feature"
+   ],
+   "tldr_bullets_fa": [
+    "ARMing Java: کاوش در یک JVM سخت‌افزاری گمنام",
+    "Jazelle — اجرای بایت‌کد Java در سخت‌افزار ARM، با ۳۲ امتیاز",
+    "بررسی عمیق یک قابلیت شتاب‌دهی سخت‌افزاری فراموش‌شده"
+   ],
+   "tags": [
+    "Hardware",
+    "Systems"
+   ],
+   "difficulty": "advanced",
+   "score": 45.71,
+   "published_at": "2026-12-27T17:39:29+00:00"
+  },
+  {
    "id": "hn:51075712",
    "external_id": "hn:51075712",
    "source": "hackernews",
@@ -7842,6 +7997,36 @@
    "difficulty": "intermediate",
    "score": 87.83,
    "published_at": "2026-12-27T13:29:24+00:00"
+  },
+  {
+   "id": "hn:51073518",
+   "external_id": "hn:51073518",
+   "source": "hackernews",
+   "title": "Ttf.wtf – Lying with Ligatures",
+   "url": "https://ttf.wtf/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51073518",
+   "author": "beepp",
+   "source_meta": {
+    "points": 37,
+    "comments": 20
+   },
+   "tldr_bullets": [
+    "Ttf.wtf — Lying with Ligatures",
+    "37 points on Hacker News",
+    "How font ligatures can hide what text really says"
+   ],
+   "tldr_bullets_fa": [
+    "Ttf.wtf — دروغ گفتن با لیگاچرها",
+    "با ۳۷ امتیاز در Hacker News",
+    "چطور لیگاچرهای فونت می‌توانند معنای واقعی متن را پنهان کنند"
+   ],
+   "tags": [
+    "Security",
+    "Frontend"
+   ],
+   "difficulty": "intermediate",
+   "score": 51.65,
+   "published_at": "2026-12-27T13:18:52+00:00"
   },
   {
    "id": "hn:51072633",
@@ -9350,189 +9535,6 @@
     "IEEE Spectrum صدوپنجاه سالگی تلفن را جشن می‌گیرد",
     "از اولین تماس بل تا شبکه‌های امروز",
     "۳۲ امتیاز در Hacker News"
-   ]
-  },
-  {
-   "id": "hn:51054650",
-   "external_id": "hn:51054650",
-   "source": "hackernews",
-   "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
-   "url": "https://arxiv.org/abs/1507.05724",
-   "discussion_url": "https://news.ycombinator.com/item?id=51054650",
-   "author": "Bluestein",
-   "source_meta": {
-    "points": 27,
-    "comments": 3
-   },
-   "tldr_bullets": [
-    "HORNET: high-speed onion routing at network layer",
-    "2016 paper on fast anonymous routing",
-    "27 points on Hacker News"
-   ],
-   "tags": [
-    "Security",
-    "Systems",
-    "Research"
-   ],
-   "difficulty": "advanced",
-   "score": 42.44,
-   "published_at": "2026-12-25T22:33:15+00:00",
-   "tldr_bullets_fa": [
-    "HORNET: مسیریابی پیازی پرسرعت در لایه‌ی شبکه",
-    "مقاله‌ی ۲۰۱۶ درباره‌ی مسیریابی ناشناس سریع",
-    "۲۷ امتیاز در Hacker News"
-   ]
-  },
-  {
-   "id": "gh:1511861985",
-   "external_id": "gh:1511861985",
-   "source": "github",
-   "title": "anomalyco/bloodshot",
-   "url": "https://github.com/anomalyco/bloodshot",
-   "discussion_url": "https://github.com/anomalyco/bloodshot",
-   "author": "anomalyco",
-   "source_meta": {
-    "stars": 2527,
-    "forks": 93,
-    "language": "C",
-    "topics": []
-   },
-   "tldr_bullets": [
-    "Bloodshot is a code-first film studio",
-    "Written in Blood, implemented in C",
-    "2.5k stars shortly after appearing"
-   ],
-   "tags": [
-    "Open Source",
-    "Systems"
-   ],
-   "difficulty": "advanced",
-   "score": 81.67,
-   "published_at": "2026-12-25T22:13:37Z",
-   "tldr_bullets_fa": [
-    "Bloodshot یک استودیوی فیلم‌سازی کد-محور است",
-    "با Blood نوشته شده و در C پیاده‌سازی شده",
-    "کمی بعد از انتشار به ۲٫۵ هزار ستاره رسید"
-   ]
-  },
-  {
-   "id": "hn:51054311",
-   "external_id": "hn:51054311",
-   "source": "hackernews",
-   "title": "Fsend – Computer-to-computer file transfer",
-   "url": "https://github.com/polius/fsend",
-   "discussion_url": "https://news.ycombinator.com/item?id=51054311",
-   "author": "rickcarlino",
-   "source_meta": {
-    "points": 43,
-    "comments": 30
-   },
-   "tldr_bullets": [
-    "Fsend: computer-to-computer file transfer",
-    "43 points and 30 comments on HN",
-    "A simple tool for sending files directly"
-   ],
-   "tldr_bullets_fa": [
-    "Fsend: انتقال فایل کامپیوتر به کامپیوتر",
-    "۴۳ امتیاز و ۳۰ کامنت در HN",
-    "ابزاری ساده برای فرستادن مستقیم فایل"
-   ],
-   "tags": [
-    "CLI",
-    "Systems",
-    "Open Source"
-   ],
-   "difficulty": "beginner",
-   "score": 54.66,
-   "published_at": "2026-12-25T21:47:00+00:00"
-  },
-  {
-   "id": "hn:51054158",
-   "external_id": "hn:51054158",
-   "source": "hackernews",
-   "title": "End of an Era",
-   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-   "discussion_url": "https://news.ycombinator.com/item?id=51054158",
-   "author": "czottmann",
-   "source_meta": {
-    "points": 101,
-    "comments": 59
-   },
-   "tldr_bullets": [
-    "'End of an Era' — a personal blog post resonating on HN",
-    "101 points and 59 comments",
-    "Worth a read for the discussion alone"
-   ],
-   "tags": [
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 66.45,
-   "published_at": "2026-12-25T21:29:57+00:00",
-   "tldr_bullets_fa": [
-    "«پایان یک دوره»؛ پست وبلاگی شخصی که در HN سر و صدا کرده",
-    "۱۰۱ امتیاز و ۵۹ دیدگاه",
-    "فقط برای بحثش هم ارزش خواندن دارد"
-   ]
-  },
-  {
-   "id": "hn:51053961",
-   "external_id": "hn:51053961",
-   "source": "hackernews",
-   "title": "/visualize (open-source skill to visualize anything)",
-   "url": "https://aaryan1524.github.io/Visualize/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51053961",
-   "author": "aaryangajula18",
-   "source_meta": {
-    "points": 29,
-    "comments": 3
-   },
-   "tldr_bullets": [
-    "/visualize is an open-source skill to visualize anything",
-    "29 points on Hacker News",
-    "Agent-skill style tooling keeps spreading"
-   ],
-   "tags": [
-    "AI/ML",
-    "Open Source"
-   ],
-   "difficulty": "beginner",
-   "score": 43.22,
-   "published_at": "2026-12-25T21:11:10+00:00",
-   "tldr_bullets_fa": [
-    "‏/visualize مهارتی متن‌باز برای مصورسازی هر چیزی است",
-    "۲۹ امتیاز در Hacker News",
-    "ابزارهای سبک مهارت ایجنت همچنان پخش می‌شوند"
-   ]
-  },
-  {
-   "id": "hn:51053815",
-   "external_id": "hn:51053815",
-   "source": "hackernews",
-   "title": "Roughly Here: Finds where you are from network delay alone",
-   "url": "https://roughlyhere.com/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51053815",
-   "author": "theanonymousone",
-   "source_meta": {
-    "points": 74,
-    "comments": 35
-   },
-   "tldr_bullets": [
-    "Roughly Here finds your location from network delay alone",
-    "Geolocation using latency, no GPS needed",
-    "74 points on Hacker News"
-   ],
-   "tags": [
-    "Systems",
-    "Web"
-   ],
-   "difficulty": "intermediate",
-   "score": 61.2,
-   "published_at": "2026-12-25T20:55:43+00:00",
-   "tldr_bullets_fa": [
-    "Roughly Here موقعیت شما را فقط از تأخیر شبکه پیدا می‌کند",
-    "مکان‌یابی با latency، بدون نیاز به GPS",
-    "۷۴ امتیاز در Hacker News"
    ]
   }
  ]
