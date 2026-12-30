@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-30T12:24:00+00:00",
+ "generated_at": "2026-12-30T14:25:00+00:00",
  "items": [
+  {
+   "author": "MIT News / Nature Nanotechnology (2020)",
+   "difficulty": "intermediate",
+   "discussion_url": null,
+   "external_id": "research:mit-memristor-brain-chip-2020",
+   "id": "research:mit-memristor-brain-chip-2020",
+   "published_at": "2026-12-30T14:28:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "MIT's brain-on-a-chip: tens of thousands of artificial synapses (2020)",
+   "tldr_bullets": [
+    "A confetti-sized chip patterned with tens of thousands of memristors — artificial brain synapses — made from silver-copper alloys and silicon",
+    "Borrowing from metallurgy, copper stabilizes the silver-silicon interface so ions flow fast and reliably between electrodes",
+    "The chip remembered and reproduced an image many times, a step toward portable brain-inspired AI hardware"
+   ],
+   "tldr_bullets_fa": [
+    "تراشه‌ای به اندازهٔ یک تکه کاغذ رنگی با ده‌ها هزار ممریستور — سیناپس مصنوعی مغز — از آلیاژ نقره-مس و سیلیکون",
+    "با الهام از متالورژی، مس فصل مشترک نقره-سیلیکون را پایدار می‌کند تا یون‌ها سریع و مطمئن بین الکترودها جریان یابند",
+    "تراشه تصویری را به خاطر سپرد و بارها بازتولید کرد؛ گامی به‌سوی سخت‌افزار AI مغزالهام قابل حمل"
+   ],
+   "url": "https://meche.mit.edu/node/2594"
+  },
+  {
+   "author": "Matter (2022)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:mxene-neuronal-synaptic-transistors-2022",
+   "id": "research:mxene-neuronal-synaptic-transistors-2022",
+   "published_at": "2026-12-30T14:27:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Programmable neuronal-synaptic transistors based on 2D MXene (2022)",
+   "tldr_bullets": [
+    "One MXene transistor structure programmable as either a synapse or a neuron — no separate modules needed",
+    "Training weight and topology together gives faster convergence and redistributes hardware resources in the network",
+    "A facial-recognition system built from these devices reached about 80% accuracy with simple fabrication"
+   ],
+   "tldr_bullets_fa": [
+    "یک ساختار ترانزیستوری MXene که به‌صورت سیناپس یا نورون برنامه‌ریزی می‌شود — بدون ماژول جدا",
+    "آموزش هم‌زمان وزن و توپولوژی همگرایی را سریع‌تر و منابع سخت‌افزاری شبکه را بازتوزیع می‌کند",
+    "سیستم تشخیص چهره ساخته‌شده از این قطعات با ساخت ساده به دقت حدود ۸۰٪ رسید"
+   ],
+   "url": "https://www.cell.com/matter/fulltext/S2590-2385(22)00304-6"
+  },
+  {
+   "author": "LLNL / UC Berkeley et al., Nature (2026)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:3d-printed-ion-trap-2026",
+   "id": "research:3d-printed-ion-trap-2026",
+   "published_at": "2026-12-30T14:26:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "quantum hardware research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Quantum"
+   ],
+   "title": "3D-printed ion trap for quantum computing (2026)",
+   "tldr_bullets": [
+    "Millimeter-scale quadrupole ion traps 3D-printed with two-photon polymerization confine forty calcium ions between four poles",
+    "Competitive confinement frequencies, coherence and error rates, with a two-qubit entangling gate at 98% fidelity",
+    "A full trap prints in 14 hours — or 30 minutes for electrodes alone — opening many-traps-per-chip scaling"
+   ],
+   "tldr_bullets_fa": [
+    "تله‌های یونی چهارقطبی میلی‌متری با چاپ سه‌بعدی دوفوتونی، چهل یون کلسیم را میان چهار قطب نگه می‌دارند",
+    "فرکانس محبوس‌سازی، همدوسی و نرخ خطای رقابتی، با گیت درهم‌تنندهٔ دوکیوبیتی با وفاداری ۹۸٪",
+    "یک تلهٔ کامل در ۱۴ ساعت چاپ می‌شود — یا فقط الکترودها در ۳۰ دقیقه — راهی برای تله‌های زیاد روی یک تراشه"
+   ],
+   "url": "https://www.nanotechnologyworld.org/post/3d-printed-ion-trap-for-quantum-computing"
+  },
   {
    "author": "Intel Labs, Hala Point (2024)",
    "difficulty": "intermediate",
@@ -2915,6 +3011,36 @@
    "difficulty": "intermediate",
    "score": 47.52,
    "published_at": "2026-12-29T11:30:35+00:00"
+  },
+  {
+   "id": "hn:51102019",
+   "external_id": "hn:51102019",
+   "source": "hackernews",
+   "title": "Why is it so hard to buy things that work? (2022)",
+   "url": "https://danluu.com/nothing-works/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51102019",
+   "author": "mitxela",
+   "source_meta": {
+    "points": 88,
+    "comments": 59
+   },
+   "tldr_bullets": [
+    "Why is it so hard to buy things that work? (2022)",
+    "Dan Luu essay, 88 points on Hacker News",
+    "Incentives and complexity make reliable products surprisingly rare"
+   ],
+   "tldr_bullets_fa": [
+    "چرا خریدن چیزهایی که درست کار می‌کنند این‌قدر سخت است؟ (۲۰۲۲)",
+    "جستار Dan Luu با ۸۸ امتیاز در Hacker News",
+    "انگیزه‌ها و پیچیدگی، محصول قابل اعتماد را به‌طرز عجیبی کمیاب می‌کنند"
+   ],
+   "tags": [
+    "Career",
+    "Architecture"
+   ],
+   "difficulty": "beginner",
+   "score": 64.91,
+   "published_at": "2026-12-29T11:16:11+00:00"
   },
   {
    "id": "hn:51101985",
@@ -9406,135 +9532,6 @@
     "پژوهش Berkeley AI درباره‌ی مقاوم‌سازی شبکه‌های عصبی برای فضا",
     "مقاوم کردن مدل‌ها در برابر تشعشع و شرایط سخت فضا",
     "۲۷ امتیاز در Hacker News"
-   ]
-  },
-  {
-   "id": "hn:51055323",
-   "external_id": "hn:51055323",
-   "source": "hackernews",
-   "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
-   "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51055323",
-   "author": "Kerrick",
-   "source_meta": {
-    "points": 42,
-    "comments": 6
-   },
-   "tldr_bullets": [
-    "Outfit: a portable Ruby that runs on computers and smartphones",
-    "A Show HN project for carrying Ruby anywhere without a big install",
-    "42 points from developers who like small, portable runtimes"
-   ],
-   "tldr_bullets_fa": [
-    "Outfit: روبیِ قابل‌حمل که روی کامپیوتر و گوشی هوشمند اجرا می‌شود",
-    "پروژهٔ Show HN برای بردن Ruby به همه‌جا بدون نصب سنگین",
-    "۴۲ امتیاز از توسعه‌دهنده‌هایی که ران‌تایم‌های کوچک و قابل‌حمل را دوست دارند"
-   ],
-   "tags": [
-    "Systems",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 49.23,
-   "published_at": "2026-12-25T23:54:59+00:00"
-  },
-  {
-   "id": "hn:51054983",
-   "external_id": "hn:51054983",
-   "source": "hackernews",
-   "title": "Evil Attractor States in LLMs",
-   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-   "discussion_url": "https://news.ycombinator.com/item?id=51054983",
-   "author": "crab2",
-   "source_meta": {
-    "points": 150,
-    "comments": 97
-   },
-   "tldr_bullets": [
-    "LessWrong post on 'evil attractor states' in LLMs",
-    "Explores how models can settle into harmful behaviour patterns",
-    "150 points and 97 comments on Hacker News"
-   ],
-   "tags": [
-    "AI/ML",
-    "Research"
-   ],
-   "difficulty": "advanced",
-   "score": 72.58,
-   "published_at": "2026-12-25T23:17:07+00:00",
-   "tldr_bullets_fa": [
-    "پست LessWrong درباره‌ی «حالت‌های جاذب شر» در LLMها",
-    "بررسی اینکه مدل‌ها چطور در الگوهای رفتاری مضر گیر می‌افتند",
-    "۱۵۰ امتیاز و ۹۷ دیدگاه در Hacker News"
-   ]
-  },
-  {
-   "id": "gh:1511877451",
-   "external_id": "gh:1511877451",
-   "source": "github",
-   "title": "context-dot-dev/blood-browser",
-   "url": "https://github.com/context-dot-dev/blood-browser",
-   "discussion_url": "https://github.com/context-dot-dev/blood-browser",
-   "author": "context-dot-dev",
-   "source_meta": {
-    "stars": 1816,
-    "forks": 114,
-    "language": "JavaScript",
-    "topics": [
-     "automation",
-     "blood",
-     "browser",
-     "cdp",
-     "headless-browser"
-    ]
-   },
-   "tldr_bullets": [
-    "Headless browser written from scratch in Blood",
-    "HTML, Markdown, screenshots in one file",
-    "Playwright, Puppeteer, Selenium and MCP support"
-   ],
-   "tags": [
-    "Web",
-    "Open Source",
-    "Systems"
-   ],
-   "difficulty": "advanced",
-   "score": 78.22,
-   "published_at": "2026-12-25T22:36:33Z",
-   "tldr_bullets_fa": [
-    "مرورگر headless از صفر با زبان Blood نوشته شده",
-    "HTML و Markdown و اسکرین‌شات در یک فایل",
-    "پشتیبانی از Playwright و Puppeteer و Selenium و MCP"
-   ]
-  },
-  {
-   "id": "hn:51054657",
-   "external_id": "hn:51054657",
-   "source": "hackernews",
-   "title": "150 Years of the Telephone",
-   "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-   "discussion_url": "https://news.ycombinator.com/item?id=51054657",
-   "author": "sohkamyung",
-   "source_meta": {
-    "points": 32,
-    "comments": 5
-   },
-   "tldr_bullets": [
-    "IEEE Spectrum marks 150 years of the telephone",
-    "From Bell's first call to today's networks",
-    "32 points on Hacker News"
-   ],
-   "tags": [
-    "Hardware",
-    "Research"
-   ],
-   "difficulty": "beginner",
-   "score": 45.71,
-   "published_at": "2026-12-25T22:34:07+00:00",
-   "tldr_bullets_fa": [
-    "IEEE Spectrum صدوپنجاه سالگی تلفن را جشن می‌گیرد",
-    "از اولین تماس بل تا شبکه‌های امروز",
-    "۳۲ امتیاز در Hacker News"
    ]
   }
  ]
