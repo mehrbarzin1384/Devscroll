@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-30T18:24:00+00:00",
+ "generated_at": "2026-12-30T20:24:00+00:00",
  "items": [
+  {
+   "author": "Aitsam et al., Frontiers in Neuroscience (2026)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:spiking-attractor-spinnaker2-2026",
+   "id": "research:spiking-attractor-spinnaker2-2026",
+   "published_at": "2026-12-30T20:27:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "A spiking attractor network on SpiNNaker 2 guides a robot from event-camera input (2026)",
+   "tldr_bullets": [
+    "A Prophesee GenX320 event camera feeds a spiking continuous attractor network running on a single SpiNNaker 2 chip",
+    "The recurrent activity bump stays alive at least 8 s after input removal and tracks moving targets with 8.4 ms median latency",
+    "In closed-loop guidance with sensor dropout, recurrent trials reached the goal 1.50 s sooner on average"
+   ],
+   "tldr_bullets_fa": [
+    "دوربین رویدادی Prophesee GenX320 به شبکهٔ جاذب پیوستهٔ اسپایکی روی یک تراشهٔ SpiNNaker 2 خوراک می‌دهد",
+    "برآمدگی فعالیت بازگشتی دست‌کم ۸ ثانیه پس از حذف ورودی زنده می‌ماند و هدف متحرک را با تأخیر میانهٔ ۸٫۴ میلی‌ثانیه دنبال می‌کند",
+    "در هدایت حلقه‌بسته با قطعی حسگر، آزمایش‌های بازگشتی به‌طور میانگین ۱٫۵۰ ثانیه زودتر به هدف رسیدند"
+   ],
+   "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1910808/pdf"
+  },
+  {
+   "author": "Ideasthesia (2026)",
+   "difficulty": "intermediate",
+   "discussion_url": null,
+   "external_id": "research:organoid-intelligence-overview-2026",
+   "id": "research:organoid-intelligence-overview-2026",
+   "published_at": "2026-12-30T20:26:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Organoid intelligence: lab-grown human brain tissue as a computing platform (2026)",
+   "tldr_bullets": [
+    "An overview of wetware computing, from DishBrain playing Pong in 2022 to Brainoware reservoir computing with 3D organoids",
+    "FinalSpark's Neuroplatform keeps human forebrain organoids alive past 100 days with remote access through a Python API",
+    "Living circuits reshape their own connectivity while processing, unlike static tensor weights in silicon AI"
+   ],
+   "tldr_bullets_fa": [
+    "مروری بر محاسبات وت‌ور، از DishBrain که در ۲۰۲۲ پانگ بازی کرد تا محاسبات مخزنی Brainoware با ارگانوئیدهای سه‌بعدی",
+    "پلتفرم Neuroplatform شرکت FinalSpark ارگانوئیدهای پیش‌مغز انسان را بیش از ۱۰۰ روز زنده نگه می‌دارد و با API پایتون دسترسی از راه دور می‌دهد",
+    "مدارهای زنده هنگام پردازش، اتصال‌های خودشان را بازشکل می‌دهند؛ برخلاف وزن‌های ثابت تنسوری در AI سیلیکونی"
+   ],
+   "url": "https://www.ideasthesia.org/organoid-intelligence/"
+  },
+  {
+   "author": "Caccavella et al., arXiv (2023)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:event-face-detection-speck-2023",
+   "id": "research:event-face-detection-speck-2023",
+   "published_at": "2026-12-30T20:25:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Low-power event-based face detection on the SynSense Speck neuromorphic chip (2023)",
+   "tldr_bullets": [
+    "First on-chip spiking neural network for event-based face detection, deployed on SynSense Speck with sensor and processor together",
+    "Multi-spike neurons bridge the gap between clock-driven training simulation and event-driven on-chip inference",
+    "Reached face-detection mAP around 0.6 while consuming only about 20 mW"
+   ],
+   "tldr_bullets_fa": [
+    "نخستین شبکهٔ عصبی اسپایکی روی تراشه برای تشخیص چهرهٔ رویدادمحور، روی SynSense Speck با حسگر و پردازنده در کنار هم",
+    "نورون‌های چنداسپایکی شکاف میان شبیه‌سازی آموزش ساعت‌محور و استنتاج رویدادمحور روی تراشه را پر می‌کنند",
+    "به mAP حدود ۰٫۶ در تشخیص چهره رسید، با مصرفی تنها حدود ۲۰ میلی‌وات"
+   ],
+   "url": "https://arxiv.org/html/2312.14261v1"
+  },
   {
    "author": "UNIST / Advanced Science (2026)",
    "difficulty": "advanced",
@@ -96,6 +192,125 @@
     "فوتونیک مجتمع روی تراشه — میکرواپتیک چاپ سه‌بعدی و کوپلرهای گریتینگ — می‌خواهد نور لیزر را هم‌زمان به یون‌های زیادی برساند"
    ],
    "url": "https://ions.berkeley.edu/research/trap-technology/"
+  },
+  {
+   "id": "hn:51121955",
+   "external_id": "hn:51121955",
+   "source": "hackernews",
+   "title": "SpaceX covertly used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51121955",
+   "author": "mraniki",
+   "source_meta": {
+    "points": 228,
+    "comments": 151
+   },
+   "tldr_bullets": [
+    "Report: SpaceX covertly used Anthropic AI to train Grok",
+    "New York Times story, 228 points and 151 comments on Hacker News",
+    "A closely watched claim about rival AI labs' models and training data"
+   ],
+   "tldr_bullets_fa": [
+    "گزارش: SpaceX مخفیانه از AI شرکت Anthropic برای آموزش Grok استفاده کرده",
+    "گزارش نیویورک‌تایمز، با ۲۲۸ امتیاز و ۱۵۱ کامنت در Hacker News",
+    "ادعایی پرسر و صدا دربارهٔ مدل‌ها و دادهٔ آموزش آزمایشگاه‌های رقیب AI"
+   ],
+   "tags": [
+    "AI/ML",
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 78.81,
+   "published_at": "2026-12-30T18:09:34+00:00"
+  },
+  {
+   "id": "hn:51121758",
+   "external_id": "hn:51121758",
+   "source": "hackernews",
+   "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+   "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+   "discussion_url": "https://news.ycombinator.com/item?id=51121758",
+   "author": "duhast",
+   "source_meta": {
+    "points": 197,
+    "comments": 125
+   },
+   "tldr_bullets": [
+    "IBM ends U.S. visa sponsorship for most consulting positions",
+    "197 points and 125 comments on Hacker News",
+    "A policy change with a December 31 deadline, per the linked report"
+   ],
+   "tldr_bullets_fa": [
+    "IBM حمایت ویزای آمریکا را برای بیشتر موقعیت‌های مشاوره پایان می‌دهد",
+    "با ۱۹۷ امتیاز و ۱۲۵ کامنت در Hacker News",
+    "تغییر سیاستی با مهلت ۳۱ دسامبر، طبق گزارش لینک‌شده"
+   ],
+   "tags": [
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 76.52,
+   "published_at": "2026-12-30T17:52:33+00:00"
+  },
+  {
+   "id": "hn:51121539",
+   "external_id": "hn:51121539",
+   "source": "hackernews",
+   "title": "'Artificial' Is the True, Terrifying Sequel to 'The Social Network'",
+   "url": "https://www.gq.com/story/artificial-movie-the-social-network",
+   "discussion_url": "https://news.ycombinator.com/item?id=51121539",
+   "author": "thm",
+   "source_meta": {
+    "points": 55,
+    "comments": 37
+   },
+   "tldr_bullets": [
+    "'Artificial' is pitched as the terrifying sequel to 'The Social Network'",
+    "GQ on the upcoming film, 55 points on Hacker News",
+    "Hollywood turns to the AI boom for its next tech morality tale"
+   ],
+   "tldr_bullets_fa": [
+    "«Artificial» به‌عنوان دنبالهٔ ترسناک «The Social Network» معرفی می‌شود",
+    "GQ دربارهٔ فیلم آینده، با ۵۵ امتیاز در Hacker News",
+    "هالیوود برای قصهٔ اخلاقی بعدی فناوری سراغ موج AI می‌رود"
+   ],
+   "tags": [
+    "AI/ML",
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 58.09,
+   "published_at": "2026-12-30T17:35:24+00:00"
+  },
+  {
+   "id": "hn:51121469",
+   "external_id": "hn:51121469",
+   "source": "hackernews",
+   "title": "Withings' reverses banning GrapheneOS after pressure",
+   "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+   "discussion_url": "https://news.ycombinator.com/item?id=51121469",
+   "author": "privacyishuman",
+   "source_meta": {
+    "points": 121,
+    "comments": 37
+   },
+   "tldr_bullets": [
+    "Withings reverses banning GrapheneOS after pressure",
+    "121 points on Hacker News, via a Withings community post",
+    "A win for users of the privacy-focused Android fork after pushback"
+   ],
+   "tldr_bullets_fa": [
+    "Withings پس از فشار کاربران، ممنوعیت GrapheneOS را برمی‌گرداند",
+    "با ۱۲۱ امتیاز در Hacker News، از راه پست انجمن Withings",
+    "بردی برای کاربران فورک حریم‌خصوصی‌محور Android پس از اعتراض‌ها"
+   ],
+   "tags": [
+    "Security",
+    "Systems"
+   ],
+   "difficulty": "beginner",
+   "score": 66.88,
+   "published_at": "2026-12-30T17:30:17+00:00"
   },
   {
    "id": "hn:51121362",
@@ -559,6 +774,36 @@
    "difficulty": "advanced",
    "score": 59.32,
    "published_at": "2026-12-30T13:37:33+00:00"
+  },
+  {
+   "id": "hn:51118354",
+   "external_id": "hn:51118354",
+   "source": "hackernews",
+   "title": "The end of coding, and the beginning of doing",
+   "url": "https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51118354",
+   "author": "Fizzadar",
+   "source_meta": {
+    "points": 48,
+    "comments": 78
+   },
+   "tldr_bullets": [
+    "The end of coding, and the beginning of doing",
+    "An essay drawing 78 comments on Hacker News",
+    "What changes for developers when writing code stops being the bottleneck"
+   ],
+   "tldr_bullets_fa": [
+    "پایان کدنویسی و آغاز انجام‌دادن",
+    "جستاری با ۷۸ کامنت در Hacker News",
+    "وقتی نوشتن کد دیگر گلوگاه نیست، برای توسعه‌دهنده‌ها چه عوض می‌شود"
+   ],
+   "tags": [
+    "AI/ML",
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 59.13,
+   "published_at": "2026-12-30T12:57:39+00:00"
   },
   {
    "author": "Intel Labs, Hala Point (2024)",
@@ -8527,6 +8772,36 @@
    "published_at": "2026-12-27T20:21:44+00:00"
   },
   {
+   "id": "hn:51076460",
+   "external_id": "hn:51076460",
+   "source": "hackernews",
+   "title": "Spooky False Sharing at a Distance",
+   "url": "https://orlp.net/blog/spooky-false-sharing/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51076460",
+   "author": "todsacerdoti",
+   "source_meta": {
+    "points": 31,
+    "comments": 0
+   },
+   "tldr_bullets": [
+    "Spooky false sharing at a distance",
+    "A systems blog post on cache-line contention surprises",
+    "How threads can slow each other down even when they touch different data"
+   ],
+   "tldr_bullets_fa": [
+    "اشتراک‌گذاری کاذبِ شبح‌وار از راه دور",
+    "پست وبلاگ سیستم‌ها دربارهٔ غافلگیری‌های رقابت روی خط کش",
+    "رشته‌ها چطور می‌توانند هم را کند کنند، حتی وقتی داده‌های متفاوتی را لمس می‌کنند"
+   ],
+   "tags": [
+    "Systems",
+    "Architecture"
+   ],
+   "difficulty": "advanced",
+   "score": 41.54,
+   "published_at": "2026-12-27T18:05:04+00:00"
+  },
+  {
    "id": "hn:51076195",
    "external_id": "hn:51076195",
    "source": "hackernews",
@@ -9226,287 +9501,6 @@
    "difficulty": "advanced",
    "score": 52.27,
    "published_at": "2026-12-26T17:03:18+00:00"
-  },
-  {
-   "id": "hn:51063422",
-   "external_id": "hn:51063422",
-   "source": "hackernews",
-   "title": "Neural nets, fluids and splats on a 1988 console [video]",
-   "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
-   "discussion_url": "https://news.ycombinator.com/item?id=51063422",
-   "author": "msephton",
-   "source_meta": {
-    "points": 39,
-    "comments": 5
-   },
-   "tldr_bullets": [
-    "Neural nets, fluid simulation and splats running on a 1988 console",
-    "A video demo squeezing modern ML and graphics tricks into retro hardware",
-    "Constraints breed creativity: tiny hardware, surprisingly modern effects"
-   ],
-   "tldr_bullets_fa": [
-    "شبکه‌های عصبی، شبیه‌سازی سیال و splat روی یک کنسول ۱۹۸۸",
-    "دموی ویدیویی که ترفندهای مدرن ML و گرافیک را در سخت‌افزار رترو جا داده",
-    "محدودیت خلاقیت می‌آورد: سخت‌افزار کوچک، افکت‌های شگفت‌انگیز مدرن"
-   ],
-   "tags": [
-    "Hardware",
-    "AI/ML",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 47.88,
-   "published_at": "2026-12-26T16:54:35+00:00"
-  },
-  {
-   "id": "hn:51063338",
-   "external_id": "hn:51063338",
-   "source": "hackernews",
-   "title": "My blog does not have DNSSEC any more",
-   "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51063338",
-   "author": "ndr",
-   "source_meta": {
-    "points": 36,
-    "comments": 12
-   },
-   "tldr_bullets": [
-    "Author removed DNSSEC from their blog",
-    "Explains why DNSSEC wasn't worth it",
-    "36 points on Hacker News"
-   ],
-   "tags": [
-    "Security",
-    "Systems"
-   ],
-   "difficulty": "intermediate",
-   "score": 49.68,
-   "published_at": "2026-12-26T16:48:44+00:00",
-   "tldr_bullets_fa": [
-    "نویسنده DNSSEC را از وبلاگش حذف کرده",
-    "توضیح می‌دهد چرا DNSSEC ارزش دردسرش را نداشت",
-    "۳۶ امتیاز در Hacker News"
-   ]
-  },
-  {
-   "id": "hn:51063238",
-   "external_id": "hn:51063238",
-   "source": "hackernews",
-   "title": "Ask HN: What is with the whole stop reading code posts?",
-   "url": "https://news.ycombinator.com/item?id=51063238",
-   "discussion_url": "https://news.ycombinator.com/item?id=51063238",
-   "author": "pacarvalho",
-   "source_meta": {
-    "points": 152,
-    "comments": 154
-   },
-   "tldr_bullets": [
-    "Ask HN: what is with 'stop reading code' posts?",
-    "Code is the most precise behavior specification",
-    "Reading code builds the best mental model"
-   ],
-   "tags": [
-    "Career",
-    "Architecture"
-   ],
-   "difficulty": "intermediate",
-   "score": 74.32,
-   "published_at": "2026-12-26T16:42:17+00:00",
-   "tldr_bullets_fa": [
-    "Ask HN: این پست‌های «کد نخوانید» از کجا آمده؟",
-    "کد دقیق‌ترین مشخصات رفتار سیستم است",
-    "خواندن کد بهترین مدل ذهنی را می‌سازد"
-   ]
-  },
-  {
-   "id": "hn:51062875",
-   "external_id": "hn:51062875",
-   "source": "hackernews",
-   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "discussion_url": "https://news.ycombinator.com/item?id=51062875",
-   "author": "ksec",
-   "source_meta": {
-    "points": 436,
-    "comments": 166
-   },
-   "tldr_bullets": [
-    "Frontier AI reaches laptop-sized open models ~11 months later",
-    "Epoch AI measures the capability gap over time",
-    "436 points on Hacker News"
-   ],
-   "tags": [
-    "AI/ML",
-    "Research"
-   ],
-   "difficulty": "intermediate",
-   "score": 86.43,
-   "published_at": "2026-12-26T16:19:19+00:00",
-   "tldr_bullets_fa": [
-    "AI پیشرو حدود ۱۱ ماه بعد به مدل‌های بازِ اندازه‌ی لپ‌تاپ می‌رسد",
-    "Epoch AI فاصله‌ی توانایی‌ها را در طول زمان اندازه می‌گیرد",
-    "۴۳۶ امتیاز در Hacker News"
-   ]
-  },
-  {
-   "id": "hn:51062716",
-   "external_id": "hn:51062716",
-   "source": "hackernews",
-   "title": "Global Blackboard service outage due to security incident",
-   "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-   "discussion_url": "https://news.ycombinator.com/item?id=51062716",
-   "author": "dwm",
-   "source_meta": {
-    "points": 89,
-    "comments": 28
-   },
-   "tldr_bullets": [
-    "Global Blackboard outage due to security incident",
-    "Service down while incident is handled",
-    "89 points on Hacker News"
-   ],
-   "tags": [
-    "Security",
-    "Systems"
-   ],
-   "difficulty": "beginner",
-   "score": 62.51,
-   "published_at": "2026-12-26T16:09:16+00:00",
-   "tldr_bullets_fa": [
-    "قطعی جهانی Blackboard به‌خاطر حادثه‌ی امنیتی",
-    "سرویس تا رسیدگی به حادثه پایین است",
-    "۸۹ امتیاز در Hacker News"
-   ]
-  },
-  {
-   "id": "arxiv:2612.42898",
-   "external_id": "arxiv:2612.42898",
-   "source": "arxiv",
-   "title": "Function optimization based on higher-order quantum genetic algorithm",
-   "url": "https://arxiv.org/abs/2612.42898",
-   "discussion_url": "https://arxiv.org/abs/2612.42898",
-   "author": "Valerii Tkachuk, Mykola Kozlenko, Mykola Kuz",
-   "source_meta": {
-    "arxiv_id": "2612.42898",
-    "categories": [
-     "quant-ph"
-    ],
-    "authors": [
-     "Valerii Tkachuk",
-     "Mykola Kozlenko",
-     "Mykola Kuz",
-     "Ihor Lazarovych",
-     "Mariia Dutchak"
-    ]
-   },
-   "tldr_bullets": [
-    "Standard quantum genetic algorithms use independent qubits, wasting entanglement",
-    "This paper implements a higher-order QGA that can use entangled quantum chromosomes",
-    "Efficiency is illustrated on a function-optimization example"
-   ],
-   "tldr_bullets_fa": [
-    "الگوریتم‌های ژنتیک کوانتومی استاندارد از کیوبیت‌های مستقل استفاده می‌کنند و درهم‌تنیدگی را هدر می‌دهند",
-    "این مقاله یک QGA مرتبه‌بالاتر پیاده می‌کند که می‌تواند از کروموزوم‌های کوانتومی درهم‌تنیده استفاده کند",
-    "کارایی آن روی یک مثال بهینه‌سازی تابع نشان داده شده است"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-26T15:53:52Z"
-  },
-  {
-   "id": "hn:51062162",
-   "external_id": "hn:51062162",
-   "source": "hackernews",
-   "title": "If using Opus 5.6, check your projects and skills with a different provider",
-   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51062162",
-   "author": "Betelbuddy",
-   "source_meta": {
-    "points": 364,
-    "comments": 156
-   },
-   "tldr_bullets": [
-    "Warning: check Opus 5.6 projects with another provider",
-    "Cross-check skills and projects for hidden issues",
-    "364 points — verify before trusting agent output"
-   ],
-   "tags": [
-    "AI/ML",
-    "Security"
-   ],
-   "difficulty": "intermediate",
-   "score": 84.19,
-   "published_at": "2026-12-26T15:33:02+00:00",
-   "tldr_bullets_fa": [
-    "هشدار: پروژه‌های Opus 5.6 را با یک ارائه‌دهنده‌ی دیگر بررسی کنید",
-    "مهارت‌ها و پروژه‌ها را برای مشکلات پنهان دوباره چک کنید",
-    "۳۶۴ امتیاز؛ قبل از اعتماد به خروجی ایجنت، راستی‌آزمایی کنید"
-   ]
-  },
-  {
-   "id": "hn:51062125",
-   "external_id": "hn:51062125",
-   "source": "hackernews",
-   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-   "url": "https://github.com/CyberTofue/Superintelligence-1",
-   "discussion_url": "https://news.ycombinator.com/item?id=51062125",
-   "author": "Bluestein",
-   "source_meta": {
-    "points": 173,
-    "comments": 110
-   },
-   "tldr_bullets": [
-    "Superintelligence 1: a 72.9M frontier reasoning model",
-    "Claims state-of-the-art reasoning at tiny size",
-    "173 points — small models keep surprising"
-   ],
-   "tags": [
-    "AI/ML",
-    "Research"
-   ],
-   "difficulty": "advanced",
-   "score": 74.62,
-   "published_at": "2026-12-26T15:29:30+00:00",
-   "tldr_bullets_fa": [
-    "Superintelligence 1: مدل استدلالی پیشرو با فقط ۷۲٫۹ میلیون پارامتر",
-    "ادعای استدلال در سطح بهترین‌ها با اندازه‌ی خیلی کوچک",
-    "۱۷۳ امتیاز؛ مدل‌های کوچک همچنان غافلگیر می‌کنند"
-   ]
-  },
-  {
-   "id": "hn:51061881",
-   "external_id": "hn:51061881",
-   "source": "hackernews",
-   "title": "Tell HN: Everyone is building something and no one is using anything",
-   "url": "https://news.ycombinator.com/item?id=51061881",
-   "discussion_url": "https://news.ycombinator.com/item?id=51061881",
-   "author": "thelamer",
-   "source_meta": {
-    "points": 770,
-    "comments": 538
-   },
-   "tldr_bullets": [
-    "Everyone is building, no one is using anything",
-    "Supply of new projects far exceeds real demand",
-    "770 points — builders now compete with their own audience"
-   ],
-   "tags": [
-    "Career",
-    "Open Source"
-   ],
-   "difficulty": "beginner",
-   "score": 96.92,
-   "published_at": "2026-12-26T15:10:46+00:00",
-   "tldr_bullets_fa": [
-    "همه در حال ساختن‌اند و هیچ‌کس از چیزی استفاده نمی‌کند",
-    "عرضه‌ی پروژه‌های جدید خیلی از تقاضای واقعی جلو زده",
-    "۷۷۰ امتیاز؛ سازنده‌ها حالا با مخاطب خودشان رقابت می‌کنند"
-   ]
   }
  ]
 }
