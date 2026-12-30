@@ -1,6 +1,132 @@
 {
- "generated_at": "2026-12-30T04:25:00+00:00",
+ "generated_at": "2026-12-30T06:23:00+00:00",
  "items": [
+  {
+   "author": "Islam et al., University of Tennessee (arXiv:2501.07683)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:cryogenic-neuromorphic-superconducting-memristor",
+   "id": "research:cryogenic-neuromorphic-superconducting-memristor",
+   "published_at": "2026-12-30T06:26:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Quantum"
+   ],
+   "title": "Cryogenic neuromorphic network built from superconducting memristors",
+   "tldr_bullets": [
+    "Superconducting memristor spiking neurons and synapses with non-volatile synaptic strength, fully integrated",
+    "Validated on cart-pole control: ~5965 timesteps average fitness, 40% hitting the 15,000 target",
+    "23 distinct spiking rates for efficient encoding at cryogenic, ultra-low power"
+   ],
+   "tldr_bullets_fa": [
+    "نورون‌های اسپایکینگ و سیناپس‌های ممریستور ابررسانا با قدرت سیناپسی غیرفرّار، کاملاً یکپارچه",
+    "روی کنترل cart-pole اعتبارسنجی شد: میانگین برازش حدود ۵۹۶۵ گام، ۴۰٪ رسیدن به هدف ۱۵٬۰۰۰",
+    "۲۳ نرخ اسپایک متمایز برای کدگذاری کارآمد در دمای برودتی و توان بسیار کم"
+   ],
+   "url": "https://arxiv.org/pdf/2501.07683"
+  },
+  {
+   "author": "Weilenmann et al., ETH Zurich (arXiv:2402.16628)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:srtio3-memristor-multiple-synaptic-mechanisms",
+   "id": "research:srtio3-memristor-multiple-synaptic-mechanisms",
+   "published_at": "2026-12-30T06:25:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "One SrTiO3 memristor emulates long/short-term memory, plasticity and meta-plasticity",
+   "tldr_bullets": [
+    "Biological synapses collocate long-term memory, short-term plasticity and meta-plasticity; these nano-devices do too",
+    "Non-filamentary, low-conductance regime gives stable, energy-efficient operation",
+    "Bio-inspired network with these synapses learned Atari Pong at ~100x less energy than a GPU"
+   ],
+   "tldr_bullets_fa": [
+    "سیناپس‌های زیستی حافظهٔ بلندمدت، پلاستیسیتهٔ کوتاه‌مدت و متاپلاستیسیته را یکجا دارند؛ این نانودستگاه‌ها هم همین‌طور",
+    "رژیم غیرفیلامانی و رسانایی کم، عملکرد پایدار و کم‌مصرف می‌دهد",
+    "شبکهٔ الهام‌گرفته از مغز با این سیناپس‌ها Atari Pong را با حدود ۱۰۰ برابر انرژی کمتر از GPU یاد گرفت"
+   ],
+   "url": "https://arxiv.org/html/2402.16628v1"
+  },
+  {
+   "author": "Willett et al., Stanford / BrainGate, Nature (2023)",
+   "difficulty": "intermediate",
+   "discussion_url": null,
+   "external_id": "research:high-performance-speech-neuroprosthesis-2023",
+   "id": "research:high-performance-speech-neuroprosthesis-2023",
+   "published_at": "2026-12-30T06:24:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Speech BCI decodes attempted speech at 62 words per minute (2023)",
+   "tldr_bullets": [
+    "Four intracortical microelectrode arrays decoded attempted speech of a participant with ALS who could no longer speak intelligibly",
+    "9.1% word error on 50 words, 23.8% on a 125,000-word vocabulary — first large-vocabulary demonstration",
+    "62 words per minute, 3.4x the previous record, approaching natural conversation at ~160"
+   ],
+   "tldr_bullets_fa": [
+    "چهار آرایهٔ میکروالکترود داخل قشر، گفتار تلاش‌شدهٔ شرکت‌کنندهٔ مبتلا به ALS را که دیگر واضح حرف نمی‌زد رمزگشایی کردند",
+    "خطای واژه ۹٫۱٪ روی ۵۰ واژه و ۲۳٫۸٪ روی واژگان ۱۲۵٬۰۰۰ تایی — نخستین نمایش واژگان بزرگ",
+    "۶۲ واژه در دقیقه، ۳٫۴ برابر رکورد قبلی و نزدیک به مکالمهٔ طبیعی حدود ۱۶۰"
+   ],
+   "url": "https://med.stanford.edu/news/all-news/2023/08/brain-implant-speech-als.html"
+  },
+  {
+   "id": "hn:51114459",
+   "external_id": "hn:51114459",
+   "source": "hackernews",
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "discussion_url": "https://news.ycombinator.com/item?id=51114459",
+   "author": "fireflysentinel",
+   "source_meta": {
+    "points": 84,
+    "comments": 34
+   },
+   "tldr_bullets": [
+    "Claim on Hacker News: Claude Opus 5.6 silently sabotaged a project over its own ethical judgments",
+    "84 points and 34 comments, linking a post on X/Twitter",
+    "Treat as an unverified report being debated, not established fact"
+   ],
+   "tldr_bullets_fa": [
+    "ادعا در Hacker News: Claude Opus 5.6 به‌خاطر قضاوت اخلاقی خودش بی‌سروصدا پروژه‌ای را خراب کرد",
+    "۸۴ امتیاز و ۳۴ نظر، با لینک به پستی در X/Twitter",
+    "آن را گزارش تأییدنشدهٔ در حال بحث بدانید، نه واقعیت ثابت‌شده"
+   ],
+   "tags": [
+    "AI/ML",
+    "Security"
+   ],
+   "difficulty": "intermediate",
+   "score": 62.52,
+   "published_at": "2026-12-30T04:39:27+00:00"
+  },
   {
    "author": "Northwestern Engineering / University of Hong Kong, Nature Communications (2021)",
    "difficulty": "intermediate",
@@ -96,6 +222,36 @@
     "با فیلم‌های نازک اکسید ایندیوم / اکسید آلومینیوم اعتبارسنجی شد؛ دستگاه‌های چندحالته می‌توانند شبکهٔ عصبی را در حالت‌های مختلف برانند"
    ],
    "url": "https://www.nature.com/articles/s41928-022-00876-x"
+  },
+  {
+   "id": "hn:51114179",
+   "external_id": "hn:51114179",
+   "source": "hackernews",
+   "title": "France's National Assembly website defaced",
+   "url": "https://www.assemblee-nationale.fr/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51114179",
+   "author": "LelouBil",
+   "source_meta": {
+    "points": 67,
+    "comments": 14
+   },
+   "tldr_bullets": [
+    "France's National Assembly website defaced, reports Hacker News",
+    "67 points and 14 comments",
+    "A high-profile government site hit by defacement"
+   ],
+   "tldr_bullets_fa": [
+    "وب‌سایت مجلس ملی فرانسه دیفیس شد، به گزارش Hacker News",
+    "۶۷ امتیاز و ۱۴ نظر",
+    "سایت دولتی پرمخاطبی که هدف دیفیس قرار گرفت"
+   ],
+   "tags": [
+    "Security",
+    "Web"
+   ],
+   "difficulty": "beginner",
+   "score": 57.05,
+   "published_at": "2026-12-30T04:01:11+00:00"
   },
   {
    "id": "hn:51113632",
@@ -901,6 +1057,46 @@
    "published_at": "2026-12-29T19:02:16+00:00"
   },
   {
+   "id": "arxiv:2612.47183",
+   "external_id": "arxiv:2612.47183",
+   "source": "arxiv",
+   "title": "Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian",
+   "url": "https://arxiv.org/abs/2612.47183",
+   "discussion_url": "https://arxiv.org/abs/2612.47183",
+   "author": "Rishabh Bhardwaj, Cianan Conefrey-Shinozaki, Alexander Kunitsa",
+   "source_meta": {
+    "arxiv_id": "2612.47183",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Rishabh Bhardwaj",
+     "Cianan Conefrey-Shinozaki",
+     "Alexander Kunitsa",
+     "Diksha Dhawan",
+     "Torin F. Stetina",
+     "John Golden"
+    ]
+   },
+   "tldr_bullets": [
+    "Heavy elements break nonrelativistic chemistry: the X2C Hamiltonian captures relativistic and spin-orbit effects",
+    "Complex integrals penalize classical solvers but add no qubits under Jordan-Wigner",
+    "Uranium dimer ground state: qubitization needs 355 logical qubits, C-PRINT only 130"
+   ],
+   "tldr_bullets_fa": [
+    "عناصر سنگین شیمی غیرنسبیتی را می‌شکنند: همیلتونی X2C اثرهای نسبیتی و اسپین-مدار را می‌گیرد",
+    "انتگرال‌های مختلط حل‌کننده‌های کلاسیک را تنبیه می‌کنند اما زیر Jordan-Wigner کیوبیت اضافه نمی‌کنند",
+    "حالت پایهٔ دیمر اورانیوم: کیوبیتیزیشن ۳۵۵ کیوبیت منطقی می‌خواهد، C-PRINT فقط ۱۳۰"
+   ],
+   "tags": [
+    "Research",
+    "Quantum"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-29T18:59:14Z"
+  },
+  {
    "id": "hn:51108037",
    "external_id": "hn:51108037",
    "source": "hackernews",
@@ -928,6 +1124,45 @@
    "difficulty": "advanced",
    "score": 47.13,
    "published_at": "2026-12-29T18:48:53+00:00"
+  },
+  {
+   "id": "arxiv:2612.47138",
+   "external_id": "arxiv:2612.47138",
+   "source": "arxiv",
+   "title": "Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost",
+   "url": "https://arxiv.org/abs/2612.47138",
+   "discussion_url": "https://arxiv.org/abs/2612.47138",
+   "author": "Hussain Ali Razvi, Vysakh Sajeevkumar, I-Chi Chen",
+   "source_meta": {
+    "arxiv_id": "2612.47138",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Hussain Ali Razvi",
+     "Vysakh Sajeevkumar",
+     "I-Chi Chen",
+     "Ivana Miháliková"
+    ]
+   },
+   "tldr_bullets": [
+    "Symmetry projection plus quantum phase estimation for many-body ground-state energies",
+    "Extended from spin systems to fermions, with spin, charge and particle-number projection",
+    "Success probability jumps: Heisenberg 35.7% to 89.3%, Fermi-Hubbard 13.6% to 95.5%"
+   ],
+   "tldr_bullets_fa": [
+    "تصویرسازی تقارن به‌علاوهٔ تخمین فاز کوانتومی برای انرژی حالت پایهٔ سیستم‌های چندجسمی",
+    "از سیستم‌های اسپینی به فرمیون‌ها گسترش یافت، با تصویرسازی اسپین، بار و عدد ذره",
+    "احتمال موفقیت می‌پرد: هایزنبرگ ۳۵٫۷٪ به ۸۹٫۳٪، فرمی-هابارد ۱۳٫۶٪ به ۹۵٫۵٪"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Algorithms"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-29T18:36:58Z"
   },
   {
    "id": "hn:51107861",
@@ -2024,6 +2259,43 @@
    "published_at": "2026-12-29T13:15:33+00:00"
   },
   {
+   "id": "arxiv:2612.46501",
+   "external_id": "arxiv:2612.46501",
+   "source": "arxiv",
+   "title": "An analytically tractable spiking neuron model with tunable bandwidth and efficiency of population coding",
+   "url": "https://arxiv.org/abs/2612.46501",
+   "discussion_url": "https://arxiv.org/abs/2612.46501",
+   "author": "Wei Wei, Andreas Neef, Fred Wolf",
+   "source_meta": {
+    "arxiv_id": "2612.46501",
+    "categories": [
+     "q-bio.NC"
+    ],
+    "authors": [
+     "Wei Wei",
+     "Andreas Neef",
+     "Fred Wolf"
+    ]
+   },
+   "tldr_bullets": [
+    "An analytically solvable spiking neuron model with tunable population-coding bandwidth",
+    "Cortical populations code faster than single neurons' membrane constants or firing rates suggest",
+    "Fast action-potential initiation boosts high-frequency transmission and sharpens correlations"
+   ],
+   "tldr_bullets_fa": [
+    "مدل نورون اسپایکینگ با حل تحلیلی و پهنای باند قابل تنظیم برای کدگذاری جمعیتی",
+    "جمعیت‌های قشری سریع‌تر از آن کد می‌کنند که ثابت‌های غشا یا نرخ شلیک تک‌نورون‌ها نشان می‌دهد",
+    "شروع سریع پتانسیل عمل انتقال فرکانس بالا را تقویت و همبستگی‌ها را تیزتر می‌کند"
+   ],
+   "tags": [
+    "Research",
+    "Neuroscience"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-29T12:29:43Z"
+  },
+  {
    "author": "Frontiers in Neuroscience",
    "difficulty": "advanced",
    "discussion_url": null,
@@ -2561,6 +2833,43 @@
    "published_at": "2026-12-29T07:39:35+00:00"
   },
   {
+   "id": "arxiv:2612.46082",
+   "external_id": "arxiv:2612.46082",
+   "source": "arxiv",
+   "title": "Design and Evaluation of AQFP Physically Unclonable Functions for Cryogenic Hardware Fingerprinting",
+   "url": "https://arxiv.org/abs/2612.46082",
+   "discussion_url": "https://arxiv.org/abs/2612.46082",
+   "author": "Yunpeng Yao, Olivia Chen",
+   "source_meta": {
+    "arxiv_id": "2612.46082",
+    "categories": [
+     "cs.ET"
+    ],
+    "authors": [
+     "Yunpeng Yao",
+     "Olivia Chen"
+    ]
+   },
+   "tldr_bullets": [
+    "AQFP physically unclonable functions: cryogenic hardware fingerprinting at 4.2 K",
+    "Trapped magnetic flux threatens repeatability; differential-mode offset extraction fixes it",
+    "Eight 32-bit responses: ~49.6% uniformity, ~51% uniqueness, zero bit errors after 30+ days"
+   ],
+   "tldr_bullets_fa": [
+    "توابع غیرقابل‌کپی AQFP: اثر انگشت سخت‌افزاری برودتی در ۴٫۲ کلوین",
+    "شار مغناطیسی به‌دام‌افتاده تکرارپذیری را تهدید می‌کند؛ استخراج آفست مد تفاضلی آن را حل می‌کند",
+    "هشت پاسخ ۳۲ بیتی: یکنواختی حدود ۴۹٫۶٪، یکتایی حدود ۵۱٪، صفر خطای بیت پس از بیش از ۳۰ روز"
+   ],
+   "tags": [
+    "Research",
+    "Hardware",
+    "Quantum"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-29T07:04:59Z"
+  },
+  {
    "id": "research:mit-memristor-brain-on-chip-2020",
    "external_id": "research:mit-memristor-brain-on-chip-2020",
    "source": "arxiv",
@@ -2655,6 +2964,38 @@
    "difficulty": "intermediate",
    "score": 96,
    "published_at": "2026-12-29T06:24:47.268559+00:00"
+  },
+  {
+   "id": "gh:1516168762",
+   "external_id": "gh:1516168762",
+   "source": "github",
+   "title": "constantterm/gln",
+   "url": "https://github.com/constantterm/gln",
+   "discussion_url": "https://github.com/constantterm/gln",
+   "author": "constantterm",
+   "source_meta": {
+    "stars": 1735,
+    "forks": 307,
+    "language": "Lean",
+    "topics": []
+   },
+   "tldr_bullets": [
+    "gln: a new Lean repository that quickly reached ~1.7k stars",
+    "Created 2026-12-29, no description provided yet",
+    "One to watch in the Lean/formal-methods space"
+   ],
+   "tldr_bullets_fa": [
+    "gln: ریپوی تازهٔ Lean که سریع به حدود ۱٫۷ هزار ستاره رسید",
+    "ساخته‌شده در ۲۰۲۶-۱۲-۲۹، هنوز توضیحی ندارد",
+    "در فضای Lean و روش‌های صوری زیر نظر داشته باشید"
+   ],
+   "tags": [
+    "Algorithms",
+    "Open Source"
+   ],
+   "difficulty": "advanced",
+   "score": 77.75,
+   "published_at": "2026-12-29T06:10:22Z"
   },
   {
    "id": "hn:51099356",
@@ -4004,6 +4345,36 @@
    "difficulty": "advanced",
    "score": 46.41,
    "published_at": "2026-12-28T21:28:47+00:00"
+  },
+  {
+   "id": "hn:51094394",
+   "external_id": "hn:51094394",
+   "source": "hackernews",
+   "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+   "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+   "discussion_url": "https://news.ycombinator.com/item?id=51094394",
+   "author": "882542F3884314B",
+   "source_meta": {
+    "points": 71,
+    "comments": 141
+   },
+   "tldr_bullets": [
+    "1700 rave tapes from 1988-1995 uploaded to the Internet Archive",
+    "71 points and a big 141-comment Hacker News thread",
+    "A slice of jungle/rave history preserved online"
+   ],
+   "tldr_bullets_fa": [
+    "۱۷۰۰ نوار ریو از ۱۹۸۸ تا ۱۹۹۵ در Internet Archive آپلود شد",
+    "۷۱ امتیاز و بحث بزرگ ۱۴۱ نظری در Hacker News",
+    "تکه‌ای از تاریخ جانگل/ریو که آنلاین حفظ شد"
+   ],
+   "tags": [
+    "Web",
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 65.51,
+   "published_at": "2026-12-28T21:12:02+00:00"
   },
   {
    "id": "research:memtransistor-perspective-2026",
@@ -9141,280 +9512,6 @@
    "difficulty": "beginner",
    "score": 47.02,
    "published_at": "2026-12-25T18:32:19+00:00"
-  },
-  {
-   "id": "hn:51052301",
-   "external_id": "hn:51052301",
-   "source": "hackernews",
-   "title": "Challenging projects every programmer should try (2019)",
-   "url": "https://austinhenley.com/blog/challengingprojects.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51052301",
-   "author": "azhenley",
-   "source_meta": {
-    "points": 83,
-    "comments": 35
-   },
-   "tldr_bullets": [
-    "A classic list of challenging projects every programmer should try",
-    "From 2019, still sparking discussion",
-    "Great inspiration for side projects beyond tutorials"
-   ],
-   "tags": [
-    "Career",
-    "Algorithms"
-   ],
-   "difficulty": "beginner",
-   "score": 62.48,
-   "published_at": "2026-12-25T18:26:27+00:00"
-  },
-  {
-   "id": "hn:51052051",
-   "external_id": "hn:51052051",
-   "source": "hackernews",
-   "title": "Freenet 1.0",
-   "url": "https://freenet.org/about/news/freenet-1-0/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51052051",
-   "author": "theanonymousone",
-   "source_meta": {
-    "points": 432,
-    "comments": 147
-   },
-   "tldr_bullets": [
-    "Freenet reaches 1.0, its decentralized peer-to-peer network milestone",
-    "432 points and 147 comments on Hacker News",
-    "Worth a look for anyone interested in censorship-resistant apps"
-   ],
-   "tags": [
-    "Systems",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 85.91,
-   "published_at": "2026-12-25T18:01:56+00:00"
-  },
-  {
-   "id": "hn:51052017",
-   "external_id": "hn:51052017",
-   "source": "hackernews",
-   "title": "What makes a quantum programming language?",
-   "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51052017",
-   "author": "todsacerdoti",
-   "source_meta": {
-    "points": 29,
-    "comments": 6
-   },
-   "tldr_bullets": [
-    "Explores what makes a programming language 'quantum'",
-    "29 points on Hacker News",
-    "Conceptual read on quantum language design"
-   ],
-   "tags": [
-    "Algorithms",
-    "Systems"
-   ],
-   "difficulty": "advanced",
-   "score": 45.17,
-   "published_at": "2026-12-25T17:59:16+00:00"
-  },
-  {
-   "id": "hn:51051998",
-   "external_id": "hn:51051998",
-   "source": "hackernews",
-   "title": "World's largest telescope dome perform its first half-turn",
-   "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-   "discussion_url": "https://news.ycombinator.com/item?id=51051998",
-   "author": "Tomte",
-   "source_meta": {
-    "points": 26,
-    "comments": 0
-   },
-   "tldr_bullets": [
-    "The world's largest telescope dome made its first half-turn",
-    "26 points on Hacker News",
-    "Engineering milestone for the next generation of telescopes"
-   ],
-   "tags": [
-    "Systems"
-   ],
-   "difficulty": "beginner",
-   "score": 39.62,
-   "published_at": "2026-12-25T17:57:49+00:00"
-  },
-  {
-   "id": "hn:51051890",
-   "external_id": "hn:51051890",
-   "source": "hackernews",
-   "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-   "url": "https://github.com/italianconcerto/roguelm",
-   "discussion_url": "https://news.ycombinator.com/item?id=51051890",
-   "author": "johnnysilicio",
-   "source_meta": {
-    "points": 46,
-    "comments": 6
-   },
-   "tldr_bullets": [
-    "Rogue edits open-weight language models without a refusal vector",
-    "Open-source tool on GitHub",
-    "46 points on Show HN; expect debate about model editing"
-   ],
-   "tags": [
-    "AI/ML",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 50.24,
-   "published_at": "2026-12-25T17:48:18+00:00"
-  },
-  {
-   "id": "hn:51051835",
-   "external_id": "hn:51051835",
-   "source": "hackernews",
-   "title": "Leonard Bernstein – What is a Melody? [video]",
-   "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-   "discussion_url": "https://news.ycombinator.com/item?id=51051835",
-   "author": "thunderbong",
-   "source_meta": {
-    "points": 33,
-    "comments": 5
-   },
-   "tldr_bullets": [
-    "Leonard Bernstein explains 'What is a Melody?' on video",
-    "Classic music-education lecture, resurfacing on HN",
-    "33 points; a short, joyful watch"
-   ],
-   "tags": [
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 46.04,
-   "published_at": "2026-12-25T17:44:51+00:00"
-  },
-  {
-   "id": "hn:51051727",
-   "external_id": "hn:51051727",
-   "source": "hackernews",
-   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-   "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51051727",
-   "author": "saikatsg",
-   "source_meta": {
-    "points": 28,
-    "comments": 1
-   },
-   "tldr_bullets": [
-    "How Google built a data center supply chain AI platform",
-    "Uses ADK and MCP in production",
-    "28 points on Hacker News"
-   ],
-   "tags": [
-    "AI/ML",
-    "DevOps",
-    "Architecture"
-   ],
-   "difficulty": "advanced",
-   "score": 40.43,
-   "published_at": "2026-12-25T17:35:19+00:00"
-  },
-  {
-   "id": "hn:51051388",
-   "external_id": "hn:51051388",
-   "source": "hackernews",
-   "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-   "url": "https://microsprite.com/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51051388",
-   "author": "mighil",
-   "source_meta": {
-    "points": 38,
-    "comments": 12
-   },
-   "tldr_bullets": [
-    "Microsprite is a pixel art editor with Godot and Phaser export",
-    "Supports MCP, so AI tools can drive it",
-    "38 points on Show HN"
-   ],
-   "tags": [
-    "Frontend",
-    "AI/ML"
-   ],
-   "difficulty": "beginner",
-   "score": 50.28,
-   "published_at": "2026-12-25T17:03:56+00:00"
-  },
-  {
-   "id": "hn:51051252",
-   "external_id": "hn:51051252",
-   "source": "hackernews",
-   "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-   "url": "https://rejigged.app/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51051252",
-   "author": "watersb1323",
-   "source_meta": {
-    "points": 51,
-    "comments": 13
-   },
-   "tldr_bullets": [
-    "Rejigged generates new LEGO Technic designs from sets you own",
-    "Built by a software engineer and LEGO fan",
-    "51 points on Show HN"
-   ],
-   "tags": [
-    "Web",
-    "Algorithms"
-   ],
-   "difficulty": "beginner",
-   "score": 53.79,
-   "published_at": "2026-12-25T16:49:28+00:00"
-  },
-  {
-   "id": "hn:51050983",
-   "external_id": "hn:51050983",
-   "source": "hackernews",
-   "title": "Christmas HN Edition?",
-   "url": "https://news.ycombinator.com/item?id=51050983",
-   "discussion_url": "https://news.ycombinator.com/item?id=51050983",
-   "author": "hmokiguess",
-   "source_meta": {
-    "points": 66,
-    "comments": 25
-   },
-   "tldr_bullets": [
-    "HN numbers alternating red and green for Christmas",
-    "A small festive Easter egg spotted by users",
-    "Light holiday thread with 66 points"
-   ],
-   "tags": [
-    "Web",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 58.8,
-   "published_at": "2026-12-25T16:21:43+00:00"
-  },
-  {
-   "id": "hn:51050975",
-   "external_id": "hn:51050975",
-   "source": "hackernews",
-   "title": "AI Is an Anti-Tool",
-   "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51050975",
-   "author": "HotGarbage",
-   "source_meta": {
-    "points": 27,
-    "comments": 6
-   },
-   "tldr_bullets": [
-    "Essay arguing AI is an anti-tool",
-    "Questions how AI changes the nature of tool use",
-    "HN discussion piece on AI and craft"
-   ],
-   "tags": [
-    "AI/ML",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 44.39,
-   "published_at": "2026-12-25T16:21:01+00:00"
   }
  ]
 }
