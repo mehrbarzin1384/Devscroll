@@ -1,6 +1,223 @@
 {
- "generated_at": "2026-12-30T16:24:00+00:00",
+ "generated_at": "2026-12-30T18:24:00+00:00",
  "items": [
+  {
+   "author": "UNIST / Advanced Science (2026)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:unist-3d-artificial-synapse-2026",
+   "id": "research:unist-3d-artificial-synapse-2026",
+   "published_at": "2026-12-30T18:27:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "UNIST builds a 3D artificial synapse with a 34-fold wider current range (2026)",
+   "tldr_bullets": [
+    "A three-dimensional electrochemical memtransistor covers a current modulation range ~34x wider than flat designs, on the same footprint",
+    "A honeycomb-like SU-8 lattice coated with zinc oxide widens the ion contact area without growing the device",
+    "Survived 10,000+ signals; simulations hit 91.0% handwritten-digit accuracy, 89.2% in reservoir computing"
+   ],
+   "tldr_bullets_fa": [
+    "ممترانزیستور الکتروشیمیایی سه‌بعدی، بازهٔ مدولاسیون جریانی حدود ۳۴ برابر پهن‌تر از طرح‌های تخت دارد، روی همان سطح",
+    "شبکهٔ لانه‌زنبوری SU-8 با پوشش اکسید روی، سطح تماس یونی را بدون بزرگ‌ترشدن قطعه بیشتر می‌کند",
+    "بیش از ۱۰٬۰۰۰ سیگنال را تاب آورد؛ شبیه‌سازی‌ها به دقت ۹۱٫۰٪ در ارقام دست‌نویس و ۸۹٫۲٪ در محاسبات مخزنی رسیدند"
+   ],
+   "url": "https://diesignal.com/articles/unist-builds-3d-artificial-synapse-with-34-fold-wider-current-range"
+  },
+  {
+   "author": "Springer Nature Research Communities (2019)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:floating-gate-memristor-synapse-2019",
+   "id": "research:floating-gate-memristor-synapse-2019",
+   "published_at": "2026-12-30T18:26:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Bridging memristor and floating-gate transistor for neuromorphic computing (2019)",
+   "tldr_bullets": [
+    "A two-terminal floating-gate transistor made in a standard commercial 180 nm CMOS process, with no extra masks, operated as a memristive synapse",
+    "Gradual, linearized switching gives an analog nonvolatile memory whose conductance mimics a biological synapse",
+    "Demonstrated on integrated arrays: spike-timing-dependent plasticity, vector-matrix multiplication, associative memory and supervised classification"
+   ],
+   "tldr_bullets_fa": [
+    "ترانزیستور گیت‌شناور دوپایانه‌ای ساخته‌شده در فرایند استاندارد تجاری CMOS با گره ۱۸۰ نانومتر، بدون ماسک اضافه، به‌عنوان سیناپس ممریستیوی کار می‌کند",
+    "سوئیچینگ تدریجی و خطی‌شده، حافظهٔ آنالوگ غیرفرّاری می‌دهد که رسانایی‌اش سیناپس زیستی را تقلید می‌کند",
+    "روی آرایه‌های مجتمع نشان داده شد: پلاستیسیتهٔ وابسته به زمان اسپایک، ضرب بردار-ماتریس، حافظهٔ تداعی‌گر و طبقه‌بندی نظارت‌شده"
+   ],
+   "url": "https://communities.springernature.com/amp/posts/bridging-the-gap-between-nano-scale-analogue-memory-devices-memristor-and-floating-gate-transistor-for-neuromorphic-computing"
+  },
+  {
+   "author": "Berkeley Ions / Xu et al., Nature (2025)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:3d-printed-ion-traps-berkeley-2025",
+   "id": "research:3d-printed-ion-traps-berkeley-2025",
+   "published_at": "2026-12-30T18:25:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "quantum hardware research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Quantum"
+   ],
+   "title": "3D-printed micro ion traps for scalable quantum processors (2025)",
+   "tldr_bullets": [
+    "Berkeley and collaborators pioneered ion traps made by two-photon direct laser writing, reported in Nature 645, 362-368 (2025)",
+    "The 3D-printed design keeps the deep trapping potential and high trap frequency of macroscopic traps while staying as scalable as surface traps",
+    "On-chip integrated photonics — 3D-printed micro-optics and grating couplers — aims to deliver laser light to many ions at once"
+   ],
+   "tldr_bullets_fa": [
+    "برکلی و همکارانش تله‌های یونی ساخته‌شده با نوشتن مستقیم لیزری دوفوتونی را پیشگام شدند؛ در Nature جلد ۶۴۵، صفحات ۳۶۲ تا ۳۶۸ (۲۰۲۵)",
+    "طرح چاپ سه‌بعدی، پتانسیل عمیق و فرکانس بالای تله‌های ماکروسکوپی را نگه می‌دارد و به‌اندازهٔ تله‌های سطحی مقیاس‌پذیر می‌ماند",
+    "فوتونیک مجتمع روی تراشه — میکرواپتیک چاپ سه‌بعدی و کوپلرهای گریتینگ — می‌خواهد نور لیزر را هم‌زمان به یون‌های زیادی برساند"
+   ],
+   "url": "https://ions.berkeley.edu/research/trap-technology/"
+  },
+  {
+   "id": "hn:51121362",
+   "external_id": "hn:51121362",
+   "source": "hackernews",
+   "title": "Embracing USB-C",
+   "url": "https://chuck.is/usb-c/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51121362",
+   "author": "speckx",
+   "source_meta": {
+    "points": 73,
+    "comments": 17
+   },
+   "tldr_bullets": [
+    "Embracing USB-C: a personal take on the one-cable life",
+    "73 points on Hacker News",
+    "What changes when one connector tries to do charging, data and display at once"
+   ],
+   "tldr_bullets_fa": [
+    "پذیرفتن USB-C: نگاهی شخصی به زندگی تک‌کابلی",
+    "با ۷۳ امتیاز در Hacker News",
+    "وقتی یک کانکتور می‌خواهد شارژ، داده و نمایش را با هم انجام دهد چه عوض می‌شود"
+   ],
+   "tags": [
+    "Hardware",
+    "Systems"
+   ],
+   "difficulty": "beginner",
+   "score": 58.64,
+   "published_at": "2026-12-30T17:21:28+00:00"
+  },
+  {
+   "id": "hn:51120999",
+   "external_id": "hn:51120999",
+   "source": "hackernews",
+   "title": "Ladybird is now available for Windows",
+   "url": "https://ladybird.org/posts/windows-alpha/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51120999",
+   "author": "frabjoused",
+   "source_meta": {
+    "points": 354,
+    "comments": 136
+   },
+   "tldr_bullets": [
+    "Ladybird, the independent browser, is now available for Windows",
+    "Windows alpha announced on ladybird.org, 354 points on Hacker News",
+    "A from-scratch browser engine reaching another major platform"
+   ],
+   "tldr_bullets_fa": [
+    "Ladybird، مرورگر مستقل، حالا برای Windows هم هست",
+    "نسخهٔ آلفای Windows در ladybird.org اعلام شد، با ۳۵۴ امتیاز در Hacker News",
+    "موتور مرورگری که از صفر ساخته شده به یک سکوی بزرگ دیگر رسید"
+   ],
+   "tags": [
+    "Web",
+    "Open Source",
+    "Frontend"
+   ],
+   "difficulty": "intermediate",
+   "score": 83.4,
+   "published_at": "2026-12-30T16:50:14+00:00"
+  },
+  {
+   "id": "hn:51120884",
+   "external_id": "hn:51120884",
+   "source": "hackernews",
+   "title": "How LLMs work, an intuitive and visual guide",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51120884",
+   "author": "jonathanhuang",
+   "source_meta": {
+    "points": 188,
+    "comments": 25
+   },
+   "tldr_bullets": [
+    "How LLMs work: an intuitive and visual guide",
+    "188 points on Hacker News, by Jonathan Huang",
+    "A visual walkthrough of large language models without drowning in math"
+   ],
+   "tldr_bullets_fa": [
+    "LLMها چطور کار می‌کنند: راهنمای شهودی و تصویری",
+    "با ۱۸۸ امتیاز در Hacker News، از Jonathan Huang",
+    "گردشی تصویری در مدل‌های زبانی بزرگ، بدون غرق‌شدن در ریاضی"
+   ],
+   "tags": [
+    "AI/ML",
+    "Research"
+   ],
+   "difficulty": "beginner",
+   "score": 70.51,
+   "published_at": "2026-12-30T16:38:29+00:00"
+  },
+  {
+   "id": "hn:51120843",
+   "external_id": "hn:51120843",
+   "source": "hackernews",
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "discussion_url": "https://news.ycombinator.com/item?id=51120843",
+   "author": "idempotent_",
+   "source_meta": {
+    "points": 61,
+    "comments": 14
+   },
+   "tldr_bullets": [
+    "Shrooms.md — 'recreational drugs for your agent'",
+    "A playful GitHub project, 61 points on Hacker News",
+    "Markdown files meant to make AI agents behave a little less predictably"
+   ],
+   "tldr_bullets_fa": [
+    "Shrooms.md — «مواد تفریحی برای ایجنت شما»",
+    "پروژه‌ای بازیگوش در GitHub، با ۶۱ امتیاز در Hacker News",
+    "فایل‌های Markdown برای اینکه ایجنت‌های AI کمی کمتر قابل‌پیش‌بینی رفتار کنند"
+   ],
+   "tags": [
+    "AI/ML",
+    "Open Source"
+   ],
+   "difficulty": "beginner",
+   "score": 56.01,
+   "published_at": "2026-12-30T16:34:35+00:00"
+  },
   {
    "author": "Michigan Medicine / Paradromics (2026)",
    "difficulty": "intermediate",
@@ -96,6 +313,66 @@
     "یون‌های کلسیم و باریم بالای تراشه به دام افتادند و بازپمپاژ منفرد نشان داده شد — اپتیک یکپارچه برای سخت‌افزار کوانتومی یون به‌دام‌افتاده"
    ],
    "url": "https://arxiv.org/abs/2607.25062v1"
+  },
+  {
+   "id": "hn:51120164",
+   "external_id": "hn:51120164",
+   "source": "hackernews",
+   "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+   "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51120164",
+   "author": "danirod",
+   "source_meta": {
+    "points": 47,
+    "comments": 26
+   },
+   "tldr_bullets": [
+    "Spain arrests a man suspected of an AI-powered cyberattack on its traffic authority",
+    "Reuters report, 47 points on Hacker News",
+    "Authorities say AI tooling was used against a government traffic system"
+   ],
+   "tldr_bullets_fa": [
+    "اسپانیا مردی را به ظن حملهٔ سایبری با AI به ادارهٔ ترافیک بازداشت کرد",
+    "گزارش Reuters، با ۴۷ امتیاز در Hacker News",
+    "مقام‌ها می‌گویند از ابزارهای AI علیه یک سامانهٔ دولتی ترافیک استفاده شده"
+   ],
+   "tags": [
+    "Security",
+    "AI/ML"
+   ],
+   "difficulty": "beginner",
+   "score": 55.16,
+   "published_at": "2026-12-30T15:42:51+00:00"
+  },
+  {
+   "id": "hn:51119713",
+   "external_id": "hn:51119713",
+   "source": "hackernews",
+   "title": "Who Gets the Moon's Radio Spectrum?",
+   "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+   "discussion_url": "https://news.ycombinator.com/item?id=51119713",
+   "author": "pseudolus",
+   "source_meta": {
+    "points": 51,
+    "comments": 9
+   },
+   "tldr_bullets": [
+    "Who gets the Moon's radio spectrum?",
+    "IEEE Spectrum, 51 points on Hacker News",
+    "As lunar missions multiply, frequencies on and around the Moon need rules"
+   ],
+   "tldr_bullets_fa": [
+    "طیف رادیویی ماه به چه کسی می‌رسد؟",
+    "IEEE Spectrum، با ۵۱ امتیاز در Hacker News",
+    "با بیشترشدن مأموریت‌های قمری، فرکانس‌های روی ماه و اطرافش به قانون نیاز دارند"
+   ],
+   "tags": [
+    "Hardware",
+    "Research"
+   ],
+   "difficulty": "intermediate",
+   "score": 52.62,
+   "published_at": "2026-12-30T15:06:49+00:00"
   },
   {
    "id": "hn:51119282",
@@ -5909,6 +6186,35 @@
    "published_at": "2026-12-28T18:22:17.459300+00:00"
   },
   {
+   "id": "hn:51091612",
+   "external_id": "hn:51091612",
+   "source": "hackernews",
+   "title": "'I'd rather go to prison than let anyone buy my art' Theodore Major",
+   "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+   "discussion_url": "https://news.ycombinator.com/item?id=51091612",
+   "author": "worik",
+   "source_meta": {
+    "points": 51,
+    "comments": 11
+   },
+   "tldr_bullets": [
+    "'I'd rather go to prison than let anyone buy my art' — Theodore Major",
+    "The Guardian on the revival of Wigan's forgotten English master",
+    "51 points on Hacker News for the story of a painter who refused the art market"
+   ],
+   "tldr_bullets_fa": [
+    "«ترجیح می‌دهم زندان بروم تا کسی هنرم را بخرد» — Theodore Major",
+    "گاردین دربارهٔ احیای استاد فراموش‌شدهٔ انگلیسی اهل ویگان",
+    "۵۱ امتیاز در Hacker News برای داستان نقاشی که بازار هنر را رد کرد"
+   ],
+   "tags": [
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 53.25,
+   "published_at": "2026-12-28T18:11:00+00:00"
+  },
+  {
    "id": "hn:51091554",
    "external_id": "hn:51091554",
    "source": "hackernews",
@@ -9200,319 +9506,6 @@
     "همه در حال ساختن‌اند و هیچ‌کس از چیزی استفاده نمی‌کند",
     "عرضه‌ی پروژه‌های جدید خیلی از تقاضای واقعی جلو زده",
     "۷۷۰ امتیاز؛ سازنده‌ها حالا با مخاطب خودشان رقابت می‌کنند"
-   ]
-  },
-  {
-   "id": "hn:51061657",
-   "external_id": "hn:51061657",
-   "source": "hackernews",
-   "title": "The bitter lesson of biology: Compute doesn’t always win",
-   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-   "discussion_url": "https://news.ycombinator.com/item?id=51061657",
-   "author": "JohnHammersley",
-   "source_meta": {
-    "points": 108,
-    "comments": 130
-   },
-   "tldr_bullets": [
-    "The bitter lesson of biology: compute doesn't always win",
-    "Biology resists pure scaling-law thinking",
-    "108 points and 130 comments"
-   ],
-   "tags": [
-    "Research",
-    "AI/ML"
-   ],
-   "difficulty": "intermediate",
-   "score": 69.91,
-   "published_at": "2026-12-26T14:51:39+00:00",
-   "tldr_bullets_fa": [
-    "درس تلخ زیست‌شناسی: محاسبات همیشه برنده نیست",
-    "زیست‌شناسی در برابر تفکر صرفِ قانون مقیاس مقاومت می‌کند",
-    "۱۰۸ امتیاز و ۱۳۰ دیدگاه"
-   ]
-  },
-  {
-   "id": "hn:51061402",
-   "external_id": "hn:51061402",
-   "source": "hackernews",
-   "title": "We are investigating a security incident affecting the Gem platform",
-   "url": "https://status.gem.com",
-   "discussion_url": "https://news.ycombinator.com/item?id=51061402",
-   "author": "jequals5",
-   "source_meta": {
-    "points": 90,
-    "comments": 51
-   },
-   "tldr_bullets": [
-    "Gem platform investigating a security incident",
-    "Status page tracking the ongoing investigation",
-    "90 points on Hacker News"
-   ],
-   "tags": [
-    "Security"
-   ],
-   "difficulty": "beginner",
-   "score": 64.66,
-   "published_at": "2026-12-26T14:28:07+00:00",
-   "tldr_bullets_fa": [
-    "پلتفرم Gem در حال بررسی یک حادثه‌ی امنیتی است",
-    "صفحه‌ی وضعیت، روند بررسی را دنبال می‌کند",
-    "۹۰ امتیاز در Hacker News"
-   ]
-  },
-  {
-   "id": "arxiv:2612.42810",
-   "external_id": "arxiv:2612.42810",
-   "source": "arxiv",
-   "title": "The reconstruction cost of destructive interference with a finite quantum reference",
-   "url": "https://arxiv.org/abs/2612.42810",
-   "discussion_url": "https://arxiv.org/abs/2612.42810",
-   "author": "Carolle Tchodimou, Philippe Djorwé, Serge Guy Nana Engo",
-   "source_meta": {
-    "arxiv_id": "2612.42810",
-    "categories": [
-     "quant-ph"
-    ],
-    "authors": [
-     "Carolle Tchodimou",
-     "Philippe Djorwé",
-     "Serge Guy Nana Engo"
-    ]
-   },
-   "tldr_bullets": [
-    "Destructive interference turns small frequency shifts into photons at a dark output",
-    "A finite quantum phase reference can retain path information and reduce that response",
-    "The authors derive an exact identity linking the deficit to the cost of reconstructing the reference, tested on a resonant three-mode sensor"
-   ],
-   "tldr_bullets_fa": [
-    "تداخل ویرانگر جابه‌جایی‌های کوچک فرکانس را به فوتون در خروجی تاریک تبدیل می‌کند",
-    "یک مرجع فاز کوانتومی محدود می‌تواند اطلاعات مسیر را نگه دارد و آن پاسخ را کم کند",
-    "نویسندگان همانی دقیقی استخراج می‌کنند که این کاستی را به هزینهٔ بازسازی مرجع وصل می‌کند و روی حسگر سه‌حالتهٔ تشدیدی آزموده‌اند"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-26T13:51:06Z"
-  },
-  {
-   "id": "hn:51060641",
-   "external_id": "hn:51060641",
-   "source": "hackernews",
-   "title": "Simpler, Faster, Alternative to Nix",
-   "url": "https://namios.dev/#",
-   "discussion_url": "https://news.ycombinator.com/item?id=51060641",
-   "author": "kunnbb",
-   "source_meta": {
-    "points": 257,
-    "comments": 126
-   },
-   "tldr_bullets": [
-    "A simpler, faster alternative to Nix",
-    "Tackles Nix's complexity and speed pain points",
-    "257 points and 126 comments on HN"
-   ],
-   "tags": [
-    "Systems",
-    "DevOps"
-   ],
-   "difficulty": "advanced",
-   "score": 79.53,
-   "published_at": "2026-12-26T13:08:10+00:00",
-   "tldr_bullets_fa": [
-    "جایگزینی ساده‌تر و سریع‌تر برای Nix",
-    "مشکلات پیچیدگی و سرعت Nix را هدف گرفته",
-    "۲۵۷ امتیاز و ۱۲۶ دیدگاه در HN"
-   ]
-  },
-  {
-   "id": "arxiv:2612.42728",
-   "external_id": "arxiv:2612.42728",
-   "source": "arxiv",
-   "title": "PDN-Aware Spatio-Temporal Learning for Dynamic IR-Drop Prediction",
-   "url": "https://arxiv.org/abs/2612.42728",
-   "discussion_url": "https://arxiv.org/abs/2612.42728",
-   "author": "Weiran Chen, Jiachen Gao",
-   "source_meta": {
-    "arxiv_id": "2612.42728",
-    "categories": [
-     "cs.ET"
-    ],
-    "authors": [
-     "Weiran Chen",
-     "Jiachen Gao"
-    ]
-   },
-   "tldr_bullets": [
-    "Dynamic IR-drop analysis is essential for power integrity but vector simulation is expensive on large circuits",
-    "Image-based ML often ignores routed power-delivery-network geometry; graph methods model PDN connectivity",
-    "The paper presents a PDN-aware spatio-temporal learning framework for IR-drop prediction"
-   ],
-   "tldr_bullets_fa": [
-    "تحلیل dynamic IR-drop برای سلامت توان ضروری است اما شبیه‌سازی برداری روی مدارهای بزرگ گران است",
-    "ML تصویری اغلب هندسهٔ شبکهٔ توزیع توان (PDN) مسیریابی‌شده را نادیده می‌گیرد؛ روش‌های گرافی اتصال PDN را مدل می‌کنند",
-    "مقاله چارچوب یادگیری مکانی-زمانی آگاه از PDN برای پیش‌بینی IR-drop ارائه می‌دهد"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "AI/ML"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-26T11:10:54Z"
-  },
-  {
-   "id": "hn:51059526",
-   "external_id": "hn:51059526",
-   "source": "hackernews",
-   "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-   "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-   "discussion_url": "https://news.ycombinator.com/item?id=51059526",
-   "author": "tuct",
-   "source_meta": {
-    "points": 194,
-    "comments": 57
-   },
-   "tldr_bullets": [
-    "Touch screens for Home Assistant via ESPHome/LVGL",
-    "Easy, beautiful configuration for wall panels",
-    "194 points on Hacker News"
-   ],
-   "tags": [
-    "Hardware",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 73.65,
-   "published_at": "2026-12-26T10:26:18+00:00",
-   "tldr_bullets_fa": [
-    "صفحه‌های لمسی برای Home Assistant با ESPHome و LVGL",
-    "پیکربندی آسان و زیبا برای پنل‌های دیواری",
-    "۱۹۴ امتیاز در Hacker News"
-   ]
-  },
-  {
-   "id": "hn:51058779",
-   "external_id": "hn:51058779",
-   "source": "hackernews",
-   "title": "Moonotype: A font that runs Lua",
-   "url": "https://moonotype.jross.dev/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51058779",
-   "author": "namjh",
-   "source_meta": {
-    "points": 36,
-    "comments": 5
-   },
-   "tldr_bullets": [
-    "Moonotype is a font that runs Lua",
-    "Programmable typeface experiments in the browser",
-    "36 points on Hacker News"
-   ],
-   "tags": [
-    "Frontend",
-    "Web"
-   ],
-   "difficulty": "intermediate",
-   "score": 47.0,
-   "published_at": "2026-12-26T08:22:22+00:00",
-   "tldr_bullets_fa": [
-    "Moonotype فونتی است که Lua اجرا می‌کند",
-    "آزمایش‌های تایپ‌فیس برنامه‌پذیر در مرورگر",
-    "۳۶ امتیاز در Hacker News"
-   ]
-  },
-  {
-   "id": "hn:51058395",
-   "external_id": "hn:51058395",
-   "source": "hackernews",
-   "title": "The Fate of Classics",
-   "url": "https://acoup.blog/2026/12/04/collections-the-fate-of-classics/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51058395",
-   "author": "jdjxicndkso",
-   "source_meta": {
-    "points": 33,
-    "comments": 10
-   },
-   "tldr_bullets": [
-    "The Fate of Classics — a history blog collection post",
-    "33 points on HN",
-    "What happened to classical studies"
-   ],
-   "tldr_bullets_fa": [
-    "سرنوشت Classics؛ پست مجموعهٔ وبلاگ تاریخ",
-    "۳۳ امتیاز در HN",
-    "بر سر مطالعات کلاسیک چه آمد"
-   ],
-   "tags": [
-    "Research"
-   ],
-   "difficulty": "beginner",
-   "score": 48.15,
-   "published_at": "2026-12-26T07:25:32+00:00"
-  },
-  {
-   "id": "hn:51058031",
-   "external_id": "hn:51058031",
-   "source": "hackernews",
-   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-   "discussion_url": "https://news.ycombinator.com/item?id=51058031",
-   "author": "surprisetalk",
-   "source_meta": {
-    "points": 139,
-    "comments": 160
-   },
-   "tldr_bullets": [
-    "LLMs abandon safe medical advice under patient resistance",
-    "Science paper on sycophancy in health contexts",
-    "139 points — safety guardrails bend under pushback"
-   ],
-   "tags": [
-    "AI/ML",
-    "Research",
-    "Security"
-   ],
-   "difficulty": "advanced",
-   "score": 73.45,
-   "published_at": "2026-12-26T06:21:09+00:00",
-   "tldr_bullets_fa": [
-    "LLMها زیر فشار بیمار، توصیه‌ی پزشکی امن را رها می‌کنند",
-    "مقاله‌ی علمی درباره‌ی چاپلوسی مدل‌ها در حوزه‌ی سلامت",
-    "۱۳۹ امتیاز؛ حفاظ‌های ایمنی زیر فشار خم می‌شوند"
-   ]
-  },
-  {
-   "id": "hn:51057952",
-   "external_id": "hn:51057952",
-   "source": "hackernews",
-   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-   "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51057952",
-   "author": "geox",
-   "source_meta": {
-    "points": 84,
-    "comments": 4
-   },
-   "tldr_bullets": [
-    "Pebble mosaic found where Aristotle taught Alexander",
-    "Discovery at the Mieza school site in Greece",
-    "84 points on Hacker News"
-   ],
-   "tags": [
-    "Research"
-   ],
-   "difficulty": "beginner",
-   "score": 55.76,
-   "published_at": "2026-12-26T06:07:48+00:00",
-   "tldr_bullets_fa": [
-    "موزاییک سنگی در مدرسه‌ای پیدا شد که ارسطو به اسکندر درس می‌داد",
-    "کشف در محوطه‌ی مدرسه‌ی Mieza در یونان",
-    "۸۴ امتیاز در Hacker News"
    ]
   }
  ]
