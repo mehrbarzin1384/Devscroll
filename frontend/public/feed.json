@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-31T06:24:00+00:00",
+ "generated_at": "2026-12-31T08:26:00+00:00",
  "items": [
+  {
+   "author": "Trejo Pizzo, arXiv (2025)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:multilevel-resistive-synapses-2025",
+   "id": "research:multilevel-resistive-synapses-2025",
+   "published_at": "2026-12-31T08:29:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Multi-level resistive synapses for on-chip neural networks: memristive crossbar fabric (2025)",
+   "tldr_bullets": [
+    "A physics-based design of an on-chip neural network whose synaptic weights live in memristive devices with many resistance sub-levels",
+    "1T1R crossbar fabric with analog vector-matrix multiplication, differential-pair synapses for signed weights, and backprop in the analog domain",
+    "Includes HfO2 material stack, CMOS BEOL integration flow, SPICE model and energy/area projections vs GPU/CPU"
+   ],
+   "tldr_bullets_fa": [
+    "طراحی فیزیک‌محور شبکهٔ عصبی روی تراشه که وزن‌های سیناپسی‌اش در دستگاه‌های ممریستیو با زیرسطح‌های مقاومت فراوان زندگی می‌کنند",
+    "پارچهٔ کراس‌بار 1T1R با ضرب بردار-ماتریس آنالوگ، سیناپس‌های زوج تفاضلی برای وزن‌های علامت‌دار و پس‌انتشار در حوزهٔ آنالوگ",
+    "شامل پشتهٔ مواد HfO2، جریان یکپارچه‌سازی BEOL در CMOS، مدل SPICE و برآورد انرژی/مساحت در برابر GPU و CPU"
+   ],
+   "url": "https://arxiv.org/html/2606.22621v1"
+  },
+  {
+   "author": "POC.HK (2026)",
+   "difficulty": "intermediate",
+   "discussion_url": null,
+   "external_id": "research:organoid-intelligence-wetware-platform-2026",
+   "id": "research:organoid-intelligence-wetware-platform-2026",
+   "published_at": "2026-12-31T08:28:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Organoid intelligence: lab-grown human brain tissue as the next computing platform",
+   "tldr_bullets": [
+    "Sixteen pinhead-sized blobs of living human brain tissue in microfluidic chambers in Lausanne, threaded with electrodes and learning",
+    "From DishBrain (2022, ~800k mouse neurons playing Pong) to 3D cortical organoids and FinalSpark's remotely accessible Neuroplatform",
+    "The energy argument: brain ~20 watts vs at least 10 megawatts for a silicon supercomputer of comparable capacity"
+   ],
+   "tldr_bullets_fa": [
+    "شانزده تودهٔ ریز بافت مغز انسان زنده در محفظه‌های میکروفلوئیدیک در لوزان، با الکترود و در حال یادگیری",
+    "از DishBrain در ۲۰۲۲ با حدود ۸۰۰ هزار نورون موش که Pong بازی می‌کرد تا ارگانوئیدهای قشری سه‌بعدی و Neuroplatform دسترس‌پذیر از راه دور FinalSpark",
+    "استدلال انرژی: مغز حدود ۲۰ وات در برابر دست‌کم ۱۰ مگاوات برای ابرکامپیوتر سیلیکونی با ظرفیت مشابه"
+   ],
+   "url": "https://en.poc.hk/organoid-intelligence-wetware-computing"
+  },
+  {
+   "author": "Kappel (wetware report)",
+   "difficulty": "intermediate",
+   "discussion_url": null,
+   "external_id": "research:wetware-organoid-intelligence-analysis",
+   "id": "research:wetware-organoid-intelligence-analysis",
+   "published_at": "2026-12-31T08:27:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "The next frontier of computation: wetware computers and organoid intelligence, an exhaustive analysis",
+   "tldr_bullets": [
+    "A long-form analysis of wetware computing: living human brain organoids coupled to microelectrode arrays as a computing substrate",
+    "Covers iPSC reprogramming, organoid cultivation, bio-hybrid interfaces and learning via biological neuroplasticity",
+    "Argues thermodynamic efficiency, no von Neumann bottleneck, few-shot learning and no catastrophic forgetting, plus neuroethics"
+   ],
+   "tldr_bullets_fa": [
+    "تحلیل بلند دربارهٔ محاسبات وت‌ور: ارگانوئیدهای مغز انسان زنده متصل به آرایه‌های ریزالکترود به‌عنوان بستر محاسبه",
+    "بازبرنامه‌ریزی iPSC، کشت ارگانوئید، رابط‌های زیست‌ترکیبی و یادگیری با نوروپلاستیسیتهٔ زیستی را پوشش می‌دهد",
+    "از کارایی ترمودینامیکی، نبود گلوگاه فون‌نویمان، یادگیری چندنمونه‌ای و نبود فراموشی فاجعه‌بار می‌گوید، به‌علاوهٔ اخلاق عصبی"
+   ],
+   "url": "https://mikekappel.com/reports/net-sql-enterprise-engineering/benefits-of-wetware-computers/"
+  },
   {
    "author": "Liu & Philamore, arXiv (2025)",
    "difficulty": "advanced",
@@ -96,6 +192,36 @@
     "روش‌های کدگذاری/رمزگشایی داده، کاربردها و چشم‌انداز محاسبات زیستی را هم پوشش می‌دهد"
    ],
    "url": "https://www.researchgate.net/publication/393947506_Advanced_Brain-on-a-Chip_for_Wetware_Computing_A_Review"
+  },
+  {
+   "id": "hn:51129195",
+   "external_id": "hn:51129195",
+   "source": "hackernews",
+   "title": "WhatsApp's Metadata Collection Undermines End-to-End Encryption",
+   "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51129195",
+   "author": "rzk",
+   "source_meta": {
+    "points": 65,
+    "comments": 4
+   },
+   "tldr_bullets": [
+    "WhatsApp's metadata collection undermines end-to-end encryption",
+    "65 points on Hacker News; symbolic.software analysis dated 2026-12-30",
+    "Even with encrypted content, metadata can expose who talks to whom and when"
+   ],
+   "tldr_bullets_fa": [
+    "جمع‌آوری متادیتای WhatsApp رمزنگاری سرتاسری را تضعیف می‌کند",
+    "۶۵ امتیاز در Hacker News؛ تحلیل symbolic.software با تاریخ ۲۰۲۶-۱۲-۳۰",
+    "حتی با محتوای رمزنگاری‌شده، متادیتا می‌تواند نشان دهد چه کسی با چه کسی و کی حرف می‌زند"
+   ],
+   "tags": [
+    "Security",
+    "Systems"
+   ],
+   "difficulty": "intermediate",
+   "score": 52.9,
+   "published_at": "2026-12-31T06:05:35+00:00"
   },
   {
    "id": "hn:51129158",
@@ -5342,6 +5468,37 @@
    "published_at": "2026-12-29T14:34:50+00:00"
   },
   {
+   "id": "hn:51104151",
+   "external_id": "hn:51104151",
+   "source": "hackernews",
+   "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
+   "url": "https://github.com/dndx/phantun",
+   "discussion_url": "https://news.ycombinator.com/item?id=51104151",
+   "author": "znano",
+   "source_meta": {
+    "points": 27,
+    "comments": 2
+   },
+   "tldr_bullets": [
+    "phantun: a lightweight, fast UDP-to-TCP obfuscator in Rust",
+    "27 points on Hacker News",
+    "Wraps UDP traffic in TCP to get past networks that throttle or block UDP"
+   ],
+   "tldr_bullets_fa": [
+    "phantun: مبهم‌ساز سبک و سریع UDP به TCP با Rust",
+    "۲۷ امتیاز در Hacker News",
+    "ترافیک UDP را در TCP می‌پیچد تا از شبکه‌هایی که UDP را کند یا مسدود می‌کنند بگذرد"
+   ],
+   "tags": [
+    "Rust",
+    "Systems",
+    "Security"
+   ],
+   "difficulty": "advanced",
+   "score": 41.44,
+   "published_at": "2026-12-29T14:27:01+00:00"
+  },
+  {
    "id": "hn:51104148",
    "external_id": "hn:51104148",
    "source": "hackernews",
@@ -9478,164 +9635,6 @@
    "difficulty": "advanced",
    "score": 62.0,
    "published_at": "2026-12-28T16:22:11Z"
-  },
-  {
-   "id": "arxiv:2612.45084",
-   "external_id": "arxiv:2612.45084",
-   "source": "arxiv",
-   "title": "Nonreciprocal generation of magnon cat states via photon counting",
-   "url": "https://arxiv.org/abs/2612.45084",
-   "discussion_url": "https://arxiv.org/abs/2612.45084",
-   "author": "Jiaxin Yang, Ren-Gang Wan, Hui Sun",
-   "source_meta": {
-    "arxiv_id": "2612.45084",
-    "categories": [
-     "quant-ph"
-    ],
-    "authors": [
-     "Jiaxin Yang",
-     "Ren-Gang Wan",
-     "Hui Sun",
-     "Xiao-Tao Xie"
-    ]
-   },
-   "tldr_bullets": [
-    "Nonreciprocal magnon cat states proposed in a torus microwave cavity",
-    "Chiral cavity-magnon coupling makes an YIG sphere couple to one direction only",
-    "One- and two-photon detection heralds odd and even cat states"
-   ],
-   "tldr_bullets_fa": [
-    "حالت‌های گربهٔ magnon غیرمتقابل در یک کاواک مایکروویو چنبره‌ای پیشنهاد شده",
-    "جفت‌شدگی کایرال کاواک-magnon باعث می‌شود کرهٔ YIG فقط به یک جهت جفت شود",
-    "آشکارسازی یک و دو فوتونی حالت‌های گربهٔ فرد و زوج را خبر می‌دهد"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-28T16:13:12Z"
-  },
-  {
-   "id": "hn:51089303",
-   "external_id": "hn:51089303",
-   "source": "hackernews",
-   "title": "Magic the Gathering and D&D staff have unionized",
-   "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
-   "discussion_url": "https://news.ycombinator.com/item?id=51089303",
-   "author": "hackthemack",
-   "source_meta": {
-    "points": 26,
-    "comments": 3
-   },
-   "tldr_bullets": [
-    "Magic: The Gathering and D&D staff have unionized",
-    "A landslide union victory, per Wargamer",
-    "26 points on HN"
-   ],
-   "tldr_bullets_fa": [
-    "کارکنان Magic: The Gathering و D&D اتحادیه تشکیل دادند",
-    "پیروزی قاطع اتحادیه، به گفتهٔ Wargamer",
-    "۲۶ امتیاز در HN"
-   ],
-   "tags": [
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 42.03,
-   "published_at": "2026-12-28T15:43:25+00:00"
-  },
-  {
-   "id": "hn:51089265",
-   "external_id": "hn:51089265",
-   "source": "hackernews",
-   "title": "QBasically",
-   "url": "https://www.qbasically.com/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51089265",
-   "author": "mysterydip",
-   "source_meta": {
-    "points": 89,
-    "comments": 30
-   },
-   "tldr_bullets": [
-    "QBasically is trending on Hacker News with 89 points and active discussion",
-    "A small web project getting attention from the HN crowd today",
-    "Worth opening to see what the community is debating about it"
-   ],
-   "tldr_bullets_fa": [
-    "‏QBasically در Hacker News با ۸۹ امتیاز و بحث فعال داغ شده",
-    "پروژهٔ وب کوچکی که امروز توجه جماعت HN را گرفته",
-    "ارزش باز کردن دارد تا ببینی جامعه سر چه چیزی بحث می‌کند"
-   ],
-   "tags": [
-    "Web",
-    "Frontend"
-   ],
-   "difficulty": "beginner",
-   "score": 62.74,
-   "published_at": "2026-12-28T15:40:59+00:00"
-  },
-  {
-   "id": "hn:51087520",
-   "external_id": "hn:51087520",
-   "source": "hackernews",
-   "title": "ESPC386: An ESP32-Powered PC Emulator",
-   "url": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51087520",
-   "author": "shuss",
-   "source_meta": {
-    "points": 41,
-    "comments": 10
-   },
-   "tldr_bullets": [
-    "ESPC386: an ESP32-powered PC emulator",
-    "41 points and 10 comments on Hacker News",
-    "A tiny microcontroller emulating a 386-era PC"
-   ],
-   "tldr_bullets_fa": [
-    "ESPC386: شبیه‌ساز PC با قدرت ESP32",
-    "۴۱ امتیاز و ۱۰ کامنت در Hacker News",
-    "یک میکروکنترلر کوچک که PC دوران 386 را شبیه‌سازی می‌کند"
-   ],
-   "tags": [
-    "Hardware",
-    "Systems"
-   ],
-   "difficulty": "advanced",
-   "score": 50.54,
-   "published_at": "2026-12-28T13:47:54+00:00"
-  },
-  {
-   "id": "hn:51087429",
-   "external_id": "hn:51087429",
-   "source": "hackernews",
-   "title": "OpenSSH 10.7 Released",
-   "url": "https://www.openssh.org/releasenotes.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51087429",
-   "author": "hellcow",
-   "source_meta": {
-    "points": 251,
-    "comments": 45
-   },
-   "tldr_bullets": [
-    "OpenSSH 10.7 has been released",
-    "251 points and 45 comments on HN",
-    "Check the release notes before upgrading"
-   ],
-   "tldr_bullets_fa": [
-    "OpenSSH 10.7 منتشر شد",
-    "۲۵۱ امتیاز و ۴۵ کامنت در HN",
-    "قبل از ارتقا release noteها را ببینید"
-   ],
-   "tags": [
-    "Security",
-    "Systems"
-   ],
-   "difficulty": "intermediate",
-   "score": 75.74,
-   "published_at": "2026-12-28T13:41:43+00:00"
   }
  ]
 }
