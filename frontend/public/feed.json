@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-31T02:26:00+00:00",
+ "generated_at": "2026-12-31T04:25:00+00:00",
  "items": [
+  {
+   "author": "ACS Applied Electronic Materials (2025)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:in2se3-ferroelectric-synaptic-transistor-2025",
+   "id": "research:in2se3-ferroelectric-synaptic-transistor-2025",
+   "published_at": "2026-12-31T04:28:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Tunable synaptic plasticity in a 2D ferroelectric semiconductor transistor (2025)",
+   "tldr_bullets": [
+    "A synaptic transistor from 2D ferroelectric semiconductor alpha-In2Se3, nonvolatile thanks to remanent ferroelectric polarization",
+    "On/off ratio 10^5, 81 V memory window, retention over 600 s; paired-pulse facilitation and long-term potentiation/depression",
+    "94.8% peak MNIST accuracy, staying above 80% under heavy background noise"
+   ],
+   "tldr_bullets_fa": [
+    "ترانزیستور سیناپسی از نیم‌رسانای فروالکتریک دوبعدی alpha-In2Se3، ناماندگار به‌لطف قطبش فروالکتریک باقی‌مانده",
+    "نسبت روشن/خاموش 10^5، پنجرهٔ حافظهٔ ۸۱ ولت، ماندگاری بیش از ۶۰۰ ثانیه؛ تسهیل جفت‌پالس و تقویت/تضعیف بلندمدت",
+    "دقت اوج ۹۴٫۸٪ روی MNIST و ماندن بالای ۸۰٪ زیر نویز پس‌زمینهٔ سنگین"
+   ],
+   "url": "https://pubs.acs.org/aaembp/article-abstract/7/8/3314/3657336/Tunable-Synaptic-Plasticity-in-2D-Ferroelectric?redirectedFrom=fulltext"
+  },
+  {
+   "author": "Zhang et al., ACS Nano (2026)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:li-ecram-stable-analog-2026",
+   "id": "research:li-ecram-stable-analog-2026",
+   "published_at": "2026-12-31T04:27:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Li-based electrochemical memory (Li-ECRAM) with stable analog weights (2026)",
+   "tldr_bullets": [
+    "A three-terminal Li-ECRAM: LiCoO2 channel, SiOx ion reservoir and LiPON interlayer for stable programmed states",
+    "64 distinguishable conductance states, held over 10^3 s up to 80 C and 80% humidity, with under 0.4% cycle-to-cycle variation",
+    "Mapped into a YOLOv5 fire-detection network it reached 76.7% mAP, 91.1% of software performance"
+   ],
+   "tldr_bullets_fa": [
+    "ECRAM لیتیومی سه‌پایانه: کانال LiCoO2، مخزن یون SiOx و لایهٔ میانی LiPON برای حالت‌های برنامه‌ریزی‌شدهٔ پایدار",
+    "۶۴ حالت رسانایی قابل‌تمایز، نگه‌داشته‌شده بیش از 10^3 ثانیه تا ۸۰ درجه و رطوبت ۸۰٪، با تغییر چرخه‌به‌چرخه زیر ۰٫۴٪",
+    "با نگاشت در شبکهٔ تشخیص آتش YOLOv5 به mAP ‏۷۶٫۷٪ رسید، ۹۱٫۱٪ عملکرد نرم‌افزاری"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42915045/"
+  },
+  {
+   "author": "Xi et al., ACS Applied Materials & Interfaces (2021)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:fe-sbfet-artificial-synapse-2021",
+   "id": "research:fe-sbfet-artificial-synapse-2021",
+   "published_at": "2026-12-31T04:26:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Artificial synapses from ferroelectric Schottky-barrier transistors (2021)",
+   "tldr_bullets": [
+    "A classic: ferroelectric Schottky-barrier FETs (FE-SBFETs) with Hf0.5Zr0.5O2 on silicon-on-insulator as artificial synapses",
+    "Very low energy per spike, about 2 fJ, with linear excitatory/inhibitory postsynaptic current response",
+    "Long-term potentiation/depression with ~1% cycle-to-cycle variation after 10^5 pulse measurements"
+   ],
+   "tldr_bullets_fa": [
+    "یک کلاسیک: ترانزیستورهای سد شاتکی فروالکتریک (FE-SBFET) با Hf0.5Zr0.5O2 روی سیلیکون روی عایق به‌عنوان سیناپس مصنوعی",
+    "انرژی بسیار کم به‌ازای هر اسپایک، حدود ۲ فمتوژول، با پاسخ خطی جریان پس‌سیناپسی تحریکی/مهاری",
+    "تقویت/تضعیف بلندمدت با تغییر چرخه‌به‌چرخهٔ حدود ۱٪ بعد از 10^5 اندازه‌گیری پالس"
+   ],
+   "url": "https://publications.rwth-aachen.de/record/824759/files/824759.pdf"
+  },
   {
    "author": "Xiang et al., arXiv:2506.14272 (2025)",
    "difficulty": "advanced",
@@ -96,6 +192,65 @@
     "ضرب بردار در ماتریس ۶۴ در ۱۰ را برای مدل‌کردن طبقه‌بندی MNIST نمایش می‌دهد"
    ],
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8408216/"
+  },
+  {
+   "id": "hn:51127216",
+   "external_id": "hn:51127216",
+   "source": "hackernews",
+   "title": "Computer, Please",
+   "url": "https://computerplease.dev/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51127216",
+   "author": "handfuloflight",
+   "source_meta": {
+    "points": 64,
+    "comments": 29
+   },
+   "tldr_bullets": [
+    "Computer, Please",
+    "64 points and 29 comments on Hacker News",
+    "A web project playing on the classic 'computer, please' voice-command trope"
+   ],
+   "tldr_bullets_fa": [
+    "Computer, Please",
+    "۶۴ امتیاز و ۲۹ کامنت در Hacker News",
+    "پروژه‌ای وب با بازی روی کلیشهٔ فرمان صوتی «کامپیوتر، لطفاً»"
+   ],
+   "tags": [
+    "Web"
+   ],
+   "difficulty": "beginner",
+   "score": 58.95,
+   "published_at": "2026-12-31T01:19:32+00:00"
+  },
+  {
+   "id": "hn:51127182",
+   "external_id": "hn:51127182",
+   "source": "hackernews",
+   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51127182",
+   "author": "devy",
+   "source_meta": {
+    "points": 217,
+    "comments": 56
+   },
+   "tldr_bullets": [
+    "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "217 points and 56 comments on Hacker News, via Reddit r/Anthropic",
+    "Discussion of Anthropic swapping one alleged spyware component for another"
+   ],
+   "tldr_bullets_fa": [
+    "Anthropic جاسوس‌افزار Umber Finch را با یکی دیگر عوض کرد: Glistening Summit",
+    "۲۱۷ امتیاز و ۵۶ کامنت در Hacker News، از راه Reddit r/Anthropic",
+    "بحث دربارهٔ جایگزین‌کردن یک مؤلفهٔ جاسوس‌افزاری ادعایی با دیگری توسط Anthropic"
+   ],
+   "tags": [
+    "Security",
+    "AI/ML"
+   ],
+   "difficulty": "intermediate",
+   "score": 74.85,
+   "published_at": "2026-12-31T01:14:32+00:00"
   },
   {
    "author": "Nalliboyina & Ramachandran, PLOS ONE (2025)",
@@ -1116,6 +1271,42 @@
    "published_at": "2026-12-30T17:21:28+00:00"
   },
   {
+   "id": "arxiv:2612.48849",
+   "external_id": "arxiv:2612.48849",
+   "source": "arxiv",
+   "title": "Local Filtering Makes Quantum Steering One-Way for Any Given Number of Pairs",
+   "url": "https://arxiv.org/abs/2612.48849",
+   "discussion_url": "https://arxiv.org/abs/2612.48849",
+   "author": "Qiu-Cheng Song, Joonwoo Bae",
+   "source_meta": {
+    "arxiv_id": "2612.48849",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Qiu-Cheng Song",
+     "Joonwoo Bae"
+    ]
+   },
+   "tldr_bullets": [
+    "Local filtering makes quantum steering one-way for any number of pairs",
+    "arXiv 2612.48849, quant-ph; steering certifies entanglement with one trusted device",
+    "A local filter on Bob's qubits restores one-way steering even for many jointly measured pairs"
+   ],
+   "tldr_bullets_fa": [
+    "فیلتر محلی فرمان‌پذیری کوانتومی را برای هر تعداد جفت یک‌طرفه می‌کند",
+    "arXiv 2612.48849 در quant-ph؛ فرمان‌پذیری درهم‌تنیدگی را با یک دستگاه مورداعتماد گواهی می‌کند",
+    "فیلتر محلی روی کیوبیت‌های Bob فرمان‌پذیری یک‌طرفه را حتی برای جفت‌های زیادِ اندازه‌گیری‌شدهٔ مشترک برمی‌گرداند"
+   ],
+   "tags": [
+    "Research",
+    "Quantum"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-30T16:53:06Z"
+  },
+  {
    "id": "hn:51120999",
    "external_id": "hn:51120999",
    "source": "hackernews",
@@ -1236,6 +1427,49 @@
    "published_at": "2026-12-30T16:34:35+00:00"
   },
   {
+   "id": "arxiv:2612.48797",
+   "external_id": "arxiv:2612.48797",
+   "source": "arxiv",
+   "title": "Self-evolving AI agents acquire and transfer experimental know-how",
+   "url": "https://arxiv.org/abs/2612.48797",
+   "discussion_url": "https://arxiv.org/abs/2612.48797",
+   "author": "Kailu Zhou, Abdur-Raheem Al-Hallak, Logan Sundaram",
+   "source_meta": {
+    "arxiv_id": "2612.48797",
+    "categories": [
+     "physics.optics",
+     "cs.AI",
+     "quant-ph"
+    ],
+    "authors": [
+     "Kailu Zhou",
+     "Abdur-Raheem Al-Hallak",
+     "Logan Sundaram",
+     "Ruhi Yusuf",
+     "Jianyao Gu",
+     "James Hu"
+    ]
+   },
+   "tldr_bullets": [
+    "Self-evolving AI agents acquire and transfer experimental know-how",
+    "arXiv 2612.48797, physics.optics/cs.AI/quant-ph",
+    "Experimental know-how is tacit and travels with people; agents aim to capture and transfer it"
+   ],
+   "tldr_bullets_fa": [
+    "ایجنت‌های AI خودتکامل‌یاب دانش تجربی را کسب و منتقل می‌کنند",
+    "arXiv 2612.48797 در physics.optics و cs.AI و quant-ph",
+    "دانش تجربی ضمنی است و با آدم‌ها جابه‌جا می‌شود؛ ایجنت‌ها می‌کوشند آن را بگیرند و منتقل کنند"
+   ],
+   "tags": [
+    "Research",
+    "AI/ML",
+    "Quantum"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-30T16:34:07Z"
+  },
+  {
    "author": "Michigan Medicine / Paradromics (2026)",
    "difficulty": "intermediate",
    "discussion_url": null,
@@ -1332,6 +1566,124 @@
    "url": "https://arxiv.org/abs/2607.25062v1"
   },
   {
+   "id": "arxiv:2612.48775",
+   "external_id": "arxiv:2612.48775",
+   "source": "arxiv",
+   "title": "Locality-Redundancy Trade-Offs in Encoding (1+1)-Dimensional SU(N) Lattice Gauge Theories",
+   "url": "https://arxiv.org/abs/2612.48775",
+   "discussion_url": "https://arxiv.org/abs/2612.48775",
+   "author": "Tianyin Li",
+   "source_meta": {
+    "arxiv_id": "2612.48775",
+    "categories": [
+     "hep-lat",
+     "hep-ph",
+     "quant-ph"
+    ],
+    "authors": [
+     "Tianyin Li"
+    ]
+   },
+   "tldr_bullets": [
+    "Locality-redundancy trade-offs in encoding SU(N) lattice gauge theories",
+    "arXiv 2612.48775, hep-lat/hep-ph/quant-ph",
+    "Simulating lattice gauge theories trades off removing unphysical states against preserving locality"
+   ],
+   "tldr_bullets_fa": [
+    "موازنهٔ محلیت و افزونگی در کدگذاری نظریه‌های پیمانه‌ای شبکه‌ای SU(N)",
+    "arXiv 2612.48775 در hep-lat و hep-ph و quant-ph",
+    "شبیه‌سازی نظریه‌های پیمانه‌ای شبکه‌ای بین حذف حالت‌های نافیزیکی و حفظ محلیت موازنه دارد"
+   ],
+   "tags": [
+    "Research",
+    "Quantum"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-30T16:23:19Z"
+  },
+  {
+   "id": "arxiv:2612.48753",
+   "external_id": "arxiv:2612.48753",
+   "source": "arxiv",
+   "title": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
+   "url": "https://arxiv.org/abs/2612.48753",
+   "discussion_url": "https://arxiv.org/abs/2612.48753",
+   "author": "Johannes Roth, Josefine Zerbe, Heiko H. Schütt",
+   "source_meta": {
+    "arxiv_id": "2612.48753",
+    "categories": [
+     "q-bio.NC",
+     "cs.CV",
+     "cs.LG"
+    ],
+    "authors": [
+     "Johannes Roth",
+     "Josefine Zerbe",
+     "Heiko H. Schütt",
+     "Colin Conwell",
+     "Nikolaus Kriegeskorte",
+     "Martin N. Hebart"
+    ]
+   },
+   "tldr_bullets": [
+    "Discrimination-guided experiments reveal hidden differences among visual-cortex models",
+    "arXiv 2612.48753, q-bio.NC/cs.CV/cs.LG",
+    "Deep networks model human cortical representation, but similar scores can hide different principles; experiments designed to discriminate models expose those hidden differences"
+   ],
+   "tldr_bullets_fa": [
+    "آزمایش‌های تمایزمحور تفاوت‌های پنهان مدل‌های قشر بینایی را آشکار می‌کنند",
+    "arXiv 2612.48753 در q-bio.NC و cs.CV و cs.LG",
+    "شبکه‌های عمیق بازنمایی قشری انسان را مدل می‌کنند، ولی امتیازهای مشابه می‌توانند اصول متفاوت را پنهان کنند؛ آزمایش‌هایی که برای تمایز مدل‌ها طراحی شده‌اند آن تفاوت‌های پنهان را رو می‌کنند"
+   ],
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "AI/ML"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-30T16:13:58Z"
+  },
+  {
+   "id": "arxiv:2612.48726",
+   "external_id": "arxiv:2612.48726",
+   "source": "arxiv",
+   "title": "Logarithmically bounded entanglement in asymmetrically constrained quantum circuits",
+   "url": "https://arxiv.org/abs/2612.48726",
+   "discussion_url": "https://arxiv.org/abs/2612.48726",
+   "author": "Maximilian Müllenbach, Tom Bienaimé, Shannon Whitlock",
+   "source_meta": {
+    "arxiv_id": "2612.48726",
+    "categories": [
+     "quant-ph",
+     "cond-mat.stat-mech"
+    ],
+    "authors": [
+     "Maximilian Müllenbach",
+     "Tom Bienaimé",
+     "Shannon Whitlock"
+    ]
+   },
+   "tldr_bullets": [
+    "Logarithmically bounded entanglement in asymmetrically constrained quantum circuits",
+    "arXiv 2612.48726, quant-ph/cond-mat.stat-mech",
+    "Operator Schmidt rank bounds classical simulation cost but usually grows exponentially; here it stays at most quadratic in system size at all times, for any gate"
+   ],
+   "tldr_bullets_fa": [
+    "درهم‌تنیدگی با کران لگاریتمی در مدارهای کوانتومی با قید نامتقارن",
+    "arXiv 2612.48726 در quant-ph و cond-mat.stat-mech",
+    "رتبهٔ اشمیت عملگر هزینهٔ شبیه‌سازی کلاسیک را کران می‌دهد ولی معمولاً نمایی رشد می‌کند؛ اینجا در همهٔ زمان‌ها و برای هر گیت حداکثر درجه‌دو نسبت به اندازهٔ سامانه می‌ماند"
+   ],
+   "tags": [
+    "Research",
+    "Quantum"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-30T16:03:21Z"
+  },
+  {
    "id": "hn:51120164",
    "external_id": "hn:51120164",
    "source": "hackernews",
@@ -1360,6 +1712,83 @@
    "difficulty": "beginner",
    "score": 55.16,
    "published_at": "2026-12-30T15:42:51+00:00"
+  },
+  {
+   "id": "arxiv:2612.48624",
+   "external_id": "arxiv:2612.48624",
+   "source": "arxiv",
+   "title": "Fully asynchronous simulation of sparse spiking networks",
+   "url": "https://arxiv.org/abs/2612.48624",
+   "discussion_url": "https://arxiv.org/abs/2612.48624",
+   "author": "Leo Nguyen, Francisco Ferreira Ruiz, Anand Subramoney",
+   "source_meta": {
+    "arxiv_id": "2612.48624",
+    "categories": [
+     "cs.NE",
+     "cs.DC"
+    ],
+    "authors": [
+     "Leo Nguyen",
+     "Francisco Ferreira Ruiz",
+     "Anand Subramoney"
+    ]
+   },
+   "tldr_bullets": [
+    "Fully asynchronous simulation of sparse spiking networks",
+    "arXiv 2612.48624, cs.NE/cs.DC",
+    "Conventional SNN simulators use globally synchronised time steps; asynchronous execution aims to exploit sparsity instead of stepping every neuron"
+   ],
+   "tldr_bullets_fa": [
+    "شبیه‌سازی کاملاً ناهمگام شبکه‌های اسپایکی تنک",
+    "arXiv 2612.48624 در cs.NE و cs.DC",
+    "شبیه‌سازهای معمول SNN از گام‌های زمانی همگام سراسری استفاده می‌کنند؛ اجرای ناهمگام می‌کوشد از تنکی بهره ببرد، نه اینکه هر نورون را گام‌به‌گام جلو ببرد"
+   ],
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-30T15:18:10Z"
+  },
+  {
+   "id": "arxiv:2612.48607",
+   "external_id": "arxiv:2612.48607",
+   "source": "arxiv",
+   "title": "Parallel, information-efficient characterization of qubit coherence, frequency offset and gate error with calibrated uncertainties and drift detection",
+   "url": "https://arxiv.org/abs/2612.48607",
+   "discussion_url": "https://arxiv.org/abs/2612.48607",
+   "author": "Kanishka Singh",
+   "source_meta": {
+    "arxiv_id": "2612.48607",
+    "categories": [
+     "quant-ph",
+     "cs.ET",
+     "physics.app-ph"
+    ],
+    "authors": [
+     "Kanishka Singh"
+    ]
+   },
+   "tldr_bullets": [
+    "Parallel characterization of qubit coherence, frequency offset and gate error",
+    "arXiv 2612.48607, quant-ph/cs.ET; with calibrated uncertainties and drift detection",
+    "Qubits drift over minutes or hours, so one-off calibration snapshots go stale"
+   ],
+   "tldr_bullets_fa": [
+    "مشخصه‌یابی موازی همدوسی، آفست فرکانس و خطای گیت کیوبیت",
+    "arXiv 2612.48607 در quant-ph و cs.ET؛ با عدم‌قطعیت کالیبره‌شده و تشخیص رانش",
+    "کیوبیت‌ها در چند دقیقه یا ساعت رانش می‌کنند، پس عکس‌های لحظه‌ای کالیبراسیون کهنه می‌شوند"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-30T15:09:45Z"
   },
   {
    "id": "hn:51119713",
@@ -1546,6 +1975,48 @@
    "difficulty": "beginner",
    "score": 57.98,
    "published_at": "2026-12-30T14:15:09+00:00"
+  },
+  {
+   "id": "arxiv:2612.48458",
+   "external_id": "arxiv:2612.48458",
+   "source": "arxiv",
+   "title": "Toward Panel-Scale AI Systems",
+   "url": "https://arxiv.org/abs/2612.48458",
+   "discussion_url": "https://arxiv.org/abs/2612.48458",
+   "author": "Jason Miller, Haoxiang Huang, Alex Lozano",
+   "source_meta": {
+    "arxiv_id": "2612.48458",
+    "categories": [
+     "cs.AR",
+     "cs.ET"
+    ],
+    "authors": [
+     "Jason Miller",
+     "Haoxiang Huang",
+     "Alex Lozano",
+     "Boan Fang",
+     "William Taylor",
+     "Hakam Atassi"
+    ]
+   },
+   "tldr_bullets": [
+    "Toward panel-scale AI systems",
+    "arXiv 2612.48458, cs.AR/cs.ET",
+    "Datacenters scale outward and pay an infrastructure tax in bandwidth mismatch and networking hardware; panel-scale computing is proposed as a different scaling unit for AI training and serving"
+   ],
+   "tldr_bullets_fa": [
+    "به‌سوی سامانه‌های AI در مقیاس پنل",
+    "arXiv 2612.48458 در cs.AR و cs.ET",
+    "مراکز داده به بیرون مقیاس می‌گیرند و مالیات زیرساخت در ناهماهنگی پهنای‌باند و سخت‌افزار شبکه می‌پردازند؛ محاسبات مقیاس‌پنل به‌عنوان واحد مقیاس دیگری برای آموزش و سرویس AI پیشنهاد می‌شود"
+   ],
+   "tags": [
+    "Research",
+    "Hardware",
+    "AI/ML"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-30T13:40:44Z"
   },
   {
    "id": "hn:51118740",
@@ -1919,6 +2390,47 @@
     "تصمیم‌های یادگیری تقویتی تقریباً با نرم‌افزار برابر بود: فقط ۱٫۵٪ افت در CartPole و ۲٪ در Pendulum، با ۱٫۳۹ TOPS/W"
    ],
    "url": "https://www.optica.org/about/newsroom/news_releases/2026/photonic_chips_advance_real-time_learning_in_spiking_neural_systems/"
+  },
+  {
+   "id": "arxiv:2612.47985",
+   "external_id": "arxiv:2612.47985",
+   "source": "arxiv",
+   "title": "Q-COORD: Region-Parallel Quantum Circuit Optimization Framework for Distributed Quantum Computing",
+   "url": "https://arxiv.org/abs/2612.47985",
+   "discussion_url": "https://arxiv.org/abs/2612.47985",
+   "author": "Shurong Shi, Ningning Chen, Wenjie Du",
+   "source_meta": {
+    "arxiv_id": "2612.47985",
+    "categories": [
+     "quant-ph",
+     "cs.ET"
+    ],
+    "authors": [
+     "Shurong Shi",
+     "Ningning Chen",
+     "Wenjie Du",
+     "Tingyu Luo",
+     "Yuxin Deng"
+    ]
+   },
+   "tldr_bullets": [
+    "Q-COORD: region-parallel quantum circuit optimization for distributed quantum computing",
+    "arXiv 2612.47985, quant-ph/cs.ET",
+    "Distributed quantum computing runs circuits beyond one processor's qubit capacity; Q-COORD tackles reducing weighted local and remote gate cost at scale"
+   ],
+   "tldr_bullets_fa": [
+    "Q-COORD: بهینه‌سازی موازی‌ناحیه‌ای مدار کوانتومی برای محاسبات کوانتومی توزیع‌شده",
+    "arXiv 2612.47985 در quant-ph و cs.ET",
+    "محاسبات کوانتومی توزیع‌شده مدارهایی فراتر از ظرفیت کیوبیت یک پردازنده اجرا می‌کند؛ Q-COORD کاهش هزینهٔ وزن‌دار گیت‌های محلی و دوردست را در مقیاس هدف می‌گیرد"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-30T08:17:42Z"
   },
   {
    "id": "hn:51115843",
@@ -4664,6 +5176,35 @@
    "difficulty": "intermediate",
    "score": 50.2,
    "published_at": "2026-12-29T13:15:33+00:00"
+  },
+  {
+   "id": "hn:51103003",
+   "external_id": "hn:51103003",
+   "source": "hackernews",
+   "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+   "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+   "discussion_url": "https://news.ycombinator.com/item?id=51103003",
+   "author": "surprisetalk",
+   "source_meta": {
+    "points": 34,
+    "comments": 16
+   },
+   "tldr_bullets": [
+    "Omnifixo: a different design approach to 'helping hands' for soldering",
+    "34 points and 16 comments on Hacker News, via Core77",
+    "Rethinking the soldering helping-hands tool"
+   ],
+   "tldr_bullets_fa": [
+    "Omnifixo: رویکرد طراحی متفاوت به «دست‌های کمکی» لحیم‌کاری",
+    "۳۴ امتیاز و ۱۶ کامنت در Hacker News، از راه Core77",
+    "بازاندیشی ابزار دست‌کمکی لحیم‌کاری"
+   ],
+   "tags": [
+    "Hardware"
+   ],
+   "difficulty": "beginner",
+   "score": 49.99,
+   "published_at": "2026-12-29T13:00:09+00:00"
   },
   {
    "id": "arxiv:2612.46501",
@@ -9047,470 +9588,6 @@
    "difficulty": "beginner",
    "score": 53.35,
    "published_at": "2026-12-28T10:18:12+00:00"
-  },
-  {
-   "id": "hn:51084462",
-   "external_id": "hn:51084462",
-   "source": "hackernews",
-   "title": "NetHack 5.0.1",
-   "url": "https://www.nethack.org/common/index.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51084462",
-   "author": "paraiuspau",
-   "source_meta": {
-    "points": 39,
-    "comments": 1
-   },
-   "tldr_bullets": [
-    "NetHack 5.0.1 is out — the classic roguelike lives on",
-    "Posted to Hacker News, 39 points",
-    "A maintenance release of the decades-old dungeon crawler"
-   ],
-   "tldr_bullets_fa": [
-    "NetHack 5.0.1 منتشر شد — روگ‌لایک کلاسیک همچنان زنده است",
-    "در Hacker News منتشر شد و ۳۹ امتیاز گرفت",
-    "نسخهٔ نگهداری از این بازی قدیمیِ سیاه‌چال‌گردی"
-   ],
-   "tags": [
-    "Open Source"
-   ],
-   "difficulty": "beginner",
-   "score": 44.06,
-   "published_at": "2026-12-28T09:21:31+00:00"
-  },
-  {
-   "id": "hn:51084377",
-   "external_id": "hn:51084377",
-   "source": "hackernews",
-   "title": "Milk and Cookies: An Abstract Algebra",
-   "url": "https://xorvoid.com/milk_and_cookies.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51084377",
-   "author": "oersted",
-   "source_meta": {
-    "points": 31,
-    "comments": 1
-   },
-   "tldr_bullets": [
-    "Milk and Cookies: an abstract algebra explainer",
-    "31 points and 1 comment on Hacker News",
-    "Abstract algebra taught through a deliberately silly analogy"
-   ],
-   "tldr_bullets_fa": [
-    "شیر و کوکی: توضیح جبر انتزاعی",
-    "۳۱ امتیاز و ۱ کامنت در Hacker News",
-    "جبر انتزاعی با یک قیاس عمداً بامزه آموزش داده شده"
-   ],
-   "tags": [
-    "Algorithms",
-    "Research"
-   ],
-   "difficulty": "intermediate",
-   "score": 41.54,
-   "published_at": "2026-12-28T09:13:51+00:00"
-  },
-  {
-   "id": "hn:51084326",
-   "external_id": "hn:51084326",
-   "source": "hackernews",
-   "title": "US Has Attacked Cuba",
-   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-   "discussion_url": "https://news.ycombinator.com/item?id=51084326",
-   "author": "illidan1000",
-   "source_meta": {
-    "points": 74,
-    "comments": 20
-   },
-   "tldr_bullets": [
-    "'US Has Attacked Cuba' — live NYT coverage linked on HN",
-    "74 points, 20 comments",
-    "Breaking-news thread; details still developing"
-   ],
-   "tldr_bullets_fa": [
-    "«آمریکا به کوبا حمله کرده»؛ پوشش زندهٔ NYT در HN",
-    "۷۴ امتیاز و ۲۰ کامنت",
-    "خبر در حال توسعه؛ جزئیات هنوز کامل نیست"
-   ],
-   "tags": [
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 59.33,
-   "published_at": "2026-12-28T09:09:05+00:00"
-  },
-  {
-   "id": "hn:51084032",
-   "external_id": "hn:51084032",
-   "source": "hackernews",
-   "title": "Joining Thinking Machines",
-   "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
-   "discussion_url": "https://news.ycombinator.com/item?id=51084032",
-   "author": "gwgundersen",
-   "source_meta": {
-    "points": 33,
-    "comments": 7
-   },
-   "tldr_bullets": [
-    "'Joining Thinking Machines' — a personal announcement post",
-    "33 points on HN",
-    "Why the author is joining the AI lab"
-   ],
-   "tldr_bullets_fa": [
-    "«پیوستن به Thinking Machines»؛ پست اعلام شخصی",
-    "۳۳ امتیاز در HN",
-    "چرا نویسنده به این آزمایشگاه AI می‌پیوندد"
-   ],
-   "tags": [
-    "AI/ML",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 47.04,
-   "published_at": "2026-12-28T08:42:48+00:00"
-  },
-  {
-   "id": "hn:51083908",
-   "external_id": "hn:51083908",
-   "source": "hackernews",
-   "title": "Playing Chess with Astra and Fable",
-   "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51083908",
-   "author": "NigelTufnel",
-   "source_meta": {
-    "points": 42,
-    "comments": 18
-   },
-   "tldr_bullets": [
-    "Playing Chess with Astra and Fable",
-    "42 points, 18 comments on HN",
-    "A playful experiment pitting named systems over the board"
-   ],
-   "tldr_bullets_fa": [
-    "بازی شطرنج با Astra و Fable",
-    "۴۲ امتیاز و ۱۸ کامنت در HN",
-    "آزمایشی بازیگوشانه روی صفحهٔ شطرنج"
-   ],
-   "tags": [
-    "AI/ML",
-    "Algorithms"
-   ],
-   "difficulty": "intermediate",
-   "score": 52.7,
-   "published_at": "2026-12-28T08:31:20+00:00"
-  },
-  {
-   "id": "gh:1514814516",
-   "external_id": "gh:1514814516",
-   "source": "github",
-   "title": "NarYuki/Droidmony",
-   "url": "https://github.com/NarYuki/Droidmony",
-   "discussion_url": "https://github.com/NarYuki/Droidmony",
-   "author": "NarYuki",
-   "source_meta": {
-    "stars": 1750,
-    "forks": 154,
-    "language": "Kotlin",
-    "topics": []
-   },
-   "tldr_bullets": [
-    "Droidmony: HarmonyOS running as an ordinary app on arm64 Android phones",
-    "No virtual machine and no root required, in Kotlin",
-    "A very new experiment, ~1.8k stars already"
-   ],
-   "tldr_bullets_fa": [
-    "Droidmony: اجرای HarmonyOS به‌عنوان یک اپ معمولی روی گوشی‌های اندرویدی arm64",
-    "بدون ماشین مجازی و بدون روت، با Kotlin",
-    "آزمایشی بسیار تازه که همین حالا حدود ۱٫۸ هزار ستاره دارد"
-   ],
-   "tags": [
-    "Systems",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 77.84,
-   "published_at": "2026-12-28T08:05:24Z"
-  },
-  {
-   "id": "hn:51083354",
-   "external_id": "hn:51083354",
-   "source": "hackernews",
-   "title": "US launches airstrikes on Cuba",
-   "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-   "discussion_url": "https://news.ycombinator.com/item?id=51083354",
-   "author": "flexie",
-   "source_meta": {
-    "points": 661,
-    "comments": 1669
-   },
-   "tldr_bullets": [
-    "AP reports the US launched airstrikes on Cuba, a major breaking-news story",
-    "The HN thread exploded: 661 points and over 1,600 comments",
-    "Links in the thread point to live coverage from Reuters, NYT and CNN"
-   ],
-   "tldr_bullets_fa": [
-    "AP گزارش می‌دهد آمریکا به کوبا حملهٔ هوایی کرده؛ خبری مهم و فوری",
-    "بحث HN منفجر شد: ۶۶۱ امتیاز و بیش از ۱۶۰۰ کامنت",
-    "لینک‌های بحث به پوشش زندهٔ Reuters و NYT و CNN اشاره می‌کنند"
-   ],
-   "tags": [
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 99.12,
-   "published_at": "2026-12-28T07:39:31+00:00"
-  },
-  {
-   "id": "hn:51083345",
-   "external_id": "hn:51083345",
-   "source": "hackernews",
-   "title": "I'm Exhausted",
-   "url": "https://news.ycombinator.com/item?id=51083345",
-   "discussion_url": "https://news.ycombinator.com/item?id=51083345",
-   "author": "eayurt",
-   "source_meta": {
-    "points": 213,
-    "comments": 96
-   },
-   "tldr_bullets": [
-    "'I'm Exhausted' — 15 years in software, worn down by blind AI change",
-    "213 points, 96 comments",
-    "A candid post on pace, rules and burnout"
-   ],
-   "tldr_bullets_fa": [
-    "«خسته‌ام»؛ ۱۵ سال در نرم‌افزار و فرسودگی از تغییر کور AI",
-    "۲۱۳ امتیاز و ۹۶ کامنت",
-    "پستی صریح دربارهٔ سرعت، نبود قانون و burnout"
-   ],
-   "tags": [
-    "Career",
-    "AI/ML"
-   ],
-   "difficulty": "beginner",
-   "score": 76.48,
-   "published_at": "2026-12-28T07:38:47+00:00"
-  },
-  {
-   "id": "hn:51081936",
-   "external_id": "hn:51081936",
-   "source": "hackernews",
-   "title": "FM Radio Cartridge for Game Boy",
-   "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51081936",
-   "author": "mindracer",
-   "source_meta": {
-    "points": 89,
-    "comments": 4
-   },
-   "tldr_bullets": [
-    "An FM radio cartridge for the Game Boy",
-    "89 points on HN",
-    "Hardware hack: radio through a game cartridge"
-   ],
-   "tldr_bullets_fa": [
-    "کارتریدج رادیوی FM برای Game Boy",
-    "۸۹ امتیاز در HN",
-    "هک سخت‌افزاری: رادیو از طریق کارتریدج بازی"
-   ],
-   "tags": [
-    "Hardware",
-    "Systems"
-   ],
-   "difficulty": "intermediate",
-   "score": 56.4,
-   "published_at": "2026-12-28T04:39:26+00:00"
-  },
-  {
-   "id": "gh:1514605974",
-   "external_id": "gh:1514605974",
-   "source": "github",
-   "title": "zhinea/tinydroid",
-   "url": "https://github.com/zhinea/tinydroid",
-   "discussion_url": "https://github.com/zhinea/tinydroid",
-   "author": "zhinea",
-   "source_meta": {
-    "stars": 1739,
-    "forks": 223,
-    "language": "C",
-    "topics": [
-     "adb",
-     "android",
-     "android-emulator",
-     "arm64",
-     "emulator"
-    ]
-   },
-   "tldr_bullets": [
-    "tinydroid: an entire Android emulator in 50 MB of RAM",
-    "C, about 1.7k stars; runs Android 11 apps in one process, no virtual machine",
-    "Works on Windows, Linux and in the browser"
-   ],
-   "tldr_bullets_fa": [
-    "tinydroid: یک شبیه‌ساز کامل Android در ۵۰ مگابایت RAM",
-    "با C و حدود ۱٫۷ هزار ستاره؛ اپ‌های Android 11 را در یک پردازه اجرا می‌کند، بدون ماشین مجازی",
-    "روی Windows و Linux و در مرورگر کار می‌کند"
-   ],
-   "tags": [
-    "Systems",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 77.77,
-   "published_at": "2026-12-28T04:20:34Z"
-  },
-  {
-   "id": "hn:51081568",
-   "external_id": "hn:51081568",
-   "source": "hackernews",
-   "title": "Time for Anthropic to Build the Tower",
-   "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51081568",
-   "author": "kevinburke",
-   "source_meta": {
-    "points": 54,
-    "comments": 38
-   },
-   "tldr_bullets": [
-    "'Time for Anthropic to Build the Tower' — an essay on Anthropic",
-    "54 points on HN",
-    "What the lab should build next, argued in public"
-   ],
-   "tldr_bullets_fa": [
-    "«وقت آن است Anthropic برج را بسازد»؛ مقاله‌ای دربارهٔ Anthropic",
-    "۵۴ امتیاز در HN",
-    "بحث عمومی دربارهٔ اینکه آزمایشگاه بعداً چه بسازد"
-   ],
-   "tags": [
-    "AI/ML",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 57.98,
-   "published_at": "2026-12-28T03:57:44+00:00"
-  },
-  {
-   "id": "hn:51081476",
-   "external_id": "hn:51081476",
-   "source": "hackernews",
-   "title": "University of Arizona Systems Down After Cybersecurity Incident",
-   "url": "https://it.arizona.edu/incident",
-   "discussion_url": "https://news.ycombinator.com/item?id=51081476",
-   "author": "ircompute",
-   "source_meta": {
-    "points": 95,
-    "comments": 8
-   },
-   "tldr_bullets": [
-    "University of Arizona systems down after a cybersecurity incident",
-    "95 points on HN",
-    "Official incident page linked"
-   ],
-   "tldr_bullets_fa": [
-    "سیستم‌های دانشگاه آریزونا بعد از حادثهٔ امنیت سایبری down شدند",
-    "۹۵ امتیاز در HN",
-    "صفحهٔ رسمی حادثه لینک شده"
-   ],
-   "tags": [
-    "Security",
-    "Systems"
-   ],
-   "difficulty": "intermediate",
-   "score": 59.17,
-   "published_at": "2026-12-28T03:45:35+00:00"
-  },
-  {
-   "id": "arxiv:2612.44154",
-   "external_id": "arxiv:2612.44154",
-   "source": "arxiv",
-   "title": "Densely frequency-multiplexed nonclassical two-photon interference with independent sources",
-   "url": "https://arxiv.org/abs/2612.44154",
-   "discussion_url": "https://arxiv.org/abs/2612.44154",
-   "author": "Kurama Hirano, Takashi Yamamoto, Rikizo Ikuta",
-   "source_meta": {
-    "arxiv_id": "2612.44154",
-    "categories": [
-     "quant-ph"
-    ],
-    "authors": [
-     "Kurama Hirano",
-     "Takashi Yamamoto",
-     "Rikizo Ikuta"
-    ]
-   },
-   "tldr_bullets": [
-    "Densely frequency-multiplexed quantum networks need interference between independent photon sources in many close channels",
-    "The authors show nonclassical two-photon interference between telecom photons from independent cavity-enhanced sources",
-    "Spectrally matched over about 80 modes spaced 6.1 GHz, roughly one-eighth the spacing of previous multichannel work"
-   ],
-   "tldr_bullets_fa": [
-    "شبکه‌های کوانتومی با مالتی‌پلکس فرکانسی متراکم به تداخل بین منابع فوتون مستقل در کانال‌های نزدیک زیاد نیاز دارند",
-    "نویسندگان تداخل دوفوتونی غیرکلاسیک بین فوتون‌های مخابراتی از منابع مستقل تقویت‌شده با کاواک را نشان می‌دهند",
-    "تطبیق طیفی روی حدود ۸۰ مد با فاصلهٔ ۶٫۱ گیگاهرتز، تقریباً یک‌هشتم فاصلهٔ کارهای چندکانالهٔ قبلی"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-28T03:02:09Z"
-  },
-  {
-   "id": "hn:51081074",
-   "external_id": "hn:51081074",
-   "source": "hackernews",
-   "title": "Writing Leads to Thinking",
-   "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51081074",
-   "author": "pavel_lishin",
-   "source_meta": {
-    "points": 370,
-    "comments": 89
-   },
-   "tldr_bullets": [
-    "'Writing Leads to Thinking' — a historians' take on writing as thinking",
-    "370 points on HN",
-    "Writing clarifies ideas rather than just recording them"
-   ],
-   "tldr_bullets_fa": [
-    "«نوشتن به فکر کردن می‌رسد»؛ نگاه مورخان به نوشتن به‌مثابهٔ فکر",
-    "۳۷۰ امتیاز در HN",
-    "نوشتن ایده‌ها را روشن می‌کند، نه فقط ثبت"
-   ],
-   "tags": [
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 82.44,
-   "published_at": "2026-12-28T02:59:06+00:00"
-  },
-  {
-   "id": "hn:51080911",
-   "external_id": "hn:51080911",
-   "source": "hackernews",
-   "title": "My Little Software Factory",
-   "url": "https://obryant.dev/p/little-software-factory/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51080911",
-   "author": "jacobobryant",
-   "source_meta": {
-    "points": 80,
-    "comments": 31
-   },
-   "tldr_bullets": [
-    "My Little Software Factory — a personal software-building setup",
-    "80 points on HN",
-    "Small-scale automation for shipping software"
-   ],
-   "tldr_bullets_fa": [
-    "کارخانهٔ کوچک نرم‌افزار من؛ setup شخصی ساخت نرم‌افزار",
-    "۸۰ امتیاز در HN",
-    "automation در مقیاس کوچک برای انتشار نرم‌افزار"
-   ],
-   "tags": [
-    "DevOps",
-    "Architecture"
-   ],
-   "difficulty": "intermediate",
-   "score": 61.66,
-   "published_at": "2026-12-28T02:42:00+00:00"
   }
  ]
 }
