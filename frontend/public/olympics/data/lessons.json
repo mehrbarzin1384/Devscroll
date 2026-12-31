@@ -1,90 +1,76 @@
 {
-  "date": "2026-12-30",
-  "day": 2,
-  "title": "روز ۲ گیم‌دِو: متغیر و شرط در C# و حرکت بازیکن",
-  "total_minutes": 180,
+  "date": "2026-12-31",
+  "day": 3,
+  "title": "روز ۳ گیم‌دِو: جبرانی سبک — Unity رو باز کن و بازیکن رو حرکت بده",
+  "total_minutes": 120,
   "topics": [
     {
-      "id": "csharp-vars-1",
-      "icon": "💻",
-      "title": "C# به‌اندازه‌ی بازی ۱: متغیر و شرط",
-      "goal": "متغیر و تایپ و if/else را روی آبجکت واقعی بازی بفهمی و استفاده کنی؛ اول هم مطمئن شویم Unity روی سیستمت آماده است.",
+      "id": "unity-open-scene",
+      "icon": "🛠️",
+      "title": "اول Unity و صحنه‌ی اول",
+      "goal": "مطمئن شویم Unity روی سیستمت باز می‌شود و یک صحنه‌ی دوبعدی ساده با زمین و بازیکن داری؛ بدون این قدم، فیزیک و دشمن معنا ندارد.",
       "level": 1,
-      "xp": 100,
-      "minutes": 60,
-      "summary_fa": "متغیر یعنی یک جعبه‌ی اسم‌دار برای نگه‌داشتن مقدار؛ مثلاً int coins = 0; یعنی جعبه‌ای به اسم coins که عدد صحیح نگه می‌دارد و فعلاً صفر است. تایپ‌های امروز: int برای عدد صحیح، float برای عدد اعشاری (مثل سرعت 5.5f) و bool برای درست/غلط. شرط یعنی تصمیم: if (coins >= 10) { Debug.Log(\"بردی!\"); } یعنی اگر سکه‌ها ده یا بیشتر شد، پیام چاپ کن. مثال کوچک: سرعت بازیکن را در float speed = 5f; نگه می‌داریم تا بعداً راحت عوضش کنیم. اگر Unity هنوز نصب نشده، اول تسک چک نصب را انجام بده؛ ثبت خطا و مشخصات سیستم هم پیشرفت حساب می‌شود.",
-      "summary_en": "A variable is a named box holding a value, e.g. int coins = 0;. Today's types: int (whole numbers), float (decimals like speed 5.5f) and bool (true/false). A condition makes a decision: if (coins >= 10) { Debug.Log(\"You win!\"); }. If Unity is not installed yet, do the install-check task first; recording the error and your specs also counts as progress.",
+      "xp": 80,
+      "minutes": 50,
+      "summary_fa": "دو روز گذشته شاهدی از نصب یا صحنه ثبت نشده، پس امروز عمداً سبک و جبرانی است و سراغ فیزیک نمی‌رویم. قدم اول فقط این است: Unity Hub را باز کن، یک پروژه‌ی 2D (یا پروژه‌ی قبلی MehrGameDev) را باز کن و در صحنه یک زمین و یک بازیکن ساده داشته باش. بازیکن می‌تواند اول فقط یک مربع باشد؛ گرافیک مهم نیست، باز شدن ادیتور و دیدن صحنه مهم است. اگر نصب خطا داد، همان خطا و مشخصات سیستم (RAM و کارت گرافیک) را ثبت کن؛ آن هم پیشرفت واقعی حساب می‌شود و قدم بعدی را با هم برمی‌داریم.",
+      "summary_en": "No install or scene evidence was recorded in the last two days, so today is deliberately light and catch-up focused, with no physics yet. Open Unity Hub, open a 2D project (or the earlier MehrGameDev project), and have a simple ground and player in the scene. The player can just be a square. If install fails, record the exact error plus your RAM and GPU; that also counts as real progress.",
       "tasks": [
         {
-          "id": "gd2-install-check",
-          "text": "چک جبرانی نصب: Unity Hub را باز کن و پروژه‌ی MehrGameDev دیروز را باز کن. اگر Unity هنوز نصب نشده یا خطا می‌دهد، همان خطا را اسکرین‌شات بگیر و مشخصات سیستم (RAM و کارت گرافیک) را در یادداشت شاهد بنویس تا با هم حلش کنیم.",
-          "output": "اسکرین‌شات پروژه‌ی بازشده در ادیتور، یا اسکرین‌شات خطا + مشخصات سیستم در یادداشت شاهد",
+          "id": "gd3-open-unity",
+          "text": "Unity Hub را باز کن و پروژه‌ی 2D را باز کن (اگر پروژه‌ی قبلی داری همان را، وگرنه یک پروژه‌ی 2D تازه به اسم MehrGameDev بساز). اگر Unity نصب نیست یا خطا می‌دهد، اسکرین‌شات خطا بگیر و RAM و کارت گرافیک سیستمت را در یادداشت شاهد بنویس.",
+          "output": "اسکرین‌شات ادیتور بازشده، یا اسکرین‌شات خطا + مشخصات سیستم در یادداشت شاهد",
           "pass": "پروژه بدون خطای قرمز باز می‌شود، یا خطا و مشخصات سیستم دقیق ثبت شده‌اند",
-          "xp": 20
-        },
-        {
-          "id": "gd2-variables",
-          "text": "در اسکریپت Player سه متغیر بساز: int coins = 0; و float speed = 5f; و bool isAlive = true; بعد در Start با Debug.Log مقدار هر سه را چاپ کن.",
-          "output": "اسکرین‌شات Console که هر سه مقدار را بعد از Play نشان می‌دهد",
-          "pass": "هر سه مقدار درست چاپ می‌شوند و خطای قرمز نداری",
           "xp": 40
         },
         {
-          "id": "gd2-condition",
-          "text": "مقدار coins را موقتاً 10 کن و در Start شرط بگذار: اگر coins >= 10 بود پیام «بردی!» وگرنه (else) پیام «ادامه بده» چاپ شود. هر دو حالت را با عوض‌کردن عدد تست کن.",
-          "output": "اسکرین‌شات Console برای هر دو حالت، یا یادداشت شاهد با نتیجه‌ی هر دو تست",
-          "pass": "با coins=10 پیام برد و با عدد کمتر پیام ادامه چاپ می‌شود",
+          "id": "gd3-first-scene",
+          "text": "در صحنه یک زمین ساده (مستطیل کشیده) و یک بازیکن ساده (مربع یا اسپرایت) بگذار و اسم‌هایشان را Ground و Player کن. صحنه را ذخیره کن.",
+          "output": "اسکرین‌شات صحنه با Ground و Player و اسم‌هایشان در Hierarchy",
+          "pass": "هر دو آبجکت در صحنه دیده می‌شوند، اسم درست دارند و صحنه ذخیره شده",
           "xp": 40
         }
       ],
       "resources": [
         {
-          "title": "مستندات رسمی اسکریپت‌نویسی در Unity",
-          "url": "https://docs.unity3d.com/Manual/ScriptingSection.html"
+          "title": "مستندات رسمی نصب Unity",
+          "url": "https://docs.unity3d.com/Manual/InstallingUnity.html"
         },
         {
-          "title": "Unity Learn — شروع اسکریپت‌نویسی",
+          "title": "Unity Learn — شروع رسمی",
           "url": "https://learn.unity.com/"
         }
       ],
       "newest": {
-        "text": "امروز چیز تازه‌ای ادعا نمی‌کنیم؛ تمرکز روی متغیر و شرط است، پایه‌ی همه‌ی منطق بازی.",
+        "text": "امروز چیز تازه‌ای ادعا نمی‌کنیم؛ تمرکز فقط روی باز شدن Unity و صحنه‌ی اول است.",
         "url": "",
         "date": "",
         "verified": false
       }
     },
     {
-      "id": "player-movement-1",
+      "id": "player-movement-catchup",
       "icon": "🎮",
       "title": "حرکت بازیکن با کیبورد",
-      "goal": "ورودی کیبورد را بخوانی و بازیکن را با Transform حرکت بدهی؛ سرعت از Inspector قابل تنظیم باشد.",
+      "goal": "با یک متغیر سرعت و خواندن ورودی کیبورد، بازیکن را چپ و راست حرکت بدهی.",
       "level": 1,
-      "xp": 120,
-      "minutes": 75,
-      "summary_fa": "Input.GetAxis(\"Horizontal\") عددی بین ‎-1 و 1 می‌دهد: کلید چپ یعنی ‎-1، راست یعنی 1 و هیچ‌کدام یعنی 0. برای حرکت، در Update مکان بازیکن را کمی جابه‌جا می‌کنیم: transform.position += new Vector3(move * speed * Time.deltaTime, 0, 0); ‏Time.deltaTime زمان بین دو فریم است و باعث می‌شود سرعت روی همه‌ی سیستم‌ها یکسان باشد. اگر متغیر speed را public تعریف کنی، در Inspector دیده می‌شود و بدون تغییر کد می‌توانی سرعت را کم‌وزیاد کنی.",
-      "summary_en": "Input.GetAxis(\"Horizontal\") returns -1 (left), 1 (right) or 0 (no key). In Update we shift the player: transform.position += new Vector3(move * speed * Time.deltaTime, 0, 0); Time.deltaTime keeps speed consistent across machines. Making speed public exposes it in the Inspector so you can tune it without editing code.",
+      "xp": 80,
+      "minutes": 45,
+      "summary_fa": "متغیر یعنی جعبه‌ی اسم‌دار: float speed = 5f; یعنی سرعت بازیکن ۵ است و بعداً راحت عوضش می‌کنیم. ‏Input.GetAxis(\"Horizontal\") برای کلید چپ ‎-1، برای راست 1 و بدون کلید 0 می‌دهد. در Update مکان بازیکن را جابه‌جا می‌کنیم: transform.position += new Vector3(move * speed * Time.deltaTime, 0, 0); ‏Time.deltaTime زمان بین دو فریم است تا سرعت روی همه‌ی سیستم‌ها یکسان بماند. مثال: اگر move=1 و speed=5 باشد، بازیکن هر ثانیه حدود ۵ واحد به راست می‌رود.",
+      "summary_en": "A variable is a named box: float speed = 5f;. Input.GetAxis(\"Horizontal\") returns -1 for left, 1 for right and 0 for no key. In Update we move the player with transform.position += new Vector3(move * speed * Time.deltaTime, 0, 0); Time.deltaTime keeps the speed consistent across machines.",
       "tasks": [
         {
-          "id": "gd2-read-input",
-          "text": "در Update مقدار Input.GetAxis(\"Horizontal\") را در متغیر float move بگیر و با Debug.Log چاپش کن؛ Play کن و کلیدهای چپ و راست را بزن و عددها را ببین. بعد چاپ را حذف یا کامنت کن.",
-          "output": "یادداشت شاهد: چه عددی برای چپ، راست و بدون کلید دیدی",
-          "pass": "عددهای ‎-1 و 1 و 0 را درست ثبت کرده‌ای و چاپ اضافی از Console برداشته شده",
+          "id": "gd3-player-script",
+          "text": "یک اسکریپت C# به اسم Player بساز، به آبجکت Player وصلش کن و داخلش متغیر public float speed = 5f; بگذار. Play کن و مطمئن شو خطای قرمز نداری و فیلد Speed در Inspector دیده می‌شود.",
+          "output": "اسکرین‌شات Inspector آبجکت Player با اسکریپت و فیلد Speed، بدون خطای قرمز در Console",
+          "pass": "اسکریپت وصل است، Speed در Inspector دیده می‌شود و Console خطای قرمز ندارد",
           "xp": 35
         },
         {
-          "id": "gd2-move-player",
-          "text": "با همان move و speed بازیکن را در Update حرکت بده: transform.position += new Vector3(move * speed * Time.deltaTime, 0, 0); ‏Play کن و با چپ/راست بازیکن را روی زمین حرکت بده.",
-          "output": "اسکرین‌شات صحنه بعد از حرکت بازیکن، یا ویدیوی کوتاه گیم‌پلی",
-          "pass": "بازیکن با کلیدهای چپ و راست نرم و بدون پرش حرکت می‌کند",
-          "xp": 50
-        },
-        {
-          "id": "gd2-speed-inspector",
-          "text": "متغیر speed را public کن تا در Inspector دیده شود؛ یک بار سرعت را 2 و یک بار 10 کن و تفاوت را تست کن. در یادداشت شاهد بنویس کدام سرعت برای بازی‌ات بهتر بود و چرا.",
-          "output": "اسکرین‌شات Inspector با فیلد Speed + یادداشت شاهد انتخاب سرعت",
-          "pass": "Speed در Inspector قابل تغییر است و انتخابت با دلیل نوشته شده",
-          "xp": 35
+          "id": "gd3-move-keys",
+          "text": "در Update ورودی را بخوان: float move = Input.GetAxis(\"Horizontal\"); و بازیکن را حرکت بده: transform.position += new Vector3(move * speed * Time.deltaTime, 0, 0); ‏Play کن و با چپ/راست حرکتش بده.",
+          "output": "اسکرین‌شات صحنه بعد از جابه‌جایی بازیکن، یا ویدیوی کوتاه گیم‌پلی",
+          "pass": "بازیکن با کلیدهای چپ و راست نرم حرکت می‌کند و از صحنه بیرون نمی‌پرد",
+          "xp": 45
         }
       ],
       "resources": [
@@ -98,46 +84,46 @@
         }
       ],
       "newest": {
-        "text": "امروز چیز تازه‌ای ادعا نمی‌کنیم؛ همین حرکت ساده، هسته‌ی تقریباً همه‌ی بازی‌های دوبعدی است.",
+        "text": "امروز چیز تازه‌ای ادعا نمی‌کنیم؛ همین حرکت ساده هسته‌ی بازی دوبعدی توست.",
         "url": "",
         "date": "",
         "verified": false
       }
     },
     {
-      "id": "explain-record-1",
+      "id": "explain-evidence-3",
       "icon": "📝",
       "title": "توضیح کد خودت و ثبت شاهد",
-      "goal": "هر خط اسکریپت حرکت را با زبان خودت توضیح بدهی و شاهد امروز را کامل ثبت کنی.",
+      "goal": "خط‌های اسکریپتت را با زبان خودت توضیح بدهی و شاهد امروز را کامل ثبت کنی؛ اگر زود تمام شدی، یک نگاه اختیاری به فیزیک.",
       "level": 1,
-      "xp": 80,
-      "minutes": 45,
-      "summary_fa": "قانون مسیر ما: کدی که نتوانی توضیحش بدهی، هنوز مال تو نیست. امروز اسکریپت Player را خط‌به‌خط با زبان خودت توضیح می‌دهی؛ هر خط نامفهوم را علامت می‌زنی تا فردا بازش کنیم. هوش مصنوعی شتاب‌دهنده است، نه جایگزین فهم تو.",
-      "summary_en": "Our rule: code you cannot explain is not yours yet. Today you explain the Player script line by line in your own words and mark anything unclear for tomorrow. AI is an accelerator, not a replacement for your understanding.",
+      "xp": 40,
+      "minutes": 25,
+      "summary_fa": "قانون مسیر ما: کدی که نتوانی توضیحش بدهی، هنوز مال تو نیست. امروز فقط سه چیز را با زبان خودت بگو: speed چیست، move از کجا می‌آید، و Time.deltaTime چرا هست. اگر Unity هنوز باز نشده، به‌جای توضیح کد، دقیق بنویس کجا گیر کردی و چه خطایی دیدی؛ همین اطلاعات قدم بعدی ما را مشخص می‌کند.",
+      "summary_en": "Code you cannot explain is not yours yet. Explain three things in your own words: what speed is, where move comes from, and why Time.deltaTime exists. If Unity still will not open, write exactly where you got stuck and what error you saw instead.",
       "tasks": [
         {
-          "id": "gd2-explain-movement",
-          "text": "هر خط اسکریپت Player (متغیرها، شرط و حرکت) را در یادداشت شاهد با زبان خودت توضیح بده؛ خط‌های نامفهوم را مشخص کن.",
-          "output": "یادداشت شاهد با توضیح خط‌به‌خط اسکریپت",
-          "pass": "برای هر خط توضیح هست و نقش move و speed و Time.deltaTime درست گفته شده",
-          "xp": 45
+          "id": "gd3-explain",
+          "text": "در یادداشت شاهد با زبان خودت توضیح بده: speed و move و Time.deltaTime هر کدام چه کار می‌کنند. اگر به حرکت نرسیدی، بنویس دقیقاً کجا گیر کردی و متن خطا چه بود.",
+          "output": "یادداشت شاهد با توضیح سه مورد، یا شرح دقیق گیر و خطا",
+          "pass": "هر سه مورد درست توضیح داده شده‌اند، یا گیر و خطا دقیق و قابل پیگیری ثبت شده",
+          "xp": 25
         },
         {
-          "id": "gd2-evidence",
-          "text": "شاهد نهایی امروز را جمع کن: اسکرین‌شات صحنه با بازیکنِ جابه‌جاشده و Console بدون خطای قرمز. اگر Unity هنوز نصب نشده، به‌جای آن اسکرین‌شات خطا و مشخصات سیستم را کامل کن.",
+          "id": "gd3-evidence",
+          "text": "شاهد نهایی را جمع کن: اسکرین‌شات صحنه با بازیکن جابه‌جاشده و Console بدون خطای قرمز. اگر زود تمام کردی (اختیاری): به Player یک Rigidbody2D اضافه کن و ببین در Play چه اتفاقی می‌افتد و در یادداشت بنویس.",
           "output": "اسکرین‌شات نهایی صحنه و Console، یا خطای مستند نصب + مشخصات سیستم",
-          "pass": "شاهد کامل و بدون خطای قرمز ثبت شده است",
-          "xp": 35
+          "pass": "شاهد کامل ثبت شده و با معیار تسک‌ها می‌خواند",
+          "xp": 15
         }
       ],
       "resources": [
         {
-          "title": "Unity Learn — مسیر شروع رسمی",
-          "url": "https://learn.unity.com/"
+          "title": "مستندات رسمی اسکریپت‌نویسی در Unity",
+          "url": "https://docs.unity3d.com/Manual/ScriptingSection.html"
         }
       ],
       "newest": {
-        "text": "امروز چیز تازه‌ای ادعا نمی‌کنیم؛ فردا به همین صحنه فیزیک و برخورد اضافه می‌کنیم.",
+        "text": "امروز چیز تازه‌ای ادعا نمی‌کنیم؛ فردا اگر بازیکنت حرکت کند، فیزیک دوبعدی و برخورد را اضافه می‌کنیم.",
         "url": "",
         "date": "",
         "verified": false
@@ -145,37 +131,37 @@
     }
   ],
   "grading": {
-    "total_xp": 300,
+    "total_xp": 200,
     "rubric": [
       {
-        "label": "انجام تسک‌ها با خروجی واقعی (حرکت بازیکن و اسکرین‌شات، یا خطای مستند نصب + مشخصات سیستم)",
-        "points": 150
-      },
-      {
-        "label": "توضیح با زبان خودت: متغیر، شرط و خط‌به‌خط اسکریپت حرکت",
+        "label": "خروجی واقعی: Unity باز و صحنه آماده، یا خطای مستند نصب + مشخصات سیستم",
         "points": 80
       },
       {
-        "label": "رعایت معیار قبولی هر تسک (نه فقط تیک زدن)",
-        "points": 45
+        "label": "حرکت بازیکن با کیبورد و اسکرین‌شات/ویدیوی آن",
+        "points": 60
       },
       {
-        "label": "تمام کردن در زمان تقریبی ۳ ساعت",
-        "points": 25
+        "label": "توضیح با زبان خودت: speed و move و Time.deltaTime",
+        "points": 40
+      },
+      {
+        "label": "رعایت معیار قبولی هر تسک (نه فقط تیک زدن)",
+        "points": 20
       }
     ],
     "bands": [
       {
-        "label": "عالی 🎮 آماده‌ی روز بعد: فیزیک دوبعدی و برخورد",
-        "min": 270
+        "label": "عالی 🎮 آماده‌ی فیزیک دوبعدی و برخورد",
+        "min": 180
       },
       {
         "label": "خوب ✅ مرور کوتاه فردا",
-        "min": 210
+        "min": 140
       },
       {
         "label": "متوسط ⚠️ بخش‌های ناقص را فردا جبران کن",
-        "min": 150
+        "min": 100
       },
       {
         "label": "نیاز به تکرار 🔁 با هم برنامه را سبک‌تر می‌کنیم",
@@ -183,10 +169,10 @@
       }
     ]
   },
-  "pivot_note_fa": "مسیر: گیم‌دِو از پایه 🎮 اول Unity و C# با بازی‌های کوچک قابل بازی، هوش مصنوعی هم داخل بازی (رفتار دشمن، مسیریابی، تولید مرحله، ML-Agents) و بعدتر Unreal. مسابقات کاملاً حذف شدند.",
+  "pivot_note_fa": "مسیر: گیم‌دِو از پایه 🎮 اول Unity و C# با بازی‌های کوچک قابل بازی، هوش مصنوعی هم داخل بازی (رفتار دشمن، مسیریابی، تولید مرحله، ML-Agents) و بعدتر Unreal. مسابقات کاملاً حذف شدند. امروز جبرانی و سبک است تا اول Unity و حرکت بازیکن جا بیفتد.",
   "next_day_preview": {
-    "date": "2026-12-31",
-    "title": "فیزیک دوبعدی و برخورد",
-    "note_fa": "فردا بازیکنت می‌پرد و سکه جمع می‌کند: Rigidbody2D و Collider2D و تشخیص برخورد."
+    "date": "2027-01-01",
+    "title": "فیزیک دوبعدی و برخورد (اگر حرکت آماده باشد)",
+    "note_fa": "فردا اگر بازیکنت حرکت کند، Rigidbody2D و Collider2D و جمع‌کردن سکه را اضافه می‌کنیم؛ وگرنه همین قدم را با هم کامل می‌کنیم."
   }
 }
