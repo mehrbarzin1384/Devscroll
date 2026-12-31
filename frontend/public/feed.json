@@ -1,6 +1,251 @@
 {
- "generated_at": "2026-12-31T14:28:00+00:00",
+ "generated_at": "2026-12-31T16:30:00+00:00",
  "items": [
+  {
+   "author": "PL R&D (2026)",
+   "difficulty": "intermediate",
+   "discussion_url": null,
+   "external_id": "research:neurotech-breakthroughs-2026-plrd",
+   "id": "research:neurotech-breakthroughs-2026-plrd",
+   "published_at": "2026-12-31T16:30:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Thinking Out Loud: Neurotech Breakthroughs in 2026",
+   "tldr_bullets": [
+    "2026 was the year neurotech started to scale: brain implants went on sale in Europe and China and BCI companies raised $1.87 billion, up 71% from 2025",
+    "A man with ALS used his speech/cursor implant at home for 3,800 hours over 19 months, and Neuralink was cleared for a pivotal at-home study",
+    "Meta decoded typed sentences non-invasively with 61% word accuracy versus 8% for other non-invasive methods, and Science named BCIs a 2026 Breakthrough of the Year runner-up"
+   ],
+   "tldr_bullets_fa": [
+    "۲۰۲۶ سالی بود که نوروتک شروع به مقیاس گرفتن کرد: ایمپلنت‌های مغزی در اروپا و چین به فروش رسیدند و شرکت‌های BCI مبلغ ۱٫۸۷ میلیارد دلار جذب کردند، ۷۱٪ بیشتر از ۲۰۲۵",
+    "مردی مبتلا به ALS ایمپلنت گفتار/نشانگر خود را ۳٬۸۰۰ ساعت طی ۱۹ ماه در خانه استفاده کرد و Neuralink برای مطالعهٔ محوری خانگی مجوز گرفت",
+    "Meta جمله‌های تایپ‌شده را به‌صورت غیرتهاجمی با دقت ۶۱٪ واژه رمزگشایی کرد، در برابر ۸٪ روش‌های غیرتهاجمی دیگر، و Science رابط‌های مغز-رایانه را نامزد دومین جایگاه پیشرفت سال ۲۰۲۶ نامید"
+   ],
+   "url": "https://www.plrd.org/blog/2026-in-neuro/"
+  },
+  {
+   "author": "Inside BCI / Science (2026)",
+   "difficulty": "intermediate",
+   "discussion_url": null,
+   "external_id": "research:science-bci-breakthrough-runner-up-2026",
+   "id": "research:science-bci-breakthrough-runner-up-2026",
+   "published_at": "2026-12-31T16:29:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Science names brain-computer interfaces a runner-up for its 2026 Breakthrough of the Year",
+   "tldr_bullets": [
+    "On 17 December 2026 Science named brain-computer interfaces among nine runners-up for Breakthrough of the Year",
+    "UC Davis showed a man with ALS used a speech implant at home for over 3,800 hours, averaging 56 words a minute with over 99% word accuracy in controlled tests on a 125,000-word vocabulary",
+    "A UCSF team decoded attempted speech and upper-body gestures at once from one surface electrode grid to drive a talking avatar"
+   ],
+   "tldr_bullets_fa": [
+    "در ۱۷ دسامبر ۲۰۲۶ مجلهٔ Science رابط‌های مغز-رایانه را میان نه نامزد دومین جایگاه پیشرفت سال نامید",
+    "UC Davis نشان داد مردی مبتلا به ALS ایمپلنت گفتار را بیش از ۳٬۸۰۰ ساعت در خانه استفاده کرد، با میانگین ۵۶ واژه در دقیقه و دقت بیش از ۹۹٪ واژه در آزمون‌های کنترل‌شده با واژگان ۱۲۵٬۰۰۰ واژه‌ای",
+    "تیمی از UCSF گفتار تلاش‌شده و ژست‌های بالاتنه را هم‌زمان از یک شبکهٔ الکترود سطحی رمزگشایی کرد تا آواتاری سخنگو را براند"
+   ],
+   "url": "https://insidebci.com/news/2026-12-23-science-breakthrough-of-the-year-2026-runner-up-brain-computer-interfaces"
+  },
+  {
+   "author": "Han, Merkel, Xu et al., Scientific Reports (2026)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:ionically-gated-synaptic-transistors-dynamics-2026",
+   "id": "research:ionically-gated-synaptic-transistors-dynamics-2026",
+   "published_at": "2026-12-31T16:28:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Linking device dynamics to neural network performance in ionically gated synaptic transistors (2026)",
+   "tldr_bullets": [
+    "MoS2-based ionically gated synaptic transistors were studied with combined experiments and modelling linking device physics to hardware-aware neural-network simulations",
+    "Under fixed-amplitude pulsing, more conductance states give finer weight resolution but stronger update nonlinearity — a fundamental trade-off",
+    "A physics-informed pulse-engineering algorithm linearizes synaptic weight updates, improving accuracy by 1.5–5.2% on MNIST and up to 12% on KMNIST"
+   ],
+   "tldr_bullets_fa": [
+    "ترانزیستورهای سیناپسی یونیِ مبتنی بر MoS2 با ترکیب آزمایش و مدل‌سازی مطالعه شدند تا فیزیک قطعه به شبیه‌سازی شبکهٔ عصبی آگاه از سخت‌افزار پیوند بخورد",
+    "زیر پالس با دامنهٔ ثابت، حالت‌های رسانایی بیشتر وضوح وزن دقیق‌تر ولی غیرخطی‌بودن به‌روزرسانی قوی‌تری می‌دهند — یک موازنهٔ بنیادی",
+    "الگوریتم مهندسی پالس آگاه از فیزیک، به‌روزرسانی وزن سیناپسی را خطی می‌کند و دقت را ۱٫۵ تا ۵٫۲٪ در MNIST و تا ۱۲٪ در KMNIST بهبود می‌دهد"
+   ],
+   "url": "https://par.nsf.gov/biblio/10720017-linking-device-dynamics-neural-network-performance-ionically-gated-synaptic-transistors"
+  },
+  {
+   "id": "hn:51133791",
+   "external_id": "hn:51133791",
+   "source": "hackernews",
+   "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51133791",
+   "author": "saltysalt",
+   "source_meta": {
+    "points": 50,
+    "comments": 26
+   },
+   "tldr_bullets": [
+    "Headline claim: OpenAI lost more money in 3 months than Anthropic has in its entire history",
+    "The article ties the losses to OpenAI still wanting to go public",
+    "50 points and 26 comments on Hacker News; treat the comparison as the article's claim"
+   ],
+   "tldr_bullets_fa": [
+    "ادعای تیتر: OpenAI در ۳ ماه پول بیشتری از دست داد تا Anthropic در تمام تاریخش",
+    "مقاله این زیان‌ها را به تمایل OpenAI برای عمومی شدن پیوند می‌دهد",
+    "۵۰ امتیاز و ۲۶ دیدگاه در Hacker News؛ مقایسه را ادعای مقاله بدانید"
+   ],
+   "tags": [
+    "AI/ML",
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 55.85,
+   "published_at": "2026-12-31T15:09:24+00:00"
+  },
+  {
+   "id": "hn:51133672",
+   "external_id": "hn:51133672",
+   "source": "hackernews",
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "discussion_url": "https://news.ycombinator.com/item?id=51133672",
+   "author": "ff00rr",
+   "source_meta": {
+    "points": 352,
+    "comments": 139
+   },
+   "tldr_bullets": [
+    "Report claims ChatGPT Desktop uploads local code even with training and analytics switched off",
+    "The piece is titled as a privacy-switch bypass, questioning whether the off switches stop uploads",
+    "352 points and 139 comments on Hacker News — privacy settings versus actual network behaviour is the debate"
+   ],
+   "tldr_bullets_fa": [
+    "گزارش ادعا می‌کند ChatGPT Desktop حتی با خاموش بودن آموزش و آنالیتیکس، کد محلی را آپلود می‌کند",
+    "عنوان مطلب دور زدن سوئیچ حریم خصوصی است و می‌پرسد آیا خاموش کردن‌ها واقعاً آپلود را متوقف می‌کنند",
+    "۳۵۲ امتیاز و ۱۳۹ دیدگاه در Hacker News — بحث بر سر تنظیمات حریم خصوصی در برابر رفتار واقعی شبکه است"
+   ],
+   "tags": [
+    "AI/ML",
+    "Security"
+   ],
+   "difficulty": "intermediate",
+   "score": 83.41,
+   "published_at": "2026-12-31T15:01:25+00:00"
+  },
+  {
+   "id": "hn:51133629",
+   "external_id": "hn:51133629",
+   "source": "hackernews",
+   "title": "Niri 26.12 Released",
+   "url": "https://lwn.net/Articles/1117144/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51133629",
+   "author": "ndr",
+   "source_meta": {
+    "points": 46,
+    "comments": 16
+   },
+   "tldr_bullets": [
+    "Niri 26.12 released, reported via LWN",
+    "Niri is a scrollable-tiling Wayland compositor; this is its 26.12 release",
+    "46 points and 16 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "Niri 26.12 منتشر شد، گزارش‌شده از طریق LWN",
+    "Niri یک کامپوزیتور Wayland با کاشی‌کاری اسکرولی است؛ این نسخهٔ 26.12 آن است",
+    "۴۶ امتیاز و ۱۶ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "Systems",
+    "Open Source"
+   ],
+   "difficulty": "intermediate",
+   "score": 53.32,
+   "published_at": "2026-12-31T14:58:42+00:00"
+  },
+  {
+   "id": "hn:51133521",
+   "external_id": "hn:51133521",
+   "source": "hackernews",
+   "title": "Home Assistant, beyond the light switch",
+   "url": "https://dr-knz.net/ha/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51133521",
+   "author": "knz42",
+   "source_meta": {
+    "points": 44,
+    "comments": 17
+   },
+   "tldr_bullets": [
+    "Home Assistant, beyond the light switch: using home automation for more than lights",
+    "A personal write-up of taking Home Assistant further than basic switching",
+    "44 points and 17 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "Home Assistant، فراتر از کلید چراغ: استفاده از اتوماسیون خانه برای بیش از روشنایی",
+    "نوشته‌ای شخصی دربارهٔ بردن Home Assistant فراتر از کلیدزنی پایه",
+    "۴۴ امتیاز و ۱۷ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "Systems",
+    "Open Source"
+   ],
+   "difficulty": "beginner",
+   "score": 53.03,
+   "published_at": "2026-12-31T14:51:14+00:00"
+  },
+  {
+   "id": "hn:51133483",
+   "external_id": "hn:51133483",
+   "source": "hackernews",
+   "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+   "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51133483",
+   "author": "cainxinth",
+   "source_meta": {
+    "points": 71,
+    "comments": 44
+   },
+   "tldr_bullets": [
+    "US enacts first law banning prediction-market contracts tied to war and terrorism",
+    "The law regulates prediction-market bets, specifically barring contracts tied to war and terrorism",
+    "71 points and 44 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "آمریکا نخستین قانون ممنوعیت قراردادهای بازار پیش‌بینی مرتبط با جنگ و تروریسم را تصویب کرد",
+    "این قانون شرط‌بندی بازارهای پیش‌بینی را تنظیم می‌کند و مشخصاً قراردادهای مرتبط با جنگ و تروریسم را ممنوع می‌کند",
+    "۷۱ امتیاز و ۴۴ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 61.52,
+   "published_at": "2026-12-31T14:48:13+00:00"
+  },
   {
    "author": "CorTec / Weill Cornell Medicine (2026)",
    "difficulty": "advanced",
@@ -98,6 +343,36 @@
    "url": "https://www.nature.com/articles/s41467-021-22680-5.pdf?error=cookies_not_supported&code=f4857b78-92a4-41fd-b259-dcf94b2c119c"
   },
   {
+   "id": "hn:51132881",
+   "external_id": "hn:51132881",
+   "source": "hackernews",
+   "title": "\"Good Enough\" Local Inference on Mac",
+   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51132881",
+   "author": "nwcs",
+   "source_meta": {
+    "points": 82,
+    "comments": 46
+   },
+   "tldr_bullets": [
+    "'Good Enough' local inference on Mac: running models locally without chasing maximum performance",
+    "Argues practical local LLM inference on Apple hardware can be sufficient for everyday use",
+    "82 points and 46 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "استنتاج محلی «به‌اندازهٔ کافی خوب» روی Mac: اجرای مدل‌ها به‌صورت محلی بدون تعقیب بیشینهٔ کارایی",
+    "استدلال می‌کند استنتاج محلی عملی LLM روی سخت‌افزار Apple برای استفادهٔ روزمره کافی است",
+    "۸۲ امتیاز و ۴۶ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "AI/ML",
+    "Hardware"
+   ],
+   "difficulty": "intermediate",
+   "score": 63.27,
+   "published_at": "2026-12-31T14:04:36+00:00"
+  },
+  {
    "id": "hn:51132740",
    "external_id": "hn:51132740",
    "source": "hackernews",
@@ -126,6 +401,93 @@
    "difficulty": "advanced",
    "score": 45.12,
    "published_at": "2026-12-31T13:55:13+00:00"
+  },
+  {
+   "id": "hn:51132311",
+   "external_id": "hn:51132311",
+   "source": "hackernews",
+   "title": "Kimi 3.2 Flash (332B)",
+   "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+   "discussion_url": "https://news.ycombinator.com/item?id=51132311",
+   "author": "jamesblonde",
+   "source_meta": {
+    "points": 72,
+    "comments": 32
+   },
+   "tldr_bullets": [
+    "Kimi 3.2 Flash (332B) shared via a post by casper_hansen_",
+    "A 332B-parameter Flash variant in the Kimi line, discussed on Hacker News",
+    "72 points and 32 comments; details are in the linked post"
+   ],
+   "tldr_bullets_fa": [
+    "Kimi 3.2 Flash با ۳۳۲ میلیارد پارامتر، در پستی از casper_hansen_ به اشتراک گذاشته شد",
+    "نسخهٔ Flash با ۳۳۲ میلیارد پارامتر در خط Kimi، مورد بحث در Hacker News",
+    "۷۲ امتیاز و ۳۲ دیدگاه؛ جزئیات در پست پیوندشده است"
+   ],
+   "tags": [
+    "AI/ML"
+   ],
+   "difficulty": "intermediate",
+   "score": 60.59,
+   "published_at": "2026-12-31T13:13:51+00:00"
+  },
+  {
+   "id": "hn:51132243",
+   "external_id": "hn:51132243",
+   "source": "hackernews",
+   "title": "Maybe We're All a Bit Liable?",
+   "url": "https://leejo.github.io/2026/12/31/liability/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51132243",
+   "author": "leejo",
+   "source_meta": {
+    "points": 52,
+    "comments": 31
+   },
+   "tldr_bullets": [
+    "'Maybe We're All a Bit Liable?' — an essay on liability",
+    "Personal blog post dated 2026-12-31 questioning how liability spreads",
+    "52 points and 31 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "«شاید همهٔ ما کمی مسئول باشیم؟» — جستاری دربارهٔ مسئولیت حقوقی",
+    "پست وبلاگ شخصی مورخ ۲۰۲۶-۱۲-۳۱ که می‌پرسد مسئولیت چگونه پخش می‌شود",
+    "۵۲ امتیاز و ۳۱ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 56.87,
+   "published_at": "2026-12-31T13:07:42+00:00"
+  },
+  {
+   "id": "hn:51132170",
+   "external_id": "hn:51132170",
+   "source": "hackernews",
+   "title": "Goodbye EC-256",
+   "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+   "discussion_url": "https://news.ycombinator.com/item?id=51132170",
+   "author": "speckx",
+   "source_meta": {
+    "points": 33,
+    "comments": 6
+   },
+   "tldr_bullets": [
+    "'Goodbye EC-256' — Feisty Duck newsletter issue 144 on the EC-256 elliptic curve",
+    "A farewell to the P-256 curve, in a newsletter focused on TLS and cryptography",
+    "33 points and 6 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "«خداحافظ EC-256» — شمارهٔ ۱۴۴ خبرنامهٔ Feisty Duck دربارهٔ منحنی بیضوی EC-256",
+    "خداحافظی با منحنی P-256، در خبرنامه‌ای متمرکز بر TLS و رمزنگاری",
+    "۳۳ امتیاز و ۶ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "Security"
+   ],
+   "difficulty": "advanced",
+   "score": 46.58,
+   "published_at": "2026-12-31T12:59:39+00:00"
   },
   {
    "id": "hn:51131916",
@@ -3028,6 +3390,37 @@
    "difficulty": "intermediate",
    "score": 52.62,
    "published_at": "2026-12-30T15:06:49+00:00"
+  },
+  {
+   "id": "hn:51119503",
+   "external_id": "hn:51119503",
+   "source": "hackernews",
+   "title": "JD.com to train 100k engineers to run robots remotely",
+   "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51119503",
+   "author": "ilamont",
+   "source_meta": {
+    "points": 55,
+    "comments": 48
+   },
+   "tldr_bullets": [
+    "JD.com plans to train 100,000 engineers to operate robots remotely",
+    "Remote robot operation at large scale, with engineers as the human operators",
+    "55 points and 48 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "JD.com قصد دارد ۱۰۰٬۰۰۰ مهندس را برای ادارهٔ ربات‌ها از راه دور آموزش دهد",
+    "ادارهٔ ربات از راه دور در مقیاس بزرگ، با مهندسان به‌عنوان اپراتور انسانی",
+    "۵۵ امتیاز و ۴۸ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "AI/ML",
+    "Hardware",
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 58.97,
+   "published_at": "2026-12-30T14:51:36+00:00"
   },
   {
    "id": "hn:51119282",
@@ -6081,6 +6474,35 @@
    "published_at": "2026-12-29T15:18:47+00:00"
   },
   {
+   "id": "hn:51104900",
+   "external_id": "hn:51104900",
+   "source": "hackernews",
+   "title": "Nice Plaintext Formats",
+   "url": "https://aartaka.me/plaintext-formats.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51104900",
+   "author": "zdw",
+   "source_meta": {
+    "points": 33,
+    "comments": 10
+   },
+   "tldr_bullets": [
+    "Nice Plaintext Formats: an appreciation of well-designed plain-text file formats",
+    "Argues plain text formats can be pleasant and durable compared with binary or proprietary ones",
+    "33 points and 10 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "قالب‌های متن سادهٔ خوب: ستایش قالب‌های فایل متن سادهٔ خوش‌طراحی",
+    "استدلال می‌کند قالب‌های متن ساده در برابر قالب‌های باینری یا اختصاصی خوشایند و ماندگارند",
+    "۳۳ امتیاز و ۱۰ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "Architecture"
+   ],
+   "difficulty": "beginner",
+   "score": 48.15,
+   "published_at": "2026-12-29T15:18:35+00:00"
+  },
+  {
    "id": "hn:51104864",
    "external_id": "hn:51104864",
    "source": "hackernews",
@@ -6385,6 +6807,36 @@
    "difficulty": "intermediate",
    "score": 91.38,
    "published_at": "2026-12-29T14:16:35+00:00"
+  },
+  {
+   "id": "hn:51103500",
+   "external_id": "hn:51103500",
+   "source": "hackernews",
+   "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+   "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51103500",
+   "author": "bookofjoe",
+   "source_meta": {
+    "points": 31,
+    "comments": 9
+   },
+   "tldr_bullets": [
+    "Researcher used an iPhone camera and AI to reconstruct sound from a vinyl record",
+    "Imaging the grooves and using AI to recover audio without playing the record normally",
+    "31 points and 9 comments on Hacker News, via PetaPixel"
+   ],
+   "tldr_bullets_fa": [
+    "پژوهشگری با دوربین iPhone و هوش مصنوعی صدا را از صفحهٔ وینیل بازسازی کرد",
+    "تصویربرداری از شیارها و استفاده از AI برای بازیابی صدا بدون پخش معمول صفحه",
+    "۳۱ امتیاز و ۹ دیدگاه در Hacker News، از PetaPixel"
+   ],
+   "tags": [
+    "AI/ML",
+    "Hardware"
+   ],
+   "difficulty": "intermediate",
+   "score": 47.13,
+   "published_at": "2026-12-29T13:33:18+00:00"
   },
   {
    "id": "hn:51103319",
@@ -9078,486 +9530,6 @@
    "difficulty": "beginner",
    "score": 89.15,
    "published_at": "2026-12-28T20:36:07+00:00"
-  },
-  {
-   "id": "hn:51093827",
-   "external_id": "hn:51093827",
-   "source": "hackernews",
-   "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
-   "url": "https://yacht-simulator.up.railway.app",
-   "discussion_url": "https://news.ycombinator.com/item?id=51093827",
-   "author": "Tomasmillar",
-   "source_meta": {
-    "points": 30,
-    "comments": 6
-   },
-   "tldr_bullets": [
-    "A Show HN project teaches crewing and skippering a yacht",
-    "It combines theory with 3D simulated exercises",
-    "An interactive way to learn sailing fundamentals"
-   ],
-   "tldr_bullets_fa": [
-    "پروژه‌ای در Show HN کار خدمه و ناخدایی قایق تفریحی را آموزش می‌دهد",
-    "تئوری را با تمرین‌های شبیه‌سازی سه‌بعدی ترکیب می‌کند",
-    "راهی تعاملی برای یادگیری اصول قایقرانی"
-   ],
-   "tags": [
-    "Web",
-    "Frontend"
-   ],
-   "difficulty": "beginner",
-   "score": 45.54,
-   "published_at": "2026-12-28T20:35:37+00:00"
-  },
-  {
-   "id": "hn:51093501",
-   "external_id": "hn:51093501",
-   "source": "hackernews",
-   "title": "Linux man-pages are no longer maintained due to lack of funding",
-   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51093501",
-   "author": "LawnGnome",
-   "source_meta": {
-    "points": 101,
-    "comments": 44
-   },
-   "tldr_bullets": [
-    "Linux man-pages are reportedly no longer maintained for lack of funding",
-    "The manuals every Linux user relies on depend on unpaid maintenance",
-    "A reminder that critical open-source docs need real funding, not just code"
-   ],
-   "tldr_bullets_fa": [
-    "گفته می‌شود man-pages لینوکس به‌خاطر نبود بودجه دیگر نگهداری نمی‌شوند",
-    "راهنماهایی که هر کاربر لینوکس به آن‌ها تکیه می‌کند به نگهداری بدون دستمزد وابسته‌اند",
-    "یادآوری اینکه مستندات حیاتی متن‌باز بودجهٔ واقعی می‌خواهند، نه فقط کد"
-   ],
-   "tags": [
-    "Open Source",
-    "Systems",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 65.45,
-   "published_at": "2026-12-28T20:16:25+00:00"
-  },
-  {
-   "id": "hn:51093486",
-   "external_id": "hn:51093486",
-   "source": "hackernews",
-   "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
-   "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
-   "discussion_url": "https://news.ycombinator.com/item?id=51093486",
-   "author": "alignedinstitut",
-   "source_meta": {
-    "points": 32,
-    "comments": 1
-   },
-   "tldr_bullets": [
-    "A vendor procurement kit and CLI based on OWASP LLM v2.0 and NIST AI 600-1",
-    "It helps evaluate LLM vendors against security checklists",
-    "Shared on Hacker News as a practical compliance tool"
-   ],
-   "tldr_bullets_fa": [
-    "کیت خرید و CLI فروشنده بر اساس OWASP LLM v2.0 و NIST AI 600-1",
-    "کمک می‌کند فروشندگان LLM را با چک‌لیست‌های امنیتی ارزیابی کنید",
-    "در Hacker News به‌عنوان ابزار عملی انطباق به اشتراک گذاشته شد"
-   ],
-   "tags": [
-    "Security",
-    "AI/ML",
-    "CLI"
-   ],
-   "difficulty": "intermediate",
-   "score": 41.89,
-   "published_at": "2026-12-28T20:15:36+00:00"
-  },
-  {
-   "id": "hn:51093184",
-   "external_id": "hn:51093184",
-   "source": "hackernews",
-   "title": "Tell HN: Read more \"noob\" stories and comments",
-   "url": "https://news.ycombinator.com/item?id=51093184",
-   "discussion_url": "https://news.ycombinator.com/item?id=51093184",
-   "author": "Purplestein",
-   "source_meta": {
-    "points": 45,
-    "comments": 17
-   },
-   "tldr_bullets": [
-    "A Tell HN tip: read stories and comments from new 'noob' accounts",
-    "HN has hidden /noobstories and /noobcomments views",
-    "New accounts sometimes post more interesting material"
-   ],
-   "tldr_bullets_fa": [
-    "نکته‌ای در Tell HN: داستان‌ها و کامنت‌های حساب‌های تازهٔ «noob» را بخوانید",
-    "HN نماهای پنهان /noobstories و /noobcomments دارد",
-    "حساب‌های جدید گاهی مطالب جالب‌تری منتشر می‌کنند"
-   ],
-   "tags": [
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 53.27,
-   "published_at": "2026-12-28T19:55:10+00:00"
-  },
-  {
-   "id": "hn:51093131",
-   "external_id": "hn:51093131",
-   "source": "hackernews",
-   "title": "The Mind of a DeepSeek Engineer",
-   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-   "discussion_url": "https://news.ycombinator.com/item?id=51093131",
-   "author": "airhangerf15",
-   "source_meta": {
-    "points": 142,
-    "comments": 57
-   },
-   "tldr_bullets": [
-    "An essay explores how a DeepSeek engineer thinks and works",
-    "It reached 142 points and 57 comments on Hacker News",
-    "A look inside the engineering culture behind a frontier AI lab"
-   ],
-   "tldr_bullets_fa": [
-    "مقاله‌ای بررسی می‌کند مهندس DeepSeek چطور فکر و کار می‌کند",
-    "در Hacker News به ۱۴۲ امتیاز و ۵۷ کامنت رسید",
-    "نگاهی به فرهنگ مهندسی پشت یک آزمایشگاه پیشروی هوش مصنوعی"
-   ],
-   "tags": [
-    "AI/ML",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 70.15,
-   "published_at": "2026-12-28T19:51:59+00:00"
-  },
-  {
-   "id": "hn:51093092",
-   "external_id": "hn:51093092",
-   "source": "hackernews",
-   "title": "Old cRPGs on a Cheap Plastic Handheld",
-   "url": "https://max.engineer/miyoo-flip-crpgs",
-   "discussion_url": "https://news.ycombinator.com/item?id=51093092",
-   "author": "hakunin",
-   "source_meta": {
-    "points": 57,
-    "comments": 21
-   },
-   "tldr_bullets": [
-    "A post about playing old computer RPGs on a cheap plastic handheld",
-    "It covers the Miyoo Flip as a retro cRPG machine",
-    "Niche but fun reading on low-cost retro gaming setups"
-   ],
-   "tldr_bullets_fa": [
-    "پستی دربارهٔ بازی RPGهای قدیمی کامپیوتر روی یک کنسول دستی ارزان پلاستیکی",
-    "Miyoo Flip را به‌عنوان ماشین cRPG رترو بررسی می‌کند",
-    "خواندنی و خاص دربارهٔ ستاپ‌های ارزان بازی رترو"
-   ],
-   "tags": [
-    "Hardware"
-   ],
-   "difficulty": "beginner",
-   "score": 56.59,
-   "published_at": "2026-12-28T19:48:43+00:00"
-  },
-  {
-   "id": "hn:51092981",
-   "external_id": "hn:51092981",
-   "source": "hackernews",
-   "title": "What will enter the public domain in 2027?",
-   "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51092981",
-   "author": "ChrisArchitect",
-   "source_meta": {
-    "points": 101,
-    "comments": 16
-   },
-   "tldr_bullets": [
-    "Public Domain Review previews what enters the public domain in 2027",
-    "Books, art and works whose copyright expires become free for everyone",
-    "A yearly ritual for archivists, creators and remixers"
-   ],
-   "tldr_bullets_fa": [
-    "Public Domain Review پیش‌نمایش می‌دهد چه چیزهایی در ۲۰۲۷ وارد مالکیت عمومی می‌شوند",
-    "کتاب‌ها، هنر و آثاری که کپی‌رایتشان تمام می‌شود برای همه آزاد می‌شوند",
-    "مراسمی سالانه برای آرشیودارها، سازندگان و ریمیکس‌کننده‌ها"
-   ],
-   "tags": [
-    "Open Source",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 62.07,
-   "published_at": "2026-12-28T19:39:32+00:00"
-  },
-  {
-   "id": "hn:51092939",
-   "external_id": "hn:51092939",
-   "source": "hackernews",
-   "title": "Mosquito biting preferences at a large music festival",
-   "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
-   "discussion_url": "https://news.ycombinator.com/item?id=51092939",
-   "author": "bookofjoe",
-   "source_meta": {
-    "points": 29,
-    "comments": 20
-   },
-   "tldr_bullets": [
-    "A PLOS study of mosquito biting preferences at a large music festival",
-    "Who gets bitten at a festival, measured scientifically",
-    "Field epidemiology meets festival crowds: 29 points on HN"
-   ],
-   "tldr_bullets_fa": [
-    "پژوهش PLOS دربارهٔ ترجیح‌های گزش پشه در یک جشنوارهٔ بزرگ موسیقی",
-    "اینکه در جشنواره چه کسی گزیده می‌شود، به‌صورت علمی اندازه‌گیری شده",
-    "اپیدمیولوژی میدانی در دل جمعیت جشنواره: ۲۹ امتیاز در HN"
-   ],
-   "tags": [
-    "Research"
-   ],
-   "difficulty": "beginner",
-   "score": 48.98,
-   "published_at": "2026-12-28T19:36:56+00:00"
-  },
-  {
-   "id": "hn:51092820",
-   "external_id": "hn:51092820",
-   "source": "hackernews",
-   "title": "Tell HN: I am still not convinced",
-   "url": "https://news.ycombinator.com/item?id=51092820",
-   "discussion_url": "https://news.ycombinator.com/item?id=51092820",
-   "author": "Whazzzup",
-   "source_meta": {
-    "points": 178,
-    "comments": 149
-   },
-   "tldr_bullets": [
-    "A Tell HN arguing AI code output still is not that great",
-    "Humans cannot reason about all the code LLMs produce, the poster says",
-    "Not knowing your own codebase is not a sustainable business strategy"
-   ],
-   "tldr_bullets_fa": [
-    "یک Tell HN که می‌گوید خروجی کد AI هنوز آن‌قدرها خوب نیست",
-    "نویسنده می‌گوید انسان‌ها نمی‌توانند دربارهٔ همهٔ کد تولیدی LLMها استدلال کنند",
-    "نشناختن کدبیس خودتان استراتژی پایداری برای یک کسب‌وکار نیست"
-   ],
-   "tags": [
-    "AI/ML",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 75.98,
-   "published_at": "2026-12-28T19:28:44+00:00"
-  },
-  {
-   "id": "arxiv:2612.45424",
-   "external_id": "arxiv:2612.45424",
-   "source": "arxiv",
-   "title": "Leveraging Flexible Auxiliary Qubit Placement for Lattice Surgery Compilation on Color Codes",
-   "url": "https://arxiv.org/abs/2612.45424",
-   "discussion_url": "https://arxiv.org/abs/2612.45424",
-   "author": "Hsuan-Chu Chen, Laura S. Herzog, Robert Wille",
-   "source_meta": {
-    "arxiv_id": "2612.45424",
-    "categories": [
-     "quant-ph",
-     "cs.ET"
-    ],
-    "authors": [
-     "Hsuan-Chu Chen",
-     "Laura S. Herzog",
-     "Robert Wille"
-    ]
-   },
-   "tldr_bullets": [
-    "Lattice surgery compilation for color codes, not just surface codes",
-    "Color codes offer flexible logical operators and transversal Clifford gates",
-    "Flexible auxiliary qubit placement improves compilation on 2D architectures"
-   ],
-   "tldr_bullets_fa": [
-    "کامپایل جراحی شبکه‌ای برای کدهای رنگی، نه فقط کدهای سطحی",
-    "کدهای رنگی عملگرهای منطقی منعطف و گیت‌های کلیفورد عرضی می‌دهند",
-    "جای‌گذاری منعطف کیوبیت کمکی کامپایل روی معماری دوبعدی را بهتر می‌کند"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-28T19:00:03Z"
-  },
-  {
-   "id": "arxiv:2612.45360",
-   "external_id": "arxiv:2612.45360",
-   "source": "arxiv",
-   "title": "Emergence of Programmable Hydrodynamics from Qubit Decoherence",
-   "url": "https://arxiv.org/abs/2612.45360",
-   "discussion_url": "https://arxiv.org/abs/2612.45360",
-   "author": "Xiantao Li",
-   "source_meta": {
-    "arxiv_id": "2612.45360",
-    "categories": [
-     "quant-ph"
-    ],
-    "authors": [
-     "Xiantao Li"
-    ]
-   },
-   "tldr_bullets": [
-    "Simulating dissipative flows usually means suppressing dissipation, then faking it back",
-    "Here kinetic transport emerges naturally in a superconducting qubit on IBM Chicago",
-    "Coherent rotations stream, decoherence collides; viscosity varies over 10x at fixed relaxation rates"
-   ],
-   "tldr_bullets_fa": [
-    "شبیه‌سازی جریان‌های اتلافی معمولاً یعنی سرکوب اتلاف و بعد جعل‌کردن دوباره‌اش",
-    "اینجا ترابرد جنبشی به‌طور طبیعی در یک کیوبیت ابررسانا روی IBM Chicago پدید می‌آید",
-    "چرخش‌های همدوس جریان می‌دهند و decoherence برخورد می‌سازد؛ ویسکوزیته با نرخ‌های آرامش ثابت بیش از ۱۰ برابر تغییر می‌کند"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-28T18:50:34Z"
-  },
-  {
-   "id": "arxiv:2612.45339",
-   "external_id": "arxiv:2612.45339",
-   "source": "arxiv",
-   "title": "Fast Learning Requires Good Memory, Even Quantum Memory: A Tight Time-Space Lower Bound for Parity Learning",
-   "url": "https://arxiv.org/abs/2612.45339",
-   "discussion_url": "https://arxiv.org/abs/2612.45339",
-   "author": "Yassine Hamoudi, Frédéric Magniez, Thomas Vidick",
-   "source_meta": {
-    "arxiv_id": "2612.45339",
-    "categories": [
-     "quant-ph",
-     "cs.CC"
-    ],
-    "authors": [
-     "Yassine Hamoudi",
-     "Frédéric Magniez",
-     "Thomas Vidick",
-     "Pei Wu"
-    ]
-   },
-   "tldr_bullets": [
-    "Learning a hidden parity string from random linear equations needs memory",
-    "Even quantum memory of at most n^2/10 qubits succeeds only with exponentially small probability",
-    "Extends Raz's classical quadratic lower bound to full quantum memory"
-   ],
-   "tldr_bullets_fa": [
-    "یادگیری یک رشتهٔ parity پنهان از معادلات خطی تصادفی به حافظه نیاز دارد",
-    "حتی حافظهٔ کوانتومی حداکثر n^2/10 کیوبیتی فقط با احتمال نمایی‌کوچک موفق می‌شود",
-    "کران پایین درجه‌دوم کلاسیک Raz را به حافظهٔ کاملاً کوانتومی گسترش می‌دهد"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-28T18:38:36Z"
-  },
-  {
-   "id": "research:brainoware-organoid-2023",
-   "external_id": "research:brainoware-organoid-2023",
-   "source": "arxiv",
-   "title": "Brainoware: human brain cells hooked up to a chip do speech recognition (2023)",
-   "url": "https://www.technologyreview.com/2023/12/11/1084926/human-brain-cells-chip-organoid-speech-recognition/",
-   "discussion_url": null,
-   "author": "Cai et al. / Nature Electronics",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "A lab-grown human brain organoid wired to a chip acted as a living reservoir computer",
-    "It learned to recognize Japanese vowel sounds, reaching about 78% accuracy after training",
-    "First demonstration of brain organoids for computing: wetware that learns with very little energy"
-   ],
-   "tldr_bullets_fa": [
-    "یک ارگانوئید مغز انسانِ آزمایشگاهیِ وصل‌شده به تراشه، مثل یک کامپیوتر reservoir زنده کار کرد",
-    "یاد گرفت صداهای واکهٔ ژاپنی را تشخیص دهد و بعد از آموزش به حدود ۷۸٪ دقت رسید",
-    "نخستین نمایش ارگانوئید مغزی برای محاسبات: وت‌وری که با انرژی بسیار کم یاد می‌گیرد"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 97,
-   "published_at": "2026-12-28T18:24:17.459300+00:00"
-  },
-  {
-   "id": "research:memtransistor-light-electric-2025",
-   "external_id": "research:memtransistor-light-electric-2025",
-   "source": "arxiv",
-   "title": "A memtransistor controlled by light and electricity mimics synapses (2025)",
-   "url": "https://pubs.rsc.org/en/content/articlelanding/2025/nr/d5nr03811a",
-   "discussion_url": null,
-   "author": "Chakraborty et al. / Nanoscale",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "An oxide memtransistor tunes its conductance with both gate voltage and light",
-    "It copies synaptic tricks: paired-pulse facilitation, short- and long-term plasticity, even Pavlovian conditioning",
-    "Ultra-low energy per spike and 95-98% recognition in neural-network simulations"
-   ],
-   "tldr_bullets_fa": [
-    "یک memtransistor اکسیدی رسانایی‌اش را هم با ولتاژ گیت و هم با نور تنظیم می‌کند",
-    "ترفندهای سیناپسی را کپی می‌کند: تسهیل پالس جفتی، پلاستیسیتهٔ کوتاه و بلندمدت، حتی شرطی‌سازی پاولوفی",
-    "انرژی بسیار کم به‌ازای هر اسپایک و دقت تشخیص ۹۵ تا ۹۸٪ در شبیه‌سازی شبکهٔ عصبی"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "difficulty": "advanced",
-   "score": 95,
-   "published_at": "2026-12-28T18:23:17.459300+00:00"
-  },
-  {
-   "id": "research:bci-natural-speech-2025",
-   "external_id": "research:bci-natural-speech-2025",
-   "source": "arxiv",
-   "title": "Brain-computer interface restores natural speech after paralysis (2025)",
-   "url": "https://www.nih.gov/our-science/nih-research-matters/brain-computer-interface-restores-natural-speech-after-paralysis",
-   "discussion_url": null,
-   "author": "Littlejohn et al. / Nature Neuroscience",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "An electrode array over speech cortex plus deep learning streams attempted speech into audible words",
-    "It decoded at 47.5 words per minute, in her own pre-stroke voice, with under 80 ms delay",
-    "It even handled novel words and sentences it was never trained on"
-   ],
-   "tldr_bullets_fa": [
-    "آرایهٔ الکترود روی قشر گفتار به‌همراه یادگیری عمیق، گفتارِ تلاش‌شده را به کلمهٔ شنیدنی تبدیل می‌کند",
-    "با سرعت ۴۷٫۵ کلمه در دقیقه و صدای خودش پیش از سکته، با تأخیر زیر ۸۰ میلی‌ثانیه رمزگشایی کرد",
-    "حتی کلمه‌ها و جمله‌های تازه‌ای را که هرگز رویشان آموزش ندیده بود هم فهمید"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "Hardware"
-   ],
-   "difficulty": "intermediate",
-   "score": 96,
-   "published_at": "2026-12-28T18:22:17.459300+00:00"
   }
  ]
 }
