@@ -1,6 +1,132 @@
 {
- "generated_at": "2026-12-31T04:25:00+00:00",
+ "generated_at": "2026-12-31T06:24:00+00:00",
  "items": [
+  {
+   "author": "Liu & Philamore, arXiv (2025)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:organoid-braille-tactile-2025",
+   "id": "research:organoid-braille-tactile-2025",
+   "published_at": "2026-12-31T06:27:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Brain organoids read Braille: encoding tactile stimuli for organoid intelligence (2025)",
+   "tldr_bullets": [
+    "Human forebrain organoids on a low-density microelectrode array, stimulated to encode tactile sensor data as electrical patterns",
+    "61% Braille letter classification with a single organoid, jumping to 83% with a three-organoid ensemble",
+    "A foundational encoding framework for low-power, adaptive bio-hybrid computing elements"
+   ],
+   "tldr_bullets_fa": [
+    "ارگانوئیدهای مغز پیشین انسان روی آرایهٔ ریزالکترود کم‌تراکم، تحریک‌شده برای کدگذاری دادهٔ حسگر لمسی به‌صورت الگوهای الکتریکی",
+    "طبقه‌بندی حروف بریل با دقت ۶۱٪ با یک ارگانوئید، و جهش به ۸۳٪ با مجموعهٔ سه‌ارگانوئیدی",
+    "چارچوب کدگذاری بنیادی برای عناصر محاسباتی زیست‌ترکیبی کم‌مصرف و سازگار"
+   ],
+   "url": "https://arxiv.org/html/2508.20850v1"
+  },
+  {
+   "author": "Ielmini & Ambrogio (2019)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:emerging-neuromorphic-devices-2019",
+   "id": "research:emerging-neuromorphic-devices-2019",
+   "published_at": "2026-12-31T06:26:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Emerging neuromorphic devices: a classic review (2019)",
+   "tldr_bullets": [
+    "A classic topical review of memory devices proposed for synapse and neuron circuits in brain-inspired computing",
+    "Covers synaptic learning in deep and spiking networks, including spike-timing-dependent plasticity for unsupervised learning",
+    "Reproducing bio-neural processes via device physics: insulator-metal transitions, nanoionics drift/diffusion and spintronic magnetization flipping"
+   ],
+   "tldr_bullets_fa": [
+    "مرور موضوعی کلاسیک دستگاه‌های حافظهٔ پیشنهادی برای مدارهای سیناپس و نورون در محاسبات مغزالهام",
+    "یادگیری سیناپسی در شبکه‌های عمیق و اسپایکی را پوشش می‌دهد، از جمله پلاستیسیتهٔ وابسته به زمان‌بندی اسپایک برای یادگیری بدون نظارت",
+    "بازتولید فرایندهای زیست‌عصبی با فیزیک دستگاه: گذار عایق-فلز، رانش/نفوذ نانویونیک و برگشت مغناطش اسپینترونیک"
+   ],
+   "url": "https://www.researchgate.net/publication/337109203_Emerging_neuromorphic_devices"
+  },
+  {
+   "author": "Li et al., Advanced Science (2025)",
+   "difficulty": "intermediate",
+   "discussion_url": null,
+   "external_id": "research:brain-on-chip-wetware-review-2025",
+   "id": "research:brain-on-chip-wetware-review-2025",
+   "published_at": "2026-12-31T06:25:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Advanced brain-on-a-chip for wetware computing: a review (2025)",
+   "tldr_bullets": [
+    "Brain-on-a-chip combines living neuronal networks with microelectronics as a platform for wetware computing",
+    "Reviews in-vitro brain organoids, microelectrode arrays, electrophysiology interfaces and microfluidic platforms",
+    "Also covers encoding/decoding data methods, applications and prospects for biological computing"
+   ],
+   "tldr_bullets_fa": [
+    "مغز روی تراشه شبکه‌های نورونی زنده را با میکروالکترونیک ترکیب می‌کند، به‌عنوان سکویی برای محاسبات وت‌ور",
+    "ارگانوئیدهای مغزی آزمایشگاهی، آرایه‌های ریزالکترود، رابط‌های الکتروفیزیولوژی و سکوهای میکروفلوئیدیک را مرور می‌کند",
+    "روش‌های کدگذاری/رمزگشایی داده، کاربردها و چشم‌انداز محاسبات زیستی را هم پوشش می‌دهد"
+   ],
+   "url": "https://www.researchgate.net/publication/393947506_Advanced_Brain-on-a-Chip_for_Wetware_Computing_A_Review"
+  },
+  {
+   "id": "hn:51129158",
+   "external_id": "hn:51129158",
+   "source": "hackernews",
+   "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+   "url": "https://www.hallattorneys.com/dockets/anthropic",
+   "discussion_url": "https://news.ycombinator.com/item?id=51129158",
+   "author": "sdko",
+   "source_meta": {
+    "points": 54,
+    "comments": 4
+   },
+   "tldr_bullets": [
+    "Anthropic Claude Desktop privacy class action complaint",
+    "54 points and 4 comments on Hacker News",
+    "A law firm's docket page for a privacy class action over Claude Desktop"
+   ],
+   "tldr_bullets_fa": [
+    "شکایت جمعی حریم خصوصی Claude Desktop از Anthropic",
+    "۵۴ امتیاز و ۴ کامنت در Hacker News",
+    "صفحهٔ پروندهٔ یک دفتر حقوقی برای شکایت جمعی حریم خصوصی دربارهٔ Claude Desktop"
+   ],
+   "tags": [
+    "AI/ML",
+    "Security"
+   ],
+   "difficulty": "beginner",
+   "score": 50.84,
+   "published_at": "2026-12-31T05:56:02+00:00"
+  },
   {
    "author": "ACS Applied Electronic Materials (2025)",
    "difficulty": "advanced",
@@ -96,6 +222,65 @@
     "تقویت/تضعیف بلندمدت با تغییر چرخه‌به‌چرخهٔ حدود ۱٪ بعد از 10^5 اندازه‌گیری پالس"
    ],
    "url": "https://publications.rwth-aachen.de/record/824759/files/824759.pdf"
+  },
+  {
+   "id": "hn:51128612",
+   "external_id": "hn:51128612",
+   "source": "hackernews",
+   "title": "Request Your Claude Data",
+   "url": "https://declauding.org/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51128612",
+   "author": "leventhorizon",
+   "source_meta": {
+    "points": 168,
+    "comments": 18
+   },
+   "tldr_bullets": [
+    "Request Your Claude Data (declauding.org)",
+    "168 points and 18 comments on Hacker News",
+    "A guide/site for requesting your data export from Claude/Anthropic"
+   ],
+   "tldr_bullets_fa": [
+    "داده‌های Claude خود را درخواست کنید (declauding.org)",
+    "۱۶۸ امتیاز و ۱۸ کامنت در Hacker News",
+    "راهنما/سایتی برای درخواست خروجی داده‌هایتان از Claude و Anthropic"
+   ],
+   "tags": [
+    "AI/ML",
+    "Security"
+   ],
+   "difficulty": "beginner",
+   "score": 68.16,
+   "published_at": "2026-12-31T04:22:03+00:00"
+  },
+  {
+   "id": "hn:51128534",
+   "external_id": "hn:51128534",
+   "source": "hackernews",
+   "title": "We live in a poorly written sci-fi movie",
+   "url": "https://galshaya.com/sci-fi",
+   "discussion_url": "https://news.ycombinator.com/item?id=51128534",
+   "author": "galshaya",
+   "source_meta": {
+    "points": 77,
+    "comments": 26
+   },
+   "tldr_bullets": [
+    "We live in a poorly written sci-fi movie",
+    "77 points and 26 comments on Hacker News",
+    "An essay riffing on how current tech reality reads like bad science fiction"
+   ],
+   "tldr_bullets_fa": [
+    "در یک فیلم علمی‌تخیلی بدنوشته زندگی می‌کنیم",
+    "۷۷ امتیاز و ۲۶ کامنت در Hacker News",
+    "جستاری دربارهٔ اینکه واقعیت فناوری امروز چطور مثل علمی‌تخیلی بد خوانده می‌شود"
+   ],
+   "tags": [
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 60.65,
+   "published_at": "2026-12-31T04:10:11+00:00"
   },
   {
    "author": "Xiang et al., arXiv:2506.14272 (2025)",
@@ -928,6 +1113,89 @@
    "published_at": "2026-12-30T19:03:14+00:00"
   },
   {
+   "id": "arxiv:2612.49158",
+   "external_id": "arxiv:2612.49158",
+   "source": "arxiv",
+   "title": "Azimuthal Hanbury Brown--Twiss effect",
+   "url": "https://arxiv.org/abs/2612.49158",
+   "discussion_url": "https://arxiv.org/abs/2612.49158",
+   "author": "Panagiotis S. Karavelas, Alexandros Spiliotis, Jacob Ngaha",
+   "source_meta": {
+    "arxiv_id": "2612.49158",
+    "categories": [
+     "quant-ph",
+     "physics.optics"
+    ],
+    "authors": [
+     "Panagiotis S. Karavelas",
+     "Alexandros Spiliotis",
+     "Jacob Ngaha",
+     "Daniel E. Salazar",
+     "Natalia Armaou",
+     "Pavlos G. Savvidis"
+    ]
+   },
+   "tldr_bullets": [
+    "Azimuthal Hanbury Brown--Twiss effect",
+    "arXiv 2612.49158, quant-ph/physics.optics; photon bunching from thermal light",
+    "Reframes HBT angular correlations of photons on a vortex donut as statistical confounders, via Harsanyi dividends of a classical cooperative game"
+   ],
+   "tldr_bullets_fa": [
+    "اثر هانبری براون--تویس آزیموتی",
+    "arXiv 2612.49158 در quant-ph و physics.optics؛ دسته‌شدن فوتون‌ها از نور گرمایی",
+    "همبستگی‌های زاویه‌ای HBT فوتون‌ها روی دونات گردابی را به‌صورت عوامل مخدوش‌کنندهٔ آماری بازقاب می‌کند، با سودهای هارسانی یک بازی همکارانهٔ کلاسیک"
+   ],
+   "tags": [
+    "Research",
+    "Quantum"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-30T18:59:53Z"
+  },
+  {
+   "id": "arxiv:2612.49156",
+   "external_id": "arxiv:2612.49156",
+   "source": "arxiv",
+   "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+   "url": "https://arxiv.org/abs/2612.49156",
+   "discussion_url": "https://arxiv.org/abs/2612.49156",
+   "author": "Mu Nan, Changmin Chen, Chenghan Xie",
+   "source_meta": {
+    "arxiv_id": "2612.49156",
+    "categories": [
+     "q-bio.NC",
+     "cs.LG"
+    ],
+    "authors": [
+     "Mu Nan",
+     "Changmin Chen",
+     "Chenghan Xie",
+     "Yujie Sun",
+     "Yiheng Zhang",
+     "Chunfeng Song"
+    ]
+   },
+   "tldr_bullets": [
+    "PANEA: in-context calibration enables universal motor decoding",
+    "arXiv 2612.49156, q-bio.NC/cs.LG; motor decoders normally need fine-tuning when subject, task or session changes",
+    "PANEA generalizes to novel brains across species with no fine-tuning: a few calibration trials infer per-unit functional descriptors, then one forward pass predicts movement"
+   ],
+   "tldr_bullets_fa": [
+    "PANEA: کالیبراسیون درون‌بافتی رمزگشایی حرکتی جهانی را ممکن می‌کند",
+    "arXiv 2612.49156 در q-bio.NC و cs.LG؛ رمزگشاهای حرکتی معمولاً با عوض‌شدن آزمودنی، کار یا جلسه به تنظیم دقیق نیاز دارند",
+    "PANEA بدون تنظیم دقیق به مغزهای تازه در گونه‌های مختلف تعمیم می‌یابد: چند کوشش کالیبراسیون توصیف‌گر کارکردی هر واحد را استنباط می‌کند و بعد یک گذر روبه‌جلو حرکت را پیش‌بینی می‌کند"
+   ],
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "AI/ML"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-30T18:59:37Z"
+  },
+  {
    "id": "hn:51122603",
    "external_id": "hn:51122603",
    "source": "hackernews",
@@ -956,6 +1224,118 @@
    "difficulty": "intermediate",
    "score": 50.8,
    "published_at": "2026-12-30T18:58:40+00:00"
+  },
+  {
+   "id": "arxiv:2612.49127",
+   "external_id": "arxiv:2612.49127",
+   "source": "arxiv",
+   "title": "When Do Topological $\\mathbb Z_N$ CSS Codes Decompose into Toric Codes?",
+   "url": "https://arxiv.org/abs/2612.49127",
+   "discussion_url": "https://arxiv.org/abs/2612.49127",
+   "author": "Hao Song",
+   "source_meta": {
+    "arxiv_id": "2612.49127",
+    "categories": [
+     "quant-ph",
+     "cond-mat.str-el",
+     "math-ph"
+    ],
+    "authors": [
+     "Hao Song"
+    ]
+   },
+   "tldr_bullets": [
+    "When do topological Z_N CSS codes decompose into toric codes?",
+    "arXiv 2612.49127, quant-ph/cond-mat.str-el/math-ph",
+    "A finite-depth local unitary decomposition exists iff every excitation layer in one Pauli sector is finite; also gives minimum universal cell volume for every N"
+   ],
+   "tldr_bullets_fa": [
+    "کدهای توپولوژیک Z_N CSS چه وقت به کدهای توریک تجزیه می‌شوند؟",
+    "arXiv 2612.49127 در quant-ph و cond-mat.str-el و math-ph",
+    "تجزیه با مدار موضعی عمق‌محدود وجود دارد اگر و تنها اگر هر لایهٔ برانگیختگی در یک بخش پائولی متناهی باشد؛ حجم کمینهٔ سلول جهانی برای هر N هم داده می‌شود"
+   ],
+   "tags": [
+    "Research",
+    "Quantum"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-30T18:53:43Z"
+  },
+  {
+   "id": "arxiv:2612.49110",
+   "external_id": "arxiv:2612.49110",
+   "source": "arxiv",
+   "title": "On the Problem of Three-Qubit Unitary Synthesis with CNOT Gates",
+   "url": "https://arxiv.org/abs/2612.49110",
+   "discussion_url": "https://arxiv.org/abs/2612.49110",
+   "author": "Zhaohui Yang, Ruiyun Zhang, Yingjian Liu",
+   "source_meta": {
+    "arxiv_id": "2612.49110",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Zhaohui Yang",
+     "Ruiyun Zhang",
+     "Yingjian Liu",
+     "Yuan Xie"
+    ]
+   },
+   "tldr_bullets": [
+    "Three-qubit unitary synthesis with CNOT gates, now constructive at 16",
+    "arXiv 2612.49110, quant-ph; worst case needs 14 CNOTs, constructive methods needed at least 17",
+    "Lowers the constructive upper bound to 16 CNOTs; succeeded on all 15,619 Haar-random, structured and near-singular unitaries tested"
+   ],
+   "tldr_bullets_fa": [
+    "سنتز یکانی سه‌کیوبیتی با گیت‌های CNOT، حالا سازنده با ۱۶ گیت",
+    "arXiv 2612.49110 در quant-ph؛ بدترین حالت ۱۴ CNOT می‌خواهد و روش‌های سازنده دست‌کم ۱۷ می‌خواستند",
+    "کران بالای سازنده را به ۱۶ CNOT پایین می‌آورد؛ روی هر ۱۵٬۶۱۹ یکانی تصادفی هار، ساخت‌یافته و نزدیک‌تکین آزموده‌شده موفق بود"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Algorithms"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-30T18:49:58Z"
+  },
+  {
+   "id": "arxiv:2612.49108",
+   "external_id": "arxiv:2612.49108",
+   "source": "arxiv",
+   "title": "Quantum limit on fringe narrowing in interferometry with photon-number-resolving detection",
+   "url": "https://arxiv.org/abs/2612.49108",
+   "discussion_url": "https://arxiv.org/abs/2612.49108",
+   "author": "Christoph F. Wildfeuer",
+   "source_meta": {
+    "arxiv_id": "2612.49108",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Christoph F. Wildfeuer"
+    ]
+   },
+   "tldr_bullets": [
+    "Quantum limit on fringe narrowing in interferometry",
+    "arXiv 2612.49108, quant-ph; photon-number-resolving, parity and on-off detection make fringes narrower than classical (super-resolution)",
+    "Any full-contrast fringe is at least pi/sqrt(F_Q) wide, a Mandelstam-Tamm form; coherent light cannot reach it, optimum 3.33/sqrt(F_Q) via simple on-off detection"
+   ],
+   "tldr_bullets_fa": [
+    "حد کوانتومی باریک‌شدن فریز در تداخل‌سنجی",
+    "arXiv 2612.49108 در quant-ph؛ تشخیص تفکیک‌کنندهٔ شمار فوتون، پاریته و روشن/خاموش فریزها را باریک‌تر از کلاسیک می‌کند (ابرتفکیک)",
+    "هر فریز با کنتراست کامل دست‌کم pi/sqrt(F_Q) پهنا دارد، صورتی از کران ماندلشتام-تام؛ نور همدوس به آن نمی‌رسد و بهینه‌اش 3.33/sqrt(F_Q) با تشخیص سادهٔ روشن/خاموش است"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-30T18:49:48Z"
   },
   {
    "author": "UNIST / Advanced Science (2026)",
@@ -9256,338 +9636,6 @@
    "difficulty": "intermediate",
    "score": 75.74,
    "published_at": "2026-12-28T13:41:43+00:00"
-  },
-  {
-   "id": "hn:51086990",
-   "external_id": "hn:51086990",
-   "source": "hackernews",
-   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-   "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51086990",
-   "author": "ersinesen",
-   "source_meta": {
-    "points": 105,
-    "comments": 10
-   },
-   "tldr_bullets": [
-    "A SpaceX Odyssey: hacking the Starlink user terminal",
-    "A CCC congress talk",
-    "105 points on HN"
-   ],
-   "tldr_bullets_fa": [
-    "ادیسهٔ SpaceX: هک کردن ترمینال کاربری Starlink",
-    "سخنرانی کنگرهٔ CCC",
-    "۱۰۵ امتیاز در HN"
-   ],
-   "tags": [
-    "Hardware",
-    "Security",
-    "Systems"
-   ],
-   "difficulty": "advanced",
-   "score": 60.99,
-   "published_at": "2026-12-28T13:07:00+00:00"
-  },
-  {
-   "id": "hn:51086720",
-   "external_id": "hn:51086720",
-   "source": "hackernews",
-   "title": "FastAPI now supports MCP (powered by FastMCP)",
-   "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51086720",
-   "author": "tiangolo",
-   "source_meta": {
-    "points": 80,
-    "comments": 22
-   },
-   "tldr_bullets": [
-    "FastAPI now supports MCP, powered by FastMCP",
-    "Official tutorial published",
-    "Expose your API to AI agents via MCP"
-   ],
-   "tldr_bullets_fa": [
-    "FastAPI حالا با FastMCP از MCP پشتیبانی می‌کند",
-    "آموزش رسمی منتشر شده",
-    "API خود را از طریق MCP در اختیار ایجنت‌های AI بگذارید"
-   ],
-   "tags": [
-    "Backend",
-    "Python",
-    "AI/ML"
-   ],
-   "difficulty": "intermediate",
-   "score": 60.51,
-   "published_at": "2026-12-28T12:43:26+00:00"
-  },
-  {
-   "id": "hn:51086682",
-   "external_id": "hn:51086682",
-   "source": "hackernews",
-   "title": "Sinclair's Mysterious Japanese Laptop",
-   "url": "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop",
-   "discussion_url": "https://news.ycombinator.com/item?id=51086682",
-   "author": "rbanffy",
-   "source_meta": {
-    "points": 34,
-    "comments": 4
-   },
-   "tldr_bullets": [
-    "Sinclair's mysterious Japanese laptop",
-    "34 points and 4 comments on Hacker News",
-    "Digging into an obscure Sinclair machine made for Japan"
-   ],
-   "tldr_bullets_fa": [
-    "لپ‌تاپ مرموز ژاپنی Sinclair",
-    "۳۴ امتیاز و ۴ کامنت در Hacker News",
-    "کاوش در یک ماشین ناشناختهٔ Sinclair که برای ژاپن ساخته شده بود"
-   ],
-   "tags": [
-    "Hardware"
-   ],
-   "difficulty": "beginner",
-   "score": 45.74,
-   "published_at": "2026-12-28T12:41:24+00:00"
-  },
-  {
-   "id": "hn:51086663",
-   "external_id": "hn:51086663",
-   "source": "hackernews",
-   "title": "SomebodyGPT – Humans Replace AI",
-   "url": "https://somebodygpt.com/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51086663",
-   "author": "djbonka",
-   "source_meta": {
-    "points": 250,
-    "comments": 125
-   },
-   "tldr_bullets": [
-    "SomebodyGPT flips the script: humans replace AI",
-    "250 points and 125 comments on HN",
-    "A playful take on the AI-assistant model"
-   ],
-   "tldr_bullets_fa": [
-    "SomebodyGPT ماجرا را برعکس می‌کند: انسان‌ها جای AI را می‌گیرند",
-    "۲۵۰ امتیاز و ۱۲۵ کامنت در HN",
-    "نگاهی شوخ‌طبعانه به مدل دستیار AI"
-   ],
-   "tags": [
-    "AI/ML",
-    "Web"
-   ],
-   "difficulty": "beginner",
-   "score": 79.19,
-   "published_at": "2026-12-28T12:39:41+00:00"
-  },
-  {
-   "id": "hn:51086611",
-   "external_id": "hn:51086611",
-   "source": "hackernews",
-   "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
-   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-   "discussion_url": "https://news.ycombinator.com/item?id=51086611",
-   "author": "helsinkiandrew",
-   "source_meta": {
-    "points": 644,
-    "comments": 176
-   },
-   "tldr_bullets": [
-    "A viral claim: Anthropic is stealing researchers' work and banning accounts",
-    "644 points and 176 comments on HN",
-    "A heated debate on researcher access and trust"
-   ],
-   "tldr_bullets_fa": [
-    "ادعای پربازدید: Anthropic کار پژوهشگران را می‌دزدد و حساب‌هایشان را می‌بندد",
-    "۶۴۴ امتیاز و ۱۷۶ کامنت در HN",
-    "بحث داغی دربارهٔ دسترسی پژوهشگران و اعتماد"
-   ],
-   "tags": [
-    "AI/ML",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 91.03,
-   "published_at": "2026-12-28T12:36:17+00:00"
-  },
-  {
-   "id": "hn:51086379",
-   "external_id": "hn:51086379",
-   "source": "hackernews",
-   "title": "Counting large numbers of events in small floating point registers",
-   "url": "https://dotat.at/@/2026-12-02-approx-count.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51086379",
-   "author": "surprisetalk",
-   "source_meta": {
-    "points": 27,
-    "comments": 2
-   },
-   "tldr_bullets": [
-    "Counting large numbers of events in small floating-point registers",
-    "27 points on Hacker News — a clever numeric trick for approximate counting",
-    "Useful when memory is tiny but counts are huge, like in embedded or streaming systems"
-   ],
-   "tldr_bullets_fa": [
-    "شمارش تعداد زیاد رویداد در رجیسترهای ممیز شناور کوچک",
-    "۲۷ امتیاز در Hacker News — ترفند عددی هوشمندانه برای شمارش تقریبی",
-    "وقتی حافظه کم اما شمارش بزرگ است مفید است، مثل سیستم‌های نهفته یا استریمی"
-   ],
-   "tags": [
-    "Algorithms",
-    "Systems",
-    "Research"
-   ],
-   "difficulty": "advanced",
-   "score": 41.44,
-   "published_at": "2026-12-28T12:20:17+00:00"
-  },
-  {
-   "id": "hn:51085572",
-   "external_id": "hn:51085572",
-   "source": "hackernews",
-   "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-   "discussion_url": "https://news.ycombinator.com/item?id=51085572",
-   "author": "agos",
-   "source_meta": {
-    "points": 31,
-    "comments": 2
-   },
-   "tldr_bullets": [
-    "Scientists found missing nutrients bees need",
-    "Supplementing them boosted colonies up to 15x, per ScienceDaily",
-    "A notable result for pollinator health"
-   ],
-   "tldr_bullets_fa": [
-    "دانشمندان مواد مغذی گمشدهٔ مورد نیاز زنبورها را پیدا کردند",
-    "به گفتهٔ ScienceDaily افزودن آن‌ها کلونی‌ها را تا ۱۵ برابر تقویت کرد",
-    "نتیجه‌ای مهم برای سلامت گرده‌افشان‌ها"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience"
-   ],
-   "difficulty": "intermediate",
-   "score": 42.95,
-   "published_at": "2026-12-28T11:09:37+00:00"
-  },
-  {
-   "id": "hn:51085553",
-   "external_id": "hn:51085553",
-   "source": "hackernews",
-   "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
-   "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51085553",
-   "author": "hannob",
-   "source_meta": {
-    "points": 136,
-    "comments": 14
-   },
-   "tldr_bullets": [
-    "Insecure RSA keys found in China's passport-issuing certificates",
-    "136 points on HN",
-    "A certificate-security cautionary tale"
-   ],
-   "tldr_bullets_fa": [
-    "کلیدهای RSA ناامن در گواهی‌های صدور پاسپورت چین پیدا شد",
-    "۱۳۶ امتیاز در HN",
-    "هشداری دربارهٔ امنیت گواهی‌ها"
-   ],
-   "tags": [
-    "Security",
-    "Research"
-   ],
-   "difficulty": "advanced",
-   "score": 64.96,
-   "published_at": "2026-12-28T11:07:42+00:00"
-  },
-  {
-   "id": "hn:51085372",
-   "external_id": "hn:51085372",
-   "source": "hackernews",
-   "title": "I Give Up on Games",
-   "url": "https://ivysly.com/blog/i-give-up-on-games",
-   "discussion_url": "https://news.ycombinator.com/item?id=51085372",
-   "author": "Fraterkes",
-   "source_meta": {
-    "points": 150,
-    "comments": 120
-   },
-   "tldr_bullets": [
-    "A personal essay titled 'I Give Up on Games'",
-    "Hit Hacker News with 150 points and 120 comments",
-    "Sparking discussion about quitting games"
-   ],
-   "tldr_bullets_fa": [
-    "جستاری شخصی با عنوان «از بازی‌ها دست می‌کشم»",
-    "در Hacker News به ۱۵۰ امتیاز و ۱۲۰ کامنت رسید",
-    "بحثی دربارهٔ کنار گذاشتن بازی‌ها راه انداخته"
-   ],
-   "tags": [
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 73.32,
-   "published_at": "2026-12-28T10:49:57+00:00"
-  },
-  {
-   "id": "hn:51085152",
-   "external_id": "hn:51085152",
-   "source": "hackernews",
-   "title": "Exploring CPU Caches",
-   "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51085152",
-   "author": "dalvrosa",
-   "source_meta": {
-    "points": 40,
-    "comments": 7
-   },
-   "tldr_bullets": [
-    "Exploring CPU caches, a deep-dive post",
-    "40 points on HN",
-    "How cache levels shape performance"
-   ],
-   "tldr_bullets_fa": [
-    "کاوش در کش‌های CPU، پستی عمیق",
-    "۴۰ امتیاز در HN",
-    "سطوح کش چطور کارایی را شکل می‌دهند"
-   ],
-   "tags": [
-    "Hardware",
-    "Systems",
-    "Architecture"
-   ],
-   "difficulty": "advanced",
-   "score": 49.16,
-   "published_at": "2026-12-28T10:30:31+00:00"
-  },
-  {
-   "id": "hn:51085018",
-   "external_id": "hn:51085018",
-   "source": "hackernews",
-   "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
-   "url": "https://iamtechartist.com/medical-imaging/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51085018",
-   "author": "Diraan",
-   "source_meta": {
-    "points": 47,
-    "comments": 15
-   },
-   "tldr_bullets": [
-    "How X-ray, CT, ultrasound, PET and MRI medical imaging actually work",
-    "47 points and 15 comments on Hacker News",
-    "A visual explainer of the physics behind each scan type"
-   ],
-   "tldr_bullets_fa": [
-    "تصویربرداری پزشکی X-ray و CT و اولتراسوند و PET و MRI واقعاً چطور کار می‌کند",
-    "۴۷ امتیاز و ۱۵ کامنت در Hacker News",
-    "توضیح تصویری فیزیک پشت هر نوع اسکن"
-   ],
-   "tags": [
-    "Research",
-    "Hardware"
-   ],
-   "difficulty": "beginner",
-   "score": 53.35,
-   "published_at": "2026-12-28T10:18:12+00:00"
   }
  ]
 }
