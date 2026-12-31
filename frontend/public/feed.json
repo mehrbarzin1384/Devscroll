@@ -1,6 +1,132 @@
 {
- "generated_at": "2026-12-31T10:23:00+00:00",
+ "generated_at": "2026-12-31T12:25:00+00:00",
  "items": [
+  {
+   "author": "Mermel, Rapoport et al., Nature Biomedical Engineering (2025)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:minimally-invasive-1024-cortical-array-2025",
+   "id": "research:minimally-invasive-1024-cortical-array-2025",
+   "published_at": "2026-12-31T12:28:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Minimally invasive implantation of a scalable 1,024-channel cortical microelectrode array (2025)",
+   "tldr_bullets": [
+    "A 1,024-channel thin-film cortical microelectrode array delivered minimally invasively, avoiding craniotomy, in porcine models and cadavers",
+    "Same electrodes record and stimulate across large cortical areas; delivery to multiple regions is reversible without damaging the surface",
+    "Decoded somatosensory, visual and walking activity, with focal neuromodulation at sub-millimetre scales and a five-patient pilot"
+   ],
+   "tldr_bullets_fa": [
+    "آرایهٔ میکروالکترود قشری لایه‌نازک ۱٬۰۲۴ کاناله که کم‌تهاجمی و بدون کرانیوتومی در مدل خوکی و جسد تحویل داده شد",
+    "همان الکترودها در نواحی وسیع قشر ضبط و تحریک می‌کنند؛ تحویل به چند ناحیه بدون آسیب به سطح برگشت‌پذیر است",
+    "فعالیت حسی-پیکری، بینایی و راه‌رفتن رمزگشایی شد، با نورومدولاسیون کانونی در مقیاس زیرمیلی‌متر و پایلوت پنج‌بیماره"
+   ],
+   "url": "https://www.nature.com/articles/s41551-025-01501-w.pdf?error=cookies_not_supported&code=1c7f6f25-9689-46a0-a6c8-fac64b779e3f"
+  },
+  {
+   "author": "npj Biomedical Innovations (2026)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:5376-channel-neural-recording-platform-2026",
+   "id": "research:5376-channel-neural-recording-platform-2026",
+   "published_at": "2026-12-31T12:27:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "High-channel-count neural recording and stimulation platform with 5,376 simultaneous channels (2026)",
+   "tldr_bullets": [
+    "A scalable platform with a compact ASIC giving 5,376 simultaneous recording channels and an FPGA backend over 1.3 Gb/s raw",
+    "High-density flexible micro-ECoG arrays for brain mapping in rodents and humans, with scalable high-yield bonding",
+    "Validated with in vivo high-density micro-ECoG recordings in rats; whole system fits in 3 x 3.3 x 1.2 cm"
+   ],
+   "tldr_bullets_fa": [
+    "پلتفرم مقیاس‌پذیر با ASIC فشرده و ۵٬۳۷۶ کانال ضبط هم‌زمان و بک‌اند FPGA با بیش از ۱٫۳ گیگابیت بر ثانیه دادهٔ خام",
+    "آرایه‌های انعطاف‌پذیر میکرو-ECoG پرتراکم برای نقشه‌برداری مغز در جوندگان و انسان، با باندینگ مقیاس‌پذیر و پربازده",
+    "با ضبط‌های میکرو-ECoG پرتراکم درون‌تنی در موش صحرایی اعتبارسنجی شد؛ کل سیستم در ۳×۳٫۳×۱٫۲ سانتی‌متر جا می‌شود"
+   ],
+   "url": "https://link-hkg.springer.com/article/10.1038/s44385-026-00103-8"
+  },
+  {
+   "author": "Hajizada et al., arXiv (2026)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:loihi2-online-continual-learning-clp-snn-2026",
+   "id": "research:loihi2-online-continual-learning-clp-snn-2026",
+   "published_at": "2026-12-31T12:26:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "AI/ML"
+   ],
+   "title": "Online continual learning on Intel Loihi 2 via a co-designed spiking neural network (2026)",
+   "tldr_bullets": [
+    "CLP-SNN: a spiking network with self-normalizing local learning and a spike-driven state machine for autonomous on-chip learning on Loihi 2",
+    "Matches replay-based accuracy rehearsal-free on OpenLORIS few-shot experiments, without catastrophic forgetting",
+    "On Loihi 2 it runs 113x lower latency and 6,600x lower energy than the strongest edge-GPU baseline"
+   ],
+   "tldr_bullets_fa": [
+    "CLP-SNN: شبکهٔ اسپایکینگ با یادگیری محلی خودنرمال‌ساز و ماشین حالت اسپایک‌محور برای یادگیری خودکار روی تراشهٔ Loihi 2",
+    "بدون تمرین مجدد، دقت روش‌های مبتنی بر replay را در آزمایش‌های few-shot روی OpenLORIS می‌گیرد، بدون فراموشی فاجعه‌بار",
+    "روی Loihi 2 با ۱۱۳ برابر تأخیر کمتر و ۶٬۶۰۰ برابر انرژی کمتر از قوی‌ترین خط مبنای GPU لبه اجرا می‌شود"
+   ],
+   "url": "https://arxiv.org/abs/2511.01553v2"
+  },
+  {
+   "id": "hn:51131263",
+   "external_id": "hn:51131263",
+   "source": "hackernews",
+   "title": "I just stole $960 from the lemmy.1095. me spambots",
+   "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+   "discussion_url": "https://news.ycombinator.com/item?id=51131263",
+   "author": "jeena",
+   "source_meta": {
+    "points": 43,
+    "comments": 3
+   },
+   "tldr_bullets": [
+    "'I just stole $960 from the lemmy.1095.me spambots': turning the tables on fediverse spam",
+    "43 points: a small, satisfying story of spammer economics reversed",
+    "Spam infrastructure has wallets too, apparently"
+   ],
+   "tldr_bullets_fa": [
+    "«همین الان ۹۶۰ دلار از اسپم‌بات‌های lemmy.1095.me دزدیدم»: برگرداندن ورق علیه اسپم فدیورس",
+    "۴۳ امتیاز: داستان کوچک و رضایت‌بخش وارونه شدن اقتصاد اسپمرها",
+    "زیرساخت اسپم هم ظاهراً کیف پول دارد"
+   ],
+   "tags": [
+    "Security",
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 47.55,
+   "published_at": "2026-12-31T11:11:00+00:00"
+  },
   {
    "author": "Park, Kim & Lee, J. Mater. Chem. C (2021)",
    "difficulty": "advanced",
@@ -96,6 +222,64 @@
     "ضبط مزمن و قابل اعتماد تا دو هفته در خوک و دو ماه در نخستی‌های در حال رفتار، با رمزگشایی در وضوح فضا-زمانی بالا"
    ],
    "url": "https://authors.library.caltech.edu/records/9yv9c-y3685"
+  },
+  {
+   "id": "hn:51130763",
+   "external_id": "hn:51130763",
+   "source": "hackernews",
+   "title": "Tell HN: Happy New Year",
+   "url": "https://news.ycombinator.com/item?id=51130763",
+   "discussion_url": "https://news.ycombinator.com/item?id=51130763",
+   "author": "pranshuchittora",
+   "source_meta": {
+    "points": 155,
+    "comments": 58
+   },
+   "tldr_bullets": [
+    "Tell HN: Happy New Year, with a sympy nextprime(2017) joke in the post",
+    "155 points and 58 comments of Hacker News new-year greetings",
+    "The one thread where nobody argues about frameworks"
+   ],
+   "tldr_bullets_fa": [
+    "Tell HN: سال نو مبارک، با شوخی sympy nextprime(2017) در پست",
+    "۱۵۵ امتیاز و ۵۸ کامنت تبریک سال نو در Hacker News",
+    "تنها تردی که هیچ‌کس سر فریم‌ورک‌ها بحث نمی‌کند"
+   ],
+   "tags": [
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 71.19,
+   "published_at": "2026-12-31T10:11:24+00:00"
+  },
+  {
+   "id": "hn:51130541",
+   "external_id": "hn:51130541",
+   "source": "hackernews",
+   "title": "ARTEX attacks and how to stop them",
+   "url": "https://stopartex.com/ttps",
+   "discussion_url": "https://news.ycombinator.com/item?id=51130541",
+   "author": "charlieekelly",
+   "source_meta": {
+    "points": 39,
+    "comments": 28
+   },
+   "tldr_bullets": [
+    "ARTEX attacks and how to stop them: a TTPs breakdown at stopartex.com",
+    "39 points and 28 comments on attack techniques and defenses",
+    "Worth reading if you defend anything exposed to automated abuse"
+   ],
+   "tldr_bullets_fa": [
+    "حملات ARTEX و راه توقفشان: تجزیهٔ TTPها در stopartex.com",
+    "۳۹ امتیاز و ۲۸ کامنت دربارهٔ تکنیک‌های حمله و دفاع",
+    "اگر از چیزی در معرض سوءاستفادهٔ خودکار دفاع می‌کنی، خواندنش می‌ارزد"
+   ],
+   "tags": [
+    "Security"
+   ],
+   "difficulty": "advanced",
+   "score": 53.35,
+   "published_at": "2026-12-31T09:42:04+00:00"
   },
   {
    "id": "hn:51130327",
@@ -282,6 +466,66 @@
    "difficulty": "beginner",
    "score": 61.75,
    "published_at": "2026-12-31T08:00:01+00:00"
+  },
+  {
+   "id": "hn:51129845",
+   "external_id": "hn:51129845",
+   "source": "hackernews",
+   "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+   "url": "https://github.com/sunmodza/picgrep",
+   "discussion_url": "https://news.ycombinator.com/item?id=51129845",
+   "author": "sunmodza",
+   "source_meta": {
+    "points": 61,
+    "comments": 9
+   },
+   "tldr_bullets": [
+    "Picgrep: ripgrep for images, search with queries like cat{2} on sofa -dog",
+    "Combines OCR and CLIP embeddings for semantic image search from the CLI",
+    "Show HN with 61 points: grep finally learns to see"
+   ],
+   "tldr_bullets_fa": [
+    "Picgrep: ripgrep برای تصاویر، جستجو با کوئری‌هایی مثل cat{2} on sofa -dog",
+    "OCR و امبدینگ CLIP را برای جستجوی معنایی تصویر از CLI ترکیب می‌کند",
+    "Show HN با ۶۱ امتیاز: grep بالاخره دیدن یاد می‌گیرد"
+   ],
+   "tags": [
+    "CLI",
+    "AI/ML"
+   ],
+   "difficulty": "intermediate",
+   "score": 54.6,
+   "published_at": "2026-12-31T07:55:34+00:00"
+  },
+  {
+   "id": "hn:51129807",
+   "external_id": "hn:51129807",
+   "source": "hackernews",
+   "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+   "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51129807",
+   "author": "_ZeD_",
+   "source_meta": {
+    "points": 81,
+    "comments": 14
+   },
+   "tldr_bullets": [
+    "Chromium, the open-source browser Chrome is built from, is now packaged in F-Droid",
+    "81 points: a de-Googled browser route for Android users who avoid Play Store builds",
+    "F-Droid availability matters for reproducible, tracker-free installs"
+   ],
+   "tldr_bullets_fa": [
+    "Chromium، مرورگر متن‌بازی که Chrome از آن ساخته شده، حالا در F-Droid بسته‌بندی شده",
+    "۸۱ امتیاز: مسیر مرورگر بدون گوگل برای کاربران Android که از بیلدهای Play Store دوری می‌کنند",
+    "حضور در F-Droid برای نصب‌های قابل بازتولید و بدون ردیاب مهم است"
+   ],
+   "tags": [
+    "Open Source",
+    "Security"
+   ],
+   "difficulty": "beginner",
+   "score": 59.17,
+   "published_at": "2026-12-31T07:49:12+00:00"
   },
   {
    "id": "hn:51129748",
@@ -6242,6 +6486,36 @@
    "published_at": "2026-12-29T11:30:35+00:00"
   },
   {
+   "id": "hn:51102057",
+   "external_id": "hn:51102057",
+   "source": "hackernews",
+   "title": "Show HN: Night Photography Planner",
+   "url": "https://starposure.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51102057",
+   "author": "brianhama",
+   "source_meta": {
+    "points": 26,
+    "comments": 3
+   },
+   "tldr_bullets": [
+    "Show HN: Night Photography Planner at starposure.com for planning astro shoots",
+    "26 points: plan Milky Way and star exposures before you drive out",
+    "A niche tool done well beats a generic weather app for photographers"
+   ],
+   "tldr_bullets_fa": [
+    "Show HN: برنامه‌ریز عکاسی شب در starposure.com برای برنامه‌ریزی عکاسی نجومی",
+    "۲۶ امتیاز: نوردهی راه شیری و ستاره‌ها را قبل از راه افتادن برنامه‌ریزی کن",
+    "ابزار تخصصیِ خوب برای عکاس‌ها از اپ آب‌وهوای عمومی بهتر است"
+   ],
+   "tags": [
+    "Web",
+    "Open Source"
+   ],
+   "difficulty": "beginner",
+   "score": 42.03,
+   "published_at": "2026-12-29T11:21:28+00:00"
+  },
+  {
    "id": "hn:51102019",
    "external_id": "hn:51102019",
    "source": "hackernews",
@@ -9310,297 +9584,6 @@
    "difficulty": "advanced",
    "score": 96,
    "published_at": "2026-12-28T17:27:56.504534+00:00"
-  },
-  {
-   "id": "research:water-salt-synapse-2024",
-   "external_id": "research:water-salt-synapse-2024",
-   "source": "arxiv",
-   "title": "First experimental proof for brain-like computer with water and salt",
-   "url": "https://phys.org/news/2024-04-experimental-proof-brain-salt.amp",
-   "discussion_url": null,
-   "author": "Utrecht University / Sogang University",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "A 150×200 micrometer iontronic memristor uses water and salt, the same medium brains compute in",
-    "Ion concentration in a cone-shaped nanochannel changes conductivity like synaptic strengthening and weakening",
-    "Channel length tunes how long information is retained, a route to efficient iontronic neuromorphic computing"
-   ],
-   "tldr_bullets_fa": [
-    "یک ممریستور یونترونیک ۱۵۰×۲۰۰ میکرومتری با آب و نمک کار می‌کند؛ همان محیطی که مغز در آن محاسبه می‌کند",
-    "غلظت یون‌ها در یک نانوکانال مخروطی رسانایی را مثل تقویت و تضعیف سیناپس تغییر می‌دهد",
-    "طول کانال مدت نگهداری اطلاعات را تنظیم می‌کند؛ مسیری برای رایانش نورومورفیک یونترونیک کم‌مصرف"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "Hardware"
-   ],
-   "difficulty": "intermediate",
-   "score": 94,
-   "published_at": "2026-12-28T17:26:56.504534+00:00"
-  },
-  {
-   "id": "research:finalspark-neuroplatform-2024",
-   "external_id": "research:finalspark-neuroplatform-2024",
-   "source": "arxiv",
-   "title": "Open and remotely accessible Neuroplatform for research in wetware computing",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11097343/",
-   "discussion_url": null,
-   "author": "Jordan et al. / FinalSpark",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "FinalSpark lets researchers remotely run experiments on living human brain organoids via a Python API",
-    "Organoids lived over 100 days; over 1,000 were used in three years, producing more than 18 TB of data",
-    "Wetware computing asks whether living neurons can compute far more energy-efficiently than silicon"
-   ],
-   "tldr_bullets_fa": [
-    "FinalSpark به پژوهشگران اجازه می‌دهد از راه دور و با API پایتون روی ارگانوئیدهای زندهٔ مغز انسان آزمایش کنند",
-    "ارگانوئیدها بیش از ۱۰۰ روز زنده ماندند؛ در سه سال بیش از ۱۰۰۰ ارگانوئید و ۱۸ ترابایت داده به کار رفت",
-    "رایانش وت‌ور می‌پرسد آیا نورون‌های زنده می‌توانند بسیار کم‌مصرف‌تر از سیلیکون محاسبه کنند"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 95,
-   "published_at": "2026-12-28T17:25:56.504534+00:00"
-  },
-  {
-   "id": "research:dishbrain-pong-2022",
-   "external_id": "research:dishbrain-pong-2022",
-   "source": "arxiv",
-   "title": "Neurons in a dish learn to play Pong",
-   "url": "https://www.scientificamerican.com/article/neurons-in-a-dish-learn-to-play-pong/",
-   "discussion_url": null,
-   "author": "Cortical Labs / Neuron",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "About 800,000 human and mouse neurons on electrodes learned to control a Pong paddle",
-    "Electrical feedback taught the culture within minutes, with no learning in no-feedback controls",
-    "DishBrain is a proof of principle for biological processors, not a conscious brain"
-   ],
-   "tldr_bullets_fa": [
-    "حدود ۸۰۰ هزار نورون انسان و موش روی الکترودها یاد گرفتند راکت بازی Pong را کنترل کنند",
-    "بازخورد الکتریکی در چند دقیقه به کشت سلولی آموزش داد و در گروه بدون بازخورد یادگیری دیده نشد",
-    "DishBrain اثبات ایدهٔ پردازنده‌های زیستی است، نه یک مغز آگاه"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience"
-   ],
-   "difficulty": "intermediate",
-   "score": 93,
-   "published_at": "2026-12-28T17:24:56.504534+00:00"
-  },
-  {
-   "id": "hn:51090817",
-   "external_id": "hn:51090817",
-   "source": "hackernews",
-   "title": "Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba",
-   "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/dozens-of-newly-created-polymarket-accounts-won-bets-on-u-s-cuba-conflict-jODWC6IHOSoYhJbzvy3w",
-   "discussion_url": "https://news.ycombinator.com/item?id=51090817",
-   "author": "ck2",
-   "source_meta": {
-    "points": 60,
-    "comments": 18
-   },
-   "tldr_bullets": [
-    "Dozens of new Polymarket accounts won well-timed bets on a US attack on Cuba",
-    "The timing raises insider-trading questions about prediction markets",
-    "A reminder that prediction-market odds can leak non-public information"
-   ],
-   "tldr_bullets_fa": [
-    "ده‌ها حساب تازهٔ Polymarket روی حملهٔ آمریکا به کوبا شرط‌های به‌موقع بردند",
-    "زمان‌بندی‌شان پرسش معامله با اطلاعات نهانی در بازارهای پیش‌بینی را بالا می‌آورد",
-    "یادآوری اینکه شانس‌های بازار پیش‌بینی می‌توانند اطلاعات غیرعمومی را لو دهند"
-   ],
-   "tags": [
-    "Security",
-    "Research"
-   ],
-   "difficulty": "intermediate",
-   "score": 56.65,
-   "published_at": "2026-12-28T17:23:58+00:00"
-  },
-  {
-   "id": "research:intel-loihi-2-2021",
-   "external_id": "research:intel-loihi-2-2021",
-   "source": "arxiv",
-   "title": "Taking Neuromorphic Computing with Loihi 2 to the Next Level",
-   "url": "https://download.intel.com/newsroom/2021/new-technologies/neuromorphic-computing-loihi-2-brief.pdf",
-   "discussion_url": null,
-   "author": "Intel Labs",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "Intel Loihi 2 is a brain-inspired research chip built around spiking neural networks and on-chip learning",
-    "Loihi demos used far less than 1 watt where CPUs and GPUs needed tens to hundreds of watts",
-    "Applications included robot control, odor and gesture learning, drones, and optimization"
-   ],
-   "tldr_bullets_fa": [
-    "Loihi 2 اینتل یک تراشهٔ پژوهشی الهام‌گرفته از مغز است که بر شبکه‌های عصبی اسپایکی و یادگیری روی تراشه بنا شده",
-    "نمایش‌های Loihi با بسیار کمتر از ۱ وات کار کردند، جایی که CPU و GPU ده‌ها تا صدها وات می‌خواستند",
-    "کاربردها شامل کنترل ربات، یادگیری بو و حرکت، پهپاد و بهینه‌سازی بود"
-   ],
-   "tags": [
-    "Hardware",
-    "Research",
-    "Neuroscience"
-   ],
-   "difficulty": "advanced",
-   "score": 92,
-   "published_at": "2026-12-28T17:23:56.504534+00:00"
-  },
-  {
-   "id": "arxiv:2612.45182",
-   "external_id": "arxiv:2612.45182",
-   "source": "arxiv",
-   "title": "Classical shadows from untrusted devices",
-   "url": "https://arxiv.org/abs/2612.45182",
-   "discussion_url": "https://arxiv.org/abs/2612.45182",
-   "author": "Sudip Chakrabarty",
-   "source_meta": {
-    "arxiv_id": "2612.45182",
-    "categories": [
-     "quant-ph"
-    ],
-    "authors": [
-     "Sudip Chakrabarty"
-    ]
-   },
-   "tldr_bullets": [
-    "Classical shadows assume the measuring device is trusted",
-    "Without trust, a shadow is just a Bell experiment record classical devices can fake",
-    "The remedy must change the experiment itself, not just the analysis"
-   ],
-   "tldr_bullets_fa": [
-    "Classical shadowها فرض می‌کنند دستگاه اندازه‌گیری قابل اعتماد است",
-    "بدون اعتماد، shadow فقط رکورد یک آزمایش Bell است که دستگاه‌های کلاسیک می‌توانند جعلش کنند",
-    "راه‌حل باید خود آزمایش را تغییر دهد، نه فقط تحلیل را"
-   ],
-   "tags": [
-    "Research",
-    "Quantum"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-28T17:20:58Z"
-  },
-  {
-   "id": "arxiv:2612.45178",
-   "external_id": "arxiv:2612.45178",
-   "source": "arxiv",
-   "title": "Decoding high-rate quantum LDPC codes by Pauli-frame adjudication",
-   "url": "https://arxiv.org/abs/2612.45178",
-   "discussion_url": "https://arxiv.org/abs/2612.45178",
-   "author": "Yuguo Shao, Zimu Li, Zhengyi Han",
-   "source_meta": {
-    "arxiv_id": "2612.45178",
-    "categories": [
-     "quant-ph"
-    ],
-    "authors": [
-     "Yuguo Shao",
-     "Zimu Li",
-     "Zhengyi Han",
-     "Zi-Wen Liu"
-    ]
-   },
-   "tldr_bullets": [
-    "Fast, accurate decoding is the bottleneck for high-rate qLDPC memories",
-    "Pauli-frame adjudication refines candidate errors before comparing their costs",
-    "Combined with lightweight belief propagation, a single training-free decoder"
-   ],
-   "tldr_bullets_fa": [
-    "رمزگشایی سریع و دقیق گلوگاه حافظه‌های qLDPC نرخ‌بالاست",
-    "داوری Pauli-frame خطاهای کاندید را قبل از مقایسهٔ هزینه‌هایشان پالایش می‌کند",
-    "در ترکیب با belief propagation سبک، یک رمزگشای واحد بدون آموزش"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-28T17:18:02Z"
-  },
-  {
-   "id": "hn:51090522",
-   "external_id": "hn:51090522",
-   "source": "hackernews",
-   "title": "File descriptors with strings attached",
-   "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51090522",
-   "author": "chmaynard",
-   "source_meta": {
-    "points": 40,
-    "comments": 7
-   },
-   "tldr_bullets": [
-    "LWN looks at file descriptors with strings attached",
-    "A deep dive into a Linux kernel interface detail most devs never see",
-    "For systems programmers who live close to the syscall layer"
-   ],
-   "tldr_bullets_fa": [
-    "LWN به فایل‌دیسکریپتورهایی با رشته‌های چسبیده نگاه می‌کند",
-    "غواصی عمیق در جزئی از واسط کرنل لینوکس که بیشتر توسعه‌دهنده‌ها نمی‌بینند",
-    "برای برنامه‌نویس‌های سیستمی که نزدیک لایهٔ syscall زندگی می‌کنند"
-   ],
-   "tags": [
-    "Systems",
-    "Architecture"
-   ],
-   "difficulty": "advanced",
-   "score": 49.16,
-   "published_at": "2026-12-28T17:03:47+00:00"
-  },
-  {
-   "id": "hn:51090466",
-   "external_id": "hn:51090466",
-   "source": "hackernews",
-   "title": "Major Breach of Ansible's Official Registry",
-   "url": "https://lava.security/blog/ansible-galaxy-compromise",
-   "discussion_url": "https://news.ycombinator.com/item?id=51090466",
-   "author": "geerlingguy",
-   "source_meta": {
-    "points": 50,
-    "comments": 10
-   },
-   "tldr_bullets": [
-    "Major breach of Ansible's official Galaxy registry reported",
-    "Supply-chain compromise in a registry many automation setups trust",
-    "Pin versions and verify sources for Ansible roles and collections"
-   ],
-   "tldr_bullets_fa": [
-    "نفوذ بزرگ به رجیستری رسمی Galaxy در Ansible گزارش شده",
-    "آلودگی زنجیرهٔ تأمین در رجیستری‌ای که خیلی از ستاپ‌های اتوماسیون به آن اعتماد دارند",
-    "نسخه‌ها را pin کن و منبع roleها و collectionهای Ansible را بررسی کن"
-   ],
-   "tags": [
-    "Security",
-    "DevOps"
-   ],
-   "difficulty": "intermediate",
-   "score": 52.73,
-   "published_at": "2026-12-28T17:00:54+00:00"
   }
  ]
 }
