@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:24:00+00:00",
+ "generated_at": "2026-12-31T02:25:00+00:00",
  "items": [
   {
    "author": "Nalliboyina & Ramachandran, PLOS ONE (2025)",
@@ -125,6 +125,36 @@
    "difficulty": "advanced",
    "score": 72.37,
    "published_at": "2026-12-30T22:47:32+00:00"
+  },
+  {
+   "id": "hn:51125610",
+   "external_id": "hn:51125610",
+   "source": "hackernews",
+   "title": "Running Windows NT on a PlayStation 2",
+   "url": "https://rgsilva.com/blog/ps2-nt/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51125610",
+   "author": "zdw",
+   "source_meta": {
+    "points": 43,
+    "comments": 23
+   },
+   "tldr_bullets": [
+    "Running Windows NT on a PlayStation 2",
+    "43 points and 23 comments on Hacker News",
+    "A retro-computing port of Windows NT to Sony's console hardware"
+   ],
+   "tldr_bullets_fa": [
+    "اجرای Windows NT روی PlayStation 2",
+    "۴۳ امتیاز و ۲۳ کامنت در Hacker News",
+    "پورت رترو-محاسباتی Windows NT روی سخت‌افزار کنسول سونی"
+   ],
+   "tags": [
+    "Systems",
+    "Hardware"
+   ],
+   "difficulty": "intermediate",
+   "score": 53.77,
+   "published_at": "2026-12-30T22:37:27+00:00"
   },
   {
    "id": "hn:51125566",
@@ -647,6 +677,36 @@
    "published_at": "2026-12-30T19:03:14+00:00"
   },
   {
+   "id": "hn:51122603",
+   "external_id": "hn:51122603",
+   "source": "hackernews",
+   "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+   "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+   "discussion_url": "https://news.ycombinator.com/item?id=51122603",
+   "author": "coloneltcb",
+   "source_meta": {
+    "points": 42,
+    "comments": 10
+   },
+   "tldr_bullets": [
+    "Card skimmer hiding inside an icon as an invisible 1px image",
+    "42 points and 10 comments on Hacker News, via Scott Helme",
+    "A payment-card skimmer concealed in a one-pixel invisible image inside an icon"
+   ],
+   "tldr_bullets_fa": [
+    "اسکیمر کارت پنهان‌شده درون یک آیکن به‌صورت تصویر نامرئی یک‌پیکسلی",
+    "۴۲ امتیاز و ۱۰ کامنت در Hacker News، از راه Scott Helme",
+    "اسکیمر کارت پرداخت پنهان در تصویر نامرئی یک‌پیکسلی داخل یک آیکن"
+   ],
+   "tags": [
+    "Security",
+    "Web"
+   ],
+   "difficulty": "intermediate",
+   "score": 50.8,
+   "published_at": "2026-12-30T18:58:40+00:00"
+  },
+  {
    "author": "UNIST / Advanced Science (2026)",
    "difficulty": "advanced",
    "discussion_url": null,
@@ -771,6 +831,35 @@
    "difficulty": "beginner",
    "score": 78.81,
    "published_at": "2026-12-30T18:09:34+00:00"
+  },
+  {
+   "id": "hn:51121923",
+   "external_id": "hn:51121923",
+   "source": "hackernews",
+   "title": "Safety recall: Oru woodstove temperature monitors",
+   "url": "https://www.getoru.com/recall#refund",
+   "discussion_url": "https://news.ycombinator.com/item?id=51121923",
+   "author": "0xWTF",
+   "source_meta": {
+    "points": 47,
+    "comments": 20
+   },
+   "tldr_bullets": [
+    "Safety recall: Oru woodstove temperature monitors",
+    "47 points and 20 comments on Hacker News",
+    "Official recall and refund notice for the woodstove temperature monitors"
+   ],
+   "tldr_bullets_fa": [
+    "فراخوان ایمنی: مانیتورهای دمای اجاق چوبی Oru",
+    "۴۷ امتیاز و ۲۰ کامنت در Hacker News",
+    "اطلاعیهٔ رسمی فراخوان و بازپرداخت برای مانیتورهای دمای اجاق چوبی"
+   ],
+   "tags": [
+    "Hardware"
+   ],
+   "difficulty": "beginner",
+   "score": 54.29,
+   "published_at": "2026-12-30T18:06:46+00:00"
   },
   {
    "id": "hn:51121758",
@@ -960,6 +1049,35 @@
    "difficulty": "intermediate",
    "score": 83.4,
    "published_at": "2026-12-30T16:50:14+00:00"
+  },
+  {
+   "id": "hn:51120890",
+   "external_id": "hn:51120890",
+   "source": "hackernews",
+   "title": "Vegetables are now half as nutritious than 60 years ago",
+   "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51120890",
+   "author": "Tomte",
+   "source_meta": {
+    "points": 143,
+    "comments": 59
+   },
+   "tldr_bullets": [
+    "Vegetables are now half as nutritious as 60 years ago",
+    "143 points and 59 comments on Hacker News, via The Independent",
+    "Soil-quality decline is blamed for falling nutrient levels in crops like carrots"
+   ],
+   "tldr_bullets_fa": [
+    "سبزیجات حالا نصف ۶۰ سال پیش مغذی‌اند",
+    "۱۴۳ امتیاز و ۵۹ کامنت در Hacker News، از راه The Independent",
+    "افت کیفیت خاک مقصر کاهش مواد مغذی محصول‌هایی مثل هویج دانسته می‌شود"
+   ],
+   "tags": [
+    "Research"
+   ],
+   "difficulty": "beginner",
+   "score": 70.34,
+   "published_at": "2026-12-30T16:38:42+00:00"
   },
   {
    "id": "hn:51120884",
@@ -1614,6 +1732,35 @@
    "url": "https://spectrum.ieee.org/neuromorphic-computing-ibm-northpole"
   },
   {
+   "id": "hn:51116563",
+   "external_id": "hn:51116563",
+   "source": "hackernews",
+   "title": "Why I love Julia",
+   "url": "https://blog.ofdisorder.de/blogs/006.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51116563",
+   "author": "ndr",
+   "source_meta": {
+    "points": 54,
+    "comments": 18
+   },
+   "tldr_bullets": [
+    "Why I love Julia",
+    "54 points and 18 comments on Hacker News",
+    "A personal case for the Julia programming language"
+   ],
+   "tldr_bullets_fa": [
+    "چرا Julia را دوست دارم",
+    "۵۴ امتیاز و ۱۸ کامنت در Hacker News",
+    "دفاعی شخصی از زبان برنامه‌نویسی Julia"
+   ],
+   "tags": [
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 55.48,
+   "published_at": "2026-12-30T09:22:20+00:00"
+  },
+  {
    "author": "Brosler et al., UCSF / UC Berkeley, Nature Neuroscience (2026)",
    "difficulty": "intermediate",
    "discussion_url": null,
@@ -1737,6 +1884,35 @@
    "difficulty": "beginner",
    "score": 62.79,
    "published_at": "2026-12-30T07:44:12+00:00"
+  },
+  {
+   "id": "hn:51115721",
+   "external_id": "hn:51115721",
+   "source": "hackernews",
+   "title": "Show HN: Immortal Rex Chess",
+   "url": "https://trexgamestudio.com/games/immortal-rex-chess",
+   "discussion_url": "https://news.ycombinator.com/item?id=51115721",
+   "author": "hadiaminiv",
+   "source_meta": {
+    "points": 26,
+    "comments": 3
+   },
+   "tldr_bullets": [
+    "Show HN: Immortal Rex Chess",
+    "26 points and 3 comments on Hacker News",
+    "A chess game variant shown by its maker"
+   ],
+   "tldr_bullets_fa": [
+    "Show HN: شطرنج Immortal Rex",
+    "۲۶ امتیاز و ۳ کامنت در Hacker News",
+    "گونه‌ای از بازی شطرنج که سازنده‌اش نمایش داده است"
+   ],
+   "tags": [
+    "Algorithms"
+   ],
+   "difficulty": "beginner",
+   "score": 42.03,
+   "published_at": "2026-12-30T07:42:03+00:00"
   },
   {
    "id": "hn:51115249",
@@ -2050,6 +2226,128 @@
    "published_at": "2026-12-30T04:01:11+00:00"
   },
   {
+   "id": "arxiv:2612.47671",
+   "external_id": "arxiv:2612.47671",
+   "source": "arxiv",
+   "title": "Exotic Aharonov-Bohm caging, stable multicellularity and coexisting topological modes from hidden symmetries",
+   "url": "https://arxiv.org/abs/2612.47671",
+   "discussion_url": "https://arxiv.org/abs/2612.47671",
+   "author": "Juan Zurita, Marco D. Maceda, Gloria Platero",
+   "source_meta": {
+    "arxiv_id": "2612.47671",
+    "categories": [
+     "cond-mat.mes-hall",
+     "quant-ph"
+    ],
+    "authors": [
+     "Juan Zurita",
+     "Marco D. Maceda",
+     "Gloria Platero"
+    ]
+   },
+   "tldr_bullets": [
+    "Exotic Aharonov-Bohm caging and coexisting topological modes from hidden symmetries",
+    "arXiv 2612.47671, cond-mat/quant-ph; flat-band lattices in synthetic magnetic fields",
+    "Hidden symmetries force Wannier functions to span multiple unit cells, giving stable multicellularity"
+   ],
+   "tldr_bullets_fa": [
+    "قفس‌بندی عجیب آهارونوف-بوم و مُدهای توپولوژیک هم‌زیست از تقارن‌های پنهان",
+    "arXiv 2612.47671 در cond-mat و quant-ph؛ شبکه‌های تخت‌باند در میدان مغناطیسی مصنوعی",
+    "تقارن‌های پنهان توابع Wannier را وادار می‌کنند چند سلول واحد را بپوشانند و چندسلولی‌بودن پایدار می‌سازند"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-30T03:33:07Z"
+  },
+  {
+   "id": "arxiv:2612.47638",
+   "external_id": "arxiv:2612.47638",
+   "source": "arxiv",
+   "title": "Experimental observation of the operational quantum speed limit",
+   "url": "https://arxiv.org/abs/2612.47638",
+   "discussion_url": "https://arxiv.org/abs/2612.47638",
+   "author": "Ben Wang, Qianyi Wang, Huai-Ming Yu",
+   "source_meta": {
+    "arxiv_id": "2612.47638",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Ben Wang",
+     "Qianyi Wang",
+     "Huai-Ming Yu",
+     "Jun Wang",
+     "Liang Xu",
+     "Jing Liu"
+    ]
+   },
+   "tldr_bullets": [
+    "Experimental observation of the operational quantum speed limit",
+    "arXiv 2612.47638, quant-ph",
+    "Most quantum speed limits are lower bounds; this work tests whether the bound is actually attainable as a minimum time"
+   ],
+   "tldr_bullets_fa": [
+    "مشاهدهٔ تجربی حد سرعت کوانتومی عملیاتی",
+    "arXiv 2612.47638 در quant-ph",
+    "بیشتر حدهای سرعت کوانتومی کران پایین‌اند؛ این کار می‌سنجد آیا آن کران واقعاً به‌عنوان کمینهٔ زمان دست‌یافتنی است یا نه"
+   ],
+   "tags": [
+    "Research",
+    "Quantum"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-30T03:05:53Z"
+  },
+  {
+   "id": "arxiv:2612.47623",
+   "external_id": "arxiv:2612.47623",
+   "source": "arxiv",
+   "title": "A Cycle-Level Simulator for FTQC Architecture Exploration",
+   "url": "https://arxiv.org/abs/2612.47623",
+   "discussion_url": "https://arxiv.org/abs/2612.47623",
+   "author": "Takefumi Miyoshi, Toru Kawakubo, Toshi Sumida",
+   "source_meta": {
+    "arxiv_id": "2612.47623",
+    "categories": [
+     "quant-ph",
+     "cs.AR",
+     "cs.ET"
+    ],
+    "authors": [
+     "Takefumi Miyoshi",
+     "Toru Kawakubo",
+     "Toshi Sumida",
+     "Ryosuke Imai",
+     "Ryutaro Ohira",
+     "Yasuo Ozu"
+    ]
+   },
+   "tldr_bullets": [
+    "A cycle-level simulator for fault-tolerant quantum computing architecture exploration",
+    "arXiv 2612.47623, quant-ph/cs.AR/cs.ET",
+    "Models control, communication, error decoding and runtime as reusable components with configurable timing"
+   ],
+   "tldr_bullets_fa": [
+    "شبیه‌ساز سطح‌سیکل برای کاوش معماری محاسبات کوانتومی تحمل‌پذیر خطا",
+    "arXiv 2612.47623 در quant-ph و cs.AR و cs.ET",
+    "کنترل، ارتباط، رمزگشایی خطا و زمان‌اجرا را به‌صورت مؤلفه‌های بازاستفاده‌پذیر با زمان‌بندی قابل‌پیکربندی مدل می‌کند"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-30T02:57:34Z"
+  },
+  {
    "id": "hn:51113632",
    "external_id": "hn:51113632",
    "source": "hackernews",
@@ -2176,6 +2474,83 @@
    "url": "https://www.researching.cn/ArticlePdf/m00136/2025/4/4/100149.pdf"
   },
   {
+   "id": "arxiv:2612.47574",
+   "external_id": "arxiv:2612.47574",
+   "source": "arxiv",
+   "title": "Quantum Key Distribution with Time-Bin Entangled Photon Pairs from Quantum Dots",
+   "url": "https://arxiv.org/abs/2612.47574",
+   "discussion_url": "https://arxiv.org/abs/2612.47574",
+   "author": "Urmimala Dewan, Parvendra Kumar, Amarendra K. Sarma",
+   "source_meta": {
+    "arxiv_id": "2612.47574",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Urmimala Dewan",
+     "Parvendra Kumar",
+     "Amarendra K. Sarma"
+    ]
+   },
+   "tldr_bullets": [
+    "Quantum key distribution with time-bin entangled photon pairs from quantum dots",
+    "arXiv 2612.47574, quant-ph; theory with polaron treatment of phonon coupling",
+    "Analyzes how phonon-bath temperature degrades time-bin entanglement, then BBM92-style QKD"
+   ],
+   "tldr_bullets_fa": [
+    "توزیع کلید کوانتومی با جفت‌فوتون‌های درهم‌تنیدهٔ time-bin از نقاط کوانتومی",
+    "arXiv 2612.47574 در quant-ph؛ نظریه با رفتار پولارونی جفت‌شدگی فونون",
+    "بررسی می‌کند دمای حمام فونون درهم‌تنیدگی time-bin را چطور خراب می‌کند، و بعد QKD به سبک BBM92"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-30T01:52:46Z"
+  },
+  {
+   "id": "arxiv:2612.47572",
+   "external_id": "arxiv:2612.47572",
+   "source": "arxiv",
+   "title": "Exact realization of quantum natural gradient descent by directly measuring the quantum Fisher information matrix",
+   "url": "https://arxiv.org/abs/2612.47572",
+   "discussion_url": "https://arxiv.org/abs/2612.47572",
+   "author": "Qian Xie, Ben Wang, Qianyi Wang",
+   "source_meta": {
+    "arxiv_id": "2612.47572",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Qian Xie",
+     "Ben Wang",
+     "Qianyi Wang",
+     "Lijian Zhang"
+    ]
+   },
+   "tldr_bullets": [
+    "Exact quantum natural gradient descent by directly measuring the quantum Fisher information matrix",
+    "arXiv 2612.47572, quant-ph; for variational quantum algorithms on NISQ devices",
+    "Better parametrization and optimization can sharply speed up cost-function convergence"
+   ],
+   "tldr_bullets_fa": [
+    "گرادیان‌نزولی طبیعی کوانتومی دقیق با اندازه‌گیری مستقیم ماتریس اطلاعات فیشر کوانتومی",
+    "arXiv 2612.47572 در quant-ph؛ برای الگوریتم‌های کوانتومی وردشی روی دستگاه‌های NISQ",
+    "پارامتری‌سازی و بهینه‌سازی بهتر می‌تواند همگرایی تابع هزینه را به‌تندی سرعت دهد"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "AI/ML"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-30T01:52:43Z"
+  },
+  {
    "id": "hn:51112813",
    "external_id": "hn:51112813",
    "source": "hackernews",
@@ -2300,6 +2675,35 @@
     "سامانهٔ بینایی مصنوعی شبیه‌سازی‌شدهٔ شبکیه تا قشر بینایی، پردازش موازی چندوظیفه‌ای طبقه‌بندی رنگ و تشخیص رقم را در سطوح نویز مختلف انجام می‌دهد"
    ],
    "url": "https://www.nature.com/articles/s41467-026-76907-4"
+  },
+  {
+   "id": "hn:51112272",
+   "external_id": "hn:51112272",
+   "source": "hackernews",
+   "title": "Oooops they did it again [video]",
+   "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+   "discussion_url": "https://news.ycombinator.com/item?id=51112272",
+   "author": "ndmrs",
+   "source_meta": {
+    "points": 66,
+    "comments": 25
+   },
+   "tldr_bullets": [
+    "Oooops they did it again [video]",
+    "66 points and 25 comments on Hacker News, from 40C3 via media.ccc.de",
+    "A Chaos Communication Congress talk recording"
+   ],
+   "tldr_bullets_fa": [
+    "اوه، دوباره همان کار را کردند [ویدیو]",
+    "۶۶ امتیاز و ۲۵ کامنت در Hacker News، از 40C3 در media.ccc.de",
+    "ضبط یک سخنرانی کنگرهٔ Chaos Communication"
+   ],
+   "tags": [
+    "Security"
+   ],
+   "difficulty": "intermediate",
+   "score": 58.8,
+   "published_at": "2026-12-30T00:04:58+00:00"
   },
   {
    "id": "hn:51111927",
@@ -2823,6 +3227,47 @@
    "published_at": "2026-12-29T19:11:52+00:00"
   },
   {
+   "id": "arxiv:2612.47243",
+   "external_id": "arxiv:2612.47243",
+   "source": "arxiv",
+   "title": "Towards Sex and Gender Equity in Brain Foundation Models: Going Beyond Data Balance",
+   "url": "https://arxiv.org/abs/2612.47243",
+   "discussion_url": "https://arxiv.org/abs/2612.47243",
+   "author": "Karim Jerbi, Vanessa Hadid, Maroussia Lévesque",
+   "source_meta": {
+    "arxiv_id": "2612.47243",
+    "categories": [
+     "q-bio.NC"
+    ],
+    "authors": [
+     "Karim Jerbi",
+     "Vanessa Hadid",
+     "Maroussia Lévesque",
+     "Islem Rekik",
+     "Tegan Maharaj",
+     "Robert-Paul Juster"
+    ]
+   },
+   "tldr_bullets": [
+    "Towards sex and gender equity in brain foundation models, beyond data balance (arXiv 2612.47243, q-bio.NC)",
+    "Biases embedded in pretraining propagate into every downstream scientific and clinical use",
+    "Balancing pretraining cohorts addresses only part of the risk"
+   ],
+   "tldr_bullets_fa": [
+    "به‌سوی برابری جنسی و جنسیتی در مدل‌های بنیادین مغز، فراتر از توازن داده (arXiv 2612.47243)",
+    "سوگیری‌های جاسازی‌شده در پیش‌آموزش به همهٔ کاربردهای علمی و بالینی بعدی سرایت می‌کنند",
+    "متوازن‌کردن گروه‌های پیش‌آموزش فقط بخشی از خطر را حل می‌کند"
+   ],
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "AI/ML"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-29T19:03:35Z"
+  },
+  {
    "id": "hn:51108219",
    "external_id": "hn:51108219",
    "source": "hackernews",
@@ -2851,6 +3296,45 @@
    "difficulty": "intermediate",
    "score": 52.62,
    "published_at": "2026-12-29T19:02:16+00:00"
+  },
+  {
+   "id": "arxiv:2612.47238",
+   "external_id": "arxiv:2612.47238",
+   "source": "arxiv",
+   "title": "Precision-Aware Training of Binary-Weight Classifiers on Coupled-Oscillator Ising Chips",
+   "url": "https://arxiv.org/abs/2612.47238",
+   "discussion_url": "https://arxiv.org/abs/2612.47238",
+   "author": "Ruihong Yin, Chris H. Kim",
+   "source_meta": {
+    "arxiv_id": "2612.47238",
+    "categories": [
+     "cs.ET",
+     "cs.AR",
+     "cs.LG"
+    ],
+    "authors": [
+     "Ruihong Yin",
+     "Chris H. Kim"
+    ]
+   },
+   "tldr_bullets": [
+    "PrecIsing: precision-aware training of binary-weight classifiers on coupled-oscillator Ising chips",
+    "arXiv 2612.47238, cs.ET; TSMC 28 nm CMOS Ising chip paired with an FPGA",
+    "Trains 45-weight binary linear classifiers on-chip; coefficient precision is the main obstacle"
+   ],
+   "tldr_bullets_fa": [
+    "PrecIsing: آموزش دقت‌آگاه طبقه‌بندهای وزن‌باینری روی چیپ‌های Ising نوسانگرجفت‌شده",
+    "arXiv 2612.47238 در cs.ET؛ چیپ Ising با CMOS بیست‌وهشت نانومتری TSMC کنار FPGA",
+    "طبقه‌بندهای خطی باینری ۴۵وزنی را روی چیپ آموزش می‌دهد؛ دقت ضرایب مانع اصلی است"
+   ],
+   "tags": [
+    "Research",
+    "Hardware",
+    "AI/ML"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-29T19:01:21Z"
   },
   {
    "id": "arxiv:2612.47183",
@@ -9038,446 +9522,6 @@
    "difficulty": "advanced",
    "score": 62.0,
    "published_at": "2026-12-28T02:18:56Z"
-  },
-  {
-   "id": "hn:51080492",
-   "external_id": "hn:51080492",
-   "source": "hackernews",
-   "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-   "url": "https://arxiv.org/abs/2612.32252",
-   "discussion_url": "https://news.ycombinator.com/item?id=51080492",
-   "author": "kakedadaba",
-   "source_meta": {
-    "points": 112,
-    "comments": 47
-   },
-   "tldr_bullets": [
-    "RH Lean formalization used to leapfrog Qwen's math abilities",
-    "arXiv paper discussed on HN, 112 points",
-    "Formal proof tooling meets LLM math"
-   ],
-   "tldr_bullets_fa": [
-    "فرمال‌سازی RH در Lean برای جلو زدن از توان ریاضی Qwen",
-    "مقالهٔ arXiv مورد بحث در HN، ۱۱۲ امتیاز",
-    "ابزار اثبات رسمی در کنار ریاضی LLM"
-   ],
-   "tags": [
-    "AI/ML",
-    "Research",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 66.83,
-   "published_at": "2026-12-28T01:49:16+00:00"
-  },
-  {
-   "id": "hn:51080177",
-   "external_id": "hn:51080177",
-   "source": "hackernews",
-   "title": "Ask HN: What are you building in your Christmas holidays?",
-   "url": "https://news.ycombinator.com/item?id=51080177",
-   "discussion_url": "https://news.ycombinator.com/item?id=51080177",
-   "author": "cookiengineer",
-   "source_meta": {
-    "points": 121,
-    "comments": 318
-   },
-   "tldr_bullets": [
-    "Ask HN: what are you building in your Christmas holidays?",
-    "318 comments of side projects",
-    "From a Commander Keen FPS remake onwards"
-   ],
-   "tldr_bullets_fa": [
-    "Ask HN: تعطیلات کریسمس چه می‌سازید؟",
-    "۳۱۸ کامنت از پروژه‌های جانبی",
-    "از بازسازی FPS بازی Commander Keen به بعد"
-   ],
-   "tags": [
-    "Career",
-    "Open Source"
-   ],
-   "difficulty": "beginner",
-   "score": 74.28,
-   "published_at": "2026-12-28T01:14:56+00:00"
-  },
-  {
-   "id": "hn:51080118",
-   "external_id": "hn:51080118",
-   "source": "hackernews",
-   "title": "Why people don't use RSS readers",
-   "url": "https://dynomight.net/feed-readers/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51080118",
-   "author": "Curiositry",
-   "source_meta": {
-    "points": 163,
-    "comments": 72
-   },
-   "tldr_bullets": [
-    "Why people don't use RSS readers",
-    "163 points on HN",
-    "Friction, discovery and habit beat the open protocol"
-   ],
-   "tldr_bullets_fa": [
-    "چرا مردم از RSS reader استفاده نمی‌کنند",
-    "۱۶۳ امتیاز در HN",
-    "اصطکاک، کشف محتوا و عادت بر پروتکل باز غلبه می‌کند"
-   ],
-   "tags": [
-    "Web",
-    "Frontend"
-   ],
-   "difficulty": "beginner",
-   "score": 72.49,
-   "published_at": "2026-12-28T01:08:01+00:00"
-  },
-  {
-   "id": "hn:51080048",
-   "external_id": "hn:51080048",
-   "source": "hackernews",
-   "title": "M4 Max on Linux: up to 2.8× the battery life",
-   "url": "https://axxzywastaken.github.io/aurora-feed/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51080048",
-   "author": "cwaffles",
-   "source_meta": {
-    "points": 493,
-    "comments": 258
-   },
-   "tldr_bullets": [
-    "M4 Max on Linux reportedly gets up to 2.8x the battery life",
-    "493 points on HN",
-    "Apple silicon power efficiency under Linux impresses"
-   ],
-   "tldr_bullets_fa": [
-    "گفته می‌شود M4 Max روی لینوکس تا ۲٫۸ برابر عمر باتری می‌دهد",
-    "۴۹۳ امتیاز در HN",
-    "بهره‌وری انرژی Apple silicon زیر لینوکس چشمگیر است"
-   ],
-   "tags": [
-    "Hardware",
-    "Systems"
-   ],
-   "difficulty": "intermediate",
-   "score": 89.34,
-   "published_at": "2026-12-28T00:56:44+00:00"
-  },
-  {
-   "id": "arxiv:2612.44070",
-   "external_id": "arxiv:2612.44070",
-   "source": "arxiv",
-   "title": "Optimal covariance matrices in three-parameter pure-state quantum estimation",
-   "url": "https://arxiv.org/abs/2612.44070",
-   "discussion_url": "https://arxiv.org/abs/2612.44070",
-   "author": "Chang Niu, Jingyun Fan, Sixia Yu",
-   "source_meta": {
-    "arxiv_id": "2612.44070",
-    "categories": [
-     "quant-ph"
-    ],
-    "authors": [
-     "Chang Niu",
-     "Jingyun Fan",
-     "Sixia Yu"
-    ]
-   },
-   "tldr_bullets": [
-    "The Holevo Cramer-Rao bound sets minimum weighted mean-square error for pure-state estimation",
-    "This paper characterizes optimal covariance matrices for three-parameter pure-state models",
-    "It maps the boundary of the intrinsic covariance region and the trade-off between estimation errors"
-   ],
-   "tldr_bullets_fa": [
-    "کران Holevo Cramer-Rao حداقل خطای میانگین مربع وزن‌دار را برای تخمین حالت خالص تعیین می‌کند",
-    "این مقاله ماتریس‌های کوواریانس بهینه را برای مدل‌های حالت خالص سه‌پارامتری مشخص می‌کند",
-    "مرز ناحیهٔ کوواریانس ذاتی و موازنهٔ بین خطاهای تخمین را ترسیم می‌کند"
-   ],
-   "tags": [
-    "Research",
-    "Quantum"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-28T00:47:22Z"
-  },
-  {
-   "id": "hn:51079983",
-   "external_id": "hn:51079983",
-   "source": "hackernews",
-   "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-   "url": "https://status.ansible.community",
-   "discussion_url": "https://news.ycombinator.com/item?id=51079983",
-   "author": "geerlingguy",
-   "source_meta": {
-    "points": 152,
-    "comments": 60
-   },
-   "tldr_bullets": [
-    "Ansible Galaxy down over 24 hours with no ETA",
-    "152 points on HN",
-    "Automation teams feel the outage"
-   ],
-   "tldr_bullets_fa": [
-    "Ansible Galaxy بیش از ۲۴ ساعت down است و ETA ندارد",
-    "۱۵۲ امتیاز در HN",
-    "تیم‌های automation قطعی را حس می‌کنند"
-   ],
-   "tags": [
-    "DevOps",
-    "Systems"
-   ],
-   "difficulty": "intermediate",
-   "score": 71.08,
-   "published_at": "2026-12-28T00:46:43+00:00"
-  },
-  {
-   "id": "hn:51079885",
-   "external_id": "hn:51079885",
-   "source": "hackernews",
-   "title": "Unbricking a Fiio Echo Mini",
-   "url": "https://anarc.at/blog/2026-12-26-fiio-unbrick/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51079885",
-   "author": "lumpa",
-   "source_meta": {
-    "points": 26,
-    "comments": 8
-   },
-   "tldr_bullets": [
-    "A hands-on write-up on unbricking a Fiio Echo Mini music player",
-    "26 points on Hacker News; firmware recovery for a bricked portable audio device",
-    "Practical hardware-hacking notes for owners of the device"
-   ],
-   "tldr_bullets_fa": [
-    "شرح عملی زنده‌کردن پخش‌کنندهٔ موسیقی Fiio Echo Mini که بریک شده بود",
-    "۲۶ امتیاز در Hacker News؛ بازیابی فریمور یک دستگاه صوتی قابل‌حمل بریک‌شده",
-    "یادداشت‌های عملی هک سخت‌افزار برای صاحبان دستگاه"
-   ],
-   "tags": [
-    "Hardware"
-   ],
-   "difficulty": "intermediate",
-   "score": 44.85,
-   "published_at": "2026-12-28T00:32:13+00:00"
-  },
-  {
-   "id": "hn:51079811",
-   "external_id": "hn:51079811",
-   "source": "hackernews",
-   "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-   "url": "https://echo.ls/smb1-ace/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51079811",
-   "author": "maplet",
-   "source_meta": {
-    "points": 82,
-    "comments": 22
-   },
-   "tldr_bullets": [
-    "Running neural nets in Super Mario Bros. via arbitrary code execution",
-    "82 points on HN",
-    "ACE turns a retro game into an ML runtime"
-   ],
-   "tldr_bullets_fa": [
-    "اجرای شبکهٔ عصبی در Super Mario Bros. با arbitrary code execution",
-    "۸۲ امتیاز در HN",
-    "ACE بازی رترو را به runtime یادگیری ماشین تبدیل می‌کند"
-   ],
-   "tags": [
-    "AI/ML",
-    "Systems",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 60.79,
-   "published_at": "2026-12-28T00:21:13+00:00"
-  },
-  {
-   "id": "hn:51079804",
-   "external_id": "hn:51079804",
-   "source": "hackernews",
-   "title": "AI in 2050: Three obsessions and a utopia",
-   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51079804",
-   "author": "andsoitis",
-   "source_meta": {
-    "points": 129,
-    "comments": 77
-   },
-   "tldr_bullets": [
-    "AI in 2050: three obsessions and a utopia (Royal Society)",
-    "129 points on HN",
-    "A long-horizon look at where AI could go"
-   ],
-   "tldr_bullets_fa": [
-    "AI در ۲۰۵۰: سه وسواس و یک آرمان‌شهر (Royal Society)",
-    "۱۲۹ امتیاز در HN",
-    "نگاهی بلندمدت به مسیر احتمالی AI"
-   ],
-   "tags": [
-    "AI/ML",
-    "Research"
-   ],
-   "difficulty": "intermediate",
-   "score": 70.1,
-   "published_at": "2026-12-28T00:19:36+00:00"
-  },
-  {
-   "id": "hn:51079241",
-   "external_id": "hn:51079241",
-   "source": "hackernews",
-   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-   "discussion_url": "https://news.ycombinator.com/item?id=51079241",
-   "author": "rot33",
-   "source_meta": {
-    "points": 371,
-    "comments": 297
-   },
-   "tldr_bullets": [
-    "An Anthropic engineer said Claude should be allowed to kill in some circumstances",
-    "371 points, 297 comments",
-    "Another flashpoint in the AI alignment debate"
-   ],
-   "tldr_bullets_fa": [
-    "مهندس Anthropic گفت Claude باید در بعضی شرایط اجازهٔ کشتن داشته باشد",
-    "۳۷۱ امتیاز و ۲۹۷ کامنت",
-    "نقطهٔ بحث دیگری در مناظرهٔ alignment"
-   ],
-   "tags": [
-    "AI/ML",
-    "Research"
-   ],
-   "difficulty": "intermediate",
-   "score": 86.63,
-   "published_at": "2026-12-27T23:05:55+00:00"
-  },
-  {
-   "id": "hn:51079151",
-   "external_id": "hn:51079151",
-   "source": "hackernews",
-   "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
-   "url": "https://github.com/kklemon/gpucc",
-   "discussion_url": "https://news.ycombinator.com/item?id=51079151",
-   "author": "kklemon",
-   "source_meta": {
-    "points": 51,
-    "comments": 21
-   },
-   "tldr_bullets": [
-    "Show HN: gpucc, an experimental fully GPU-based C compiler",
-    "51 points and 21 comments on Hacker News",
-    "Compiling C on the GPU instead of the CPU"
-   ],
-   "tldr_bullets_fa": [
-    "Show HN: gpucc، کامپایلر آزمایشی C کاملاً مبتنی بر GPU",
-    "۵۱ امتیاز و ۲۱ کامنت در Hacker News",
-    "کامپایل‌کردن C روی GPU به‌جای CPU"
-   ],
-   "tags": [
-    "Systems",
-    "Hardware",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 55.36,
-   "published_at": "2026-12-27T22:56:12+00:00"
-  },
-  {
-   "id": "hn:51078317",
-   "external_id": "hn:51078317",
-   "source": "hackernews",
-   "title": "DOS64SMP – x86-64 DOS Extender",
-   "url": "https://github.com/TheWhiteAmbit/dos64smp",
-   "discussion_url": "https://news.ycombinator.com/item?id=51078317",
-   "author": "userbinator",
-   "source_meta": {
-    "points": 34,
-    "comments": 1
-   },
-   "tldr_bullets": [
-    "DOS64SMP is an x86-64 DOS extender on GitHub",
-    "34 points on Hacker News, a retro-systems curiosity",
-    "Interesting if you like DOS, extenders, or low-level x86 work"
-   ],
-   "tldr_bullets_fa": [
-    "DOS64SMP یک DOS extender برای x86-64 روی GitHub است",
-    "۳۴ امتیاز در Hacker News گرفته و یک کنجکاوی سیستم‌های رترو است",
-    "اگر DOS یا extenderها یا کار سطح‌پایین x86 دوست دارید جالب است"
-   ],
-   "tags": [
-    "Systems",
-    "CLI",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 42.55,
-   "published_at": "2026-12-27T21:19:58+00:00"
-  },
-  {
-   "id": "arxiv:2612.43956",
-   "external_id": "arxiv:2612.43956",
-   "source": "arxiv",
-   "title": "Quantum versus Classical Solvers for Real Sparse Linear Systems: A Benchmark with Measured Classical Costs",
-   "url": "https://arxiv.org/abs/2612.43956",
-   "discussion_url": "https://arxiv.org/abs/2612.43956",
-   "author": "Md Symum Hossain, Md Forhad Rabbi, Kyunghwan Choi",
-   "source_meta": {
-    "arxiv_id": "2612.43956",
-    "categories": [
-     "quant-ph",
-     "cs.ET",
-     "math.NA"
-    ],
-    "authors": [
-     "Md Symum Hossain",
-     "Md Forhad Rabbi",
-     "Kyunghwan Choi"
-    ]
-   },
-   "tldr_bullets": [
-    "HHL promises exponential speedup for sparse linear systems, but practice needs cheap loading, small condition number and a classical win",
-    "The authors benchmark quantum vs classical solvers starting from all 498 Matrix Market matrices, keeping 294 systems",
-    "They measure the cheapest of up to 13 classical solvers per system for an honest comparison"
-   ],
-   "tldr_bullets_fa": [
-    "HHL برای سیستم‌های خطی تنک سرعت نمایی وعده می‌دهد، اما در عمل بارگذاری ارزان، عدد شرطی کوچک و برتری بر روش کلاسیک لازم است",
-    "نویسندگان حل‌کننده‌های کوانتومی و کلاسیک را از هر ۴۹۸ ماتریس Matrix Market شروع و ۲۹۴ سیستم را نگه می‌دارند",
-    "برای مقایسهٔ صادقانه ارزان‌ترینِ تا ۱۳ حل‌کنندهٔ کلاسیک را برای هر سیستم می‌سنجند"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-27T20:44:14Z"
-  },
-  {
-   "id": "hn:51077779",
-   "external_id": "hn:51077779",
-   "source": "hackernews",
-   "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-   "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51077779",
-   "author": "bookofjoe",
-   "source_meta": {
-    "points": 80,
-    "comments": 45
-   },
-   "tldr_bullets": [
-    "A rare portrait of the NYT newsroom the night the Titanic sank",
-    "Interactive piece on 1912 coverage, 80 points on Hacker News",
-    "How the paper reported the disaster as news trickled in that night"
-   ],
-   "tldr_bullets_fa": [
-    "تصویری نادر از تحریریهٔ نیویورک‌تایمز در شب غرق‌شدن تایتانیک",
-    "اثر تعاملی دربارهٔ پوشش خبری ۱۹۱۲، با ۸۰ امتیاز در Hacker News",
-    "روزنامه چطور فاجعه را همان شب، با رسیدن تدریجی خبرها، گزارش کرد"
-   ],
-   "tags": [
-    "Career",
-    "Web"
-   ],
-   "difficulty": "beginner",
-   "score": 62.92,
-   "published_at": "2026-12-27T20:21:44+00:00"
   }
  ]
 }
