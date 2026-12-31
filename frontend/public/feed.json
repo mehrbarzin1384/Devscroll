@@ -1,6 +1,160 @@
 {
- "generated_at": "2026-12-31T20:24:37.608069+00:00",
+ "generated_at": "2026-12-31T22:24:05.017880+00:00",
  "items": [
+  {
+   "author": "Wairagkar et al., Nature (2025)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:instantaneous-voice-synthesis-neuroprosthesis-2025",
+   "id": "research:instantaneous-voice-synthesis-neuroprosthesis-2025",
+   "published_at": "2026-12-31T22:35:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "An instantaneous voice-synthesis neuroprosthesis: brain-to-voice BCI (2025)",
+   "tldr_bullets": [
+    "A brain-to-voice neuroprosthesis synthesizes speech instantly from 256 microelectrodes in the ventral precentral gyrus of a man with ALS",
+    "It decodes not just words but intonation and pitch, so he could emphasize words, ask questions and sing short melodies",
+    "Naive listeners understood 56% of synthesized words, versus 4% without the BCI"
+   ],
+   "tldr_bullets_fa": [
+    "پروتز عصبی مغزبه‌صدا گفتار را لحظه‌ای از ۲۵۶ میکروالکترود در شکنج پیش‌مرکزی شکمی مردی مبتلا به ALS سنتز می‌کند",
+    "فقط کلمه‌ها را نه، لحن و زیر‌وبمی صدا را هم رمزگشایی می‌کند؛ پس می‌توانست تأکید کند، سؤال بپرسد و ملودی کوتاه بخواند",
+    "شنوندگان ناآشنا ۵۶٪ کلمه‌های سنتزشده را فهمیدند، در برابر ۴٪ بدون BCI"
+   ],
+   "url": "https://ideas.Repec.org/a/nat/nature/v644y2025i8075d10.1038_s41586-025-09127-3.html"
+  },
+  {
+   "author": "Lenz et al., arXiv (2019)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:vertical-electrolyte-gated-organic-transistors-2019",
+   "id": "research:vertical-electrolyte-gated-organic-transistors-2019",
+   "published_at": "2026-12-31T22:34:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Vertical, electrolyte-gated organic transistors as low-power artificial synapses (2019)",
+   "tldr_bullets": [
+    "A vertical transistor design with only 40 nm channel length makes organic polymers perform in sub-100 nm devices",
+    "Electrolyte gating gives on-state current density above 3 MA/cm² and on/off ratios up to 10^8 at low voltage",
+    "The same structures work as memristive artificial synapses with sub-100 fJ energy per event"
+   ],
+   "tldr_bullets_fa": [
+    "طراحی ترانزیستور عمودی با طول کانال فقط ۴۰ نانومتر، پلیمرهای آلی را در قطعات زیر ۱۰۰ نانومتر کارآمد می‌کند",
+    "گیت الکترولیتی چگالی جریان روشن بالای ۳ MA/cm² و نسبت روشن/خاموش تا ۱۰^۸ در ولتاژ کم می‌دهد",
+    "همین ساختارها به‌عنوان سیناپس مصنوعی ممریستیو با انرژی زیر ۱۰۰ فمتوژول برای هر رویداد کار می‌کنند"
+   ],
+   "url": "https://arxiv.org/pdf/1902.01854"
+  },
+  {
+   "author": "Congia et al., Nature Communications (2026)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:fully-integrated-quantum-frequency-processor-2026",
+   "id": "research:fully-integrated-quantum-frequency-processor-2026",
+   "published_at": "2026-12-31T22:33:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "quantum hardware research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Quantum",
+    "Hardware"
+   ],
+   "title": "Fully integrated quantum frequency processor on a silicon chip (2026)",
+   "tldr_bullets": [
+    "One 4x7 mm silicon photonic chip integrates a biphoton frequency-comb source, pump filter, fast phase modulators and a four-channel pulse shaper",
+    "Frequency-bin encoding offers high dimensionality and telecom compatibility for photonic quantum processing",
+    "Tunable frequency beamsplitters exceeded 94% success probability and 99.9% fidelity; a Bell state was tomographed at 95.7% fidelity"
+   ],
+   "tldr_bullets_fa": [
+    "یک تراشهٔ فوتونیکی سیلیکونی ۴×۷ میلی‌متری منبع شانهٔ فرکانسی دوفوتونی، فیلتر پمپ، مدولاتورهای فاز سریع و شکل‌دهندهٔ پالس چهارکاناله را یکجا دارد",
+    "کدگذاری frequency-bin بُعد بالا و سازگاری با مخابرات نوری برای پردازش کوانتومی فوتونیکی می‌دهد",
+    "تقسیم‌گرهای فرکانسی تنظیم‌پذیر به موفقیت بالای ۹۴٪ و وفاداری بالای ۹۹٫۹٪ رسیدند؛ حالت بل با وفاداری ۹۵٫۷٪ توموگرافی شد"
+   ],
+   "url": "https://econpapers.repec.org/article/natnatcom/v_3a17_3ay_3a2026_3ai_3a1_3ad_3a10.1038_5fs41467-026-77287-5.htm"
+  },
+  {
+   "id": "hn:51138850",
+   "external_id": "hn:51138850",
+   "source": "hackernews",
+   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+   "url": "https://twitter.com/thdxr/status/2138493207973376212",
+   "discussion_url": "https://news.ycombinator.com/item?id=51138850",
+   "author": "babelfish",
+   "source_meta": {
+    "points": 110,
+    "comments": 47
+   },
+   "tldr_bullets": [
+    "Viral post claiming Opus 5.6 refuses jokes about Anthropic or Dario",
+    "110 points and 47 comments on Hacker News",
+    "A snapshot of how model behavior quirks spread and get debated"
+   ],
+   "tldr_bullets_fa": [
+    "پست وایرال با ادعای اینکه Opus 5.6 از شوخی دربارهٔ Anthropic یا Dario خودداری می‌کند",
+    "۱۱۰ امتیاز و ۴۷ کامنت در Hacker News",
+    "نمونه‌ای از پخش‌شدن و بحث‌شدن رفتارهای عجیب مدل‌ها"
+   ],
+   "tags": [
+    "AI/ML"
+   ],
+   "difficulty": "beginner",
+   "score": 66.63,
+   "published_at": "2026-12-31T21:12:35+00:00"
+  },
+  {
+   "id": "hn:51138528",
+   "external_id": "hn:51138528",
+   "source": "hackernews",
+   "title": "Grok 5",
+   "url": "https://spacexsi.com/news/grok-5",
+   "discussion_url": "https://news.ycombinator.com/item?id=51138528",
+   "author": "jdoliner",
+   "source_meta": {
+    "points": 363,
+    "comments": 276
+   },
+   "tldr_bullets": [
+    "Grok 5 announcement page, trending on Hacker News with 363 points",
+    "276 comments: the community is debating what the new model actually delivers",
+    "Worth reading the discussion alongside the announcement"
+   ],
+   "tldr_bullets_fa": [
+    "صفحهٔ معرفی Grok 5، داغ در Hacker News با ۳۶۳ امتیاز",
+    "۲۷۶ کامنت: جامعه بحث می‌کند مدل جدید واقعاً چه تحویل می‌دهد",
+    "خواندن بحث کنار خود معرفی ارزش دارد"
+   ],
+   "tags": [
+    "AI/ML"
+   ],
+   "difficulty": "beginner",
+   "score": 86.13,
+   "published_at": "2026-12-31T20:43:39+00:00"
+  },
   {
    "author": "Nature Communications (2026)",
    "difficulty": "advanced",
@@ -98,6 +252,36 @@
    "url": "https://doi.org/10.1038/s41586-023-06791-1"
   },
   {
+   "id": "hn:51138194",
+   "external_id": "hn:51138194",
+   "source": "hackernews",
+   "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+   "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+   "discussion_url": "https://news.ycombinator.com/item?id=51138194",
+   "author": "Jimmc414",
+   "source_meta": {
+    "points": 34,
+    "comments": 5
+   },
+   "tldr_bullets": [
+    "US Chemical Safety Board report on explosions, fires and toxic ethylene oxide release at Dow Louisiana (2023)",
+    "Official investigation PDF, resurfaced on Hacker News",
+    "A serious industrial-safety case study"
+   ],
+   "tldr_bullets_fa": [
+    "گزارش هیئت ایمنی شیمیایی آمریکا دربارهٔ انفجار، آتش و نشت سمی اتیلن‌اکساید در Dow لوئیزیانا (۲۰۲۳)",
+    "PDF رسمی تحقیق که دوباره در Hacker News مطرح شده",
+    "مطالعهٔ موردی جدی ایمنی صنعتی"
+   ],
+   "tags": [
+    "Research",
+    "Security"
+   ],
+   "difficulty": "intermediate",
+   "score": 46.37,
+   "published_at": "2026-12-31T20:11:10+00:00"
+  },
+  {
    "id": "hn:51137617",
    "external_id": "hn:51137617",
    "source": "hackernews",
@@ -126,6 +310,64 @@
    "difficulty": "beginner",
    "score": 45.42,
    "published_at": "2026-12-31T19:27:22+00:00"
+  },
+  {
+   "id": "hn:51137603",
+   "external_id": "hn:51137603",
+   "source": "hackernews",
+   "title": "Humans will walk on the Moon again before HS2 is finished",
+   "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+   "discussion_url": "https://news.ycombinator.com/item?id=51137603",
+   "author": "speckx",
+   "source_meta": {
+    "points": 56,
+    "comments": 48
+   },
+   "tldr_bullets": [
+    "Humans will walk on the Moon again before HS2 is finished: a wry infrastructure post",
+    "56 points and 48 comments comparing spaceflight timelines with a rail project",
+    "A fun read on megaproject delays"
+   ],
+   "tldr_bullets_fa": [
+    "انسان‌ها دوباره روی ماه راه می‌روند قبل از تمام‌شدن HS2: نوشته‌ای طنز دربارهٔ زیرساخت",
+    "۵۶ امتیاز و ۴۸ کامنت با مقایسهٔ زمان‌بندی فضایی و پروژهٔ ریلی",
+    "خواندنی سرگرم‌کننده دربارهٔ تأخیر ابرپروژه‌ها"
+   ],
+   "tags": [
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 59.17,
+   "published_at": "2026-12-31T19:26:24+00:00"
+  },
+  {
+   "id": "hn:51137522",
+   "external_id": "hn:51137522",
+   "source": "hackernews",
+   "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+   "url": "https://orlp.net/blog/anchorsort/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51137522",
+   "author": "frabjoused",
+   "source_meta": {
+    "points": 65,
+    "comments": 11
+   },
+   "tldr_bullets": [
+    "Anchorsort: a simple stable in-place O(n log n) sorting algorithm",
+    "Stability plus in-place plus n log n is a rare combination",
+    "65 points; a neat algorithms read with implementation details"
+   ],
+   "tldr_bullets_fa": [
+    "Anchorsort: الگوریتم مرتب‌سازی ساده، پایدار و درجا با پیچیدگی O(n log n)",
+    "ترکیب پایداری و درجا بودن و n log n نادر است",
+    "۶۵ امتیاز؛ خواندنی الگوریتمی تمیز با جزئیات پیاده‌سازی"
+   ],
+   "tags": [
+    "Algorithms"
+   ],
+   "difficulty": "advanced",
+   "score": 55.94,
+   "published_at": "2026-12-31T19:20:25+00:00"
   },
   {
    "id": "hn:51137223",
@@ -9282,253 +9524,6 @@
    "difficulty": "beginner",
    "score": 61.07,
    "published_at": "2026-12-29T01:13:50+00:00"
-  },
-  {
-   "id": "hn:51097384",
-   "external_id": "hn:51097384",
-   "source": "hackernews",
-   "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
-   "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
-   "discussion_url": "https://news.ycombinator.com/item?id=51097384",
-   "author": "Fnoord",
-   "source_meta": {
-    "points": 46,
-    "comments": 29
-   },
-   "tldr_bullets": [
-    "A CCC talk video: the future of electronics is European, via a sovereign factory in Hamburg",
-    "46 points and 29 comments on Hacker News",
-    "A hardware-sovereignty angle on European electronics manufacturing"
-   ],
-   "tldr_bullets_fa": [
-    "ویدیوی سخنرانی CCC: آیندهٔ الکترونیک اروپایی است، با یک کارخانهٔ مستقل در هامبورگ",
-    "۴۶ امتیاز و ۲۹ کامنت در Hacker News گرفته است",
-    "نگاهی از زاویهٔ استقلال سخت‌افزاری به تولید الکترونیک اروپا"
-   ],
-   "tags": [
-    "Hardware",
-    "Systems"
-   ],
-   "difficulty": "beginner",
-   "score": 55.29,
-   "published_at": "2026-12-29T01:12:08+00:00"
-  },
-  {
-   "id": "hn:51097345",
-   "external_id": "hn:51097345",
-   "source": "hackernews",
-   "title": "Springer Nature websites offline for days after cyberattack",
-   "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
-   "discussion_url": "https://news.ycombinator.com/item?id=51097345",
-   "author": "1659447091",
-   "source_meta": {
-    "points": 36,
-    "comments": 15
-   },
-   "tldr_bullets": [
-    "Springer Nature websites were offline for days after a cyberattack, Science reports",
-    "The outage hit a major scientific publisher's sites",
-    "A reminder of how exposed research infrastructure is to attacks"
-   ],
-   "tldr_bullets_fa": [
-    "به گزارش Science، وب‌سایت‌های Springer Nature پس از یک حملهٔ سایبری چند روز آفلاین بودند",
-    "این قطعی سایت‌های یک ناشر بزرگ علمی را درگیر کرد",
-    "یادآوری می‌کند زیرساخت پژوهش چقدر در برابر حمله آسیب‌پذیر است"
-   ],
-   "tags": [
-    "Security",
-    "Research"
-   ],
-   "difficulty": "beginner",
-   "score": 50.41,
-   "published_at": "2026-12-29T01:05:50+00:00"
-  },
-  {
-   "id": "research:cmos-memristor-hybrid-synapse-2025",
-   "external_id": "research:cmos-memristor-hybrid-synapse-2025",
-   "source": "arxiv",
-   "title": "A CMOS-memristor hybrid synapse for noise-tolerant spiking networks (2025)",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11920157/",
-   "discussion_url": null,
-   "author": "Frontiers in Neuroscience",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "A 1T1R synapse pairs a transistor with a memristor, and whether the memristor sits at source or drain changes its behavior",
-    "Using SPICE models from fabricated devices, the team built an SNN inference accelerator and tested it on reduced MNIST",
-    "DPI and LIF neurons replace ADC/DAC blocks, and the DPI low-pass effect makes the chip tolerant to noise"
-   ],
-   "tldr_bullets_fa": [
-    "سیناپس 1T1R یک ترانزیستور را با ممریستور جفت می‌کند و قرارگیری ممریستور در سورس یا درین رفتارش را عوض می‌کند",
-    "تیم با مدل‌های SPICE از قطعات ساخته‌شده، یک شتاب‌دهندهٔ استنتاج SNN ساخت و روی MNIST کوچک آزمود",
-    "نورون‌های DPI و LIF جای بلوک‌های ADC/DAC را می‌گیرند و اثر فیلتر پایین‌گذر DPI تراشه را در برابر نویز مقاوم می‌کند"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "difficulty": "advanced",
-   "score": 97,
-   "published_at": "2026-12-29T00:28:20.340137+00:00"
-  },
-  {
-   "id": "research:aln-memristor-electronic-synapse-2020",
-   "external_id": "research:aln-memristor-electronic-synapse-2020",
-   "source": "arxiv",
-   "title": "An aluminum-nitride memristor as an electronic brain synapse (2020)",
-   "url": "https://iopscience.iop.org/article/10.1088/1361-6463/ab7517/meta",
-   "discussion_url": null,
-   "author": "Journal of Physics D",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "Brain-inspired computing promises to beat the von Neumann bottleneck, and the synaptic device is its key component",
-    "An aluminum nitride (AlN) memristor acts as the synaptic weight element in a functional neural network",
-    "MNIST handwritten-digit simulations reached 95% online learning accuracy"
-   ],
-   "tldr_bullets_fa": [
-    "محاسبات الهام‌گرفته از مغز وعده می‌دهد گلوگاه فون‌نویمان را بشکند و قطعهٔ سیناپسی جزء کلیدی آن است",
-    "ممریستور نیترید آلومینیوم (AlN) نقش وزن سیناپسی را در یک شبکهٔ عصبی کارکردی بازی می‌کند",
-    "شبیه‌سازی تشخیص رقم دست‌نویس MNIST به دقت یادگیری آنلاین ۹۵٪ رسید"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "difficulty": "advanced",
-   "score": 96,
-   "published_at": "2026-12-29T00:27:20.340137+00:00"
-  },
-  {
-   "id": "research:organoid-intelligence-overview-2023",
-   "external_id": "research:organoid-intelligence-overview-2023",
-   "source": "arxiv",
-   "title": "Organoid intelligence: wetware computing with lab-grown brain cells (field formalized 2023)",
-   "url": "https://en.wikipedia.org/wiki/Organoid_intelligence",
-   "discussion_url": null,
-   "author": "Wikipedia",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "Organoid intelligence builds biological wetware computers from 3D cultures of human brain cells plus brain-machine interfaces",
-    "Brainoware-style systems use high-density electrode arrays for speech recognition and nonlinear prediction via reservoir computing",
-    "It could deepen understanding of brain development and dementia, but raises sentience and donor-ethics questions"
-   ],
-   "tldr_bullets_fa": [
-    "هوش ارگانوئیدی کامپیوترهای وت‌ور زیستی را از کشت سه‌بعدی سلول‌های مغز انسان و رابط مغز-ماشین می‌سازد",
-    "سیستم‌هایی مثل Brainoware با آرایه‌های الکترودی متراکم برای تشخیص گفتار و پیش‌بینی غیرخطی با محاسبات مخزنی کار می‌کنند",
-    "می‌تواند فهم ما از رشد مغز و دمانس را عمیق‌تر کند، اما پرسش‌های اخلاقی دربارهٔ آگاهی و اهداکننده مطرح می‌کند"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 95,
-   "published_at": "2026-12-29T00:26:20.340137+00:00"
-  },
-  {
-   "id": "hn:51096845",
-   "external_id": "hn:51096845",
-   "source": "hackernews",
-   "title": "Inference Cooperative",
-   "url": "https://inference.coop/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51096845",
-   "author": "jruohonen",
-   "source_meta": {
-    "points": 32,
-    "comments": 6
-   },
-   "tldr_bullets": [
-    "Inference Cooperative is a site drawing Hacker News attention around AI inference",
-    "It gathered 32 points and early discussion",
-    "Check it if you follow how inference is organized and priced"
-   ],
-   "tldr_bullets_fa": [
-    "Inference Cooperative سایتی دربارهٔ inference هوش مصنوعی است که توجه Hacker News را جلب کرده",
-    "۳۲ امتیاز و بحث‌های اولیه گرفته است",
-    "اگر دنبال سازمان‌دهی و قیمت‌گذاری inference هستید، بررسی‌اش کنید"
-   ],
-   "tags": [
-    "AI/ML",
-    "Systems"
-   ],
-   "difficulty": "intermediate",
-   "score": 46.24,
-   "published_at": "2026-12-29T00:18:46+00:00"
-  },
-  {
-   "id": "hn:51096515",
-   "external_id": "hn:51096515",
-   "source": "hackernews",
-   "title": "Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp",
-   "url": "https://github.com/jjba23/anansi",
-   "discussion_url": "https://news.ycombinator.com/item?id=51096515",
-   "author": "jjba23",
-   "source_meta": {
-    "points": 57,
-    "comments": 8
-   },
-   "tldr_bullets": [
-    "Anansi: an infinitely extensible, hackable Lisp web browser",
-    "Keyboard+mouse driven, 57 points on Hacker News",
-    "A browser you reshape from inside with Lisp"
-   ],
-   "tldr_bullets_fa": [
-    "Anansi: مرورگر وب Lisp بی‌نهایت توسعه‌پذیر و هک‌پذیر",
-    "با کیبورد و موس، با ۵۷ امتیاز در Hacker News",
-    "مرورگری که از درون، با Lisp، به شکل دلخواه‌تان درمی‌آید"
-   ],
-   "tags": [
-    "Web",
-    "Open Source",
-    "Frontend"
-   ],
-   "difficulty": "advanced",
-   "score": 53.48,
-   "published_at": "2026-12-28T23:45:55+00:00"
-  },
-  {
-   "id": "hn:51096046",
-   "external_id": "hn:51096046",
-   "source": "hackernews",
-   "title": "Progress in the slow removal of high memory",
-   "url": "https://lwn.net/Articles/1111617/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51096046",
-   "author": "Jimmc414",
-   "source_meta": {
-    "points": 41,
-    "comments": 4
-   },
-   "tldr_bullets": [
-    "LWN reports progress in the slow removal of high memory from the Linux kernel",
-    "41 points and 4 comments on Hacker News",
-    "A kernel memory-management cleanup worth following for systems readers"
-   ],
-   "tldr_bullets_fa": [
-    "LWN از پیشرفت حذف تدریجی high memory از کرنل Linux گزارش می‌دهد",
-    "۴۱ امتیاز و ۴ کامنت در Hacker News گرفته است",
-    "پاک‌سازی مدیریت حافظهٔ کرنل که برای خوانندگان سیستم‌ها ارزش دنبال‌کردن دارد"
-   ],
-   "tags": [
-    "Systems",
-    "Architecture"
-   ],
-   "difficulty": "advanced",
-   "score": 47.8,
-   "published_at": "2026-12-28T23:09:32+00:00"
   }
  ]
 }
