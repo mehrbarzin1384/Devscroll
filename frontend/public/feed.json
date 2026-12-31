@@ -1,6 +1,161 @@
 {
- "generated_at": "2026-12-30T22:24:00+00:00",
+ "generated_at": "2026-12-31T00:24:00+00:00",
  "items": [
+  {
+   "author": "Nalliboyina & Ramachandran, PLOS ONE (2025)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:dtdm-memristor-neuron-2025",
+   "id": "research:dtdm-memristor-neuron-2025",
+   "published_at": "2026-12-31T00:27:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Low-power artificial neurons with dual-transistor dual-memristor synapses (2025)",
+   "tldr_bullets": [
+    "A mixed CMOS-memristor artificial neuron network using a Dual Transistor and Dual Memristor (DTDM) synapse circuit",
+    "The Morris-Lecar neuron with DTDM synapse consumes just 12.55 pW, spikes at 22.72 kHz and uses 2.13 fJ per spike in 45 nm CMOS simulation",
+    "Two memristors in opposite directions give positive, negative and zero synaptic weights, unlike single-memristor synapses"
+   ],
+   "tldr_bullets_fa": [
+    "شبکهٔ نورون مصنوعی ترکیبی CMOS و ممریستور با مدار سیناپس دوترانزیستوری دوممریستوری (DTDM)",
+    "نورون Morris-Lecar با سیناپس DTDM فقط ۱۲٫۵۵ پیکووات مصرف می‌کند، با ۲۲٫۷۲ کیلوهرتز اسپایک می‌زند و در شبیه‌سازی CMOS چهل‌وپنج نانومتری ۲٫۱۳ فمتوژول به‌ازای هر اسپایک می‌گیرد",
+    "دو ممریستور در جهت مخالف، وزن سیناپسی مثبت و منفی و صفر می‌دهند، برخلاف سیناپس تک‌ممریستوری"
+   ],
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11771950/"
+  },
+  {
+   "author": "Bulfer et al., IEEE Trans. Biomedical Circuits and Systems (2026)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:192ch-cnn-bmi-2026",
+   "id": "research:192ch-cnn-bmi-2026",
+   "published_at": "2026-12-31T00:26:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "A 192-channel 1D CNN neural feature extractor in 65nm CMOS for brain-machine interfaces (2026)",
+   "tldr_bullets": [
+    "An on-chip 1D CNN (FENet-66) extracts neural features for brain-machine interfaces at 1.8 uW per channel in 65 nm CMOS",
+    "Features beat Spiking Band Power by 18% average R2, and 28% in the fourth year, on data from tetraplegic participants",
+    "Validated in real time in closed-loop cursor control with microelectrode arrays implanted for 6 years"
+   ],
+   "tldr_bullets_fa": [
+    "یک CNN یک‌بعدی روی چیپ (FENet-66) ویژگی‌های عصبی را برای واسط مغز و ماشین با ۱٫۸ میکرووات به‌ازای هر کانال در CMOS شصت‌وپنج نانومتری استخراج می‌کند",
+    "این ویژگی‌ها در دادهٔ شرکت‌کنندگان مبتلا به فلج چهاراندام، به‌طور میانگین ۱۸٪ و در سال چهارم ۲۸٪ بهتر از Spiking Band Power هستند",
+    "در کنترل بلادرنگ و حلقه‌بستهٔ نشانگر با آرایه‌های میکروالکترودی کاشته‌شده از ۶ سال پیش اعتبارسنجی شد"
+   ],
+   "url": "https://www.vis.caltech.edu/documents/34095/A_192-Channel_1D_CNN-Based_Neural_Feature_Extractor_in_65nm_CMOS_for_Brain-Machine_Interfaces.pdf"
+  },
+  {
+   "id": "hn:51125868",
+   "external_id": "hn:51125868",
+   "source": "hackernews",
+   "title": "How to install Anubis on SteamOS",
+   "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51125868",
+   "author": "xena",
+   "source_meta": {
+    "points": 30,
+    "comments": 12
+   },
+   "tldr_bullets": [
+    "How to install Anubis on SteamOS",
+    "30 points and 12 comments on Hacker News",
+    "Running the Anubis proof-of-work gatekeeper on a Steam Deck"
+   ],
+   "tldr_bullets_fa": [
+    "نحوهٔ نصب Anubis روی SteamOS",
+    "۳۰ امتیاز و ۱۲ کامنت در Hacker News",
+    "اجرای نگهبان اثبات‌کار Anubis روی Steam Deck"
+   ],
+   "tags": [
+    "Systems",
+    "Security"
+   ],
+   "difficulty": "intermediate",
+   "score": 47.69,
+   "published_at": "2026-12-30T23:00:52+00:00"
+  },
+  {
+   "id": "hn:51125724",
+   "external_id": "hn:51125724",
+   "source": "hackernews",
+   "title": "NIST – Cryptographic Algorithm Transitions",
+   "url": "https://csrc.nist.gov/projects/crypto-transitions",
+   "discussion_url": "https://news.ycombinator.com/item?id=51125724",
+   "author": "jacobedawson",
+   "source_meta": {
+    "points": 177,
+    "comments": 53
+   },
+   "tldr_bullets": [
+    "NIST's Cryptographic Algorithm Transitions project",
+    "177 points and 53 comments on Hacker News",
+    "Planning the move away from vulnerable algorithms toward post-quantum standards"
+   ],
+   "tldr_bullets_fa": [
+    "پروژهٔ NIST برای گذار الگوریتم‌های رمزنگاری",
+    "۱۷۷ امتیاز و ۵۳ کامنت در Hacker News",
+    "برنامه‌ریزی برای کنارگذاشتن الگوریتم‌های آسیب‌پذیر و رفتن به استانداردهای پساکوانتومی"
+   ],
+   "tags": [
+    "Security",
+    "Quantum",
+    "Research"
+   ],
+   "difficulty": "advanced",
+   "score": 72.37,
+   "published_at": "2026-12-30T22:47:32+00:00"
+  },
+  {
+   "id": "hn:51125566",
+   "external_id": "hn:51125566",
+   "source": "hackernews",
+   "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+   "url": "https://arxiv.org/abs/2612.40127",
+   "discussion_url": "https://news.ycombinator.com/item?id=51125566",
+   "author": "stinger",
+   "source_meta": {
+    "points": 79,
+    "comments": 24
+   },
+   "tldr_bullets": [
+    "When models prefer what humans strongly reject: revision in open-ended domains",
+    "79 points and 24 comments on Hacker News; arXiv paper",
+    "Studying how models revise answers humans would never accept"
+   ],
+   "tldr_bullets_fa": [
+    "وقتی مدل‌ها چیزی را ترجیح می‌دهند که انسان‌ها قویاً رد می‌کنند: بازبینی در حوزه‌های باز",
+    "۷۹ امتیاز و ۲۴ کامنت در Hacker News؛ مقالهٔ arXiv",
+    "بررسی این‌که مدل‌ها پاسخ‌هایی را که انسان هرگز نمی‌پذیرد چطور بازبینی می‌کنند"
+   ],
+   "tags": [
+    "AI/ML",
+    "Research"
+   ],
+   "difficulty": "advanced",
+   "score": 60.66,
+   "published_at": "2026-12-30T22:34:47+00:00"
+  },
   {
    "author": "CRV Science Wiki (2026)",
    "difficulty": "intermediate",
@@ -96,6 +251,96 @@
     "در ترکیب با نانوژنراتور تریبوالکتریک، سامانه‌ای مصنوعی برای حس درد مکانیکی می‌سازد که حساس‌سازی محیطی و بی‌دردی را تقلید می‌کند"
    ],
    "url": "https://pubs.acs.org/amlcef/article-abstract/8/7/1864/5114441/Ionotronic-Oxide-Neuromorphic-Transistor-Arrays?redirectedFrom=fulltext"
+  },
+  {
+   "id": "hn:51125217",
+   "external_id": "hn:51125217",
+   "source": "hackernews",
+   "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51125217",
+   "author": "ledoge",
+   "source_meta": {
+    "points": 119,
+    "comments": 39
+   },
+   "tldr_bullets": [
+    "US government follow-up joint statement on post-quantum cryptography",
+    "119 points and 39 comments on Hacker News, via NSA",
+    "Official guidance on migrating systems before quantum computers break current crypto"
+   ],
+   "tldr_bullets_fa": [
+    "بیانیهٔ مشترک تکمیلی دولت آمریکا دربارهٔ رمزنگاری پساکوانتومی",
+    "۱۱۹ امتیاز و ۳۹ کامنت در Hacker News، از راه NSA",
+    "راهنمای رسمی مهاجرت سامانه‌ها پیش از آن‌که کامپیوترهای کوانتومی رمز فعلی را بشکنند"
+   ],
+   "tags": [
+    "Security",
+    "Quantum"
+   ],
+   "difficulty": "intermediate",
+   "score": 66.88,
+   "published_at": "2026-12-30T22:10:02+00:00"
+  },
+  {
+   "id": "hn:51125212",
+   "external_id": "hn:51125212",
+   "source": "hackernews",
+   "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+   "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51125212",
+   "author": "nickdrozd",
+   "source_meta": {
+    "points": 76,
+    "comments": 15
+   },
+   "tldr_bullets": [
+    "BBB(3,3) > 10^^^3: a new beeping busy beaver record",
+    "76 points and 15 comments on Hacker News",
+    "Pushing the Busy Beaver lower bound for 3-state machines to a tower of exponents"
+   ],
+   "tldr_bullets_fa": [
+    "BBB(3,3) > 10^^^3: رکورد جدید بیور پرکار بوق‌زن",
+    "۷۶ امتیاز و ۱۵ کامنت در Hacker News",
+    "بالابردن کران پایین بیور پرکار برای ماشین‌های سه‌حالته تا برجی از توان‌ها"
+   ],
+   "tags": [
+    "Algorithms",
+    "Research"
+   ],
+   "difficulty": "advanced",
+   "score": 58.68,
+   "published_at": "2026-12-30T22:09:49+00:00"
+  },
+  {
+   "id": "hn:51125003",
+   "external_id": "hn:51125003",
+   "source": "hackernews",
+   "title": "Cryptography's Main-Character-Syndrome Problem",
+   "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51125003",
+   "author": "upofadown",
+   "source_meta": {
+    "points": 101,
+    "comments": 39
+   },
+   "tldr_bullets": [
+    "Cryptography's main-character-syndrome problem",
+    "101 points and 39 comments on Hacker News",
+    "A mailing-list essay on ego and attention in the crypto community"
+   ],
+   "tldr_bullets_fa": [
+    "مشکل سندرم شخصیت‌اصلی در رمزنگاری",
+    "۱۰۱ امتیاز و ۳۹ کامنت در Hacker News",
+    "نوشته‌ای در میلینگ‌لیست دربارهٔ خودبینی و توجه در جامعهٔ رمزنگاری"
+   ],
+   "tags": [
+    "Security",
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 65.04,
+   "published_at": "2026-12-30T21:55:29+00:00"
   },
   {
    "author": "Aitsam et al., Frontiers in Neuroscience (2026)",
@@ -282,6 +527,35 @@
    "difficulty": "advanced",
    "score": 58.3,
    "published_at": "2026-12-30T19:38:51+00:00"
+  },
+  {
+   "id": "hn:51122943",
+   "external_id": "hn:51122943",
+   "source": "hackernews",
+   "title": "Past Imperfect: The art of telling the full story",
+   "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
+   "discussion_url": "https://news.ycombinator.com/item?id=51122943",
+   "author": "NaOH",
+   "source_meta": {
+    "points": 41,
+    "comments": 5
+   },
+   "tldr_bullets": [
+    "Past Imperfect: the art of telling the full story",
+    "41 points and 5 comments on Hacker News, via Yale Review",
+    "Yiyun Li on memoir, memory and incomplete stories"
+   ],
+   "tldr_bullets_fa": [
+    "گذشتهٔ ناقص: هنر گفتن داستان کامل",
+    "۴۱ امتیاز و ۵ کامنت در Hacker News، از راه Yale Review",
+    "یی‌یون لی دربارهٔ خاطره‌نویسی، حافظه و داستان‌های ناتمام"
+   ],
+   "tags": [
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 48.43,
+   "published_at": "2026-12-30T19:22:42+00:00"
   },
   {
    "id": "hn:51122864",
@@ -586,6 +860,45 @@
    "difficulty": "beginner",
    "score": 66.88,
    "published_at": "2026-12-30T17:30:17+00:00"
+  },
+  {
+   "id": "gh:1518415022",
+   "external_id": "gh:1518415022",
+   "source": "github",
+   "title": "DeadInternetStudios/wet-pixels",
+   "url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "discussion_url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "author": "DeadInternetStudios",
+   "source_meta": {
+    "stars": 1853,
+    "forks": 189,
+    "language": "Python",
+    "topics": [
+     "2d-graphics",
+     "agent-skills",
+     "ai-agents",
+     "aseprite",
+     "claude-code"
+    ]
+   },
+   "tldr_bullets": [
+    "wet-pixels: pixel art with dynamic lighting, as an AI agent skill",
+    "Python toolkit, ~1.9k stars; works with Aseprite and any game engine",
+    "Real-time 3D lighting and weather for pixel art in Godot"
+   ],
+   "tldr_bullets_fa": [
+    "wet-pixels: پیکسل‌آرت با نورپردازی پویا، به‌صورت اسکیل ایجنت AI",
+    "ابزار Python با حدود ۱٫۹ هزار ستاره؛ با Aseprite و هر موتور بازی کار می‌کند",
+    "نورپردازی سه‌بعدی و آب‌وهوای بلادرنگ برای پیکسل‌آرت در Godot"
+   ],
+   "tags": [
+    "AI/ML",
+    "Python",
+    "Open Source"
+   ],
+   "difficulty": "intermediate",
+   "score": 78.43,
+   "published_at": "2026-12-30T17:21:59Z"
   },
   {
    "id": "hn:51121362",
@@ -3906,6 +4219,35 @@
    "published_at": "2026-12-29T12:24:32.242524+00:00"
   },
   {
+   "id": "hn:51102497",
+   "external_id": "hn:51102497",
+   "source": "hackernews",
+   "title": "Why Copenhagen is the coolest place to knit",
+   "url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
+   "discussion_url": "https://news.ycombinator.com/item?id=51102497",
+   "author": "lexoj",
+   "source_meta": {
+    "points": 30,
+    "comments": 20
+   },
+   "tldr_bullets": [
+    "Why Copenhagen is the coolest place to knit",
+    "30 points and 20 comments on Hacker News, via FT",
+    "Knitting culture as a window into the Danish capital"
+   ],
+   "tldr_bullets_fa": [
+    "چرا کپنهاگ باحال‌ترین جا برای بافتن است",
+    "۳۰ امتیاز و ۲۰ کامنت در Hacker News، از راه FT",
+    "فرهنگ بافندگی به‌عنوان پنجره‌ای به پایتخت دانمارک"
+   ],
+   "tags": [
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 49.35,
+   "published_at": "2026-12-29T12:12:20+00:00"
+  },
+  {
    "id": "hn:51102377",
    "external_id": "hn:51102377",
    "source": "hackernews",
@@ -5979,6 +6321,37 @@
    "difficulty": "intermediate",
    "score": 51.58,
    "published_at": "2026-12-28T22:13:22+00:00"
+  },
+  {
+   "id": "hn:51095175",
+   "external_id": "hn:51095175",
+   "source": "hackernews",
+   "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+   "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+   "discussion_url": "https://news.ycombinator.com/item?id=51095175",
+   "author": "dverlaeckt80",
+   "source_meta": {
+    "points": 33,
+    "comments": 1
+   },
+   "tldr_bullets": [
+    "Liberating WiFi-based distance measurement on the ESP32-C3 [video]",
+    "33 points on Hacker News, from 40C3 via media.ccc.de",
+    "Reverse-engineering proprietary WiFi ranging on cheap hardware"
+   ],
+   "tldr_bullets_fa": [
+    "آزادسازی اندازه‌گیری فاصله با WiFi روی ESP32-C3 [ویدیو]",
+    "۳۳ امتیاز در Hacker News، از 40C3 در media.ccc.de",
+    "مهندسی معکوس فاصله‌سنجی اختصاصی WiFi روی سخت‌افزار ارزان"
+   ],
+   "tags": [
+    "Hardware",
+    "Systems",
+    "Security"
+   ],
+   "difficulty": "advanced",
+   "score": 42.23,
+   "published_at": "2026-12-28T22:04:32+00:00"
   },
   {
    "id": "hn:51094636",
@@ -9105,377 +9478,6 @@
    "difficulty": "beginner",
    "score": 62.92,
    "published_at": "2026-12-27T20:21:44+00:00"
-  },
-  {
-   "id": "hn:51076460",
-   "external_id": "hn:51076460",
-   "source": "hackernews",
-   "title": "Spooky False Sharing at a Distance",
-   "url": "https://orlp.net/blog/spooky-false-sharing/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51076460",
-   "author": "todsacerdoti",
-   "source_meta": {
-    "points": 31,
-    "comments": 0
-   },
-   "tldr_bullets": [
-    "Spooky false sharing at a distance",
-    "A systems blog post on cache-line contention surprises",
-    "How threads can slow each other down even when they touch different data"
-   ],
-   "tldr_bullets_fa": [
-    "اشتراک‌گذاری کاذبِ شبح‌وار از راه دور",
-    "پست وبلاگ سیستم‌ها دربارهٔ غافلگیری‌های رقابت روی خط کش",
-    "رشته‌ها چطور می‌توانند هم را کند کنند، حتی وقتی داده‌های متفاوتی را لمس می‌کنند"
-   ],
-   "tags": [
-    "Systems",
-    "Architecture"
-   ],
-   "difficulty": "advanced",
-   "score": 41.54,
-   "published_at": "2026-12-27T18:05:04+00:00"
-  },
-  {
-   "id": "hn:51076195",
-   "external_id": "hn:51076195",
-   "source": "hackernews",
-   "title": "ARMing Java: digging into an obscure hardware JVM",
-   "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51076195",
-   "author": "mands",
-   "source_meta": {
-    "points": 32,
-    "comments": 5
-   },
-   "tldr_bullets": [
-    "ARMing Java: digging into an obscure hardware JVM",
-    "Jazelle — Java bytecode executed in ARM hardware, 32 points",
-    "A deep dive into a forgotten hardware acceleration feature"
-   ],
-   "tldr_bullets_fa": [
-    "ARMing Java: کاوش در یک JVM سخت‌افزاری گمنام",
-    "Jazelle — اجرای بایت‌کد Java در سخت‌افزار ARM، با ۳۲ امتیاز",
-    "بررسی عمیق یک قابلیت شتاب‌دهی سخت‌افزاری فراموش‌شده"
-   ],
-   "tags": [
-    "Hardware",
-    "Systems"
-   ],
-   "difficulty": "advanced",
-   "score": 45.71,
-   "published_at": "2026-12-27T17:39:29+00:00"
-  },
-  {
-   "id": "hn:51075712",
-   "external_id": "hn:51075712",
-   "source": "hackernews",
-   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-   "url": "http://chunkofcoal.com/posts/gpu-json/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51075712",
-   "author": "matthewmatthew",
-   "source_meta": {
-    "points": 570,
-    "comments": 103
-   },
-   "tldr_bullets": [
-    "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "570 points on HN",
-    "Parallel parsing pushes structured-data work onto the GPU"
-   ],
-   "tldr_bullets_fa": [
-    "JSON Huang: الگوریتمی برای parse کردن JSON روی GPU",
-    "۵۷۰ امتیاز در HN",
-    "parse موازی، کار دادهٔ ساخت‌یافته را به GPU می‌برد"
-   ],
-   "tags": [
-    "Algorithms",
-    "Systems",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 87.81,
-   "published_at": "2026-12-27T16:51:00+00:00"
-  },
-  {
-   "id": "hn:51074580",
-   "external_id": "hn:51074580",
-   "source": "hackernews",
-   "title": "Model_Citizens: 40th Chaos Communication Congress",
-   "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51074580",
-   "author": "sebastian_z",
-   "source_meta": {
-    "points": 270,
-    "comments": 123
-   },
-   "tldr_bullets": [
-    "Model_Citizens: the 40th Chaos Communication Congress",
-    "270 points on HN",
-    "Europe's big hacker congress returns"
-   ],
-   "tldr_bullets_fa": [
-    "Model_Citizens: چهلمین کنگرهٔ Chaos Communication",
-    "۲۷۰ امتیاز در HN",
-    "کنگرهٔ بزرگ هکرهای اروپا برمی‌گردد"
-   ],
-   "tags": [
-    "Security",
-    "Systems"
-   ],
-   "difficulty": "beginner",
-   "score": 80.0,
-   "published_at": "2026-12-27T15:05:27+00:00"
-  },
-  {
-   "id": "hn:51074546",
-   "external_id": "hn:51074546",
-   "source": "hackernews",
-   "title": "Pulling up the ladder, locking down the future",
-   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51074546",
-   "author": "joshstrange",
-   "source_meta": {
-    "points": 1452,
-    "comments": 621
-   },
-   "tldr_bullets": [
-    "HN's most-discussed post: 'Pulling up the ladder, locking down the future'",
-    "1,452 points and 621 comments",
-    "A debate on access, gatekeeping and who gets to build"
-   ],
-   "tldr_bullets_fa": [
-    "پربحث‌ترین پست HN: «نردبان را بالا کشیدن، آینده را قفل کردن»",
-    "۱۴۵۲ امتیاز و ۶۲۱ کامنت",
-    "بحثی دربارهٔ دسترسی، gatekeeping و اینکه چه کسی اجازهٔ ساختن دارد"
-   ],
-   "tags": [
-    "Career",
-    "Open Source"
-   ],
-   "difficulty": "beginner",
-   "score": 100.0,
-   "published_at": "2026-12-27T15:02:38+00:00"
-  },
-  {
-   "id": "hn:51073734",
-   "external_id": "hn:51073734",
-   "source": "hackernews",
-   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-   "url": "https://tinyapps.org/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51073734",
-   "author": "_mpn_",
-   "source_meta": {
-    "points": 384,
-    "comments": 81
-   },
-   "tldr_bullets": [
-    "Tinyapps.org catalogs software under 1.44MB for Windows and Mac",
-    "A floppy-disk-sized software directory",
-    "384 points — small tools still have fans"
-   ],
-   "tldr_bullets_fa": [
-    "Tinyapps.org نرم‌افزارهای زیر ۱٫۴۴ مگابایت ویندوز و Mac را فهرست می‌کند",
-    "دایرکتوری نرم‌افزاری به اندازهٔ فلاپی",
-    "۳۸۴ امتیاز؛ ابزارهای کوچک هنوز طرفدار دارند"
-   ],
-   "tags": [
-    "Systems",
-    "CLI"
-   ],
-   "difficulty": "beginner",
-   "score": 82.53,
-   "published_at": "2026-12-27T13:45:12+00:00"
-  },
-  {
-   "id": "hn:51073598",
-   "external_id": "hn:51073598",
-   "source": "hackernews",
-   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-   "discussion_url": "https://news.ycombinator.com/item?id=51073598",
-   "author": "acossta",
-   "source_meta": {
-    "points": 405,
-    "comments": 316
-   },
-   "tldr_bullets": [
-    "Nvidia AI chips now use 6-9% of world EUV capacity, up from 1% in 2023",
-    "Epoch AI data insight",
-    "Shows how concentrated advanced lithography demand has become"
-   ],
-   "tldr_bullets_fa": [
-    "چیپ‌های AI انویدیا حالا ۶ تا ۹٪ ظرفیت EUV جهان را می‌گیرند، از ۱٪ در ۲۰۲۳",
-    "تحلیل دادهٔ Epoch AI",
-    "نشان می‌دهد تقاضای لیتوگرافی پیشرفته چقدر متمرکز شده"
-   ],
-   "tags": [
-    "Hardware",
-    "AI/ML",
-    "Research"
-   ],
-   "difficulty": "intermediate",
-   "score": 87.83,
-   "published_at": "2026-12-27T13:29:24+00:00"
-  },
-  {
-   "id": "hn:51073518",
-   "external_id": "hn:51073518",
-   "source": "hackernews",
-   "title": "Ttf.wtf – Lying with Ligatures",
-   "url": "https://ttf.wtf/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51073518",
-   "author": "beepp",
-   "source_meta": {
-    "points": 37,
-    "comments": 20
-   },
-   "tldr_bullets": [
-    "Ttf.wtf — Lying with Ligatures",
-    "37 points on Hacker News",
-    "How font ligatures can hide what text really says"
-   ],
-   "tldr_bullets_fa": [
-    "Ttf.wtf — دروغ گفتن با لیگاچرها",
-    "با ۳۷ امتیاز در Hacker News",
-    "چطور لیگاچرهای فونت می‌توانند معنای واقعی متن را پنهان کنند"
-   ],
-   "tags": [
-    "Security",
-    "Frontend"
-   ],
-   "difficulty": "intermediate",
-   "score": 51.65,
-   "published_at": "2026-12-27T13:18:52+00:00"
-  },
-  {
-   "id": "hn:51072633",
-   "external_id": "hn:51072633",
-   "source": "hackernews",
-   "title": "New Collision Attacks on SHA-512",
-   "url": "https://eprint.iacr.org/2026/3595",
-   "discussion_url": "https://news.ycombinator.com/item?id=51072633",
-   "author": "quantumauditlab",
-   "source_meta": {
-    "points": 611,
-    "comments": 182
-   },
-   "tldr_bullets": [
-    "New collision attacks on SHA-512 published on ePrint",
-    "611 points, 182 comments on HN",
-    "Cryptanalysis progress worth watching for hash-function safety"
-   ],
-   "tldr_bullets_fa": [
-    "حمله‌های collision جدید روی SHA-512 در ePrint منتشر شد",
-    "۶۱۱ امتیاز و ۱۸۲ کامنت در HN",
-    "پیشرفت cryptanalysis که برای امنیت hash باید زیر نظر داشت"
-   ],
-   "tags": [
-    "Security",
-    "Research",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 90.56,
-   "published_at": "2026-12-27T11:10:56+00:00"
-  },
-  {
-   "id": "arxiv:2612.43432",
-   "external_id": "arxiv:2612.43432",
-   "source": "arxiv",
-   "title": "Provably Optimal Synthesis of 4-Bit Reversible Circuits under Quantum NCT Gate Costs",
-   "url": "https://arxiv.org/abs/2612.43432",
-   "discussion_url": "https://arxiv.org/abs/2612.43432",
-   "author": "Kamil Szczepanik, Krzysztof Podlaski",
-   "source_meta": {
-    "arxiv_id": "2612.43432",
-    "categories": [
-     "cs.ET"
-    ],
-    "authors": [
-     "Kamil Szczepanik",
-     "Krzysztof Podlaski"
-    ]
-   },
-   "tldr_bullets": [
-    "A method finds, for any 4-bit reversible function, an NCT circuit of minimum quantum cost and proves optimality",
-    "Exhaustive search guided by verified tables of exact costs and lower bounds",
-    "On 38 benchmarks, 22 published circuits were already optimal and 16 were improved by 1 to 38 in cost"
-   ],
-   "tldr_bullets_fa": [
-    "روشی برای هر تابع برگشت‌پذیر ۴بیتی مدار NCT با حداقل هزینهٔ کوانتومی پیدا می‌کند و بهینگی‌اش را ثابت می‌کند",
-    "جستجوی جامع هدایت‌شده با جدول‌های تأییدشدهٔ هزینه‌های دقیق و کران‌های پایین",
-    "روی ۳۸ بنچمارک، ۲۲ مدار منتشرشده از قبل بهینه بودند و ۱۶ مدار بین ۱ تا ۳۸ واحد ارزان‌تر شدند"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-27T10:26:56Z"
-  },
-  {
-   "id": "hn:51072336",
-   "external_id": "hn:51072336",
-   "source": "hackernews",
-   "title": "Asahi Linux Progress Linux 7.4",
-   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51072336",
-   "author": "hjun1052",
-   "source_meta": {
-    "points": 511,
-    "comments": 204
-   },
-   "tldr_bullets": [
-    "Asahi Linux progress report for Linux 7.4",
-    "Continued Apple silicon support work",
-    "511 points and 204 comments on HN"
-   ],
-   "tldr_bullets_fa": [
-    "گزارش پیشرفت Asahi Linux برای لینوکس ۷٫۴",
-    "ادامهٔ کار پشتیبانی از Apple silicon",
-    "۵۱۱ امتیاز و ۲۰۴ کامنت در HN"
-   ],
-   "tags": [
-    "Systems",
-    "Hardware",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 88.94,
-   "published_at": "2026-12-27T10:13:54+00:00"
-  },
-  {
-   "id": "hn:51071582",
-   "external_id": "hn:51071582",
-   "source": "hackernews",
-   "title": "NetBSD: The operating system that refuses to retire",
-   "url": "https://yespress.io/netbsd",
-   "discussion_url": "https://news.ycombinator.com/item?id=51071582",
-   "author": "jaypatelani",
-   "source_meta": {
-    "points": 45,
-    "comments": 13
-   },
-   "tldr_bullets": [
-    "NetBSD: the operating system that refuses to retire, via yespress.io",
-    "45 points and 13 comments on Hacker News",
-    "A systems-history read for BSD fans"
-   ],
-   "tldr_bullets_fa": [
-    "NetBSD: سیستم‌عاملی که از بازنشستگی سر باز می‌زند، از yespress.io",
-    "۴۵ امتیاز و ۱۳ کامنت در Hacker News گرفته است",
-    "خواندنی تاریخ سیستم‌ها برای طرفداران BSD"
-   ],
-   "tags": [
-    "Systems",
-    "Architecture"
-   ],
-   "difficulty": "intermediate",
-   "score": 52.4,
-   "published_at": "2026-12-27T08:02:30+00:00"
   }
  ]
 }
