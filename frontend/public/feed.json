@@ -1,6 +1,160 @@
 {
- "generated_at": "2026-12-31T16:30:00+00:00",
+ "generated_at": "2026-12-31T18:24:55.282297+00:00",
  "items": [
+  {
+   "author": "Jordan, Kutter, Comby et al., Frontiers in AI (2024)",
+   "difficulty": "intermediate",
+   "discussion_url": null,
+   "external_id": "research:neuroplatform-wetware-computing-2024",
+   "id": "research:neuroplatform-wetware-computing-2024",
+   "published_at": "2026-12-31T18:29:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Open and remotely accessible Neuroplatform for research in wetware computing (2024)",
+   "tldr_bullets": [
+    "FinalSpark's Neuroplatform: hardware and software for electrophysiology experiments on living brain organoids, remotely via a Python API",
+    "Organoids live more than 100 days thanks to automated microfluidic medium flow; over 1,000 organoids and 18 TB of data in three years",
+    "Wetware computing uses living neurons to compute, like artificial neural networks but biological — the platform was free for research in 2024"
+   ],
+   "tldr_bullets_fa": [
+    "Neuroplatform شرکت FinalSpark: سخت‌افزار و نرم‌افزار برای آزمایش‌های الکتروفیزیولوژی روی ارگانوئیدهای مغزی زنده، از راه دور با API پایتون",
+    "ارگانوئیدها به لطف جریان خودکار محیط کشت میکروفلوئیدیک بیش از ۱۰۰ روز زنده می‌مانند؛ بیش از ۱٬۰۰۰ ارگانوئید و ۱۸ ترابایت داده در سه سال",
+    "محاسبات وت‌ور از نورون‌های زنده برای محاسبه استفاده می‌کند، مثل شبکه‌های عصبی مصنوعی ولی زیستی — پلتفرم در ۲۰۲۴ برای پژوهش رایگان بود"
+   ],
+   "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2024.1376042/full"
+  },
+  {
+   "author": "Nie et al., Materials Futures (2023)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:srtio3-oxide-memristor-synaptic-emulator-2023",
+   "id": "research:srtio3-oxide-memristor-synaptic-emulator-2023",
+   "published_at": "2026-12-31T18:28:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Ultrathin SrTiO3-based oxide memristor as a versatile synaptic emulator for neuromorphic computing (2023)",
+   "tldr_bullets": [
+    "A simple SrTiO3/Nb:SrTiO3 heterojunction memristor implements many synaptic functions in one device",
+    "Short- and long-term plasticity, learning–forgetting–relearning, associative learning and dynamic filtering, all bio-realistically",
+    "The trick is oxygen-vacancy drift plus diffusion, giving coexisting volatile and nonvolatile resistive switching for compact, low-power neuromorphic systems"
+   ],
+   "tldr_bullets_fa": [
+    "ممریستور سادهٔ ناهم‌اتصال SrTiO3/Nb:SrTiO3 کارکردهای سیناپسی زیادی را در یک قطعه پیاده می‌کند",
+    "انعطاف‌پذیری کوتاه‌مدت و بلندمدت، یادگیری–فراموشی–یادگیری دوباره، یادگیری تداعی‌گر و فیلتر پویا، همه به‌صورت زیست‌واقع‌گرایانه",
+    "ترفند، رانش به‌همراه انتشار جای‌خالی اکسیژن است که سوئیچینگ مقاومتی فرّار و نافرّار را هم‌زمان می‌دهد، برای سیستم‌های نورومورفیک فشرده و کم‌مصرف"
+   ],
+   "url": "https://www.materialsfutures.org/en/article/pdf/preview/10.1088/2752-5724/ace3dc.pdf"
+  },
+  {
+   "id": "hn:51136215",
+   "external_id": "hn:51136215",
+   "source": "hackernews",
+   "title": "Google Glasses",
+   "url": "https://glasses.google/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51136215",
+   "author": "thatxliner",
+   "source_meta": {
+    "points": 50,
+    "comments": 39
+   },
+   "tldr_bullets": [
+    "Google Glasses site surfaces on Hacker News",
+    "Google's glasses page, discussed as smart-glasses return to the spotlight",
+    "50 points and 39 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "سایت Google Glasses در Hacker News مطرح شد",
+    "صفحهٔ عینک Google، هم‌زمان با بازگشت عینک‌های هوشمند به کانون توجه",
+    "۵۰ امتیاز و ۳۹ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "Hardware",
+    "AI/ML"
+   ],
+   "difficulty": "beginner",
+   "score": 57.21,
+   "published_at": "2026-12-31T17:52:21+00:00"
+  },
+  {
+   "id": "hn:51135759",
+   "external_id": "hn:51135759",
+   "source": "hackernews",
+   "title": "Most frontier labs are tracking you, and you cannot stop them",
+   "url": "https://awfulaitools.com/blog",
+   "discussion_url": "https://news.ycombinator.com/item?id=51135759",
+   "author": "ajbt200128",
+   "source_meta": {
+    "points": 169,
+    "comments": 76
+   },
+   "tldr_bullets": [
+    "Claim: most frontier AI labs are tracking you, and you cannot stop them",
+    "A blog post arguing tracking by frontier labs is unavoidable for users",
+    "169 points and 76 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "ادعا: بیشتر آزمایشگاه‌های پیشرو هوش مصنوعی شما را ردیابی می‌کنند و نمی‌توانید جلویشان را بگیرید",
+    "پست وبلاگی که استدلال می‌کند ردیابی توسط آزمایشگاه‌های پیشرو برای کاربران اجتناب‌ناپذیر است",
+    "۱۶۹ امتیاز و ۷۶ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "AI/ML",
+    "Security"
+   ],
+   "difficulty": "intermediate",
+   "score": 73.08,
+   "published_at": "2026-12-31T17:22:05+00:00"
+  },
+  {
+   "id": "hn:51135159",
+   "external_id": "hn:51135159",
+   "source": "hackernews",
+   "title": "Nimony 6.0.0 – The final evolution of Nim",
+   "url": "https://nimony.org/version_6_0_0.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51135159",
+   "author": "SJMG",
+   "source_meta": {
+    "points": 64,
+    "comments": 8
+   },
+   "tldr_bullets": [
+    "Nimony 6.0.0 released — billed as the final evolution of Nim",
+    "A new version of Nimony, the Nim successor project",
+    "64 points and 8 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "Nimony 6.0.0 منتشر شد — با عنوان تکامل نهایی Nim",
+    "نسخهٔ تازهٔ Nimony، پروژهٔ جانشین Nim",
+    "۶۴ امتیاز و ۸ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "Systems",
+    "Open Source"
+   ],
+   "difficulty": "intermediate",
+   "score": 54.77,
+   "published_at": "2026-12-31T16:39:45+00:00"
+  },
   {
    "author": "PL R&D (2026)",
    "difficulty": "intermediate",
@@ -96,6 +250,36 @@
     "الگوریتم مهندسی پالس آگاه از فیزیک، به‌روزرسانی وزن سیناپسی را خطی می‌کند و دقت را ۱٫۵ تا ۵٫۲٪ در MNIST و تا ۱۲٪ در KMNIST بهبود می‌دهد"
    ],
    "url": "https://par.nsf.gov/biblio/10720017-linking-device-dynamics-neural-network-performance-ionically-gated-synaptic-transistors"
+  },
+  {
+   "id": "hn:51134890",
+   "external_id": "hn:51134890",
+   "source": "hackernews",
+   "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+   "discussion_url": "https://news.ycombinator.com/item?id=51134890",
+   "author": "saaaaaam",
+   "source_meta": {
+    "points": 63,
+    "comments": 5
+   },
+   "tldr_bullets": [
+    "Report: Claude Desktop sent plaintext chat titles to third-party tracker Sift via a cloaked subdomain",
+    "Telemetry reportedly included hardware details, timestamps and chat URLs, with no enterprise exemptions",
+    "Tom's Hardware coverage, discussed on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "گزارش: Claude Desktop عنوان‌های چت را به‌صورت متن ساده از طریق زیر دامنهٔ پنهان به ردیاب شخص ثالث Sift فرستاد",
+    "تله‌متری طبق گزارش شامل جزئیات سخت‌افزار، زمان‌ها و نشانی چت‌ها بوده، بدون استثنای سازمانی",
+    "پوشش Tom's Hardware، مورد بحث در Hacker News"
+   ],
+   "tags": [
+    "AI/ML",
+    "Security"
+   ],
+   "difficulty": "intermediate",
+   "score": 53.19,
+   "published_at": "2026-12-31T16:22:24+00:00"
   },
   {
    "id": "hn:51133791",
@@ -401,6 +585,36 @@
    "difficulty": "advanced",
    "score": 45.12,
    "published_at": "2026-12-31T13:55:13+00:00"
+  },
+  {
+   "id": "hn:51132673",
+   "external_id": "hn:51132673",
+   "source": "hackernews",
+   "title": "Unrequested \"safety\" changes by Claude",
+   "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+   "discussion_url": "https://news.ycombinator.com/item?id=51132673",
+   "author": "Alifatisk",
+   "source_meta": {
+    "points": 72,
+    "comments": 15
+   },
+   "tldr_bullets": [
+    "An audit of unrequested 'safety' changes by Claude",
+    "Examines safety-related behaviour changes users did not ask for",
+    "72 points and 15 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "حسابرسی تغییرات «ایمنی» درخواست‌نشده توسط Claude",
+    "تغییرات رفتاری مرتبط با ایمنی را که کاربران نخواسته‌اند بررسی می‌کند",
+    "۷۲ امتیاز و ۱۵ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "AI/ML",
+    "Security"
+   ],
+   "difficulty": "intermediate",
+   "score": 58.08,
+   "published_at": "2026-12-31T13:49:01+00:00"
   },
   {
    "id": "hn:51132311",
@@ -6809,6 +7023,36 @@
    "published_at": "2026-12-29T14:16:35+00:00"
   },
   {
+   "id": "hn:51103957",
+   "external_id": "hn:51103957",
+   "source": "hackernews",
+   "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+   "url": "https://foxmot.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51103957",
+   "author": "pell",
+   "source_meta": {
+    "points": 31,
+    "comments": 13
+   },
+   "tldr_bullets": [
+    "Show HN: a word-folding puzzle featuring a daily fox cartoon",
+    "A daily word puzzle with a fox cartoon, shared as a Show HN",
+    "31 points and 13 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "Show HN: پازل تا کردن واژه با کارتون روزانهٔ روباه",
+    "پازل روزانهٔ واژه با کارتون روباه، به‌صورت Show HN به اشتراک گذاشته شد",
+    "۳۱ امتیاز و ۱۳ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "Frontend",
+    "Web"
+   ],
+   "difficulty": "beginner",
+   "score": 48.3,
+   "published_at": "2026-12-29T14:11:20+00:00"
+  },
+  {
    "id": "hn:51103500",
    "external_id": "hn:51103500",
    "source": "hackernews",
@@ -9286,250 +9530,6 @@
    "difficulty": "beginner",
    "score": 65.51,
    "published_at": "2026-12-28T21:12:02+00:00"
-  },
-  {
-   "id": "research:memtransistor-perspective-2026",
-   "external_id": "research:memtransistor-perspective-2026",
-   "source": "arxiv",
-   "title": "Memtransistors: a gate terminal turns memristors into brain-like synapses (2026)",
-   "url": "https://pubs.aip.org/aip/apm/article/14/2/020901/3378038/Memtransistor-for-bio-inspired-neuromorphic",
-   "discussion_url": null,
-   "author": "APL Materials perspective",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "Memtransistors add a gate terminal to resistive switching, so programming and readout can be controlled independently",
-    "Ion migration, charge trapping, ferroelectric switching and phase transitions all offer routes to synaptic behavior",
-    "The perspective maps 2D channels, scalable arrays and in-sensor computing toward stable, self-regulated learning"
-   ],
-   "tldr_bullets_fa": [
-    "memtransistorها یک ترمینال گیت به سوئیچینگ مقاومتی اضافه می‌کنند تا برنامه‌ریزی و خواندن مستقل کنترل شوند",
-    "مهاجرت یون، به‌دام‌افتادن بار، سوئیچینگ فروالکتریک و گذار فاز، همه راه‌هایی به رفتار سیناپسی‌اند",
-    "این مقالهٔ مروری کانال‌های دوبعدی، آرایه‌های مقیاس‌پذیر و محاسبات درون‌حسگر را به سوی یادگیری پایدار و خودتنظیم ترسیم می‌کند"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "difficulty": "advanced",
-   "score": 97,
-   "published_at": "2026-12-28T21:10:37.864951+00:00"
-  },
-  {
-   "id": "research:organic-synaptic-memristor-2025",
-   "external_id": "research:organic-synaptic-memristor-2025",
-   "source": "arxiv",
-   "title": "An organic artificial synaptic memristor for neuromorphic computing (2025)",
-   "url": "https://www.sciencedirect.com/science/article/pii/S2352940725000472",
-   "discussion_url": null,
-   "author": "ScienceDirect / Organic Electronics",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "A flexible Ag/PMMA/SLE/Ti memristor uses cheap organic sodium lignosulfonate as its dielectric layer",
-    "It shows short-term plasticity, spike-number-dependent plasticity and long-term potentiation/depression",
-    "Conductance as synaptic weight reached about 91% accuracy on MNIST, aimed at wearable e-skin"
-   ],
-   "tldr_bullets_fa": [
-    "یک ممریستور انعطاف‌پذیر Ag/PMMA/SLE/Ti از مادهٔ آلی ارزان سدیم لیگنوسولفونات به‌عنوان لایهٔ دی‌الکتریک استفاده می‌کند",
-    "پلاستیسیتهٔ کوتاه‌مدت، پلاستیسیتهٔ وابسته به تعداد اسپایک و تقویت/تضعیف بلندمدت نشان می‌دهد",
-    "رسانایی به‌عنوان وزن سیناپسی روی MNIST به حدود ۹۱٪ دقت رسید؛ با هدف پوست الکترونیکی پوشیدنی"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "difficulty": "advanced",
-   "score": 95,
-   "published_at": "2026-12-28T21:09:37.864951+00:00"
-  },
-  {
-   "id": "research:wireless-bmi-speech-2009",
-   "external_id": "research:wireless-bmi-speech-2009",
-   "source": "arxiv",
-   "title": "A wireless brain-machine interface for real-time speech synthesis (2009)",
-   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0008218",
-   "discussion_url": null,
-   "author": "Guenther et al. / PLoS ONE",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "A classic 2009 study: a Neurotrophic Electrode in speech motor cortex drove a speech synthesizer wirelessly",
-    "A Kalman-filter decoder turned attempted-speech neural signals into synthesizer parameters within about 50 ms",
-    "With practice, vowel hit rate rose from 45% to 70% in a locked-in participant"
-   ],
-   "tldr_bullets_fa": [
-    "پژوهشی کلاسیک از ۲۰۰۹: الکترود نوروتروفیک در قشر حرکتی گفتار، بی‌سیم یک سینتی‌سایزر گفتار را راند",
-    "رمزگشای فیلتر کالمن سیگنال‌های عصبیِ تلاش برای گفتار را در حدود ۵۰ میلی‌ثانیه به پارامترهای سینتی‌سایزر تبدیل کرد",
-    "با تمرین، نرخ موفقیت واکه‌ها در شرکت‌کنندهٔ قفل‌شده از ۴۵٪ به ۷۰٪ رسید"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "Hardware"
-   ],
-   "difficulty": "intermediate",
-   "score": 96,
-   "published_at": "2026-12-28T21:08:37.864951+00:00"
-  },
-  {
-   "id": "hn:51093899",
-   "external_id": "hn:51093899",
-   "source": "hackernews",
-   "title": "Fraude – Anthropic Wall of Shame",
-   "url": "https://edison-land.github.io/fraude/?lang=en",
-   "discussion_url": "https://news.ycombinator.com/item?id=51093899",
-   "author": "hdjY28",
-   "source_meta": {
-    "points": 61,
-    "comments": 5
-   },
-   "tldr_bullets": [
-    "'Fraude' is presented as an Anthropic wall of shame",
-    "The HN post reached 61 points with a small comment thread",
-    "Read critically and check sources before drawing conclusions"
-   ],
-   "tldr_bullets_fa": [
-    "«Fraude» به‌عنوان دیوار شرم Anthropic معرفی شده",
-    "پست HN به ۶۱ امتیاز و رشته‌کامنتی کوچک رسید",
-    "نقدانه بخوانید و قبل از نتیجه‌گیری منابع را بررسی کنید"
-   ],
-   "tags": [
-    "AI/ML"
-   ],
-   "difficulty": "beginner",
-   "score": 52.83,
-   "published_at": "2026-12-28T20:39:57+00:00"
-  },
-  {
-   "id": "hn:51093891",
-   "external_id": "hn:51093891",
-   "source": "hackernews",
-   "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-   "url": "https://lamaterial.com/p/x2-six-flags-investigation",
-   "discussion_url": "https://news.ycombinator.com/item?id=51093891",
-   "author": "Jimmc414",
-   "source_meta": {
-    "points": 64,
-    "comments": 10
-   },
-   "tldr_bullets": [
-    "An investigation into brain injuries linked to Six Flags' X2 roller coaster",
-    "It examines how regulators blamed riders for the injuries",
-    "A reported piece on safety, regulation and accountability"
-   ],
-   "tldr_bullets_fa": [
-    "تحقیقی دربارهٔ آسیب‌های مغزی مرتبط با ترن هوایی X2 در Six Flags",
-    "بررسی می‌کند ناظران چطور تقصیر را گردن سواران انداختند",
-    "گزارشی دربارهٔ ایمنی، مقررات و پاسخ‌گویی"
-   ],
-   "tags": [
-    "Research"
-   ],
-   "difficulty": "beginner",
-   "score": 55.47,
-   "published_at": "2026-12-28T20:39:24+00:00"
-  },
-  {
-   "id": "hn:51093851",
-   "external_id": "hn:51093851",
-   "source": "hackernews",
-   "title": "Check if Claude's trojan ran on your device",
-   "url": "https://github.com/LayoutXML/Umber-Finch-check",
-   "discussion_url": "https://news.ycombinator.com/item?id=51093851",
-   "author": "prototo3",
-   "source_meta": {
-    "points": 342,
-    "comments": 114
-   },
-   "tldr_bullets": [
-    "An HN post links a checker for whether 'Claude's trojan' ran on your device",
-    "It drew 342 points and 114 comments, so verify claims before running anything",
-    "Treat unknown checkers cautiously and inspect the code first"
-   ],
-   "tldr_bullets_fa": [
-    "پستی در HN به ابزاری برای بررسی اجرای «تروجان Claude» روی دستگاه لینک می‌دهد",
-    "۳۴۲ امتیاز و ۱۱۴ کامنت گرفته؛ قبل از اجرا ادعاها را بررسی کنید",
-    "با ابزارهای ناشناس محتاط باشید و اول کد را بازبینی کنید"
-   ],
-   "tags": [
-    "Security",
-    "AI/ML"
-   ],
-   "difficulty": "intermediate",
-   "score": 82.4,
-   "published_at": "2026-12-28T20:36:56+00:00"
-  },
-  {
-   "id": "hn:51093845",
-   "external_id": "hn:51093845",
-   "source": "hackernews",
-   "title": "Beyond the Git bottleneck: scaling Git on any server",
-   "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
-   "discussion_url": "https://news.ycombinator.com/item?id=51093845",
-   "author": "javierhonduco",
-   "source_meta": {
-    "points": 28,
-    "comments": 6
-   },
-   "tldr_bullets": [
-    "An article on scaling Git beyond its usual bottleneck",
-    "It discusses running Git on any server at larger scale",
-    "Relevant to teams hitting Git performance limits"
-   ],
-   "tldr_bullets_fa": [
-    "مقاله‌ای دربارهٔ مقیاس‌پذیری Git فراتر از گلوگاه معمولش",
-    "اجرای Git روی هر سروری در مقیاس بزرگ‌تر را بحث می‌کند",
-    "برای تیم‌هایی که به سقف کارایی Git رسیده‌اند مرتبط است"
-   ],
-   "tags": [
-    "Systems",
-    "DevOps"
-   ],
-   "difficulty": "advanced",
-   "score": 44.78,
-   "published_at": "2026-12-28T20:36:38+00:00"
-  },
-  {
-   "id": "hn:51093837",
-   "external_id": "hn:51093837",
-   "source": "hackernews",
-   "title": "Time to DeClaude",
-   "url": "https://de-claude.net/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51093837",
-   "author": "hdjY28",
-   "source_meta": {
-    "points": 613,
-    "comments": 120
-   },
-   "tldr_bullets": [
-    "A Hacker News discussion titled 'Time to DeClaude' drew heavy attention",
-    "It reached 613 points and 120 comments on HN",
-    "Worth reading for community sentiment around Claude dependence"
-   ],
-   "tldr_bullets_fa": [
-    "بحثی در Hacker News با عنوان «Time to DeClaude» توجه زیادی گرفت",
-    "به ۶۱۳ امتیاز و ۱۲۰ کامنت در HN رسید",
-    "برای دیدن حس جامعه نسبت به وابستگی به Claude خواندنی است"
-   ],
-   "tags": [
-    "AI/ML",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 89.15,
-   "published_at": "2026-12-28T20:36:07+00:00"
   }
  ]
 }
