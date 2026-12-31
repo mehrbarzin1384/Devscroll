@@ -1,6 +1,162 @@
 {
- "generated_at": "2026-12-31T08:26:00+00:00",
+ "generated_at": "2026-12-31T10:23:00+00:00",
  "items": [
+  {
+   "author": "Park, Kim & Lee, J. Mater. Chem. C (2021)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:ion-gating-synaptic-transistors-2021",
+   "id": "research:ion-gating-synaptic-transistors-2021",
+   "published_at": "2026-12-31T10:26:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Ion-gating synaptic transistors with long-term synaptic weight modulation (2021)",
+   "tldr_bullets": [
+    "Synaptic transistors that inject ions into the channel layer to stop spontaneous ion dissipation and keep weights long-term",
+    "A threshold switch acts as access device: low resistance during weight updates, high otherwise to prevent self-discharge",
+    "Linear, symmetric weight updates with dynamic range over 20, reaching 91.4% handwritten-digit recognition"
+   ],
+   "tldr_bullets_fa": [
+    "ترانزیستورهای سیناپسی که یون را به لایهٔ کانال تزریق می‌کنند تا از اتلاف خودبه‌خودی یون جلوگیری و وزن‌ها را بلندمدت نگه دارند",
+    "یک سوئیچ آستانه نقش دستگاه دسترسی را دارد: مقاومت کم هنگام به‌روزرسانی وزن و زیاد در بقیهٔ وقت برای جلوگیری از تخلیهٔ خودی",
+    "به‌روزرسانی خطی و متقارن وزن با دامنهٔ دینامیکی بیش از ۲۰ و دقت ۹۱٫۴٪ در بازشناسی ارقام دست‌نویس"
+   ],
+   "url": "https://pubs.rsc.org/en/Content/ArticleHtml/2021/TC/d1tc00048a"
+  },
+  {
+   "author": "Cai et al., Nature Electronics (2023)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:brainoware-brain-organoid-reservoir-2023",
+   "id": "research:brainoware-brain-organoid-reservoir-2023",
+   "published_at": "2026-12-31T10:25:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Brainoware: brain organoid reservoir computing for artificial intelligence (2023)",
+   "tldr_bullets": [
+    "A human brain organoid mounted on a high-density multielectrode array acts as an adaptive living reservoir",
+    "Spatiotemporal electrical stimulation gives nonlinear dynamics, fading memory and unsupervised learning via neuroplasticity",
+    "Demonstrated on speech recognition and nonlinear equation prediction in a reservoir-computing framework"
+   ],
+   "tldr_bullets_fa": [
+    "ارگانوئید مغز انسان روی آرایهٔ ریزالکترود پرتراکم، مثل یک مخزن زندهٔ سازگار عمل می‌کند",
+    "تحریک الکتریکی فضا-زمانی دینامیک غیرخطی، حافظهٔ محوشونده و یادگیری بدون ناظر با نوروپلاستیسیته می‌دهد",
+    "روی بازشناسی گفتار و پیش‌بینی معادلهٔ غیرخطی در چارچوب محاسبات مخزنی نشان داده شده"
+   ],
+   "url": "https://www.researchgate.net/publication/376413285_Brain_organoid_reservoir_computing_for_artificial_intelligence"
+  },
+  {
+   "author": "Jung et al., Nature Electronics (2025)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:bisc-wireless-65536-electrode-bci-2025",
+   "id": "research:bisc-wireless-65536-electrode-bci-2025",
+   "published_at": "2026-12-31T10:24:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "A wireless brain-computer interface with 65,536 electrodes and 1,024 channels (2025)",
+   "tldr_bullets": [
+    "A 50-micrometre flexible micro-ECoG implant integrating a 256x256 electrode array, signal processing, telemetry and wireless power on one CMOS substrate",
+    "65,536 recording electrodes, with a selectable subset of up to 1,024 channels recorded simultaneously",
+    "Chronic reliable recordings up to two weeks in pigs and two months in behaving primates, decoding at high spatiotemporal resolution"
+   ],
+   "tldr_bullets_fa": [
+    "ایمپلنت انعطاف‌پذیر میکرو-ECoG با ضخامت ۵۰ میکرومتر که آرایهٔ ۲۵۶×۲۵۶ الکترود، پردازش سیگنال، تله‌متری و توان بی‌سیم را روی یک بستر CMOS یکپارچه می‌کند",
+    "۶۵٬۵۳۶ الکترود ضبط، با زیرمجموعهٔ قابل انتخاب تا ۱٬۰۲۴ کانال هم‌زمان",
+    "ضبط مزمن و قابل اعتماد تا دو هفته در خوک و دو ماه در نخستی‌های در حال رفتار، با رمزگشایی در وضوح فضا-زمانی بالا"
+   ],
+   "url": "https://authors.library.caltech.edu/records/9yv9c-y3685"
+  },
+  {
+   "id": "hn:51130327",
+   "external_id": "hn:51130327",
+   "source": "hackernews",
+   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "discussion_url": "https://news.ycombinator.com/item?id=51130327",
+   "author": "vrganj",
+   "source_meta": {
+    "points": 26,
+    "comments": 0
+   },
+   "tldr_bullets": [
+    "A Sri Lankan 'academy' reportedly trains hundreds to flood Britain with AI-generated hate",
+    "26 points on Hacker News via Tamil Guardian",
+    "A look at organized, AI-assisted disinformation operations"
+   ],
+   "tldr_bullets_fa": [
+    "یک «آکادمی» سریلانکایی ظاهراً صدها نفر را آموزش می‌دهد تا بریتانیا را با نفرت ساختهٔ AI پر کنند",
+    "۲۶ امتیاز در Hacker News از طریق Tamil Guardian",
+    "نگاهی به عملیات سازمان‌یافتهٔ اطلاعات نادرست با کمک هوش مصنوعی"
+   ],
+   "tags": [
+    "AI/ML",
+    "Security"
+   ],
+   "difficulty": "beginner",
+   "score": 39.62,
+   "published_at": "2026-12-31T09:16:33+00:00"
+  },
+  {
+   "id": "hn:51130170",
+   "external_id": "hn:51130170",
+   "source": "hackernews",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "discussion_url": "https://news.ycombinator.com/item?id=51130170",
+   "author": "jacquesm",
+   "source_meta": {
+    "points": 152,
+    "comments": 54
+   },
+   "tldr_bullets": [
+    "Claude Sift Beacon Evidence: a GitHub repo collecting evidence around Claude",
+    "152 points and 54 comments on Hacker News",
+    "Worth a look if you follow how AI coding tools behave under the hood"
+   ],
+   "tldr_bullets_fa": [
+    "Claude Sift Beacon Evidence: ریپوی GitHub برای جمع‌کردن شواهد پیرامون Claude",
+    "۱۵۲ امتیاز و ۵۴ کامنت در Hacker News",
+    "اگر رفتار ابزارهای کدنویسی هوش مصنوعی از درون برایتان مهم است، ارزش دیدن دارد"
+   ],
+   "tags": [
+    "AI/ML",
+    "Security"
+   ],
+   "difficulty": "intermediate",
+   "score": 70.72,
+   "published_at": "2026-12-31T08:50:46+00:00"
+  },
   {
    "author": "Trejo Pizzo, arXiv (2025)",
    "difficulty": "advanced",
@@ -96,6 +252,65 @@
     "از کارایی ترمودینامیکی، نبود گلوگاه فون‌نویمان، یادگیری چندنمونه‌ای و نبود فراموشی فاجعه‌بار می‌گوید، به‌علاوهٔ اخلاق عصبی"
    ],
    "url": "https://mikekappel.com/reports/net-sql-enterprise-engineering/benefits-of-wetware-computers/"
+  },
+  {
+   "id": "hn:51129875",
+   "external_id": "hn:51129875",
+   "source": "hackernews",
+   "title": "California outlaws free AI tools that won't tag your pictures",
+   "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+   "discussion_url": "https://news.ycombinator.com/item?id=51129875",
+   "author": "Brajeshwar",
+   "source_meta": {
+    "points": 86,
+    "comments": 25
+   },
+   "tldr_bullets": [
+    "California moves against free AI tools that won't tag AI-generated pictures",
+    "86 points on Hacker News via Reclaim The Net",
+    "Provenance/watermarking rules are becoming a legal requirement, not just a feature"
+   ],
+   "tldr_bullets_fa": [
+    "کالیفرنیا سراغ ابزارهای رایگان هوش مصنوعی می‌رود که عکس‌های ساختهٔ AI را برچسب نمی‌زنند",
+    "۸۶ امتیاز در Hacker News از طریق Reclaim The Net",
+    "قوانین منشأ/واترمارک دارد به الزام قانونی تبدیل می‌شود، نه فقط یک قابلیت"
+   ],
+   "tags": [
+    "AI/ML",
+    "Security"
+   ],
+   "difficulty": "beginner",
+   "score": 61.75,
+   "published_at": "2026-12-31T08:00:01+00:00"
+  },
+  {
+   "id": "hn:51129748",
+   "external_id": "hn:51129748",
+   "source": "hackernews",
+   "title": "The Global Impact of El Niño, as Shown in NASA Imagery",
+   "url": "https://e360.yale.edu/digest/nasa-satellite-images-2026",
+   "discussion_url": "https://news.ycombinator.com/item?id=51129748",
+   "author": "_Microft",
+   "source_meta": {
+    "points": 57,
+    "comments": 7
+   },
+   "tldr_bullets": [
+    "The global impact of El Niño, as shown in NASA satellite imagery",
+    "57 points on Hacker News; Yale Environment 360 digest",
+    "A visual tour of how the climate pattern reshapes weather worldwide"
+   ],
+   "tldr_bullets_fa": [
+    "تأثیر جهانی El Niño، همان‌طور که در تصاویر ماهواره‌ای NASA دیده می‌شود",
+    "۵۷ امتیاز در Hacker News؛ گزیدهٔ Yale Environment 360",
+    "توری تصویری از این‌که این الگوی اقلیمی چطور آب‌وهوای جهان را تغییر می‌دهد"
+   ],
+   "tags": [
+    "Research"
+   ],
+   "difficulty": "beginner",
+   "score": 53.07,
+   "published_at": "2026-12-31T07:40:04+00:00"
   },
   {
    "author": "Liu & Philamore, arXiv (2025)",
@@ -9386,255 +9601,6 @@
    "difficulty": "intermediate",
    "score": 52.73,
    "published_at": "2026-12-28T17:00:54+00:00"
-  },
-  {
-   "id": "hn:51090336",
-   "external_id": "hn:51090336",
-   "source": "hackernews",
-   "title": "Claymation with Three.js",
-   "url": "https://github.com/fournarin/claymation",
-   "discussion_url": "https://news.ycombinator.com/item?id=51090336",
-   "author": "_doctor_love",
-   "source_meta": {
-    "points": 185,
-    "comments": 44
-   },
-   "tldr_bullets": [
-    "Claymation-style animation built with Three.js in the browser",
-    "A playful WebGL experiment trending on Hacker News with 185 points",
-    "Shows how far real-time 3D on the web can go for stop-motion looks"
-   ],
-   "tldr_bullets_fa": [
-    "انیمیشن به سبک claymation ساخته‌شده با Three.js در مرورگر",
-    "آزمایش بازیگوشانهٔ WebGL که در Hacker News با ۱۸۵ امتیاز داغ شده",
-    "نشان می‌دهد 3D بلادرنگ وب برای ظاهر stop-motion چقدر پیش رفته"
-   ],
-   "tags": [
-    "Web",
-    "Frontend",
-    "TypeScript"
-   ],
-   "difficulty": "intermediate",
-   "score": 72.23,
-   "published_at": "2026-12-28T16:52:49+00:00"
-  },
-  {
-   "id": "arxiv:2612.45134",
-   "external_id": "arxiv:2612.45134",
-   "source": "arxiv",
-   "title": "Consciousness in the Light of a Theory of Brain Function",
-   "url": "https://arxiv.org/abs/2612.45134",
-   "discussion_url": "https://arxiv.org/abs/2612.45134",
-   "author": "Christoph von der Malsburg",
-   "source_meta": {
-    "arxiv_id": "2612.45134",
-    "categories": [
-     "q-bio.NC",
-     "cs.AI"
-    ],
-    "authors": [
-     "Christoph von der Malsburg"
-    ]
-   },
-   "tldr_bullets": [
-    "Consistency as a central principle of brain function and consciousness",
-    "Mutually supportive neural patterns stabilize representations across modalities",
-    "Links coherence, intentionality and purpose in one framework"
-   ],
-   "tldr_bullets_fa": [
-    "سازگاری به‌عنوان اصل مرکزی عملکرد مغز و آگاهی",
-    "الگوهای عصبیِ پشتیبانِ متقابل، بازنمایی‌ها را بین مدالیته‌ها پایدار می‌کنند",
-    "انسجام، قصدیت و هدف را در یک چارچوب به هم وصل می‌کند"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-28T16:48:39Z"
-  },
-  {
-   "id": "hn:51090253",
-   "external_id": "hn:51090253",
-   "source": "hackernews",
-   "title": "Geoffrey Hinton wants open weights banned",
-   "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-   "discussion_url": "https://news.ycombinator.com/item?id=51090253",
-   "author": "baddash",
-   "source_meta": {
-    "points": 192,
-    "comments": 280
-   },
-   "tldr_bullets": [
-    "Geoffrey Hinton argues open-weights AI models should be banned",
-    "The godfather of deep learning compares the risk to a coming AI Chernobyl",
-    "HN is split: 192 points and 280 comments on safety vs openness"
-   ],
-   "tldr_bullets_fa": [
-    "جفری هینتون می‌گوید مدل‌های AI با وزن‌های باز باید ممنوع شوند",
-    "پدرخواندهٔ یادگیری عمیق این خطر را به چرنوبیلِ هوش مصنوعی تشبیه می‌کند",
-    "HN دوپاره است: ۱۹۲ امتیاز و ۲۸۰ کامنت دربارهٔ ایمنی در برابر باز بودن"
-   ],
-   "tags": [
-    "AI/ML",
-    "Security"
-   ],
-   "difficulty": "intermediate",
-   "score": 79.01,
-   "published_at": "2026-12-28T16:47:41+00:00"
-  },
-  {
-   "id": "hn:51090202",
-   "external_id": "hn:51090202",
-   "source": "hackernews",
-   "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-   "url": "https://news.ycombinator.com/item?id=51090202",
-   "discussion_url": "https://news.ycombinator.com/item?id=51090202",
-   "author": "amarlearning",
-   "source_meta": {
-    "points": 55,
-    "comments": 44
-   },
-   "tldr_bullets": [
-    "Ask HN: is requiring Full Disk Access for a coding test normal now?",
-    "A 90-minute HackerRank test demanded Screen Recording, Accessibility and Full Disk Access on macOS before showing any question",
-    "55 points, 44 comments debating broad TCC grants to a closed-source binary"
-   ],
-   "tldr_bullets_fa": [
-    "پرسش HN: خواستن Full Disk Access برای تست کدنویسی حالا عادی شده؟",
-    "یک تست ۹۰ دقیقه‌ای HackerRank پیش از نمایش هر سؤال، روی macOS دسترسی Screen Recording و Accessibility و Full Disk Access خواست",
-    "۵۵ امتیاز و ۴۴ نظر دربارهٔ دادن دسترسی گستردهٔ TCC به یک باینری بسته"
-   ],
-   "tags": [
-    "Security",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 58.68,
-   "published_at": "2026-12-28T16:44:20+00:00"
-  },
-  {
-   "id": "arxiv:2612.45120",
-   "external_id": "arxiv:2612.45120",
-   "source": "arxiv",
-   "title": "Photon-scattering suppression in fast multi-atom tweezer imaging",
-   "url": "https://arxiv.org/abs/2612.45120",
-   "discussion_url": "https://arxiv.org/abs/2612.45120",
-   "author": "Ligeng Yu, Chen Xu, Yufei Wang",
-   "source_meta": {
-    "arxiv_id": "2612.45120",
-    "categories": [
-     "cond-mat.quant-gas",
-     "physics.atom-ph",
-     "physics.optics",
-     "quant-ph"
-    ],
-    "authors": [
-     "Ligeng Yu",
-     "Chen Xu",
-     "Yufei Wang",
-     "Jingjie Zhou",
-     "Peng Zhang",
-     "Bo Song"
-    ]
-   },
-   "tldr_bullets": [
-    "Fast imaging matters for neutral-atom quantum computing readout",
-    "The team observes photon-scattering suppression imaging a dense BEC of ~3,000 atoms",
-    "Microsecond fluorescence imaging of multiple atoms at once"
-   ],
-   "tldr_bullets_fa": [
-    "تصویربرداری سریع برای خوانش محاسبات کوانتومی اتم خنثی مهم است",
-    "تیم سرکوب پراکندگی فوتون را هنگام تصویربرداری از BEC متراکم حدود ۳۰۰۰ اتمی مشاهده می‌کند",
-    "تصویربرداری فلورسانس میکروثانیه‌ای از چند اتم به‌طور هم‌زمان"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-28T16:37:57Z"
-  },
-  {
-   "id": "arxiv:2612.45098",
-   "external_id": "arxiv:2612.45098",
-   "source": "arxiv",
-   "title": "There's Something Inside Me: Racing Through a Spiking Language Model",
-   "url": "https://arxiv.org/abs/2612.45098",
-   "discussion_url": "https://arxiv.org/abs/2612.45098",
-   "author": "Vova Zakharov",
-   "source_meta": {
-    "arxiv_id": "2612.45098",
-    "categories": [
-     "cs.AI",
-     "cs.CL",
-     "cs.LG",
-     "cs.NE"
-    ],
-    "authors": [
-     "Vova Zakharov"
-    ]
-   },
-   "tldr_bullets": [
-    "A game where playing changes a spiking language model's weights",
-    "Gemma 3 270M converted to spikes; each player is an intruder spike racing layers",
-    "First across picks the next word, then the run trains the model on it"
-   ],
-   "tldr_bullets_fa": [
-    "بازی‌ای که در آن بازی‌کردن وزن‌های یک مدل زبانی spiking را تغییر می‌دهد",
-    "Gemma 3 270M به spike تبدیل شده؛ هر بازیکن یک spike مزاحم است که بین لایه‌ها مسابقه می‌دهد",
-    "اولین نفر کلمهٔ بعدی را انتخاب می‌کند و بعد آن اجرا مدل را روی همان کلمه آموزش می‌دهد"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "AI/ML"
-   ],
-   "difficulty": "intermediate",
-   "score": 62.0,
-   "published_at": "2026-12-28T16:22:20Z"
-  },
-  {
-   "id": "arxiv:2612.45097",
-   "external_id": "arxiv:2612.45097",
-   "source": "arxiv",
-   "title": "Fire and Forget: Simulating a Spiking GPT-2 Spread Across Unreliable Volunteers",
-   "url": "https://arxiv.org/abs/2612.45097",
-   "discussion_url": "https://arxiv.org/abs/2612.45097",
-   "author": "Vova Zakharov",
-   "source_meta": {
-    "arxiv_id": "2612.45097",
-    "categories": [
-     "cs.AI",
-     "cs.DC",
-     "cs.LG",
-     "cs.NE"
-    ],
-    "authors": [
-     "Vova Zakharov"
-    ]
-   },
-   "tldr_bullets": [
-    "Could a spiking GPT-2 run across unreliable volunteers' home computers?",
-    "Simulated in 720 pieces with machines dying, lying and losing messages",
-    "Local volume adjustment recovers accuracy from 17.1% to 33.4% vs 35.3% baseline"
-   ],
-   "tldr_bullets_fa": [
-    "آیا یک GPT-2 spiking می‌تواند روی کامپیوترهای خانگی داوطلبان غیرقابل‌اعتماد اجرا شود؟",
-    "در ۷۲۰ تکه شبیه‌سازی شده، با ماشین‌هایی که می‌میرند، دروغ می‌گویند و پیام گم می‌کنند",
-    "تنظیم محلی بلندی صدا دقت را از ۱۷٫۱٪ به ۳۳٫۴٪ برمی‌گرداند، در برابر خط مبنای ۳۵٫۳٪"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "Systems"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-28T16:22:11Z"
   }
  ]
 }
