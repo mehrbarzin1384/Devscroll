@@ -1,6 +1,192 @@
 {
- "generated_at": "2026-12-31T18:24:55.282297+00:00",
+ "generated_at": "2026-12-31T20:24:37.608069+00:00",
  "items": [
+  {
+   "author": "Nature Communications (2026)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:multimodal-ion-gated-transistor-cdps3-li-2026",
+   "id": "research:multimodal-ion-gated-transistor-cdps3-li-2026",
+   "published_at": "2026-12-31T20:30:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Multimodal ion-gated transistor based on 2D superionic conductor for in-memory computing in deep learning (2026)",
+   "tldr_bullets": [
+    "A multimodal artificial synapse: electrical pulses do the multiply-accumulate, light pulses do the nonlinear activation — splitting the two core neuromorphic operations across two signals",
+    "Built on 2D CdPS3-Li superionic nanoflakes; ion intercalation/ejection modulates channel conductance through ion–electron coupling",
+    "CdPS3-Li transistor arrays recognized handwritten digits with over 97.5% accuracy"
+   ],
+   "tldr_bullets_fa": [
+    "سیناپس مصنوعی چندوجهی: پالس‌های الکتریکی ضرب‌وجمع (MAC) را انجام می‌دهند و پالس‌های نوری فعال‌سازی غیرخطی را — دو عملیات اصلی نورومورفیک روی دو سیگنال جدا",
+    "ساخته‌شده روی نانوورقه‌های ابر‌یونی دوبعدی CdPS3-Li؛ ورود و خروج یون رسانایی کانال را با جفت‌شدن یون–الکترون تنظیم می‌کند",
+    "آرایه‌های ترانزیستور CdPS3-Li ارقام دست‌نویس را با دقت بیش از ۹۷٫۵٪ شناختند"
+   ],
+   "url": "https://www.nature.com/articles/s41467-026-70587-w"
+  },
+  {
+   "author": "Li, Yi, Yin et al., npj Flexible Electronics (2025)",
+   "difficulty": "intermediate",
+   "discussion_url": null,
+   "external_id": "research:paper-based-zno-synaptic-transistor-arrays-2025",
+   "id": "research:paper-based-zno-synaptic-transistor-arrays-2025",
+   "published_at": "2026-12-31T20:29:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Fully screen-printed paper-based ZnO synaptic transistor arrays for visual perception and neuromorphic computing (2025)",
+   "tldr_bullets": [
+    "Large-area synaptic transistor arrays printed entirely by screen printing on paper — a first for this kind of device",
+    "ZnO channel: stable, high mobility, solution-processable, with persistent photoconductivity useful for visual perception",
+    "Transistor-based neuromorphic devices offer multi-terminal modulation and ionic-electrolyte gate control at low voltage and power"
+   ],
+   "tldr_bullets_fa": [
+    "آرایه‌های بزرگ ترانزیستور سیناپسی که کاملاً با چاپ سیلک روی کاغذ ساخته شدند — نخستین بار برای این نوع قطعه",
+    "کانال ZnO: پایدار، تحرک بالا، قابل پردازش محلولی، با فتورسانایی ماندگار مفید برای ادراک بینایی",
+    "قطعه‌های نورومورفیک ترانزیستوری تنظیم چندپایانه‌ای و کنترل گیت با الکترولیت یونی در ولتاژ و توان پایین می‌دهند"
+   ],
+   "url": "https://doi.org/10.1038/s41528-025-00425-4"
+  },
+  {
+   "author": "Yan, Zheng, Sangwan et al., Nature (2023)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:moire-synaptic-transistor-room-temperature-2023",
+   "id": "research:moire-synaptic-transistor-room-temperature-2023",
+   "published_at": "2026-12-31T20:28:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Moiré synaptic transistor with room-temperature neuromorphic functionality (2023)",
+   "tldr_bullets": [
+    "A low-power (20 pW) moiré synaptic transistor from twisted bilayer graphene on hexagonal boron nitride, working at room temperature — earlier moiré devices needed cryogenic cold",
+    "The asymmetric moiré potential creates electronic ratchet states: hysteretic, nonvolatile charge injection that tunes conductance and stores information without power",
+    "It does associative learning — recognizing similar-but-not-identical patterns — plus bio-realistic synaptic threshold sliding with voltage alone"
+   ],
+   "tldr_bullets_fa": [
+    "ترانزیستور سیناپسی موآرهٔ کم‌مصرف (۲۰ پیکووات) از گرافن دولایهٔ پیچ‌خورده روی نیترید بور شش‌ضلعی، در دمای اتاق — قطعه‌های موآرهٔ قبلی به سرمای کرایوژنیک نیاز داشتند",
+    "پتانسیل موآرهٔ نامتقارن حالت‌های ضامن الکترونیکی می‌سازد: تزریق بار هیسترزیسی و نافرّار که رسانایی را تنظیم و اطلاعات را بدون برق نگه می‌دارد",
+    "یادگیری تداعی‌گر انجام می‌دهد — شناختن الگوهای مشابه ولی نه یکسان — به‌همراه لغزش آستانهٔ سیناپسی زیست‌واقع‌گرایانه فقط با ولتاژ"
+   ],
+   "url": "https://doi.org/10.1038/s41586-023-06791-1"
+  },
+  {
+   "id": "hn:51137617",
+   "external_id": "hn:51137617",
+   "source": "hackernews",
+   "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+   "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "discussion_url": "https://news.ycombinator.com/item?id=51137617",
+   "author": "billybuckwheat",
+   "source_meta": {
+    "points": 25,
+    "comments": 11
+   },
+   "tldr_bullets": [
+    "Google treated consent as a 'speed bump' in the AI race — a $1B miscalculation",
+    "Guardian reporting on Google, AI in schools and consent",
+    "25 points and 11 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "Google رضایت را «دست‌انداز» مسابقهٔ هوش مصنوعی دید — اشتباه محاسباتی یک میلیارد دلاری",
+    "گزارش Guardian دربارهٔ Google، هوش مصنوعی در مدرسه‌ها و رضایت",
+    "۲۵ امتیاز و ۱۱ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "AI/ML",
+    "Security"
+   ],
+   "difficulty": "beginner",
+   "score": 45.42,
+   "published_at": "2026-12-31T19:27:22+00:00"
+  },
+  {
+   "id": "hn:51137223",
+   "external_id": "hn:51137223",
+   "source": "hackernews",
+   "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+   "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+   "discussion_url": "https://news.ycombinator.com/item?id=51137223",
+   "author": "miohtama",
+   "source_meta": {
+    "points": 237,
+    "comments": 144
+   },
+   "tldr_bullets": [
+    "Claim: every new Democrat in the House has campaign money from people at Anthropic",
+    "A GitHub analysis of Anthropic-linked political money and networks, with figures",
+    "237 points and 144 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "ادعا: هر دموکرات تازه‌وارد مجلس نمایندگان از افراد Anthropic پول کمپین گرفته است",
+    "تحلیل GitHub از پول و شبکه‌های سیاسی مرتبط با Anthropic، با نمودارها",
+    "۲۳۷ امتیاز و ۱۴۴ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "AI/ML",
+    "Security"
+   ],
+   "difficulty": "intermediate",
+   "score": 79.08,
+   "published_at": "2026-12-31T19:00:34+00:00"
+  },
+  {
+   "id": "hn:51136885",
+   "external_id": "hn:51136885",
+   "source": "hackernews",
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "discussion_url": "https://news.ycombinator.com/item?id=51136885",
+   "author": "jasondavies",
+   "source_meta": {
+    "points": 117,
+    "comments": 23
+   },
+   "tldr_bullets": [
+    "River-1-Base: a 2.66 trillion-parameter open-weight model",
+    "A very large open-weight release announced on river.ai",
+    "117 points and 23 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "River-1-Base: مدل وزن‌باز ۲٫۶۶ تریلیون پارامتری",
+    "انتشار وزن‌باز بسیار بزرگی که در river.ai اعلام شد",
+    "۱۱۷ امتیاز و ۲۳ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "AI/ML",
+    "Research"
+   ],
+   "difficulty": "advanced",
+   "score": 64.91,
+   "published_at": "2026-12-31T18:35:42+00:00"
+  },
   {
    "author": "Jordan, Kutter, Comby et al., Frontiers in AI (2024)",
    "difficulty": "intermediate",
@@ -64,6 +250,36 @@
     "ترفند، رانش به‌همراه انتشار جای‌خالی اکسیژن است که سوئیچینگ مقاومتی فرّار و نافرّار را هم‌زمان می‌دهد، برای سیستم‌های نورومورفیک فشرده و کم‌مصرف"
    ],
    "url": "https://www.materialsfutures.org/en/article/pdf/preview/10.1088/2752-5724/ace3dc.pdf"
+  },
+  {
+   "id": "hn:51136376",
+   "external_id": "hn:51136376",
+   "source": "hackernews",
+   "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+   "url": "https://packages.ubuntu.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51136376",
+   "author": "crtasm",
+   "source_meta": {
+    "points": 82,
+    "comments": 32
+   },
+   "tldr_bullets": [
+    "Packages.ubuntu.com certificate expired on 12/30/2026",
+    "Ubuntu's package site served an expired TLS certificate",
+    "82 points and 32 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "گواهی Packages.ubuntu.com در ۳۰ دسامبر ۲۰۲۶ منقضی شد",
+    "سایت بسته‌های Ubuntu گواهی TLS منقضی‌شده ارائه می‌داد",
+    "۸۲ امتیاز و ۳۲ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "DevOps",
+    "Security"
+   ],
+   "difficulty": "beginner",
+   "score": 62.04,
+   "published_at": "2026-12-31T18:04:40+00:00"
   },
   {
    "id": "hn:51136215",
@@ -3793,6 +4009,37 @@
    "published_at": "2026-12-30T14:15:09+00:00"
   },
   {
+   "id": "hn:51119028",
+   "external_id": "hn:51119028",
+   "source": "hackernews",
+   "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+   "url": "https://github.com/pgmesa/raxis",
+   "discussion_url": "https://news.ycombinator.com/item?id=51119028",
+   "author": "pgmesa",
+   "source_meta": {
+    "points": 34,
+    "comments": 0
+   },
+   "tldr_bullets": [
+    "Show HN: Raxis — I rebuilt PyTorch's core to understand how it works",
+    "Rebuilding tensor operations from scratch to learn why PyTorch is fast",
+    "34 points on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "Show HN: Raxis — هستهٔ PyTorch را از نو ساختم تا بفهمم چطور کار می‌کند",
+    "بازسازی عملیات تنسور از صفر برای یادگیری اینکه چرا PyTorch سریع است",
+    "۳۴ امتیاز در Hacker News"
+   ],
+   "tags": [
+    "AI/ML",
+    "Systems",
+    "Python"
+   ],
+   "difficulty": "advanced",
+   "score": 42.55,
+   "published_at": "2026-12-30T14:05:21+00:00"
+  },
+  {
    "id": "arxiv:2612.48458",
    "external_id": "arxiv:2612.48458",
    "source": "arxiv",
@@ -5314,6 +5561,36 @@
    "difficulty": "intermediate",
    "score": 55.89,
    "published_at": "2026-12-29T21:29:12+00:00"
+  },
+  {
+   "id": "hn:51109911",
+   "external_id": "hn:51109911",
+   "source": "hackernews",
+   "title": "Simulation of Gravitation",
+   "url": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51109911",
+   "author": "ibobev",
+   "source_meta": {
+    "points": 29,
+    "comments": 1
+   },
+   "tldr_bullets": [
+    "Simulation of Gravitation",
+    "A write-up simulating gravitation, shared on Hacker News",
+    "29 points and 1 comment on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "شبیه‌سازی گرانش",
+    "نوشته‌ای دربارهٔ شبیه‌سازی گرانش که در Hacker News به اشتراک گذاشته شد",
+    "۲۹ امتیاز و ۱ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "Algorithms",
+    "Research"
+   ],
+   "difficulty": "intermediate",
+   "score": 40.81,
+   "published_at": "2026-12-29T21:01:40+00:00"
   },
   {
    "id": "hn:51109767",
@@ -9252,284 +9529,6 @@
    "difficulty": "advanced",
    "score": 47.8,
    "published_at": "2026-12-28T23:09:32+00:00"
-  },
-  {
-   "id": "research:oxide-polymorphic-devices-2026",
-   "external_id": "research:oxide-polymorphic-devices-2026",
-   "source": "arxiv",
-   "title": "One oxide device that is transistor, memristor and memcapacitor at once (2026)",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13069107/",
-   "discussion_url": null,
-   "author": "Nature Communications",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "LaAlO3/SrTiO3 oxide interfaces give programmable transistor, memristor and memcapacitor behavior in one device",
-    "Transistor+memcapacitor circuits do digit recognition for physical reservoir computing",
-    "Transistor+memristor circuits store logic outputs in place, enabling reconfigurable synaptic logic"
-   ],
-   "tldr_bullets_fa": [
-    "رابط‌های اکسیدی LaAlO3/SrTiO3 رفتار قابل‌برنامه‌ریزی ترانزیستور، ممریستور و مم‌خازن را در یک قطعه می‌دهند",
-    "مدارهای ترانزیستور+مم‌خازن برای محاسبات مخزنی فیزیکی، رقم تشخیص می‌دهند",
-    "مدارهای ترانزیستور+ممریستور خروجی منطق را همان‌جا ذخیره می‌کنند و منطق سیناپسی بازپیکربندی‌پذیر می‌سازند"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "difficulty": "advanced",
-   "score": 96,
-   "published_at": "2026-12-28T23:00:23.912726+00:00"
-  },
-  {
-   "id": "research:memristive-brain-silicon-synapses-2020",
-   "external_id": "research:memristive-brain-silicon-synapses-2020",
-   "source": "arxiv",
-   "title": "Memristive brain synapses connect brain and silicon spiking neurons (2020)",
-   "url": "https://www.research.unipd.it/bitstream/11577/3350276/2/s41598-020-58831-9.pdf",
-   "discussion_url": null,
-   "author": "Scientific Reports",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "Memristors link a silicon spiking neuron to a real rat hippocampus neuron in both directions",
-    "The artificial synapses emulate spike transmission and plasticity of biological synapses",
-    "A three-neuron brain-silicon network showed potentiation/depression driven by firing rates — a step toward neuromorphic BCIs"
-   ],
-   "tldr_bullets_fa": [
-    "ممریستورها یک نورون اسپایکی سیلیکونی را در هر دو جهت به نورون واقعی هیپوکامپ موش وصل می‌کنند",
-    "سیناپس‌های مصنوعی انتقال اسپایک و پلاستیسیتهٔ سیناپس‌های زیستی را تقلید می‌کنند",
-    "شبکهٔ سه‌نورونی مغز-سیلیکون تقویت/تضعیف وابسته به نرخ شلیک نشان داد؛ گامی به سوی BCIهای نورومورفیک"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 95,
-   "published_at": "2026-12-28T22:59:23.912726+00:00"
-  },
-  {
-   "id": "research:robust-neuromorphic-computation-2023",
-   "external_id": "research:robust-neuromorphic-computation-2023",
-   "source": "arxiv",
-   "title": "Brain-inspired tricks make noisy neuromorphic chips compute reliably (2023)",
-   "url": "https://beta.iopscience.iop.org:443/article/10.1088/2634-4386/ace64c",
-   "discussion_url": null,
-   "author": "Neuromorphic Computing and Engineering",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "Mixed-signal neuromorphic chips are noisy and variable, but brain strategies can fix reliability",
-    "Population averaging and cortical coding make silicon neurons produce stable signal representations",
-    "Validated on the DYNAP-SE chip for selective amplification, working memory and signal restoration at ultra-low power"
-   ],
-   "tldr_bullets_fa": [
-    "چیپ‌های نورومورفیک mixed-signal نویزی و متغیرند، اما راهبردهای مغزی قابلیت اعتماد را درست می‌کنند",
-    "میانگین‌گیری جمعیتی و کدگذاری قشری، نمایش سیگنال نورون‌های سیلیکونی را پایدار می‌کند",
-    "روی چیپ DYNAP-SE برای تقویت انتخابی، حافظهٔ کاری و بازیابی سیگنال با توان بسیار کم اعتبارسنجی شده"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "difficulty": "advanced",
-   "score": 94,
-   "published_at": "2026-12-28T22:58:23.912726+00:00"
-  },
-  {
-   "id": "hn:51095595",
-   "external_id": "hn:51095595",
-   "source": "hackernews",
-   "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-   "url": "https://www.petervijeh.com/projects/cuba-strike",
-   "discussion_url": "https://news.ycombinator.com/item?id=51095595",
-   "author": "p-s-v",
-   "source_meta": {
-    "points": 86,
-    "comments": 26
-   },
-   "tldr_bullets": [
-    "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-    "The analysis suggests fresh accounts piled into the YES side ahead of the event",
-    "A data look at whether prediction-market flows hinted at advance knowledge"
-   ],
-   "tldr_bullets_fa": [
-    "حساب‌های جدید Polymarket پیش از حمله به کوبا سه برابر شدند و به ۳۲.۵٪ خریداران YES رسیدند",
-    "تحلیل نشان می‌دهد حساب‌های تازه پیش از رویداد روی سمت YES جمع شده بودند",
-    "نگاهی داده‌محور به اینکه جریان بازار پیش‌بینی نشانه‌ای از اطلاع قبلی داشته یا نه"
-   ],
-   "tags": [
-    "Algorithms",
-    "Research"
-   ],
-   "difficulty": "intermediate",
-   "score": 61.88,
-   "published_at": "2026-12-28T22:35:04+00:00"
-  },
-  {
-   "id": "hn:51095482",
-   "external_id": "hn:51095482",
-   "source": "hackernews",
-   "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
-   "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
-   "discussion_url": "https://news.ycombinator.com/item?id=51095482",
-   "author": "Jimmc414",
-   "source_meta": {
-    "points": 32,
-    "comments": 27
-   },
-   "tldr_bullets": [
-    "The National Security Archive documents the CIA's covert playbook in Cuba",
-    "It focuses on the 'Amtrunk' precedent from declassified records",
-    "A briefing book on how covert operations were structured and justified"
-   ],
-   "tldr_bullets_fa": [
-    "آرشیو امنیت ملی آمریکا دفترچهٔ عملیات مخفی CIA در کوبا را مستند کرده است",
-    "تمرکزش روی سابقهٔ «Amtrunk» بر اساس اسناد از طبقه‌بندی خارج‌شده است",
-    "مجموعه‌ای دربارهٔ اینکه عملیات مخفی چطور طراحی و توجیه می‌شدند"
-   ],
-   "tags": [
-    "Research",
-    "Security"
-   ],
-   "difficulty": "intermediate",
-   "score": 51.06,
-   "published_at": "2026-12-28T22:25:55+00:00"
-  },
-  {
-   "id": "hn:51095312",
-   "external_id": "hn:51095312",
-   "source": "hackernews",
-   "title": "The recovery of the Morris Worm's original source code, after 38 years",
-   "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-   "discussion_url": "https://news.ycombinator.com/item?id=51095312",
-   "author": "WaluigiBSOD",
-   "source_meta": {
-    "points": 48,
-    "comments": 8
-   },
-   "tldr_bullets": [
-    "Researchers recovered the Morris Worm's original source code after 38 years",
-    "The 1988 worm was one of the first major internet worms and a landmark in security history",
-    "The write-up traces how the long-lost code was hunted down and verified"
-   ],
-   "tldr_bullets_fa": [
-    "پژوهشگران سورس‌کد اصلی کرم Morris را پس از ۳۸ سال بازیابی کردند",
-    "کرم سال ۱۹۸۸ یکی از نخستین کرم‌های بزرگ اینترنت و نقطهٔ عطفی در تاریخ امنیت بود",
-    "مقاله توضیح می‌دهد کد گمشده چطور پیدا و راستی‌آزمایی شد"
-   ],
-   "tags": [
-    "Security",
-    "Research"
-   ],
-   "difficulty": "intermediate",
-   "score": 51.58,
-   "published_at": "2026-12-28T22:13:22+00:00"
-  },
-  {
-   "id": "hn:51095175",
-   "external_id": "hn:51095175",
-   "source": "hackernews",
-   "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
-   "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
-   "discussion_url": "https://news.ycombinator.com/item?id=51095175",
-   "author": "dverlaeckt80",
-   "source_meta": {
-    "points": 33,
-    "comments": 1
-   },
-   "tldr_bullets": [
-    "Liberating WiFi-based distance measurement on the ESP32-C3 [video]",
-    "33 points on Hacker News, from 40C3 via media.ccc.de",
-    "Reverse-engineering proprietary WiFi ranging on cheap hardware"
-   ],
-   "tldr_bullets_fa": [
-    "آزادسازی اندازه‌گیری فاصله با WiFi روی ESP32-C3 [ویدیو]",
-    "۳۳ امتیاز در Hacker News، از 40C3 در media.ccc.de",
-    "مهندسی معکوس فاصله‌سنجی اختصاصی WiFi روی سخت‌افزار ارزان"
-   ],
-   "tags": [
-    "Hardware",
-    "Systems",
-    "Security"
-   ],
-   "difficulty": "advanced",
-   "score": 42.23,
-   "published_at": "2026-12-28T22:04:32+00:00"
-  },
-  {
-   "id": "hn:51094636",
-   "external_id": "hn:51094636",
-   "source": "hackernews",
-   "title": "Show HN: Stem Fission, a new music source separation model",
-   "url": "https://github.com/facebookresearch/stem-fission",
-   "discussion_url": "https://news.ycombinator.com/item?id=51094636",
-   "author": "Reubend",
-   "source_meta": {
-    "points": 30,
-    "comments": 8
-   },
-   "tldr_bullets": [
-    "Stem Fission is a new music source separation model from a Meta research team",
-    "It splits a song into vocals, drums, bass and other instruments",
-    "The team claims a new state-of-the-art result on MUSDB18, beyond the Demucs era"
-   ],
-   "tldr_bullets_fa": [
-    "Stem Fission مدل جدید جداسازی منابع موسیقی از یک تیم پژوهشی Meta است",
-    "آهنگ را به وکال، درام، بیس و سازهای دیگر جدا می‌کند",
-    "تیم سازنده ادعای رکورد جدید state-of-the-art روی MUSDB18 را دارد، فراتر از دوران Demucs"
-   ],
-   "tags": [
-    "AI/ML",
-    "Research",
-    "Python"
-   ],
-   "difficulty": "advanced",
-   "score": 46.41,
-   "published_at": "2026-12-28T21:28:47+00:00"
-  },
-  {
-   "id": "hn:51094394",
-   "external_id": "hn:51094394",
-   "source": "hackernews",
-   "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
-   "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
-   "discussion_url": "https://news.ycombinator.com/item?id=51094394",
-   "author": "882542F3884314B",
-   "source_meta": {
-    "points": 71,
-    "comments": 141
-   },
-   "tldr_bullets": [
-    "1700 rave tapes from 1988-1995 uploaded to the Internet Archive",
-    "71 points and a big 141-comment Hacker News thread",
-    "A slice of jungle/rave history preserved online"
-   ],
-   "tldr_bullets_fa": [
-    "۱۷۰۰ نوار ریو از ۱۹۸۸ تا ۱۹۹۵ در Internet Archive آپلود شد",
-    "۷۱ امتیاز و بحث بزرگ ۱۴۱ نظری در Hacker News",
-    "تکه‌ای از تاریخ جانگل/ریو که آنلاین حفظ شد"
-   ],
-   "tags": [
-    "Web",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 65.51,
-   "published_at": "2026-12-28T21:12:02+00:00"
   }
  ]
 }
