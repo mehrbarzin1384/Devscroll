@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-31T02:25:00+00:00",
+ "generated_at": "2026-12-31T02:26:00+00:00",
  "items": [
+  {
+   "author": "Xiang et al., arXiv:2506.14272 (2025)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:ghz-photonic-spiking-chip-2025",
+   "id": "research:ghz-photonic-spiking-chip-2025",
+   "published_at": "2026-12-31T02:29:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "GHz spiking neuromorphic photonic chip with in-situ training (2025)",
+   "tldr_bullets": [
+    "A photonic spiking neural network chip on a CMOS-compatible silicon platform with gigahertz-scale nonlinear spiking dynamics",
+    "In-situ learning with supervised synaptic plasticity, plus retina-inspired spike encoding",
+    "80% accuracy on the KTH video dataset at roughly 100x the speed of frame-based approaches"
+   ],
+   "tldr_bullets_fa": [
+    "چیپ شبکهٔ عصبی اسپایکی فوتونیک روی پلتفرم سیلیکونی سازگار با CMOS با دینامیک اسپایکی غیرخطی در مقیاس گیگاهرتز",
+    "یادگیری درجا با پلاستیسیتهٔ سیناپسی نظارت‌شده، به‌همراه کدگذاری اسپایکی الهام‌گرفته از شبکیه",
+    "دقت ۸۰٪ روی دیتاست ویدیویی KTH با سرعتی حدود ۱۰۰ برابر روش‌های فریم‌محور"
+   ],
+   "url": "https://arxiv.org/abs/2506.14272v1"
+  },
+  {
+   "author": "Feldmann et al., Nature (2019)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:all-optical-neurosynaptic-2019",
+   "id": "research:all-optical-neurosynaptic-2019",
+   "published_at": "2026-12-31T02:28:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "All-optical spiking neurosynaptic networks with self-learning capabilities (2019)",
+   "tldr_bullets": [
+    "A classic: an all-optical neurosynaptic system with supervised and unsupervised learning, using phase-change-material synapses",
+    "Wavelength-division multiplexing gives a scalable photonic circuit architecture; pattern recognition done directly in the optical domain",
+    "Built from 140 optical components; each neuron spikes only for its own pattern"
+   ],
+   "tldr_bullets_fa": [
+    "یک کلاسیک: سامانهٔ عصبی-سیناپسی تمام‌نوری با یادگیری نظارت‌شده و بدون نظارت، با سیناپس‌های مادهٔ تغییرفاز",
+    "مالتی‌پلکسینگ تقسیم طول‌موج معماری مدار فوتونیک مقیاس‌پذیر می‌دهد؛ تشخیص الگو مستقیم در حوزهٔ نوری انجام می‌شود",
+    "از ۱۴۰ مؤلفهٔ نوری ساخته شده؛ هر نورون فقط برای الگوی خودش اسپایک می‌زند"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov:443/31068721/"
+  },
+  {
+   "author": "Kim et al., Nature Communications (2021)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:4k-memristor-crossbar-2021",
+   "id": "research:4k-memristor-crossbar-2021",
+   "published_at": "2026-12-31T02:27:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "4K-memristor analog-grade passive crossbar circuit (2021)",
+   "tldr_bullets": [
+    "A 64x64 passive crossbar with ~99% functional nonvolatile metal-oxide memristors, made with a foundry-compatible process",
+    "Switching-voltage variation under 26% allows programming a 4K-pixel grayscale pattern with under 4% average tuning error",
+    "Demonstrates 64x10 vector-by-matrix multiplication modeling MNIST classification"
+   ],
+   "tldr_bullets_fa": [
+    "کراس‌بار پسیو ۶۴ در ۶۴ با حدود ۹۹٪ ممریستور اکسیدفلزی غیرفرار سالم، با فرایند سازگار با فاندری",
+    "پراکندگی ولتاژ سوئیچینگ زیر ۲۶٪ برنامه‌ریزی الگوی خاکستری 4K پیکسلی را با خطای تنظیم میانگین زیر ۴٪ ممکن می‌کند",
+    "ضرب بردار در ماتریس ۶۴ در ۱۰ را برای مدل‌کردن طبقه‌بندی MNIST نمایش می‌دهد"
+   ],
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8408216/"
+  },
   {
    "author": "Nalliboyina & Ramachandran, PLOS ONE (2025)",
    "difficulty": "advanced",
@@ -9415,113 +9511,6 @@
    "difficulty": "intermediate",
    "score": 61.66,
    "published_at": "2026-12-28T02:42:00+00:00"
-  },
-  {
-   "id": "hn:51080837",
-   "external_id": "hn:51080837",
-   "source": "hackernews",
-   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-   "discussion_url": "https://news.ycombinator.com/item?id=51080837",
-   "author": "stefan_",
-   "source_meta": {
-    "points": 1370,
-    "comments": 388
-   },
-   "tldr_bullets": [
-    "An Anthropic engineer reportedly confirmed a trojan in Claude Desktop",
-    "1,370 points, 388 comments on HN",
-    "Sparked a big trust and transparency debate"
-   ],
-   "tldr_bullets_fa": [
-    "گزارش شده مهندس Anthropic وجود trojan در Claude Desktop را تأیید کرده",
-    "۱۳۷۰ امتیاز و ۳۸۸ کامنت در HN",
-    "بحث بزرگی دربارهٔ اعتماد و شفافیت راه انداخت"
-   ],
-   "tags": [
-    "AI/ML",
-    "Security"
-   ],
-   "difficulty": "intermediate",
-   "score": 100.0,
-   "published_at": "2026-12-28T02:32:15+00:00"
-  },
-  {
-   "id": "arxiv:2612.44122",
-   "external_id": "arxiv:2612.44122",
-   "source": "arxiv",
-   "title": "Optimal Stopping Times for Syndrome Extraction in Two Planar Non-Pauli Codes",
-   "url": "https://arxiv.org/abs/2612.44122",
-   "discussion_url": "https://arxiv.org/abs/2612.44122",
-   "author": "Chunxing Yan, Haoqian Pan",
-   "source_meta": {
-    "arxiv_id": "2612.44122",
-    "categories": [
-     "quant-ph"
-    ],
-    "authors": [
-     "Chunxing Yan",
-     "Haoqian Pan"
-    ]
-   },
-   "tldr_bullets": [
-    "Quantum memory repeats noisy syndrome checks, delaying the next operation",
-    "For two planar non-Pauli codes with 300 data qubits each, the paper finds optimal stopping rules for syndrome extraction",
-    "Worst-case release time is B+8 rounds with an ideal receiver, rising to 2B+7 otherwise, with matching lower bounds"
-   ],
-   "tldr_bullets_fa": [
-    "حافظهٔ کوانتومی چک‌های سندروم نویزی را تکرار می‌کند و عملیات بعدی را عقب می‌اندازد",
-    "برای دو کد planar non-Pauli با ۳۰۰ کیوبیت داده هرکدام، مقاله قوانین توقف بهینه برای استخراج سندروم پیدا می‌کند",
-    "زمان آزادسازی بدترین حالت با گیرندهٔ ایده‌آل B+8 راند است و در غیر این صورت 2B+7، با کران‌های پایین متناظر"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-28T02:23:48Z"
-  },
-  {
-   "id": "arxiv:2612.44117",
-   "external_id": "arxiv:2612.44117",
-   "source": "arxiv",
-   "title": "Exact Cost of Reversing an Unknown Unitary and Resetting the Memory",
-   "url": "https://arxiv.org/abs/2612.44117",
-   "discussion_url": "https://arxiv.org/abs/2612.44117",
-   "author": "Ranyiliu Chen, Ziao Tang, Lei Zhang",
-   "source_meta": {
-    "arxiv_id": "2612.44117",
-    "categories": [
-     "quant-ph"
-    ],
-    "authors": [
-     "Ranyiliu Chen",
-     "Ziao Tang",
-     "Lei Zhang",
-     "Yimeng Cao",
-     "Xin Wang"
-    ]
-   },
-   "tldr_bullets": [
-    "How many times must you run an unknown unitary forward to implement its exact inverse?",
-    "Only qubits attain the known d-squared lower bound; for every dimension d>=3, one more call is necessary and sufficient",
-    "At the minimum query count every circuit leaves a record of the device in memory"
-   ],
-   "tldr_bullets_fa": [
-    "چند بار باید یک unitary ناشناخته را رو به جلو اجرا کنید تا معکوس دقیقش را بسازید؟",
-    "فقط کیوبیت‌ها به کران پایین شناخته‌شدهٔ d به توان دو می‌رسند؛ برای هر بُعد d>=3 یک فراخوانی بیشتر لازم و کافی است",
-    "در حداقل تعداد پرس‌وجو هر مدار ردی از دستگاه در حافظه باقی می‌گذارد"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-28T02:18:56Z"
   }
  ]
 }
