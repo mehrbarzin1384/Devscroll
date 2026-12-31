@@ -1,6 +1,161 @@
 {
- "generated_at": "2026-12-31T12:25:00+00:00",
+ "generated_at": "2026-12-31T14:28:00+00:00",
  "items": [
+  {
+   "author": "CorTec / Weill Cornell Medicine (2026)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:cortec-brain-interface-four-years-2026",
+   "id": "research:cortec-brain-interface-four-years-2026",
+   "published_at": "2026-12-31T14:28:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "CorTec Brain Interface Electrodes Record Stable Signals for More Than Four Years (2026)",
+   "tldr_bullets": [
+    "Peer-reviewed preclinical data show CorTec cortical surface micro-ECoG electrodes recording robustly for more than four years in non-human primates",
+    "In the animal still under study, 63 of 64 contacts still deliver meaningful signals more than four years after implantation",
+    "Spatial patterns and spectral characteristics stayed stable to day 1,361, distinguishing alert task-engaged from drowsy states a decoder relies on"
+   ],
+   "tldr_bullets_fa": [
+    "دادهٔ پیش‌بالینی داوری‌شده نشان می‌دهد الکترودهای سطح قشر micro-ECoG شرکت CorTec بیش از چهار سال در نخستی‌های غیرانسان به‌طور پایدار ضبط کرده‌اند",
+    "در حیوانی که هنوز زیر مطالعه است، ۶۳ تماس از ۶۴ تماس بیش از چهار سال پس از کاشت هنوز سیگنال معنادار می‌دهند",
+    "الگوهای فضایی و ویژگی‌های طیفی تا روز ۱٬۳۶۱ پایدار ماندند و حالت هوشیارِ درگیر کار را از حالت خواب‌آلود، که رمزگشا به آن تکیه دارد، جدا کردند"
+   ],
+   "url": "https://biotech-365.com/cortec-brain-interface-electrodes-record-stable-signals-for-more-than-four-years/"
+  },
+  {
+   "author": "INBRAIN Neuroelectronics / imec",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:inbrain-graphene-cortical-interface",
+   "id": "research:inbrain-graphene-cortical-interface",
+   "published_at": "2026-12-31T14:27:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "INBRAIN Neuroelectronics: a graphene brain interface, ten micrometres thin, tested in human brain surgery",
+   "tldr_bullets": [
+    "INBRAIN's graphene cortical interface is an ultra-thin, about 10-micrometre flexible array that conforms to the brain's contours",
+    "Graphene contacts aim at higher-resolution recording and more precise stimulation than metal, for real-time decoding and mapping during surgery",
+    "First-in-human testing during brain tumour removal focused on safety and signal quality; no therapeutic benefit has yet been shown in humans"
+   ],
+   "tldr_bullets_fa": [
+    "رابط قشری گرافنی INBRAIN آرایه‌ای فوق‌نازک و انعطاف‌پذیر با ضخامت حدود ۱۰ میکرومتر است که با انحنای مغز هم‌شکل می‌شود",
+    "تماس‌های گرافنی هدفشان ضبط با وضوح بالاتر و تحریک دقیق‌تر از فلز است، برای رمزگشایی و نقشه‌برداری بلادرنگ هنگام جراحی",
+    "آزمایش نخستین‌بار در انسان هنگام برداشتن تومور مغزی بر ایمنی و کیفیت سیگنال تمرکز داشت؛ هنوز سود درمانی در انسان نشان داده نشده است"
+   ],
+   "url": "https://www.quintaearth.com/stories/inbrain-neuroelectronics-graphene-cortical-interface"
+  },
+  {
+   "author": "Ji, Paulsen et al., Nature Communications (2021)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:ion-trapping-synaptic-oect-associative-learning-2021",
+   "id": "research:ion-trapping-synaptic-oect-associative-learning-2021",
+   "published_at": "2026-12-31T14:26:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Mimicking associative learning using an ion-trapping non-volatile synaptic organic electrochemical transistor (2021)",
+   "tldr_bullets": [
+    "A non-volatile organic electrochemical transistor with write bias below 0.8 V and retention longer than 200 minutes, without decoupling write and read",
+    "With a pressure sensor and photoresistor, the neuromorphic circuit associates two physical inputs — light and pressure — like associative learning",
+    "Organic synaptic transistors offer low-voltage writing, tunable conductance, biocompatibility and potential low-cost large-area manufacturing for bioelectronics"
+   ],
+   "tldr_bullets_fa": [
+    "ترانزیستور الکتروشیمیایی آلی غیرفرّار با ولتاژ نوشتن کمتر از ۰٫۸ ولت و نگهداری بیش از ۲۰۰ دقیقه، بدون جدا کردن نوشتن و خواندن",
+    "با حسگر فشار و مقاومت نوری، مدار نورومورفیک دو ورودی فیزیکی — نور و فشار — را مثل یادگیری تداعی‌گر به هم پیوند می‌دهد",
+    "ترانزیستورهای سیناپسی آلی نوشتن کم‌ولتاژ، رسانایی قابل‌تنظیم، زیست‌سازگاری و امکان ساخت ارزان در سطح بزرگ برای زیست‌الکترونیک می‌دهند"
+   ],
+   "url": "https://www.nature.com/articles/s41467-021-22680-5.pdf?error=cookies_not_supported&code=f4857b78-92a4-41fd-b259-dcf94b2c119c"
+  },
+  {
+   "id": "hn:51132740",
+   "external_id": "hn:51132740",
+   "source": "hackernews",
+   "title": "9,502 programming languages in one self-reproducing loop",
+   "url": "https://ghuntley.com/quine/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51132740",
+   "author": "ghuntley",
+   "source_meta": {
+    "points": 25,
+    "comments": 10
+   },
+   "tldr_bullets": [
+    "9,502 programming languages in one self-reproducing loop: a giant quine-style chain across languages",
+    "Each step reproduces the next, spanning thousands of languages in a single loop",
+    "25 points on Hacker News; a tour-de-force of polyglot quine construction"
+   ],
+   "tldr_bullets_fa": [
+    "۹٬۵۰۲ زبان برنامه‌نویسی در یک حلقهٔ خودتکثیرشونده: زنجیرهٔ عظیم به سبک quine میان زبان‌ها",
+    "هر گام گام بعدی را بازتولید می‌کند و هزاران زبان را در یک حلقه دربرمی‌گیرد",
+    "۲۵ امتیاز در Hacker News؛ شاهکاری در ساخت quine چندزبانه"
+   ],
+   "tags": [
+    "Algorithms",
+    "Open Source"
+   ],
+   "difficulty": "advanced",
+   "score": 45.12,
+   "published_at": "2026-12-31T13:55:13+00:00"
+  },
+  {
+   "id": "hn:51131916",
+   "external_id": "hn:51131916",
+   "source": "hackernews",
+   "title": "4chan has now banned real pornography site-wide",
+   "url": "https://news.ycombinator.com/item?id=51131916",
+   "discussion_url": "https://news.ycombinator.com/item?id=51131916",
+   "author": "daniel_j",
+   "source_meta": {
+    "points": 112,
+    "comments": 105
+   },
+   "tldr_bullets": [
+    "4chan updated Global Rule 5: images or videos of an identifiable person depicted nude or in sexual acts are now banned site-wide",
+    "The ban includes computer-generated content of an identifiable person, i.e. deepfakes",
+    "2D content such as hentai and western-style illustrations is unaffected on appropriate NSFW boards"
+   ],
+   "tldr_bullets_fa": [
+    "4chan قانون سراسری ۵ را به‌روز کرد: تصویر یا ویدیوی فرد قابل‌شناسایی به‌صورت برهنه یا در عمل جنسی حالا در کل سایت ممنوع است",
+    "این ممنوعیت محتوای تولیدشده با کامپیوتر از فرد قابل‌شناسایی، یعنی دیپ‌فیک، را هم شامل می‌شود",
+    "محتوای دوبعدی مثل hentai و تصویرسازی غربی در بردهای NSFW مناسب بی‌تغییر می‌ماند"
+   ],
+   "tags": [
+    "Security"
+   ],
+   "difficulty": "beginner",
+   "score": 69.58,
+   "published_at": "2026-12-31T12:31:39+00:00"
+  },
   {
    "author": "Mermel, Rapoport et al., Nature Biomedical Engineering (2025)",
    "difficulty": "advanced",
@@ -96,6 +251,66 @@
     "روی Loihi 2 با ۱۱۳ برابر تأخیر کمتر و ۶٬۶۰۰ برابر انرژی کمتر از قوی‌ترین خط مبنای GPU لبه اجرا می‌شود"
    ],
    "url": "https://arxiv.org/abs/2511.01553v2"
+  },
+  {
+   "id": "hn:51131794",
+   "external_id": "hn:51131794",
+   "source": "hackernews",
+   "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+   "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51131794",
+   "author": "ndr",
+   "source_meta": {
+    "points": 50,
+    "comments": 32
+   },
+   "tldr_bullets": [
+    "GNU philosophy page arguing: please do not install code generated by LLMs into GNU packages",
+    "A policy/ethics stance on LLM-generated code in free-software packages, debated on Hacker News (50 points, 32 comments)",
+    "Relevant to provenance, licensing and maintainability questions around AI-written contributions"
+   ],
+   "tldr_bullets_fa": [
+    "صفحهٔ فلسفهٔ GNU استدلال می‌کند: لطفاً کد تولیدشده با LLM را در بسته‌های GNU نصب نکنید",
+    "موضع سیاستی و اخلاقی دربارهٔ کد تولیدشده با LLM در بسته‌های نرم‌افزار آزاد، با بحث در Hacker News (۵۰ امتیاز، ۳۲ نظر)",
+    "به پرسش‌های منشأ، لایسنس و نگهداری‌پذیری مشارکت‌های نوشته‌شده با AI مربوط است"
+   ],
+   "tags": [
+    "AI/ML",
+    "Open Source"
+   ],
+   "difficulty": "intermediate",
+   "score": 56.54,
+   "published_at": "2026-12-31T12:16:33+00:00"
+  },
+  {
+   "id": "hn:51131787",
+   "external_id": "hn:51131787",
+   "source": "hackernews",
+   "title": "Performance Prompts",
+   "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51131787",
+   "author": "mfrw",
+   "source_meta": {
+    "points": 67,
+    "comments": 9
+   },
+   "tldr_bullets": [
+    "Brendan Gregg on performance prompts: using prompts in performance analysis work",
+    "From the performance specialist known for systems observability and flame graphs",
+    "67 points on Hacker News; a practitioner take on AI-assisted performance investigation"
+   ],
+   "tldr_bullets_fa": [
+    "Brendan Gregg دربارهٔ پرامپت‌های کارایی: استفاده از پرامپت در تحلیل کارایی",
+    "از متخصص کارایی شناخته‌شده برای مشاهده‌پذیری سیستم و flame graph",
+    "۶۷ امتیاز در Hacker News؛ نگاه عملی به بررسی کارایی با کمک AI"
+   ],
+   "tags": [
+    "Systems",
+    "AI/ML"
+   ],
+   "difficulty": "intermediate",
+   "score": 55.65,
+   "published_at": "2026-12-31T12:15:39+00:00"
   },
   {
    "id": "hn:51131263",
@@ -251,6 +466,35 @@
    "difficulty": "beginner",
    "score": 71.19,
    "published_at": "2026-12-31T10:11:24+00:00"
+  },
+  {
+   "id": "hn:51130664",
+   "external_id": "hn:51130664",
+   "source": "hackernews",
+   "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+   "url": "https://news.ycombinator.com/item?id=51130664",
+   "discussion_url": "https://news.ycombinator.com/item?id=51130664",
+   "author": "jansan",
+   "source_meta": {
+    "points": 45,
+    "comments": 15
+   },
+   "tldr_bullets": [
+    "Gemini Flash paid API prices double on January 1: input $0.75 to $1.50 and output $3.75 to $7.50 per 1M tokens",
+    "Caching, Batch and Priority double too, as do the Gemini 3.8 TTS models; Flash-Lite is spared for now",
+    "Same model, same code, twice the bill — the date had sat on the pricing page for months"
+   ],
+   "tldr_bullets_fa": [
+    "قیمت API پولی Gemini Flash از ۱ ژانویه دو برابر می‌شود: ورودی از ۰٫۷۵ به ۱٫۵۰ دلار و خروجی از ۳٫۷۵ به ۷٫۵۰ دلار به‌ازای هر ۱ میلیون توکن",
+    "Caching و Batch و Priority هم دو برابر می‌شوند، مدل‌های Gemini 3.8 TTS هم همین‌طور؛ Flash-Lite فعلاً در امان است",
+    "همان مدل، همان کد، صورت‌حساب دو برابر — تاریخ ماه‌ها روی صفحهٔ قیمت‌گذاری بوده است"
+   ],
+   "tags": [
+    "AI/ML"
+   ],
+   "difficulty": "beginner",
+   "score": 52.86,
+   "published_at": "2026-12-31T09:58:59+00:00"
   },
   {
    "id": "hn:51130541",
@@ -4492,6 +4736,36 @@
    "difficulty": "beginner",
    "score": 64.35,
    "published_at": "2026-12-29T20:50:58+00:00"
+  },
+  {
+   "id": "hn:51109579",
+   "external_id": "hn:51109579",
+   "source": "hackernews",
+   "title": "Dark Magic with Matrix",
+   "url": "https://www.nijho.lt/post/dark-magic-with-matrix/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51109579",
+   "author": "Munksgaard",
+   "source_meta": {
+    "points": 38,
+    "comments": 7
+   },
+   "tldr_bullets": [
+    "Dark Magic with Matrix: a post exploring tricks with the Matrix protocol/ecosystem",
+    "38 points and 7 comments on Hacker News",
+    "For readers interested in decentralized messaging internals"
+   ],
+   "tldr_bullets_fa": [
+    "جادوی سیاه با Matrix: پستی که ترفندهای پروتکل و اکوسیستم Matrix را بررسی می‌کند",
+    "۳۸ امتیاز و ۷ نظر در Hacker News",
+    "برای خوانندگان علاقه‌مند به درونیات پیام‌رسانی غیرمتمرکز"
+   ],
+   "tags": [
+    "Systems",
+    "Open Source"
+   ],
+   "difficulty": "advanced",
+   "score": 48.59,
+   "published_at": "2026-12-29T20:35:44+00:00"
   },
   {
    "id": "research:electrolyte-gated-organic-synaptic-transistors-2025",
@@ -9284,306 +9558,6 @@
    "difficulty": "intermediate",
    "score": 96,
    "published_at": "2026-12-28T18:22:17.459300+00:00"
-  },
-  {
-   "id": "hn:51091612",
-   "external_id": "hn:51091612",
-   "source": "hackernews",
-   "title": "'I'd rather go to prison than let anyone buy my art' Theodore Major",
-   "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
-   "discussion_url": "https://news.ycombinator.com/item?id=51091612",
-   "author": "worik",
-   "source_meta": {
-    "points": 51,
-    "comments": 11
-   },
-   "tldr_bullets": [
-    "'I'd rather go to prison than let anyone buy my art' — Theodore Major",
-    "The Guardian on the revival of Wigan's forgotten English master",
-    "51 points on Hacker News for the story of a painter who refused the art market"
-   ],
-   "tldr_bullets_fa": [
-    "«ترجیح می‌دهم زندان بروم تا کسی هنرم را بخرد» — Theodore Major",
-    "گاردین دربارهٔ احیای استاد فراموش‌شدهٔ انگلیسی اهل ویگان",
-    "۵۱ امتیاز در Hacker News برای داستان نقاشی که بازار هنر را رد کرد"
-   ],
-   "tags": [
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 53.25,
-   "published_at": "2026-12-28T18:11:00+00:00"
-  },
-  {
-   "id": "hn:51091554",
-   "external_id": "hn:51091554",
-   "source": "hackernews",
-   "title": "Chemical from car tires might disrupt human brain cells and promote dementia",
-   "url": "https://www.psypost.org/a-common-chemical-from-car-tires-might-disrupt-human-brain-cells-and-promote-dementia/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51091554",
-   "author": "lonelyasacloud",
-   "source_meta": {
-    "points": 53,
-    "comments": 11
-   },
-   "tldr_bullets": [
-    "A common chemical from car tires may disrupt human brain cells",
-    "The study links it to processes that could promote dementia",
-    "PsyPost covers early research: intriguing, not yet proof of harm"
-   ],
-   "tldr_bullets_fa": [
-    "یک مادهٔ شیمیایی رایج از لاستیک خودرو شاید سلول‌های مغز انسان را مختل کند",
-    "پژوهش آن را به فرایندهایی پیوند می‌دهد که می‌توانند زوال عقل را تقویت کنند",
-    "PsyPost پژوهش اولیه را پوشش می‌دهد: جالب است، اما هنوز اثبات آسیب نیست"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience"
-   ],
-   "difficulty": "intermediate",
-   "score": 53.68,
-   "published_at": "2026-12-28T18:07:30+00:00"
-  },
-  {
-   "id": "arxiv:2612.45283",
-   "external_id": "arxiv:2612.45283",
-   "source": "arxiv",
-   "title": "MonSobel: Quantum-Assisted Sobel Edge Detection on NISQ Hardware",
-   "url": "https://arxiv.org/abs/2612.45283",
-   "discussion_url": "https://arxiv.org/abs/2612.45283",
-   "author": "Christian Mabasa Pestano, E. Wes Bethel, Jan Balewski",
-   "source_meta": {
-    "arxiv_id": "2612.45283",
-    "categories": [
-     "quant-ph",
-     "cs.CV"
-    ],
-    "authors": [
-     "Christian Mabasa Pestano",
-     "E. Wes Bethel",
-     "Jan Balewski",
-     "Talita Perciano"
-    ]
-   },
-   "tldr_bullets": [
-    "MonSobel does Sobel edge detection with angle-encoded quantum circuits",
-    "Six shifted image copies on parallel qubits compute gradients for all pixels at once",
-    "Tiles larger images to fit noisy NISQ hardware depth"
-   ],
-   "tldr_bullets_fa": [
-    "MonSobel تشخیص لبهٔ Sobel را با مدارهای کوانتومی angle-encoded انجام می‌دهد",
-    "شش کپی جابه‌جاشدهٔ تصویر روی کیوبیت‌های موازی، گرادیان همهٔ پیکسل‌ها را هم‌زمان حساب می‌کنند",
-    "تصاویر بزرگ‌تر را تکه‌تکه می‌کند تا در عمق سخت‌افزار نویزی NISQ جا شوند"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-28T18:07:10Z"
-  },
-  {
-   "id": "hn:51091536",
-   "external_id": "hn:51091536",
-   "source": "hackernews",
-   "title": "Mistral AI discloses breach, asks users to rotate credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51091536",
-   "author": "pluc",
-   "source_meta": {
-    "points": 92,
-    "comments": 17
-   },
-   "tldr_bullets": [
-    "Mistral AI disclosed a breach and asks users to rotate credentials",
-    "The warning targets Vibe sandbox users after the security incident",
-    "Rotate keys and tokens now if you used the affected service"
-   ],
-   "tldr_bullets_fa": [
-    "Mistral AI از یک رخنه خبر داد و از کاربران خواست اعتبارنامه‌ها را عوض کنند",
-    "هشدار متوجه کاربران سندباکس Vibe بعد از این حادثهٔ امنیتی است",
-    "اگر از سرویس آسیب‌دیده استفاده کرده‌اید، همین حالا کلیدها و توکن‌ها را عوض کنید"
-   ],
-   "tags": [
-    "Security",
-    "AI/ML"
-   ],
-   "difficulty": "intermediate",
-   "score": 61.22,
-   "published_at": "2026-12-28T18:06:20+00:00"
-  },
-  {
-   "id": "arxiv:2612.45264",
-   "external_id": "arxiv:2612.45264",
-   "source": "arxiv",
-   "title": "Quantum thermometry, geometric quantum speed limits, and nonlinear qubits",
-   "url": "https://arxiv.org/abs/2612.45264",
-   "discussion_url": "https://arxiv.org/abs/2612.45264",
-   "author": "Lucas Lucena da Silva, Diego Paiva Pires",
-   "source_meta": {
-    "arxiv_id": "2612.45264",
-    "categories": [
-     "quant-ph"
-    ],
-    "authors": [
-     "Lucas Lucena da Silva",
-     "Diego Paiva Pires"
-    ]
-   },
-   "tldr_bullets": [
-    "Quantum thermometry meets geometric quantum speed limits in nonlinear qubits",
-    "For one qubit, past a temperature crossover more nonlinearity stops helping precision",
-    "In two coupled qubits, sensitivity and speed do not simply rise together"
-   ],
-   "tldr_bullets_fa": [
-    "دماسنجی کوانتومی با حدهای سرعت هندسی کوانتومی در کیوبیت‌های غیرخطی روبه‌رو می‌شود",
-    "برای یک کیوبیت، بعد از یک گذر دمایی غیرخطی‌بودن بیشتر دیگر دقت را بهتر نمی‌کند",
-    "در دو کیوبیت جفت‌شده، حساسیت و سرعت لزوماً با هم بالا نمی‌روند"
-   ],
-   "tags": [
-    "Research",
-    "Quantum"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-28T17:58:58Z"
-  },
-  {
-   "id": "arxiv:2612.45233",
-   "external_id": "arxiv:2612.45233",
-   "source": "arxiv",
-   "title": "A Reconfigurable Adaptive-Threshold Analog Winner-Take-All Architecture for Generalized Potts Optimization",
-   "url": "https://arxiv.org/abs/2612.45233",
-   "discussion_url": "https://arxiv.org/abs/2612.45233",
-   "author": "Zhi Huang, Tianchen Wang, Hui Wu",
-   "source_meta": {
-    "arxiv_id": "2612.45233",
-    "categories": [
-     "cs.ET",
-     "cs.AR",
-     "physics.app-ph"
-    ],
-    "authors": [
-     "Zhi Huang",
-     "Tianchen Wang",
-     "Hui Wu",
-     "Michael Huang"
-    ]
-   },
-   "tldr_bullets": [
-    "Ising optimizers only have binary spins; categorical variables need wasteful one-hot encodings",
-    "This analog Potts machine is natively categorical, with winner-take-all channels per node",
-    "Adaptive thresholds and signed resistive couplers in a CMOS-compatible design"
-   ],
-   "tldr_bullets_fa": [
-    "بهینه‌سازهای Ising فقط اسپین دودویی دارند؛ متغیرهای دسته‌ای به کدگذاری پرهزینهٔ one-hot نیاز دارند",
-    "این ماشین آنالوگ Potts ذاتاً دسته‌ای است، با کانال‌های winner-take-all در هر گره",
-    "آستانه‌های تطبیقی و جفت‌کننده‌های مقاومتی علامت‌دار در طراحی سازگار با CMOS"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "Architecture"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-28T17:45:33Z"
-  },
-  {
-   "id": "hn:51091116",
-   "external_id": "hn:51091116",
-   "source": "hackernews",
-   "title": "The Usefulness of Useless Knowledge",
-   "url": "https://www.ias.edu/ideas/usefulness-useless-knowledge",
-   "discussion_url": "https://news.ycombinator.com/item?id=51091116",
-   "author": "ferryth",
-   "source_meta": {
-    "points": 41,
-    "comments": 5
-   },
-   "tldr_bullets": [
-    "The Usefulness of Useless Knowledge",
-    "Classic IAS essay, 41 points",
-    "Why curiosity-driven research pays off long-term"
-   ],
-   "tldr_bullets_fa": [
-    "سودمندی دانش بی‌فایده",
-    "جستار کلاسیک IAS با ۴۱ امتیاز",
-    "چرا پژوهش کنجکاوی‌محور در بلندمدت نتیجه می‌دهد"
-   ],
-   "tags": [
-    "Research",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 48.43,
-   "published_at": "2026-12-28T17:44:53+00:00"
-  },
-  {
-   "id": "research:transistor-salty-synapse-2026",
-   "external_id": "research:transistor-salty-synapse-2026",
-   "source": "arxiv",
-   "title": "A transistor bathed in salty water mimics a brain synapse",
-   "url": "https://intouchwithscience.com/story/transistor-memory-brain-computer-interface",
-   "discussion_url": null,
-   "author": "Peng Wei et al. / Nature Communications",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "A polymer transistor in salty water remembers earlier pulses, like a synapse whose second response is boosted",
-    "Ion traps and a thin coating slow ions escaping, and dopamine changes how long the memory lasts",
-    "It filtered noise from mouse brain-surface signals in the lab, pointing to smarter brain implants"
-   ],
-   "tldr_bullets_fa": [
-    "یک ترانزیستور پلیمری در آب‌نمک پالس‌های قبلی را به یاد می‌آورد؛ شبیه سیناپسی که پاسخ دومش قوی‌تر می‌شود",
-    "تله‌های یونی و یک پوشش نازک فرار یون‌ها را کند می‌کنند و دوپامین مدت حافظه را تغییر می‌دهد",
-    "در آزمایشگاه نویز سیگنال‌های سطح مغز موش را فیلتر کرد؛ گامی به سوی ایمپلنت‌های مغزی هوشمندتر"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 98,
-   "published_at": "2026-12-28T17:28:56.504534+00:00"
-  },
-  {
-   "id": "research:graphene-chemimemristor-2026",
-   "external_id": "research:graphene-chemimemristor-2026",
-   "source": "arxiv",
-   "title": "Graphene device computes in salt water and recognizes spoken words",
-   "url": "https://www.nanowerk.com/spotlight/spotid=70870.php",
-   "discussion_url": null,
-   "author": "Max Planck Institute for Polymer Research et al.",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "A graphene chemimemristor stores short-term memory as tiny pH changes in salt water at its surface",
-    "Nothing needs to enter the material, avoiding damage from ions repeatedly moving in and out",
-    "The fading memory helped distinguish spoken words and handwritten digit sequences"
-   ],
-   "tldr_bullets_fa": [
-    "یک کمی‌ممریستور گرافنی حافظهٔ کوتاه‌مدت را به شکل تغییرهای کوچک pH آب‌نمک روی سطحش ذخیره می‌کند",
-    "چیزی لازم نیست وارد ماده شود؛ پس آسیبِ رفت‌وبرگشت مداوم یون‌ها کمتر می‌شود",
-    "همین حافظهٔ محوشونده به تشخیص کلمه‌های گفته‌شده و توالی رقم‌های دست‌نویس کمک کرد"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 96,
-   "published_at": "2026-12-28T17:27:56.504534+00:00"
   }
  ]
 }
