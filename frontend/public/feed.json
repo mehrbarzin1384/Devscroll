@@ -1,6 +1,298 @@
 {
- "generated_at": "2027-01-01T08:26:06.841176+00:00",
+ "generated_at": "2027-01-01T10:24:00+00:00",
  "items": [
+  {
+   "author": "Pei, Deng, Song et al., Nature (2019)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:tianjic-hybrid-chip-2019",
+   "id": "research:tianjic-hybrid-chip-2019",
+   "published_at": "2027-01-01T10:24:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Towards artificial general intelligence with hybrid Tianjic chip architecture (2019)",
+   "tldr_bullets": [
+    "Tianjic is a hybrid many-core chip that runs both conventional machine-learning models and brain-inspired spiking circuits on one platform",
+    "Reconfigurable building blocks and hybrid coding schemes let ANN and SNN algorithms share the same silicon",
+    "A single chip simultaneously ran object detection, tracking, voice control, obstacle avoidance and balance control on an unmanned bicycle"
+   ],
+   "tldr_bullets_fa": [
+    "Tianjic تراشه‌ای هیبریدی و چند‌هسته‌ای است که هم مدل‌های رایج یادگیری ماشین و هم مدارهای اسپایکی مغزالهام را روی یک پلتفرم اجرا می‌کند",
+    "بلوک‌های قابل‌پیکربندی و طرح‌های کدگذاری هیبریدی اجازه می‌دهند الگوریتم‌های ANN و SNN روی یک سیلیکون مشترک کار کنند",
+    "یک تراشه به‌تنهایی تشخیص و ردیابی اشیا، کنترل صوتی، پرهیز از مانع و کنترل تعادل یک دوچرخهٔ بدون سرنشین را هم‌زمان انجام داد"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31367028/"
+  },
+  {
+   "author": "Benjamin, Gao, McQuinn et al., Proc. IEEE (2014)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:neurogrid-multichip-2014",
+   "id": "research:neurogrid-multichip-2014",
+   "published_at": "2027-01-01T10:23:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Neurogrid: a mixed-analog-digital multichip system for large-scale neural simulations (2014)",
+   "tldr_bullets": [
+    "Sixteen Neurocore chips simulate one million neurons with billions of synaptic connections in real time, on a board consuming about three watts",
+    "Analog circuits emulate ion-channel activity for energy efficiency while digital communication softwires synaptic connections",
+    "A tree network interconnecting the neural arrays maximizes spike throughput, a design lesson copied from cortex wiring"
+   ],
+   "tldr_bullets_fa": [
+    "شانزده تراشهٔ Neurocore یک میلیون نورون با میلیاردها اتصال سیناپسی را در زمان واقعی شبیه‌سازی می‌کنند، روی بردی با مصرف حدود سه وات",
+    "مدارهای آنالوگ فعالیت کانال‌های یونی را برای بهره‌وری انرژی تقلید می‌کنند و ارتباط دیجیتال اتصال‌های سیناپسی را نرم‌افزاری می‌چیند",
+    "شبکهٔ درختی میان آرایه‌های عصبی توان عبور اسپایک را بیشینه می‌کند؛ درسی از سیم‌کشی قشر مغز"
+   ],
+   "url": "https://web.stanford.edu/group/brainsinsilicon/blog/neurogrid_board/"
+  },
+  {
+   "author": "Prezioso, Merrikh-Bayat, Hoskins et al., Nature (2015)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:memristor-crossbar-perceptron-2015",
+   "id": "research:memristor-crossbar-perceptron-2015",
+   "published_at": "2027-01-01T10:22:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Training and operation of an integrated neuromorphic network based on metal-oxide memristors (2015)",
+   "tldr_bullets": [
+    "Transistor-free metal-oxide memristor crossbars with low enough variability to run a real integrated neural network",
+    "A single-layer perceptron was taught in situ with a coarse-grain delta rule, right on the memristive hardware",
+    "It perfectly classified 3x3-pixel black-and-white images into three letter classes, a step toward larger memristive neuromorphic networks"
+   ],
+   "tldr_bullets_fa": [
+    "کراس‌بارهای ممریستور اکسید فلزی بدون ترانزیستور، با پراکندگی به‌اندازهٔ کافی کم برای اجرای یک شبکهٔ عصبی یکپارچهٔ واقعی",
+    "یک پرسپترون تک‌لایه با قاعدهٔ دلتای درشت‌دانه، همان‌جا روی سخت‌افزار ممریستیوی آموزش داده شد",
+    "تصاویر سیاه‌وسفید ۳×۳ پیکسلی را بی‌نقص در سه کلاس حرفی طبقه‌بندی کرد؛ گامی به‌سوی شبکه‌های نورومورفیک ممریستیوی بزرگ‌تر"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov:443/25951284/"
+  },
+  {
+   "author": "context-dot-dev",
+   "difficulty": "intermediate",
+   "discussion_url": "https://github.com/context-dot-dev/blood-browser",
+   "external_id": "gh:context-dot-dev/blood-browser",
+   "id": "gh:context-dot-dev/blood-browser",
+   "published_at": "2027-01-01T10:14:00+00:00",
+   "score": 92,
+   "source": "github",
+   "source_meta": {
+    "stars": 6028,
+    "forks": 487,
+    "language": "Blood",
+    "topics": []
+   },
+   "tags": [
+    "AI/ML",
+    "Open Source",
+    "Web"
+   ],
+   "title": "context-dot-dev/blood-browser",
+   "tldr_bullets": [
+    "blood-browser: a headless browser written from scratch in Blood, in one 26 MB file with no Chromium inside",
+    "About 6.0k stars; runs page JavaScript and returns HTML, Markdown, screenshots or JSON for scraping",
+    "Playwright, Puppeteer, Selenium and MCP support, so AI agents can browse with it"
+   ],
+   "tldr_bullets_fa": [
+    "blood-browser: مرورگر بدون رابط گرافیکی نوشته‌شده از صفر با Blood، در یک فایل ۲۶ مگابایتی و بدون Chromium",
+    "حدود ۶ هزار ستاره؛ JavaScript صفحه را اجرا می‌کند و برای خزش، HTML و Markdown و اسکرین‌شات یا JSON برمی‌گرداند",
+    "پشتیبانی از Playwright و Puppeteer و Selenium و MCP تا ایجنت‌های AI هم با آن وب‌گردی کنند"
+   ],
+   "url": "https://github.com/context-dot-dev/blood-browser"
+  },
+  {
+   "author": "andrew-babo",
+   "difficulty": "intermediate",
+   "discussion_url": "https://github.com/andrew-babo/gflow4ai",
+   "external_id": "gh:andrew-babo/gflow4ai",
+   "id": "gh:andrew-babo/gflow4ai",
+   "published_at": "2027-01-01T10:04:00+00:00",
+   "score": 90,
+   "source": "github",
+   "source_meta": {
+    "stars": 2161,
+    "forks": 68,
+    "language": "TypeScript",
+    "topics": []
+   },
+   "tags": [
+    "AI/ML",
+    "Open Source"
+   ],
+   "title": "andrew-babo/gflow4ai",
+   "tldr_bullets": [
+    "gflow4ai: a free open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos",
+    "About 2.2k stars and roughly 749 gained in 24 hours; it drives your own signed-in Google Flow accounts through real Chrome profiles",
+    "Public beta and unsigned installer; Google may restrict accounts that use automation, so use it knowingly"
+   ],
+   "tldr_bullets_fa": [
+    "gflow4ai: استودیوی رایگان و متن‌باز ویندوزی که به Claude و ChatGPT و Cursor یا هر ایجنت MCP/REST اجازهٔ ساخت تصویر و ویدیو می‌دهد",
+    "حدود ۲٫۲ هزار ستاره و نزدیک ۷۴۹ ستاره در ۲۴ ساعت؛ حساب‌های Google Flow خودتان را از پروفایل‌های واقعی Chrome به کار می‌گیرد",
+    "بتای عمومی با نصب‌کنندهٔ بدون امضا؛ گوگل ممکن است حساب‌های خودکارسازی‌شده را محدود کند، پس آگاهانه استفاده کنید"
+   ],
+   "url": "https://github.com/andrew-babo/gflow4ai"
+  },
+  {
+   "author": "LocalMaxxer",
+   "difficulty": "advanced",
+   "discussion_url": "https://github.com/LocalMaxxer/LocalMaxxer",
+   "external_id": "gh:LocalMaxxer/LocalMaxxer",
+   "id": "gh:LocalMaxxer/LocalMaxxer",
+   "published_at": "2027-01-01T09:54:00+00:00",
+   "score": 88,
+   "source": "github",
+   "source_meta": {
+    "stars": 1408,
+    "forks": 0,
+    "language": "Unknown",
+    "topics": []
+   },
+   "tags": [
+    "AI/ML",
+    "Open Source",
+    "Hardware"
+   ],
+   "title": "LocalMaxxer/LocalMaxxer",
+   "tldr_bullets": [
+    "LocalMaxxer: a local AI engine for running massive models like DeepSeek V4.1 Flash on consumer hardware",
+    "It streams weights from an SSD instead of needing everything in GPU memory",
+    "Top of the Jan 1 trending list by percentage growth, about 971% over seven days"
+   ],
+   "tldr_bullets_fa": [
+    "LocalMaxxer: موتور AI محلی برای اجرای مدل‌های عظیم مثل DeepSeek V4.1 Flash روی سخت‌افزار مصرفی",
+    "وزن‌ها را از SSD استریم می‌کند تا لازم نباشد همه‌چیز در حافظهٔ GPU جا شود",
+    "صدر فهرست ترند ۱ ژانویه از نظر درصد رشد، حدود ۹۷۱٪ در هفت روز"
+   ],
+   "url": "https://github.com/LocalMaxxer/LocalMaxxer"
+  },
+  {
+   "author": "future-agi",
+   "difficulty": "intermediate",
+   "discussion_url": "https://github.com/future-agi/trajectdb",
+   "external_id": "gh:future-agi/trajectdb",
+   "id": "gh:future-agi/trajectdb",
+   "published_at": "2027-01-01T09:44:00+00:00",
+   "score": 84,
+   "source": "github",
+   "source_meta": {
+    "stars": 439,
+    "forks": 0,
+    "language": "Rust",
+    "topics": []
+   },
+   "tags": [
+    "AI/ML",
+    "Databases",
+    "Open Source"
+   ],
+   "title": "future-agi/trajectdb",
+   "tldr_bullets": [
+    "trajectdb: a single-binary Rust database for multi-step AI agent trajectories",
+    "Unifies OLAP, vector search and full-text indexing in one binary",
+    "Built for storing and querying the traces agents leave behind"
+   ],
+   "tldr_bullets_fa": [
+    "trajectdb: پایگاه‌دادهٔ Rust تک‌باینری برای مسیرهای چندمرحله‌ای ایجنت‌های AI",
+    "OLAP و جست‌وجوی برداری و نمایه‌سازی متن کامل را در یک باینری یکی می‌کند",
+    "ساخته‌شده برای ذخیره و پرس‌وجوی ردپاهایی که ایجنت‌ها به جا می‌گذارند"
+   ],
+   "url": "https://github.com/future-agi/trajectdb"
+  },
+  {
+   "author": "therandomsecurityguy",
+   "difficulty": "intermediate",
+   "discussion_url": "https://github.com/therandomsecurityguy/signet",
+   "external_id": "gh:therandomsecurityguy/signet",
+   "id": "gh:therandomsecurityguy/signet",
+   "published_at": "2027-01-01T09:34:00+00:00",
+   "score": 82,
+   "source": "github",
+   "source_meta": {
+    "stars": 992,
+    "forks": 0,
+    "language": "Unknown",
+    "topics": []
+   },
+   "tags": [
+    "AI/ML",
+    "Security",
+    "Open Source"
+   ],
+   "title": "therandomsecurityguy/signet",
+   "tldr_bullets": [
+    "signet: a semantic governance system for autonomous agents and computational skills",
+    "Makes digital artifacts verifiable, traceable and compliant with defined policies",
+    "Governance plumbing for agent ecosystems, trending fast on Jan 1"
+   ],
+   "tldr_bullets_fa": [
+    "signet: سامانهٔ حکمرانی معنایی برای ایجنت‌های خودکار و مهارت‌های محاسباتی",
+    "مصنوعات دیجیتال را قابل‌راستی‌آزمایی، قابل‌ردیابی و سازگار با سیاست‌های تعریف‌شده می‌کند",
+    "لوله‌کشی حکمرانی برای اکوسیستم‌های ایجنت که ۱ ژانویه سریع ترند شد"
+   ],
+   "url": "https://github.com/therandomsecurityguy/signet"
+  },
+  {
+   "author": "stormhop",
+   "difficulty": "beginner",
+   "discussion_url": "https://github.com/stormhop/kurlo",
+   "external_id": "gh:stormhop/kurlo",
+   "id": "gh:stormhop/kurlo",
+   "published_at": "2027-01-01T09:24:00+00:00",
+   "score": 80,
+   "source": "github",
+   "source_meta": {
+    "stars": 403,
+    "forks": 0,
+    "language": "Unknown",
+    "topics": []
+   },
+   "tags": [
+    "CLI",
+    "Open Source"
+   ],
+   "title": "stormhop/kurlo",
+   "tldr_bullets": [
+    "kurlo: an open-source, high-performance API client",
+    "Supports multiple protocols and integrates with Git-based workflows and AI agents",
+    "A fast API client built for the agent era"
+   ],
+   "tldr_bullets_fa": [
+    "kurlo: کلاینت API متن‌باز و پرسرعت",
+    "از چند پروتکل پشتیبانی می‌کند و با گردش‌کارهای مبتنی بر Git و ایجنت‌های AI یکپارچه می‌شود",
+    "کلاینت API سریعی ساخته‌شده برای عصر ایجنت‌ها"
+   ],
+   "url": "https://github.com/stormhop/kurlo"
+  },
   {
    "author": "Billaudelle, Stradmann et al., arXiv (2019)",
    "difficulty": "advanced",
@@ -9289,274 +9581,6 @@
    "difficulty": "beginner",
    "score": 39.2,
    "published_at": "2026-12-29T16:15:51+00:00"
-  },
-  {
-   "id": "hn:51105330",
-   "external_id": "hn:51105330",
-   "source": "hackernews",
-   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "url": "https://github.com/simeronAI/marlin",
-   "discussion_url": "https://news.ycombinator.com/item?id=51105330",
-   "author": "CostasSarantino",
-   "source_meta": {
-    "points": 37,
-    "comments": 4
-   },
-   "tldr_bullets": [
-    "Marlin-4B: a 2.6 GB model claimed to beat Mistral 24B and Gemma 12B at 115 tokens/s",
-    "37 points and 4 comments on Hacker News, linking the GitHub repo",
-    "Small-model efficiency claims worth checking against the benchmarks"
-   ],
-   "tldr_bullets_fa": [
-    "Marlin-4B: مدل ۲٫۶ گیگابایتی با ادعای شکست Mistral 24B و Gemma 12B با سرعت ۱۱۵ توکن بر ثانیه",
-    "۳۷ امتیاز و ۴ کامنت در Hacker News، با لینک به ریپوی GitHub",
-    "ادعاهای کارایی مدل کوچک که ارزش بررسی با بنچمارک‌ها را دارد"
-   ],
-   "tags": [
-    "AI/ML",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 46.67,
-   "published_at": "2026-12-29T15:45:09+00:00"
-  },
-  {
-   "id": "hn:51105149",
-   "external_id": "hn:51105149",
-   "source": "hackernews",
-   "title": "The next wave of software innovation will come from removing layers",
-   "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-   "discussion_url": "https://news.ycombinator.com/item?id=51105149",
-   "author": "theanonymousone",
-   "source_meta": {
-    "points": 67,
-    "comments": 19
-   },
-   "tldr_bullets": [
-    "The next wave of software innovation will come from removing layers",
-    "An argument against ever-growing abstraction stacks",
-    "67 points on Hacker News"
-   ],
-   "tldr_bullets_fa": [
-    "موج بعدی نوآوری نرم‌افزار از حذف لایه‌ها می‌آید",
-    "استدلالی علیه پشته‌های انتزاعی همیشه در حال رشد",
-    "۶۷ امتیاز در Hacker News"
-   ],
-   "tags": [
-    "Architecture",
-    "Career"
-   ],
-   "difficulty": "intermediate",
-   "score": 58.05,
-   "published_at": "2026-12-29T15:33:56+00:00"
-  },
-  {
-   "id": "hn:51105134",
-   "external_id": "hn:51105134",
-   "source": "hackernews",
-   "title": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
-   "url": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
-   "discussion_url": "https://news.ycombinator.com/item?id=51105134",
-   "author": "speckx",
-   "source_meta": {
-    "points": 33,
-    "comments": 9
-   },
-   "tldr_bullets": [
-    "Mating calls of black drum fish might be the source of Tampa's thumping bass",
-    "Atlas Obscura investigates a mysterious Florida hum",
-    "33 points and 9 comments; a delightful science mystery"
-   ],
-   "tldr_bullets_fa": [
-    "صدای جفت‌گیری ماهی درام سیاه شاید منبع صدای بم تامپا باشد",
-    "Atlas Obscura یک زمزمهٔ مرموز فلوریدا را بررسی می‌کند",
-    "۳۳ امتیاز و ۹ کامنت؛ معمای علمی لذت‌بخش"
-   ],
-   "tags": [
-    "Research"
-   ],
-   "difficulty": "beginner",
-   "score": 47.82,
-   "published_at": "2026-12-29T15:33:06+00:00"
-  },
-  {
-   "id": "hn:51104987",
-   "external_id": "hn:51104987",
-   "source": "hackernews",
-   "title": "In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.",
-   "url": "https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51104987",
-   "author": "bookofjoe",
-   "source_meta": {
-    "points": 26,
-    "comments": 14
-   },
-   "tldr_bullets": [
-    "In a first, top Asian automakers set to outsell Detroit's Big 3 in the U.S.",
-    "26 points and 14 comments on Hacker News",
-    "A historic shift in the American car market"
-   ],
-   "tldr_bullets_fa": [
-    "برای نخستین بار، خودروسازان برتر آسیایی در آمریکا از سه غول دیترویت جلو می‌زنند",
-    "۲۶ امتیاز و ۱۴ کامنت در Hacker News",
-    "تغییری تاریخی در بازار خودروی آمریکا"
-   ],
-   "tags": [
-    "Web"
-   ],
-   "difficulty": "beginner",
-   "score": 46.62,
-   "published_at": "2026-12-29T15:23:27+00:00"
-  },
-  {
-   "id": "hn:51104927",
-   "external_id": "hn:51104927",
-   "source": "hackernews",
-   "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
-   "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51104927",
-   "author": "leephillips",
-   "source_meta": {
-    "points": 71,
-    "comments": 51
-   },
-   "tldr_bullets": [
-    "Be careful: you cannot trust vibe coded projects even if open source",
-    "71 points and 51 comments on Hacker News",
-    "Open source does not automatically mean audited or safe"
-   ],
-   "tldr_bullets_fa": [
-    "مراقب باش: به پروژه‌های vibe coded حتی اگر متن‌باز باشند نمی‌شود اعتماد کرد",
-    "۷۱ امتیاز و ۵۱ کامنت در Hacker News",
-    "متن‌باز بودن خودکار به معنای بررسی‌شده یا امن بودن نیست"
-   ],
-   "tags": [
-    "Security",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 62.02,
-   "published_at": "2026-12-29T15:20:13+00:00"
-  },
-  {
-   "id": "hn:51104907",
-   "external_id": "hn:51104907",
-   "source": "hackernews",
-   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51104907",
-   "author": "isoprophlex",
-   "source_meta": {
-    "points": 37,
-    "comments": 6
-   },
-   "tldr_bullets": [
-    "What is \"Glistening Summit\"? Claimed evidence of more fingerprinting inside Claude",
-    "37 points and 6 comments on Hacker News, linking a Reddit thread",
-    "Users probing hidden identifiers in Claude's behavior"
-   ],
-   "tldr_bullets_fa": [
-    "«Glistening Summit» چیست؟ ادعای شواهد fingerprinting بیشتر داخل Claude",
-    "۳۷ امتیاز و ۶ کامنت در Hacker News، با لینک به رشته‌ای در Reddit",
-    "کاربران در حال بررسی شناسه‌های پنهان در رفتار Claude هستند"
-   ],
-   "tags": [
-    "AI/ML",
-    "Security"
-   ],
-   "difficulty": "intermediate",
-   "score": 47.84,
-   "published_at": "2026-12-29T15:18:47+00:00"
-  },
-  {
-   "id": "hn:51104900",
-   "external_id": "hn:51104900",
-   "source": "hackernews",
-   "title": "Nice Plaintext Formats",
-   "url": "https://aartaka.me/plaintext-formats.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51104900",
-   "author": "zdw",
-   "source_meta": {
-    "points": 33,
-    "comments": 10
-   },
-   "tldr_bullets": [
-    "Nice Plaintext Formats: an appreciation of well-designed plain-text file formats",
-    "Argues plain text formats can be pleasant and durable compared with binary or proprietary ones",
-    "33 points and 10 comments on Hacker News"
-   ],
-   "tldr_bullets_fa": [
-    "قالب‌های متن سادهٔ خوب: ستایش قالب‌های فایل متن سادهٔ خوش‌طراحی",
-    "استدلال می‌کند قالب‌های متن ساده در برابر قالب‌های باینری یا اختصاصی خوشایند و ماندگارند",
-    "۳۳ امتیاز و ۱۰ دیدگاه در Hacker News"
-   ],
-   "tags": [
-    "Architecture"
-   ],
-   "difficulty": "beginner",
-   "score": 48.15,
-   "published_at": "2026-12-29T15:18:35+00:00"
-  },
-  {
-   "id": "hn:51104864",
-   "external_id": "hn:51104864",
-   "source": "hackernews",
-   "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-   "url": "https://john-leitch.github.io/win31.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51104864",
-   "author": "JohnLeitch",
-   "source_meta": {
-    "points": 39,
-    "comments": 6
-   },
-   "tldr_bullets": [
-    "Windows 3.1 ported to WebAssembly, no emulator or VM",
-    "Fairly complete: apps, sound, printing, serial — built with Opus 5.6",
-    "Still rough; good for a game of Solitaire"
-   ],
-   "tldr_bullets_fa": [
-    "Windows 3.1 به WebAssembly پورت شد، بدون شبیه‌ساز یا ماشین مجازی",
-    "نسبتاً کامل: اپ‌ها، صدا، چاپ، سریال — ساخته‌شده با Opus 5.6",
-    "هنوز خام است؛ برای یک دست Solitaire خوب است"
-   ],
-   "tags": [
-    "Web",
-    "Systems"
-   ],
-   "difficulty": "intermediate",
-   "score": 48.41,
-   "published_at": "2026-12-29T15:16:26+00:00"
-  },
-  {
-   "id": "hn:51104448",
-   "external_id": "hn:51104448",
-   "source": "hackernews",
-   "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
-   "url": "https://github.com/xorvoid/sectorc",
-   "discussion_url": "https://news.ycombinator.com/item?id=51104448",
-   "author": "gidellav",
-   "source_meta": {
-    "points": 37,
-    "comments": 3
-   },
-   "tldr_bullets": [
-    "SectorC: a C compiler that fits in a 512-byte boot sector",
-    "37 points on Hacker News",
-    "An entire compiler squeezed into the space of a boot sector"
-   ],
-   "tldr_bullets_fa": [
-    "SectorC: کامپایلر C که در سکتور بوت ۵۱۲ بایتی جا می‌شود",
-    "با ۳۷ امتیاز در Hacker News",
-    "یک کامپایلر کامل فشرده‌شده در فضای یک سکتور بوت"
-   ],
-   "tags": [
-    "Systems",
-    "Algorithms",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 45.89,
-   "published_at": "2026-12-29T14:48:19+00:00"
   }
  ]
 }
