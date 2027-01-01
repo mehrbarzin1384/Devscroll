@@ -1,6 +1,132 @@
 {
- "generated_at": "2027-01-01T02:25:50.706762+00:00",
+ "generated_at": "2027-01-01T04:25:32.072219+00:00",
  "items": [
+  {
+   "author": "Davies et al., IEEE Micro (2018)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:loihi-neuromorphic-manycore-2018",
+   "id": "research:loihi-neuromorphic-manycore-2018",
+   "published_at": "2027-01-01T04:35:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Loihi: a neuromorphic manycore processor with on-chip learning (2018)",
+   "tldr_bullets": [
+    "Intel's 60 mm2, 14 nm Loihi chip implements spiking neural networks across 128 neuromorphic cores",
+    "Programmable synaptic learning rules, dendritic compartments and synaptic delays on chip",
+    "Over 1000x better energy-delay product than CPU solvers on LASSO optimization"
+   ],
+   "tldr_bullets_fa": [
+    "تراشهٔ Loihi اینتل با مساحت ۶۰ میلی‌متر مربع و فناوری ۱۴ نانومتر شبکه‌های عصبی اسپایکینگ را روی ۱۲۸ هستهٔ نورومورفیک اجرا می‌کند",
+    "قوانین یادگیری سیناپسی برنامه‌پذیر، بخش‌های دندریتی و تأخیرهای سیناپسی روی تراشه",
+    "بیش از ۱۰۰۰ برابر حاصل‌ضرب انرژی-تأخیر بهتر از حل‌کننده‌های CPU در بهینه‌سازی LASSO"
+   ],
+   "url": "https://www.researchgate.net/profile/Mike-Davies-8/publication/322548911_Loihi_A_Neuromorphic_Manycore_Processor_with_On-Chip_Learning/links/5b6526a90f7e9bd7ae92f8cb/Loihi-A-Neuromorphic-Manycore-Processor-with-On-Chip-Learning.pdf?origin=scientific-contributions"
+  },
+  {
+   "author": "Liu & Philamore, arXiv (2025)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:organoid-braille-recognition-2025",
+   "id": "research:organoid-braille-recognition-2025",
+   "published_at": "2027-01-01T04:34:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Encoding tactile stimuli for organoid intelligence in Braille recognition (2025)",
+   "tldr_bullets": [
+    "Tactile sensor data is encoded as electrical stimulation patterns for human forebrain organoids on a microelectrode array",
+    "A single organoid classified Braille letters at 61% accuracy; a three-organoid ensemble reached 83%",
+    "A step toward low-power, adaptive bio-hybrid computing elements"
+   ],
+   "tldr_bullets_fa": [
+    "دادهٔ حسگر لمسی به‌صورت الگوهای تحریک الکتریکی برای ارگانوئیدهای پیش‌مغز انسان روی آرایهٔ میکروالکترود کدگذاری می‌شود",
+    "یک ارگانوئید حروف بریل را با دقت ۶۱٪ طبقه‌بندی کرد؛ ترکیب سه ارگانوئید به ۸۳٪ رسید",
+    "گامی به‌سوی عناصر محاسباتی زیست‌هیبریدی کم‌مصرف و تطبیقی"
+   ],
+   "url": "https://ar5iv.labs.arxiv.org/html/2508.20850"
+  },
+  {
+   "author": "Mandal et al., ACS Applied Materials & Interfaces (2026)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:proton-gated-oxide-transistors-2026",
+   "id": "research:proton-gated-oxide-transistors-2026",
+   "published_at": "2027-01-01T04:33:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Interface-engineered proton-gated oxide transistors with multitimescale synaptic plasticity (2026)",
+   "tldr_bullets": [
+    "Proton-gated SiO2/WO3 synaptic transistors with pulse widths from 50 microseconds to 100 ms",
+    "Dynamic range over 1000, about 90% image-recognition accuracy and roughly 200 fJ per synaptic event",
+    "Pairing two retention times gives hardware-level learning, forgetting and memory"
+   ],
+   "tldr_bullets_fa": [
+    "ترانزیستورهای سیناپسی پروتون‌گیت SiO2/WO3 با پهنای پالس از ۵۰ میکروثانیه تا ۱۰۰ میلی‌ثانیه",
+    "دامنهٔ دینامیک بالای ۱۰۰۰، دقت تشخیص تصویر حدود ۹۰٪ و حدود ۲۰۰ فمتوژول برای هر رویداد سیناپسی",
+    "جفت‌کردن دو زمان نگه‌داری، یادگیری و فراموشی و حافظه در سطح سخت‌افزار می‌دهد"
+   ],
+   "url": "https://pubs.acs.org/aamick/article/18/43/59455/5456437/Interface-Engineered-Proton-Gated-Oxide"
+  },
+  {
+   "id": "hn:51142125",
+   "external_id": "hn:51142125",
+   "source": "hackernews",
+   "title": "Tell HN: Today I have some hope about programming",
+   "url": "https://news.ycombinator.com/item?id=51142125",
+   "discussion_url": "https://news.ycombinator.com/item?id=51142125",
+   "author": "hashmap",
+   "source_meta": {
+    "points": 72,
+    "comments": 27
+   },
+   "tldr_bullets": [
+    "Tell HN: a developer ditches ChatGPT and Claude and finds hope in programming again",
+    "Cleaning up AI-written code by hand felt good after 'vomitous' generated mechanisms",
+    "72 points and 27 comments on the backlash against AI coding tools"
+   ],
+   "tldr_bullets_fa": [
+    "Tell HN: توسعه‌دهنده‌ای ChatGPT و Claude را کنار می‌گذارد و دوباره به برنامه‌نویسی امیدوار می‌شود",
+    "تمیزکردن دستی کد نوشته‌شده با AI بعد از سازوکارهای تولیدی بد حس خوبی داد",
+    "۷۲ امتیاز و ۲۷ کامنت دربارهٔ واکنش منفی به ابزارهای کدنویسی AI"
+   ],
+   "tags": [
+    "AI/ML",
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 60.02,
+   "published_at": "2027-01-01T02:45:08+00:00"
+  },
   {
    "author": "Wang et al., Advanced Electronic Materials (2022)",
    "difficulty": "advanced",
@@ -96,6 +222,36 @@
     "نشان می‌دهد ماژول‌های بلور یونی چطور به پردازنده‌های متناسب با کاربرد وصل می‌شوند"
    ],
    "url": "https://iontrap.duke.edu/files/2025/03/npjqi201634.pdf"
+  },
+  {
+   "id": "hn:51141341",
+   "external_id": "hn:51141341",
+   "source": "hackernews",
+   "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+   "url": "https://opengamemaster.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51141341",
+   "author": "illegalbyte2",
+   "source_meta": {
+    "points": 28,
+    "comments": 19
+   },
+   "tldr_bullets": [
+    "Open Game Master: a self-hosted D&D server with an AI dungeon master",
+    "Run tabletop campaigns with an AI DM on your own server",
+    "28 points and 19 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "Open Game Master: سرور D&D قابل میزبانی شخصی با استاد سیاه‌چال AI",
+    "کمپین‌های رومیزی را با DM هوش مصنوعی روی سرور خودت اجرا کن",
+    "۲۸ امتیاز و ۱۹ کامنت در Hacker News"
+   ],
+   "tags": [
+    "AI/ML",
+    "Open Source"
+   ],
+   "difficulty": "beginner",
+   "score": 48.43,
+   "published_at": "2027-01-01T01:22:38+00:00"
   },
   {
    "id": "hn:51141318",
@@ -372,6 +528,36 @@
    "published_at": "2026-12-31T23:32:05+00:00"
   },
   {
+   "id": "hn:51140099",
+   "external_id": "hn:51140099",
+   "source": "hackernews",
+   "title": "Firecracker for macOS",
+   "url": "https://github.com/exoharness/firecracker-macos",
+   "discussion_url": "https://news.ycombinator.com/item?id=51140099",
+   "author": "handfuloflight",
+   "source_meta": {
+    "points": 37,
+    "comments": 4
+   },
+   "tldr_bullets": [
+    "Firecracker microVMs brought to macOS",
+    "AWS's lightweight virtualization tech ported beyond Linux/KVM",
+    "37 points on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "میکروVMهای Firecracker به macOS آمدند",
+    "فناوری مجازی‌سازی سبک AWS فراتر از Linux/KVM پورت شد",
+    "۳۷ امتیاز در Hacker News"
+   ],
+   "tags": [
+    "Systems",
+    "Open Source"
+   ],
+   "difficulty": "advanced",
+   "score": 46.67,
+   "published_at": "2026-12-31T23:20:07+00:00"
+  },
+  {
    "author": "Wairagkar et al., Nature (2025)",
    "difficulty": "advanced",
    "discussion_url": null,
@@ -614,6 +800,36 @@
    ],
    "difficulty": "beginner",
    "score": 61.15,
+   "published_at": "2026-12-31T22:05:00+00:00"
+  },
+  {
+   "id": "hn:51139410",
+   "external_id": "hn:51139410",
+   "source": "hackernews",
+   "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+   "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+   "discussion_url": "https://news.ycombinator.com/item?id=51139410",
+   "author": "gregsadetsky",
+   "source_meta": {
+    "points": 33,
+    "comments": 10
+   },
+   "tldr_bullets": [
+    "Claude Shannon's 1993 paper on the scientific aspects of juggling (PDF)",
+    "The information-theory founder formalizing juggling patterns",
+    "33 points on Hacker News; a classic curiosity"
+   ],
+   "tldr_bullets_fa": [
+    "مقالهٔ ۱۹۹۳ کلود شانون دربارهٔ جنبه‌های علمی ژانگولر (PDF)",
+    "بنیان‌گذار نظریهٔ اطلاعات الگوهای ژانگولر را صورت‌بندی می‌کند",
+    "۳۳ امتیاز در Hacker News؛ کنجکاوی کلاسیک"
+   ],
+   "tags": [
+    "Research",
+    "Algorithms"
+   ],
+   "difficulty": "intermediate",
+   "score": 48.15,
    "published_at": "2026-12-31T22:05:00+00:00"
   },
   {
@@ -1162,6 +1378,191 @@
    "published_at": "2026-12-31T17:22:05+00:00"
   },
   {
+   "id": "arxiv:2612.50904",
+   "external_id": "arxiv:2612.50904",
+   "source": "arxiv",
+   "title": "Quantum codes from noncommuting product checks",
+   "url": "https://arxiv.org/abs/2612.50904",
+   "discussion_url": "https://arxiv.org/abs/2612.50904",
+   "author": "Tron Omland",
+   "source_meta": {
+    "arxiv_id": "2612.50904",
+    "categories": [
+     "quant-ph",
+     "cs.IT"
+    ],
+    "authors": [
+     "Tron Omland"
+    ]
+   },
+   "tldr_bullets": [
+    "Quantum codes built as the common fixed space of noncommuting product checks",
+    "For odd n>=5, codes beating the Pauli optimum are locally equivalent to the known Q_n code",
+    "Sharp dimension bounds for codes with a single product check"
+   ],
+   "tldr_bullets_fa": [
+    "کدهای کوانتومی ساخته‌شده به‌عنوان فضای ثابت مشترک چک‌های حاصل‌ضربی ناجابجایی",
+    "برای n فرد و حداقل ۵، کدهای بهتر از بهینهٔ پائولی معادل موضعی کد شناخته‌شدهٔ Q_n هستند",
+    "کران‌های دقیق بُعد برای کدهای دارای یک چک حاصل‌ضربی"
+   ],
+   "tags": [
+    "Research",
+    "Quantum"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-31T17:02:46Z"
+  },
+  {
+   "id": "arxiv:2612.50897",
+   "external_id": "arxiv:2612.50897",
+   "source": "arxiv",
+   "title": "Quantum Memory for Learning to Decode a Qubit",
+   "url": "https://arxiv.org/abs/2612.50897",
+   "discussion_url": "https://arxiv.org/abs/2612.50897",
+   "author": "Zhe-fei Yu, Peng-Xiang Hao",
+   "source_meta": {
+    "arxiv_id": "2612.50897",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Zhe-fei Yu",
+     "Peng-Xiang Hao"
+    ]
+   },
+   "tldr_bullets": [
+    "How much quantum memory is needed to learn a qubit decoder?",
+    "Optimal mean entanglement fidelity derived even with unlimited classical storage",
+    "At fixed fidelity, saving a fixed fraction of pairs cuts sample cost from order de to e^2"
+   ],
+   "tldr_bullets_fa": [
+    "برای یادگیری دیکودر کیوبیت چقدر حافظهٔ کوانتومی لازم است؟",
+    "وفاداری درهم‌تنیدگی میانگین بهینه حتی با ذخیره‌سازی کلاسیک نامحدود استخراج شد",
+    "در وفاداری ثابت، نگه‌داشتن کسری ثابت از جفت‌ها هزینهٔ نمونه را از مرتبهٔ de به e^2 کم می‌کند"
+   ],
+   "tags": [
+    "Research",
+    "Quantum"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-31T16:58:18Z"
+  },
+  {
+   "id": "arxiv:2612.50877",
+   "external_id": "arxiv:2612.50877",
+   "source": "arxiv",
+   "title": "Fast multi-qubit gates compilation via global interactions",
+   "url": "https://arxiv.org/abs/2612.50877",
+   "discussion_url": "https://arxiv.org/abs/2612.50877",
+   "author": "Edison Argüello, Alessio Belenchia, Benjamin Desef",
+   "source_meta": {
+    "arxiv_id": "2612.50877",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Edison Argüello",
+     "Alessio Belenchia",
+     "Benjamin Desef",
+     "Sabine Wölk"
+    ]
+   },
+   "tldr_bullets": [
+    "Fast multi-qubit gate compilation using native global interactions",
+    "Parametrized circuits synthesize multi-controlled gates with short execution time",
+    "Fewer optimization parameters than GRAPE-style optimal control, mitigating NISQ noise"
+   ],
+   "tldr_bullets_fa": [
+    "کامپایل سریع گیت‌های چندکیوبیتی با برهم‌کنش‌های سراسری نیتیو",
+    "مدارهای پارامتری گیت‌های چندکنترلی را با زمان اجرای کوتاه سنتز می‌کنند",
+    "پارامترهای بهینه‌سازی کمتر از کنترل بهینهٔ سبک GRAPE و کاهش اثر نویز NISQ"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-31T16:51:37Z"
+  },
+  {
+   "id": "arxiv:2612.50858",
+   "external_id": "arxiv:2612.50858",
+   "source": "arxiv",
+   "title": "Quantum Machine Learning through Quantum Jumps with Provable Guarantees",
+   "url": "https://arxiv.org/abs/2612.50858",
+   "discussion_url": "https://arxiv.org/abs/2612.50858",
+   "author": "Muchun Yang, Xi Huang, Di Luo",
+   "source_meta": {
+    "arxiv_id": "2612.50858",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Muchun Yang",
+     "Xi Huang",
+     "Di Luo"
+    ]
+   },
+   "tldr_bullets": [
+    "Quantum jump learning: gradient-free quantum machine learning with provable guarantees",
+    "Iteratively updates the quantum state via a local channel, no circuit optimization or postselection",
+    "Exponential convergence of averaged dynamics plus a uniform generalization bound"
+   ],
+   "tldr_bullets_fa": [
+    "یادگیری پرش کوانتومی: یادگیری ماشین کوانتومی بدون گرادیان با تضمین‌های قابل اثبات",
+    "حالت کوانتومی را با کانال موضعی به‌روزرسانی می‌کند، بدون بهینه‌سازی مدار یا پس‌گزینش",
+    "همگرایی نمایی دینامیک میانگین و کران تعمیم یکنواخت"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "AI/ML"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-31T16:43:17Z"
+  },
+  {
+   "id": "arxiv:2612.50854",
+   "external_id": "arxiv:2612.50854",
+   "source": "arxiv",
+   "title": "How far the wiring goes: added connections carry most of the inborn behavior in a 302-neuron model of C. elegans",
+   "url": "https://arxiv.org/abs/2612.50854",
+   "discussion_url": "https://arxiv.org/abs/2612.50854",
+   "author": "Frank E. Bobe",
+   "source_meta": {
+    "arxiv_id": "2612.50854",
+    "categories": [
+     "q-bio.NC",
+     "cs.NE"
+    ],
+    "authors": [
+     "Frank E. Bobe"
+    ]
+   },
+   "tldr_bullets": [
+    "A 302-neuron C. elegans model: wiring alone gives almost no inborn behavior",
+    "The connectome-only worm meets just 1-2 of 15 behavior marks",
+    "42 hand-added connections supply most drive and rescue 15 abilities"
+   ],
+   "tldr_bullets_fa": [
+    "مدل ۳۰۲ نورونی C. elegans: سیم‌کشی به‌تنهایی تقریباً هیچ رفتار ذاتی نمی‌دهد",
+    "کرم فقط با کانکتوم به ۱ تا ۲ مورد از ۱۵ معیار رفتار می‌رسد",
+    "۴۲ اتصال افزوده‌شده با دست بیشتر محرک را تأمین و ۱۵ توانایی را نجات می‌دهد"
+   ],
+   "tags": [
+    "Research",
+    "Neuroscience"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-31T16:41:02Z"
+  },
+  {
    "id": "hn:51135159",
    "external_id": "hn:51135159",
    "source": "hackernews",
@@ -1316,6 +1717,66 @@
    "difficulty": "intermediate",
    "score": 53.19,
    "published_at": "2026-12-31T16:22:24+00:00"
+  },
+  {
+   "id": "hn:51134572",
+   "external_id": "hn:51134572",
+   "source": "hackernews",
+   "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+   "url": "https://alexalejandre.com/interviews/doug-moen/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51134572",
+   "author": "todsacerdoti",
+   "source_meta": {
+    "points": 41,
+    "comments": 2
+   },
+   "tldr_bullets": [
+    "Doug Moen on Curv and STEPS: open source is not enough",
+    "Interview on building lasting, understandable computing systems",
+    "41 points on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "داگ موئن دربارهٔ Curv و STEPS: متن‌باز کافی نیست",
+    "مصاحبه دربارهٔ ساخت سیستم‌های محاسباتی ماندگار و قابل فهم",
+    "۴۱ امتیاز در Hacker News"
+   ],
+   "tags": [
+    "Open Source",
+    "Architecture"
+   ],
+   "difficulty": "intermediate",
+   "score": 46.02,
+   "published_at": "2026-12-31T16:03:25+00:00"
+  },
+  {
+   "id": "hn:51133798",
+   "external_id": "hn:51133798",
+   "source": "hackernews",
+   "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+   "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51133798",
+   "author": "lokicik",
+   "source_meta": {
+    "points": 28,
+    "comments": 6
+   },
+   "tldr_bullets": [
+    "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+    "A single-word edit reportedly defeats the detector completely",
+    "28 points on Hacker News; detectors remain brittle"
+   ],
+   "tldr_bullets_fa": [
+    "تغییر یک کلمه رأی آشکارساز AI به نام Pangram را از ۱۰۰٪ AI به انسانی برمی‌گرداند",
+    "ویرایش یک‌کلمه‌ای ظاهراً آشکارساز را کاملاً شکست می‌دهد",
+    "۲۸ امتیاز در Hacker News؛ آشکارسازها هنوز شکننده‌اند"
+   ],
+   "tags": [
+    "AI/ML",
+    "Security"
+   ],
+   "difficulty": "beginner",
+   "score": 44.78,
+   "published_at": "2026-12-31T15:09:57+00:00"
   },
   {
    "id": "hn:51133791",
@@ -1563,6 +2024,44 @@
    "url": "https://www.nature.com/articles/s41467-021-22680-5.pdf?error=cookies_not_supported&code=f4857b78-92a4-41fd-b259-dcf94b2c119c"
   },
   {
+   "id": "arxiv:2612.50544",
+   "external_id": "arxiv:2612.50544",
+   "source": "arxiv",
+   "title": "An exact T-count of 95 for an AlphaTensor-Quantum benchmark block",
+   "url": "https://arxiv.org/abs/2612.50544",
+   "discussion_url": "https://arxiv.org/abs/2612.50544",
+   "author": "Xubin Luo, Cheng Yang",
+   "source_meta": {
+    "arxiv_id": "2612.50544",
+    "categories": [
+     "cs.ET",
+     "quant-ph"
+    ],
+    "authors": [
+     "Xubin Luo",
+     "Cheng Yang"
+    ]
+   },
+   "tldr_bullets": [
+    "Exact T-count of 95 for a 59-wire AlphaTensor-Quantum benchmark block",
+    "Beats the public 97-term decomposition; binary symmetric tensor rank equals 95",
+    "Lean verifies both minima in the proof"
+   ],
+   "tldr_bullets_fa": [
+    "شمارش دقیق T برابر ۹۵ برای بلوک ۵۹ سیمی بنچمارک AlphaTensor-Quantum",
+    "از تجزیهٔ عمومی ۹۷ جمله‌ای بهتر است؛ رتبهٔ تانسور متقارن دودویی برابر ۹۵ است",
+    "Lean هر دو کمینه را در اثبات تأیید می‌کند"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "Algorithms"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-31T14:09:42Z"
+  },
+  {
    "id": "hn:51132881",
    "external_id": "hn:51132881",
    "source": "hackernews",
@@ -1591,6 +2090,44 @@
    "difficulty": "intermediate",
    "score": 63.27,
    "published_at": "2026-12-31T14:04:36+00:00"
+  },
+  {
+   "id": "arxiv:2612.50521",
+   "external_id": "arxiv:2612.50521",
+   "source": "arxiv",
+   "title": "Stiffness and sloppiness in simple information theoretic optimization problems",
+   "url": "https://arxiv.org/abs/2612.50521",
+   "discussion_url": "https://arxiv.org/abs/2612.50521",
+   "author": "William Bialek, Stephanie E. Palmer",
+   "source_meta": {
+    "arxiv_id": "2612.50521",
+    "categories": [
+     "q-bio.NC",
+     "cond-mat.stat-mech",
+     "q-bio.QM"
+    ],
+    "authors": [
+     "William Bialek",
+     "Stephanie E. Palmer"
+    ]
+   },
+   "tldr_bullets": [
+    "Stiffness and sloppiness in information-theoretic optimization of neural coding",
+    "Explores landscapes where brains maximize information under limited resources",
+    "Numerical and analytic results on receptive fields and neuronal nonlinearities"
+   ],
+   "tldr_bullets_fa": [
+    "سفتی و شلی در بهینه‌سازی نظریه‌اطلاعاتی کدگذاری عصبی",
+    "چشم‌اندازهایی را بررسی می‌کند که مغز در آن‌ها اطلاعات را با منابع محدود بیشینه می‌کند",
+    "نتایج عددی و تحلیلی دربارهٔ میدان‌های گیرنده و غیرخطی‌بودن نورون‌ها"
+   ],
+   "tags": [
+    "Research",
+    "Neuroscience"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-31T13:56:48Z"
   },
   {
    "id": "hn:51132740",
@@ -9000,524 +9537,6 @@
    "difficulty": "beginner",
    "score": 51.82,
    "published_at": "2026-12-29T10:54:19+00:00"
-  },
-  {
-   "author": "Xie et al. / PNAS",
-   "difficulty": "advanced",
-   "discussion_url": null,
-   "external_id": "research:ion-shuttling-memristor-ion-selectivity-2025",
-   "id": "research:ion-shuttling-memristor-ion-selectivity-2025",
-   "score": 98,
-   "source": "arxiv",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "Hardware"
-   ],
-   "title": "Bioinspired ion-shuttling memristor with neuromorphic functions and ion selectivity (2025)",
-   "tldr_bullets": [
-    "A fluidic memristor mimics ion channels in biomembranes using organic solvents and artificial carriers",
-    "It shows paired-pulse facilitation/depression and learning-experience behavior, plus real ion selectivity",
-    "Ion selectivity let it emulate resting membrane potential, opening ion-based neuromorphic computing"
-   ],
-   "tldr_bullets_fa": [
-    "یک memristor سیالی کانال‌های یونی غشاهای زیستی را با حلال‌های آلی و حامل‌های مصنوعی تقلید می‌کند",
-    "تسهیل/تضعیف جفت‌پالس و رفتار یادگیری-تجربه نشان می‌دهد، به‌علاوهٔ گزینش‌پذیری یونی واقعی",
-    "گزینش‌پذیری یونی گذاشت پتانسیل استراحت غشا را شبیه‌سازی کند و راه محاسبات neuromorphic یون‌محور را باز کرد"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/40042910/",
-   "published_at": "2026-12-29T10:27:00.075088+00:00"
-  },
-  {
-   "author": "HKU / Tsinghua / Nature Electronics",
-   "difficulty": "advanced",
-   "discussion_url": null,
-   "external_id": "research:memristor-adaptive-neuromorphic-decoder-bci-2025",
-   "id": "research:memristor-adaptive-neuromorphic-decoder-bci-2025",
-   "score": 98,
-   "source": "arxiv",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "Hardware"
-   ],
-   "title": "Memristor-based adaptive neuromorphic decoder for brain-computer interfaces (2025)",
-   "tldr_bullets": [
-    "A 128k-cell memristor chip decodes non-invasive brain signals for a BCI, co-evolving with the user's brain",
-    "It matched software performance at 1643x lower energy than conventional von Neumann platforms",
-    "Real-time drone control across four degrees of freedom; co-evolution boosted accuracy by 20% in ten participants"
-   ],
-   "tldr_bullets_fa": [
-    "تراشهٔ memristor با ۱۲۸ هزار سلول سیگنال‌های مغزی غیرتهاجمی را برای BCI رمزگشایی می‌کند و با مغز کاربر هم‌تکامل می‌یابد",
-    "عملکردی برابر نرم‌افزار داشت با مصرف انرژی ۱۶۴۳ برابر کمتر از پلتفرم‌های متعارف von Neumann",
-    "کنترل بلادرنگ پهپاد در چهار درجهٔ آزادی؛ هم‌تکاملی دقت را در ده شرکت‌کننده ۲۰٪ بالا برد"
-   ],
-   "url": "https://ece.hku.hk/20250218-1",
-   "published_at": "2026-12-29T10:26:00.075088+00:00"
-  },
-  {
-   "author": "MIT / Nature Materials",
-   "difficulty": "intermediate",
-   "discussion_url": null,
-   "external_id": "research:mit-artificial-synapse-brain-on-chip-2018",
-   "id": "research:mit-artificial-synapse-brain-on-chip-2018",
-   "score": 98,
-   "source": "arxiv",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "title": "MIT artificial synapse for brain-on-a-chip hardware (2018)",
-   "tldr_bullets": [
-    "MIT engineers designed an artificial synapse that precisely controls current strength, like ions flowing between neurons",
-    "The silicon-germanium synapses sit on a small chip, avoiding the variability of amorphous switching materials",
-    "In simulations the chip recognized handwriting samples with 95 percent accuracy"
-   ],
-   "tldr_bullets_fa": [
-    "مهندسان MIT سیناپس مصنوعی‌ای طراحی کردند که قدرت جریان را دقیق کنترل می‌کند، مثل جریان یون‌ها بین نورون‌ها",
-    "سیناپس‌های سیلیکون-ژرمانیوم روی تراشه‌ای کوچک نشسته‌اند و از ناپایداری مواد سوئیچینگ آمورف دورند",
-    "در شبیه‌سازی‌ها تراشه نمونه‌های دست‌خط را با دقت ۹۵ درصد شناخت"
-   ],
-   "url": "https://meche.mit.edu/node/1917",
-   "published_at": "2026-12-29T10:25:00.075088+00:00"
-  },
-  {
-   "id": "gh:1516403733",
-   "external_id": "gh:1516403733",
-   "source": "github",
-   "title": "andrew-babo/gflow4ai",
-   "url": "https://github.com/andrew-babo/gflow4ai",
-   "discussion_url": "https://github.com/andrew-babo/gflow4ai",
-   "author": "andrew-babo",
-   "source_meta": {
-    "stars": 2000,
-    "forks": 37,
-    "language": "TypeScript",
-    "topics": [
-     "ai-agents",
-     "chatgpt",
-     "claude",
-     "cursor",
-     "desktop-app"
-    ]
-   },
-   "tldr_bullets": [
-    "gflow4ai: a free Windows studio for AI agents to create images and videos",
-    "TypeScript, about 2k stars; Claude, ChatGPT, Cursor or any MCP/REST agent",
-    "Uses your own Google Flow accounts for generation"
-   ],
-   "tldr_bullets_fa": [
-    "gflow4ai: استودیوی رایگان Windows برای ساخت تصویر و ویدیو توسط agentهای AI",
-    "با TypeScript و حدود ۲ هزار ستاره؛ Claude و ChatGPT و Cursor یا هر agent با MCP و REST",
-    "از حساب‌های Google Flow خودت برای تولید استفاده می‌کند"
-   ],
-   "tags": [
-    "AI/ML",
-    "TypeScript",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 79.23,
-   "published_at": "2026-12-29T09:47:29Z"
-  },
-  {
-   "id": "research:oxide-synaptic-transistor-array-cooptimization-2026",
-   "external_id": "research:oxide-synaptic-transistor-array-cooptimization-2026",
-   "source": "arxiv",
-   "title": "Hardware–algorithm co-optimization of oxide synaptic transistor arrays (2026)",
-   "url": "https://mdpi-res.com/d_attachment/micromachines/micromachines-17-01049/article_deploy/micromachines-17-01049.pdf?version=1788330051",
-   "discussion_url": null,
-   "author": "Cao et al. / Micromachines",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "An experimentally calibrated simulator for three-terminal synaptic transistor arrays",
-    "Differential conductance-pair mapping with LTP/LTD rules and screening",
-    "Best update strategies reach 0.9208–0.9481 accuracy, validated on a 23,715-weight array"
-   ],
-   "tldr_bullets_fa": [
-    "یک شبیه‌ساز کالیبره‌شده با آزمایش برای آرایه‌های ترانزیستور سیناپسی سه‌پایانه",
-    "نگاشت جفت رسانایی تفاضلی با قوانین LTP/LTD و غربالگری",
-    "بهترین استراتژی‌های به‌روزرسانی به دقت ۰٫۹۲۰۸ تا ۰٫۹۴۸۱ می‌رسند و روی آرایهٔ ۲۳۷۱۵ وزنی تأیید شده‌اند"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "difficulty": "advanced",
-   "score": 96,
-   "published_at": "2026-12-29T08:27:50.960465+00:00"
-  },
-  {
-   "id": "research:organic-brain-inspired-neurotransmitter-closed-loop-2024",
-   "external_id": "research:organic-brain-inspired-neurotransmitter-closed-loop-2024",
-   "source": "arxiv",
-   "title": "Organic brain-inspired platform with neurotransmitter closed-loop control (2024)",
-   "url": "https://pdfs.semanticscholar.org/5d9f/becae158cb43ec45bd29a3f85744ba08513f.pdf",
-   "discussion_url": null,
-   "author": "Bruno et al. / Materials Horizons",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "An organic neuromorphic platform uses dopamine-like signalling for closed-loop learning",
-    "Adaptive synaptic potentiation and depression mimic neurotransmitter-mediated plasticity",
-    "It controlled a robotic hand that learned to grasp differently sized objects autonomously"
-   ],
-   "tldr_bullets_fa": [
-    "یک پلتفرم نورومورفیک آلی از سیگنال‌دهی شبیه دوپامین برای یادگیری حلقه‌بسته استفاده می‌کند",
-    "تقویت و تضعیف سیناپسی تطبیقی، انعطاف‌پذیری واسطه‌شده با انتقال‌دهندهٔ عصبی را تقلید می‌کند",
-    "یک دست رباتیک را کنترل کرد که یاد گرفت اشیای با اندازه‌های مختلف را خودکار بگیرد"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 97,
-   "published_at": "2026-12-29T08:26:50.960465+00:00"
-  },
-  {
-   "id": "research:single-transistor-organic-electrochemical-neurons-2025",
-   "external_id": "research:single-transistor-organic-electrochemical-neurons-2025",
-   "source": "arxiv",
-   "title": "Single-transistor organic electrochemical neurons (2025)",
-   "url": "http://publications.rwth-aachen.de/record/1027954/files/1027954.pdf?version=1",
-   "discussion_url": null,
-   "author": "Ji et al. / Nature Communications",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "A single organic electrochemical memtransistor acts as a whole artificial neuron",
-    "Hysteretic switching enables action potentials, dynamic spiking and logic in one device",
-    "About 180 µm² footprint, over 62,500 neurons/cm² on flexible substrates"
-   ],
-   "tldr_bullets_fa": [
-    "یک memtransistor الکتروشیمیایی آلی به‌تنهایی نقش یک نورون مصنوعی کامل را بازی می‌کند",
-    "سوئیچینگ هیسترزیسی پتانسیل عمل، spiking دینامیک و منطق را در یک دستگاه ممکن می‌کند",
-    "مساحت حدود ۱۸۰ میکرومتر مربع و بیش از ۶۲۵۰۰ نورون در هر سانتی‌متر مربع روی زیرلایهٔ منعطف"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 98,
-   "published_at": "2026-12-29T08:25:50.960465+00:00"
-  },
-  {
-   "id": "hn:51100388",
-   "external_id": "hn:51100388",
-   "source": "hackernews",
-   "title": "Building a joyful and extensive font-testing machine",
-   "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51100388",
-   "author": "chantepierre",
-   "source_meta": {
-    "points": 35,
-    "comments": 2
-   },
-   "tldr_bullets": [
-    "Building a joyful, extensive font-testing machine with Elixir",
-    "A typographic tester station, hardware meets type design",
-    "35 points on Hacker News"
-   ],
-   "tldr_bullets_fa": [
-    "ساختن ماشین تست فونت شاد و گسترده با Elixir",
-    "ایستگاه تست تایپوگرافی؛ سخت‌افزار با طراحی تایپ دیدار می‌کند",
-    "۳۵ امتیاز در Hacker News"
-   ],
-   "tags": [
-    "Hardware",
-    "Frontend"
-   ],
-   "difficulty": "intermediate",
-   "score": 44.28,
-   "published_at": "2026-12-29T07:39:35+00:00"
-  },
-  {
-   "id": "gh:1516241454",
-   "external_id": "gh:1516241454",
-   "source": "github",
-   "title": "mino-minomushi/NatuPy",
-   "url": "https://github.com/mino-minomushi/NatuPy",
-   "discussion_url": "https://github.com/mino-minomushi/NatuPy",
-   "author": "mino-minomushi",
-   "source_meta": {
-    "stars": 1336,
-    "forks": 120,
-    "language": "Python",
-    "topics": []
-   },
-   "tldr_bullets": [
-    "NatuPy: natural motion physics simulation in Python",
-    "A physics-modeling project with about 1.3k stars",
-    "Shows soft-body motion modeled with scientific simulation"
-   ],
-   "tldr_bullets_fa": [
-    "NatuPy: شبیه‌سازی فیزیک حرکت طبیعی با Python",
-    "پروژهٔ مدل‌سازی فیزیک با حدود ۱٫۳ هزار ستاره",
-    "حرکت جسم نرم را با شبیه‌سازی علمی مدل می‌کند"
-   ],
-   "tags": [
-    "Python",
-    "Research"
-   ],
-   "difficulty": "intermediate",
-   "score": 75.03,
-   "published_at": "2026-12-29T07:20:14Z"
-  },
-  {
-   "id": "arxiv:2612.46082",
-   "external_id": "arxiv:2612.46082",
-   "source": "arxiv",
-   "title": "Design and Evaluation of AQFP Physically Unclonable Functions for Cryogenic Hardware Fingerprinting",
-   "url": "https://arxiv.org/abs/2612.46082",
-   "discussion_url": "https://arxiv.org/abs/2612.46082",
-   "author": "Yunpeng Yao, Olivia Chen",
-   "source_meta": {
-    "arxiv_id": "2612.46082",
-    "categories": [
-     "cs.ET"
-    ],
-    "authors": [
-     "Yunpeng Yao",
-     "Olivia Chen"
-    ]
-   },
-   "tldr_bullets": [
-    "AQFP physically unclonable functions: cryogenic hardware fingerprinting at 4.2 K",
-    "Trapped magnetic flux threatens repeatability; differential-mode offset extraction fixes it",
-    "Eight 32-bit responses: ~49.6% uniformity, ~51% uniqueness, zero bit errors after 30+ days"
-   ],
-   "tldr_bullets_fa": [
-    "توابع غیرقابل‌کپی AQFP: اثر انگشت سخت‌افزاری برودتی در ۴٫۲ کلوین",
-    "شار مغناطیسی به‌دام‌افتاده تکرارپذیری را تهدید می‌کند؛ استخراج آفست مد تفاضلی آن را حل می‌کند",
-    "هشت پاسخ ۳۲ بیتی: یکنواختی حدود ۴۹٫۶٪، یکتایی حدود ۵۱٪، صفر خطای بیت پس از بیش از ۳۰ روز"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "Quantum"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-29T07:04:59Z"
-  },
-  {
-   "id": "research:mit-memristor-brain-on-chip-2020",
-   "external_id": "research:mit-memristor-brain-on-chip-2020",
-   "source": "arxiv",
-   "title": "MIT brain-on-a-chip: tens of thousands of memristor synapses on one chip (2020)",
-   "url": "https://phys.org/pdf510851725.pdf",
-   "discussion_url": null,
-   "author": "MIT / Nature Nanotechnology",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "MIT engineers fabricated tens of thousands of artificial synapses (memristors) from silver-copper alloy with silicon on a single chip",
-    "Borrowing from metallurgy, the alloy holds silver ions together yet lets them flow fast, fixing earlier memristor variability",
-    "The chip sharpened and blurred an image of Killian Court more reliably than existing neuromorphic designs"
-   ],
-   "tldr_bullets_fa": [
-    "مهندسان MIT ده‌ها هزار سیناپس مصنوعی (memristor) از آلیاژ نقره-مس با سیلیکون روی یک تراشه ساختند",
-    "با الهام از متالورژی، آلیاژ یون‌های نقره را کنار هم نگه می‌دارد ولی می‌گذارد سریع جریان یابند و ناپایداری memristorهای قبلی را رفع می‌کند",
-    "تراشه تصویر Killian Court را مطمئن‌تر از طراحی‌های neuromorphic موجود تیز و محو کرد"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "difficulty": "intermediate",
-   "score": 98,
-   "published_at": "2026-12-29T06:26:47.268559+00:00"
-  },
-  {
-   "id": "research:ionically-gated-synaptic-transistors-2026",
-   "external_id": "research:ionically-gated-synaptic-transistors-2026",
-   "source": "arxiv",
-   "title": "Ionically gated synaptic transistors: linking device dynamics to network performance (2026)",
-   "url": "https://www.nature.com/articles/s41598-026-59993-8",
-   "discussion_url": null,
-   "author": "Scientific Reports",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "Electric-double-layer transistors (EDLTs) use mobile ions in an electrolyte to modulate channel conductance, mimicking short-term synaptic plasticity",
-    "The study maps how conductance range, number of states and weight-update nonlinearity jointly affect neural-network accuracy",
-    "A predictive pulse-engineering algorithm linearizes synaptic weight updates in MoS2-based EDLT devices"
-   ],
-   "tldr_bullets_fa": [
-    "ترانزیستورهای لایهٔ دوگانهٔ الکتریکی (EDLT) از یون‌های متحرک در الکترولیت برای تنظیم رسانایی کانال استفاده می‌کنند و پلاستیسیتهٔ سیناپسی کوتاه‌مدت را تقلید می‌کنند",
-    "مطالعه نشان می‌دهد بازهٔ رسانایی، تعداد حالت‌ها و غیرخطی‌بودن به‌روزرسانی وزن چطور با هم روی دقت شبکهٔ عصبی اثر می‌گذارند",
-    "الگوریتم مهندسی پالس پیش‌بینانه به‌روزرسانی وزن سیناپسی را در قطعات EDLT مبتنی بر MoS2 خطی می‌کند"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "difficulty": "advanced",
-   "score": 97,
-   "published_at": "2026-12-29T06:25:47.268559+00:00"
-  },
-  {
-   "id": "research:wetware-computer-overview",
-   "external_id": "research:wetware-computer-overview",
-   "source": "arxiv",
-   "title": "Wetware computers: computing with living neurons instead of silicon (overview)",
-   "url": "https://en.wikipedia.org/wiki/Wetware_computer",
-   "discussion_url": null,
-   "author": "Wikipedia",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "A wetware computer is built from organic material such as neurons, offering potentially far more energy-efficient computing",
-    "Unlike binary transistors, a neuron shifts between thousands of states across 200,000+ synaptic channels",
-    "The field connects brain-computer interfaces, neuromorphic engineering and brain-organoid pattern recognition"
-   ],
-   "tldr_bullets_fa": [
-    "کامپیوتر wetware از مواد آلی مثل نورون‌ها ساخته می‌شود و بالقوه محاسبات بسیار کم‌مصرف‌تری ارائه می‌دهد",
-    "برخلاف ترانزیستورهای دودویی، یک نورون بین هزاران حالت در بیش از ۲۰۰ هزار کانال سیناپسی جابه‌جا می‌شود",
-    "این حوزه رابط‌های مغز-کامپیوتر، مهندسی neuromorphic و تشخیص الگوی ارگانوئید مغزی را به هم وصل می‌کند"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "Hardware"
-   ],
-   "difficulty": "intermediate",
-   "score": 96,
-   "published_at": "2026-12-29T06:24:47.268559+00:00"
-  },
-  {
-   "id": "gh:1516168762",
-   "external_id": "gh:1516168762",
-   "source": "github",
-   "title": "constantterm/gln",
-   "url": "https://github.com/constantterm/gln",
-   "discussion_url": "https://github.com/constantterm/gln",
-   "author": "constantterm",
-   "source_meta": {
-    "stars": 1735,
-    "forks": 307,
-    "language": "Lean",
-    "topics": []
-   },
-   "tldr_bullets": [
-    "gln: a new Lean repository that quickly reached ~1.7k stars",
-    "Created 2026-12-29, no description provided yet",
-    "One to watch in the Lean/formal-methods space"
-   ],
-   "tldr_bullets_fa": [
-    "gln: ریپوی تازهٔ Lean که سریع به حدود ۱٫۷ هزار ستاره رسید",
-    "ساخته‌شده در ۲۰۲۶-۱۲-۲۹، هنوز توضیحی ندارد",
-    "در فضای Lean و روش‌های صوری زیر نظر داشته باشید"
-   ],
-   "tags": [
-    "Algorithms",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 77.75,
-   "published_at": "2026-12-29T06:10:22Z"
-  },
-  {
-   "id": "hn:51099688",
-   "external_id": "hn:51099688",
-   "source": "hackernews",
-   "title": "An image diffusion model inside a font",
-   "url": "https://glyphs.maxbridgland.com/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51099688",
-   "author": "mortenjorck",
-   "source_meta": {
-    "points": 27,
-    "comments": 4
-   },
-   "tldr_bullets": [
-    "An image diffusion model inside a font",
-    "A diffusion model packaged into a font file, demoed on the web",
-    "27 points and 4 comments on Hacker News"
-   ],
-   "tldr_bullets_fa": [
-    "یک مدل دیفیوژن تصویر داخل یک فونت",
-    "مدل دیفیوژنی که داخل فایل فونت بسته‌بندی شده و روی وب نمایش داده می‌شود",
-    "۲۷ امتیاز و ۴ نظر در Hacker News"
-   ],
-   "tags": [
-    "AI/ML",
-    "Web"
-   ],
-   "difficulty": "intermediate",
-   "score": 43.22,
-   "published_at": "2026-12-29T06:07:01+00:00"
-  },
-  {
-   "id": "hn:51099356",
-   "external_id": "hn:51099356",
-   "source": "hackernews",
-   "title": "rm -rf /usr (2011)",
-   "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
-   "discussion_url": "https://news.ycombinator.com/item?id=51099356",
-   "author": "frostbyte64",
-   "source_meta": {
-    "points": 31,
-    "comments": 3
-   },
-   "tldr_bullets": [
-    "The classic 2011 Bumblebee issue where rm -rf /usr broke systems",
-    "31 points on Hacker News, a cautionary tale about installer scripts",
-    "Still the canonical example of why packaging scripts need care"
-   ],
-   "tldr_bullets_fa": [
-    "ایشیوی کلاسیک ۲۰۱۱ Bumblebee که در آن rm -rf /usr سیستم‌ها را خراب کرد",
-    "۳۱ امتیاز در Hacker News گرفته و هشداری دربارهٔ اسکریپت‌های نصب است",
-    "هنوز مثال اصلی این است که چرا اسکریپت‌های بسته‌بندی دقت می‌خواهند"
-   ],
-   "tags": [
-    "Systems",
-    "CLI"
-   ],
-   "difficulty": "beginner",
-   "score": 43.95,
-   "published_at": "2026-12-29T05:28:12+00:00"
   }
  ]
 }
