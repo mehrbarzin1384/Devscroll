@@ -1,6 +1,133 @@
 {
-  "generated_at": "2027-01-01T20:23:00+00:00",
+  "generated_at": "2027-01-01T22:23:00+00:00",
   "items": [
+    {
+      "author": "Sarkar, Lieberth, Pavlou et al., Nature Electronics (2022)",
+      "difficulty": "advanced",
+      "discussion_url": null,
+      "external_id": "research:organic-spiking-neuron-2022",
+      "id": "research:organic-spiking-neuron-2022",
+      "published_at": "2027-01-01T22:23:00+00:00",
+      "score": 99,
+      "source": "arxiv",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tags": [
+        "Research",
+        "Hardware",
+        "Neuroscience"
+      ],
+      "title": "An organic artificial spiking neuron for in situ neuromorphic sensing and biointerfacing (2022)",
+      "tldr_bullets": [
+        "An organic artificial neuron built from just two organic electrochemical transistors, instead of a bulky oscillator circuit",
+        "It operates in liquid and senses dopamine and ions at physiological concentrations, spiking like a real neuron",
+        "Small electrochemical oscillations shape its dynamics, so the chemistry around it tunes its excitability"
+      ],
+      "tldr_bullets_fa": [
+        "یک نورون مصنوعی آلی ساخته‌شده فقط از دو ترانزیستور الکتروشیمیایی آلی، به‌جای مدار اسیلاتور حجیم",
+        "در مایع کار می‌کند و دوپامین و یون‌ها را در غلظت‌های فیزیولوژیک حس می‌کند و مثل نورون واقعی اسپایک می‌زند",
+        "نوسان‌های الکتروشیمیایی کوچک دینامیکش را شکل می‌دهند، پس شیمی اطرافش تحریک‌پذیری‌اش را تنظیم می‌کند"
+      ],
+      "url": "https://pure.mpg.de/pubman/item/item_3473404_8/component/file_3482282/s41928-022-00859-y.pdf?mode=download"
+    },
+    {
+      "author": "Lee, Lee, Leung, Larson & Nurmikko, Nature Communications (2024)",
+      "difficulty": "advanced",
+      "discussion_url": null,
+      "external_id": "research:wireless-patterned-stimulation-2024",
+      "id": "research:wireless-patterned-stimulation-2024",
+      "published_at": "2027-01-01T22:22:00+00:00",
+      "score": 98,
+      "source": "arxiv",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tags": [
+        "Research",
+        "Hardware",
+        "Neuroscience"
+      ],
+      "title": "Patterned electrical brain stimulation by a wireless network of implantable microdevices (2024)",
+      "tldr_bullets": [
+        "A wireless network of sub-millimeter silicon microchips implanted on the cortex for patterned electrical stimulation",
+        "Each chip harvests energy from an external radio-frequency source and injects focal biphasic current through integrated microwires",
+        "A network of 30 wireless stimulators was chronically implanted in a freely moving rat for three months"
+      ],
+      "tldr_bullets_fa": [
+        "شبکه‌ای بی‌سیم از ریزتراشه‌های سیلیکونی زیرمیلی‌متری کاشته‌شده روی قشر مغز برای تحریک الکتریکی الگودار",
+        "هر تراشه از منبع رادیویی بیرونی انرژی می‌گیرد و از سیم‌های یکپارچه‌اش جریان دوفازی موضعی تزریق می‌کند",
+        "شبکه‌ای از ۳۰ تحریک‌کنندهٔ بی‌سیم سه ماه در موشِ آزادانه در حال حرکت کاشته ماند"
+      ],
+      "url": "https://ideas.repec.Org/a/nat/natcom/v15y2024i1d10.1038_s41467-024-54542-1.html"
+    },
+    {
+      "author": "Momenzadeh et al., UC Irvine / arXiv",
+      "difficulty": "advanced",
+      "discussion_url": null,
+      "external_id": "research:trapped-ion-photonic-addressing",
+      "id": "research:trapped-ion-photonic-addressing",
+      "published_at": "2027-01-01T22:21:00+00:00",
+      "score": 97,
+      "source": "arxiv",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tags": [
+        "Research",
+        "Quantum",
+        "Hardware"
+      ],
+      "title": "Scalable trapped-ion addressing with adjoint-optimized multimode photonic circuits",
+      "tldr_bullets": [
+        "Integrated photonics replaces free-space optics to deliver light precisely to individual trapped-ion qubits",
+        "A focusing grating coupler addresses three ions 80 micrometers above the chip with a diffraction-limited spot",
+        "Mode interference keeps crosstalk at -20 to -30 dB, down to -60 dB when addressing two ions at once"
+      ],
+      "tldr_bullets_fa": [
+        "فوتونیک یکپارچه جای اپتیک فضای آزاد را می‌گیرد تا نور را دقیق به تک‌تک کیوبیت‌های یون به‌دام‌افتاده برساند",
+        "یک کوپلر توری متمرکزکننده سه یون در ۸۰ میکرومتر بالای تراشه را با لکه‌ای در حد پراش هدف می‌گیرد",
+        "تداخل مُدها تداخل متقابل را در ‎-۲۰ تا ‎-۳۰ دسی‌بل نگه می‌دارد و هنگام هدف‌گیری هم‌زمان دو یون تا ‎-۶۰ دسی‌بل می‌رسد"
+      ],
+      "url": "https://ar5iv.labs.arxiv.org/html/2505.08997"
+    },
+    {
+      "id": "hn:51152038",
+      "external_id": "hn:51152038",
+      "source": "hackernews",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "discussion_url": "https://news.ycombinator.com/item?id=51152038",
+      "author": "freelaptops",
+      "source_meta": {
+        "points": 44,
+        "comments": 7
+      },
+      "tldr_bullets": [
+        "Detecting speech without AI in just 18 KiB of C",
+        "A tiny classical signal-processing approach instead of a neural network",
+        "44 points on Hacker News, paper on arXiv"
+      ],
+      "tldr_bullets_fa": [
+        "تشخیص گفتار بدون AI فقط با ۱۸ کیلوبایت C",
+        "رویکردی کوچک و کلاسیک در پردازش سیگنال، به‌جای شبکهٔ عصبی",
+        "۴۴ امتیاز در Hacker News، مقاله روی arXiv"
+      ],
+      "tags": [
+        "Systems",
+        "Research",
+        "Algorithms"
+      ],
+      "difficulty": "advanced",
+      "score": 50.21,
+      "published_at": "2027-01-01T20:54:03+00:00"
+    },
     {
       "author": "Columbia Engineering / Nature Electronics",
       "difficulty": "advanced",
@@ -96,6 +223,66 @@
         "بیشترین تعداد تک‌فوتون روی تراشه تا امروز را اجرا می‌کند، با نرخ نمونه‌برداری شش‌فوتونی ۴ هرتز و پایداری چند هفته‌ای"
       ],
       "url": "https://www.nature.com/articles/s41566-024-01403-4"
+    },
+    {
+      "id": "hn:51151577",
+      "external_id": "hn:51151577",
+      "source": "hackernews",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51151577",
+      "author": "ChrisArchitect",
+      "source_meta": {
+        "points": 65,
+        "comments": 15
+      },
+      "tldr_bullets": [
+        "The 1931 Joy of Cooking ePub is ready for your phone or e-reader",
+        "Internet Archive released the classic cookbook as a readable ePub",
+        "65 points and 15 comments on Hacker News"
+      ],
+      "tldr_bullets_fa": [
+        "ePub کتاب آشپزی Joy of Cooking نسخهٔ ۱۹۳۱ برای گوشی یا ای‌خوان آماده است",
+        "Internet Archive این کتاب کلاسیک آشپزی را به‌صورت ePub خوانا منتشر کرد",
+        "۶۵ امتیاز و ۱۵ دیدگاه در Hacker News"
+      ],
+      "tags": [
+        "Open Source",
+        "Web"
+      ],
+      "difficulty": "beginner",
+      "score": 56.94,
+      "published_at": "2027-01-01T20:14:16+00:00"
+    },
+    {
+      "id": "hn:51151467",
+      "external_id": "hn:51151467",
+      "source": "hackernews",
+      "title": "Fil-C's Legacy Capability Models",
+      "url": "https://fil-c.org/legacy_capability_models",
+      "discussion_url": "https://news.ycombinator.com/item?id=51151467",
+      "author": "pizlonator",
+      "source_meta": {
+        "points": 40,
+        "comments": 2
+      },
+      "tldr_bullets": [
+        "Fil-C's legacy capability models, explained",
+        "How Fil-C's memory-safety capability model evolved from earlier designs",
+        "40 points on Hacker News"
+      ],
+      "tldr_bullets_fa": [
+        "مدل‌های قابلیت قدیمی Fil-C، توضیح داده‌شده",
+        "اینکه مدل capability امنیت حافظهٔ Fil-C از طراحی‌های قبلی چطور تکامل یافت",
+        "۴۰ امتیاز در Hacker News"
+      ],
+      "tags": [
+        "Systems",
+        "Security"
+      ],
+      "difficulty": "advanced",
+      "score": 45.75,
+      "published_at": "2027-01-01T20:03:12+00:00"
     },
     {
       "id": "hn:51150910",
@@ -283,6 +470,36 @@
         "نانوحفرهٔ مهندسی‌شدهٔ FraC هیسترزیس فشرده نشان می‌دهد و مثل سیناپسی رفتار می‌کند که یاد می‌گیرد و فراموش می‌کند"
       ],
       "url": "https://www.nature.com/articles/s41467-023-44019-y"
+    },
+    {
+      "id": "hn:51149801",
+      "external_id": "hn:51149801",
+      "source": "hackernews",
+      "title": "Ask HN: Print Magazines Worth Supporting?",
+      "url": "https://news.ycombinator.com/item?id=51149801",
+      "discussion_url": "https://news.ycombinator.com/item?id=51149801",
+      "author": "hentrep",
+      "source_meta": {
+        "points": 37,
+        "comments": 60
+      },
+      "tldr_bullets": [
+        "Ask HN: print magazines worth supporting?",
+        "A reader wanting less screen time asks which print magazines to subscribe to",
+        "37 points and 60 comments of recommendations"
+      ],
+      "tldr_bullets_fa": [
+        "Ask HN: کدام مجله‌های چاپی ارزش حمایت دارند؟",
+        "خواننده‌ای که زمان صفحه‌نمایش کمتر می‌خواهد، می‌پرسد مشترک کدام مجله‌های چاپی شود",
+        "۳۷ امتیاز و ۶۰ دیدگاه پر از پیشنهاد"
+      ],
+      "tags": [
+        "Career",
+        "Web"
+      ],
+      "difficulty": "beginner",
+      "score": 55.36,
+      "published_at": "2027-01-01T18:06:48+00:00"
     },
     {
       "id": "hn:51149357",
@@ -863,6 +1080,67 @@
         "دقت کلیک بالای ۹۲٪ و تا حدود ۲۰ نویسهٔ درست در دقیقه؛ برای پیامک، خرید و بانکداری کافی بود"
       ],
       "url": "https://jnis.bmj.com/content/13/2/102.full.txt"
+    },
+    {
+      "id": "hn:51146651",
+      "external_id": "hn:51146651",
+      "source": "hackernews",
+      "title": "Happy Super Prime 2027 New Year to All",
+      "url": "https://t5k.org/curios/page.php?number_id=6053386",
+      "discussion_url": "https://news.ycombinator.com/item?id=51146651",
+      "author": "telesilla",
+      "source_meta": {
+        "points": 35,
+        "comments": 2
+      },
+      "tldr_bullets": [
+        "Happy Super Prime 2027 New Year to all",
+        "2027 is a super-prime, and the Prime Curios page celebrates it",
+        "35 points on Hacker News"
+      ],
+      "tldr_bullets_fa": [
+        "سال نوی سوپرپرایم ۲۰۲۷ مبارک",
+        "۲۰۲۷ یک عدد سوپرپرایم است و صفحهٔ Prime Curios آن را جشن می‌گیرد",
+        "۳۵ امتیاز در Hacker News"
+      ],
+      "tags": [
+        "Algorithms",
+        "Research"
+      ],
+      "difficulty": "beginner",
+      "score": 44.28,
+      "published_at": "2027-01-01T13:37:24+00:00"
+    },
+    {
+      "id": "hn:51146566",
+      "external_id": "hn:51146566",
+      "source": "hackernews",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51146566",
+      "author": "mattgodbolt",
+      "source_meta": {
+        "points": 82,
+        "comments": 85
+      },
+      "tldr_bullets": [
+        "Show HN: OoOpsie, an out-of-order pipeline simulator and interactive explorer",
+        "A visualiser for the cool things CPUs do, from Matt Godbolt",
+        "82 points and 85 comments on Hacker News"
+      ],
+      "tldr_bullets_fa": [
+        "Show HN: OoOpsie، شبیه‌ساز پایپ‌لاین out-of-order و کاوشگر تعاملی",
+        "ویژوالایزری برای کارهای جالب CPUها، از Matt Godbolt",
+        "۸۲ امتیاز و ۸۵ دیدگاه در Hacker News"
+      ],
+      "tags": [
+        "Systems",
+        "Hardware",
+        "Web"
+      ],
+      "difficulty": "intermediate",
+      "score": 65.37,
+      "published_at": "2027-01-01T13:29:19+00:00"
     },
     {
       "id": "hn:51146328",
@@ -9235,331 +9513,6 @@
       "difficulty": "beginner",
       "score": 57.05,
       "published_at": "2026-12-30T04:01:11+00:00"
-    },
-    {
-      "id": "arxiv:2612.47671",
-      "external_id": "arxiv:2612.47671",
-      "source": "arxiv",
-      "title": "Exotic Aharonov-Bohm caging, stable multicellularity and coexisting topological modes from hidden symmetries",
-      "url": "https://arxiv.org/abs/2612.47671",
-      "discussion_url": "https://arxiv.org/abs/2612.47671",
-      "author": "Juan Zurita, Marco D. Maceda, Gloria Platero",
-      "source_meta": {
-        "arxiv_id": "2612.47671",
-        "categories": [
-          "cond-mat.mes-hall",
-          "quant-ph"
-        ],
-        "authors": [
-          "Juan Zurita",
-          "Marco D. Maceda",
-          "Gloria Platero"
-        ]
-      },
-      "tldr_bullets": [
-        "Exotic Aharonov-Bohm caging and coexisting topological modes from hidden symmetries",
-        "arXiv 2612.47671, cond-mat/quant-ph; flat-band lattices in synthetic magnetic fields",
-        "Hidden symmetries force Wannier functions to span multiple unit cells, giving stable multicellularity"
-      ],
-      "tldr_bullets_fa": [
-        "قفس‌بندی عجیب آهارونوف-بوم و مُدهای توپولوژیک هم‌زیست از تقارن‌های پنهان",
-        "arXiv 2612.47671 در cond-mat و quant-ph؛ شبکه‌های تخت‌باند در میدان مغناطیسی مصنوعی",
-        "تقارن‌های پنهان توابع Wannier را وادار می‌کنند چند سلول واحد را بپوشانند و چندسلولی‌بودن پایدار می‌سازند"
-      ],
-      "tags": [
-        "Research",
-        "Quantum",
-        "Hardware"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T03:33:07Z"
-    },
-    {
-      "id": "arxiv:2612.47638",
-      "external_id": "arxiv:2612.47638",
-      "source": "arxiv",
-      "title": "Experimental observation of the operational quantum speed limit",
-      "url": "https://arxiv.org/abs/2612.47638",
-      "discussion_url": "https://arxiv.org/abs/2612.47638",
-      "author": "Ben Wang, Qianyi Wang, Huai-Ming Yu",
-      "source_meta": {
-        "arxiv_id": "2612.47638",
-        "categories": [
-          "quant-ph"
-        ],
-        "authors": [
-          "Ben Wang",
-          "Qianyi Wang",
-          "Huai-Ming Yu",
-          "Jun Wang",
-          "Liang Xu",
-          "Jing Liu"
-        ]
-      },
-      "tldr_bullets": [
-        "Experimental observation of the operational quantum speed limit",
-        "arXiv 2612.47638, quant-ph",
-        "Most quantum speed limits are lower bounds; this work tests whether the bound is actually attainable as a minimum time"
-      ],
-      "tldr_bullets_fa": [
-        "مشاهدهٔ تجربی حد سرعت کوانتومی عملیاتی",
-        "arXiv 2612.47638 در quant-ph",
-        "بیشتر حدهای سرعت کوانتومی کران پایین‌اند؛ این کار می‌سنجد آیا آن کران واقعاً به‌عنوان کمینهٔ زمان دست‌یافتنی است یا نه"
-      ],
-      "tags": [
-        "Research",
-        "Quantum"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T03:05:53Z"
-    },
-    {
-      "id": "arxiv:2612.47623",
-      "external_id": "arxiv:2612.47623",
-      "source": "arxiv",
-      "title": "A Cycle-Level Simulator for FTQC Architecture Exploration",
-      "url": "https://arxiv.org/abs/2612.47623",
-      "discussion_url": "https://arxiv.org/abs/2612.47623",
-      "author": "Takefumi Miyoshi, Toru Kawakubo, Toshi Sumida",
-      "source_meta": {
-        "arxiv_id": "2612.47623",
-        "categories": [
-          "quant-ph",
-          "cs.AR",
-          "cs.ET"
-        ],
-        "authors": [
-          "Takefumi Miyoshi",
-          "Toru Kawakubo",
-          "Toshi Sumida",
-          "Ryosuke Imai",
-          "Ryutaro Ohira",
-          "Yasuo Ozu"
-        ]
-      },
-      "tldr_bullets": [
-        "A cycle-level simulator for fault-tolerant quantum computing architecture exploration",
-        "arXiv 2612.47623, quant-ph/cs.AR/cs.ET",
-        "Models control, communication, error decoding and runtime as reusable components with configurable timing"
-      ],
-      "tldr_bullets_fa": [
-        "شبیه‌ساز سطح‌سیکل برای کاوش معماری محاسبات کوانتومی تحمل‌پذیر خطا",
-        "arXiv 2612.47623 در quant-ph و cs.AR و cs.ET",
-        "کنترل، ارتباط، رمزگشایی خطا و زمان‌اجرا را به‌صورت مؤلفه‌های بازاستفاده‌پذیر با زمان‌بندی قابل‌پیکربندی مدل می‌کند"
-      ],
-      "tags": [
-        "Research",
-        "Quantum",
-        "Hardware"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T02:57:34Z"
-    },
-    {
-      "id": "hn:51113632",
-      "external_id": "hn:51113632",
-      "source": "hackernews",
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "discussion_url": "https://news.ycombinator.com/item?id=51113632",
-      "author": "graylien",
-      "source_meta": {
-        "points": 38,
-        "comments": 37
-      },
-      "tldr_bullets": [
-        "Spotify's biggest AI acts lost 68% of their listeners in six months",
-        "An 'AI artist crash' tracked across the platform's top AI acts",
-        "38 points and 37 comments on Hacker News"
-      ],
-      "tldr_bullets_fa": [
-        "بزرگ‌ترین هنرمندان AI اسپاتیفای در شش ماه ۶۸٪ شنونده‌هایشان را از دست دادند",
-        "«سقوط هنرمند AI» در میان برترین اکت‌های AI پلتفرم ردیابی شده",
-        "۳۸ امتیاز و ۳۷ نظر در Hacker News"
-      ],
-      "tags": [
-        "AI/ML",
-        "Career"
-      ],
-      "difficulty": "beginner",
-      "score": 54.01,
-      "published_at": "2026-12-30T02:47:06+00:00"
-    },
-    {
-      "author": "CORDIS / EU IoN project (imec coordinator)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:ion-smart-chip-brain-implants-2026",
-      "id": "research:ion-smart-chip-brain-implants-2026",
-      "published_at": "2026-12-30T02:29:00+00:00",
-      "score": 99,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Neuroscience",
-        "Hardware"
-      ],
-      "title": "IoN smart chip: wireless brain implants that use the body as a wire (2026)",
-      "tldr_bullets": [
-        "The EU IoN project sends neural data through the body's own tissue (transdural galvanic body-channel communication) instead of radio waves",
-        "Validation in a human cadaver head reached up to 500 Mbps at 20% duty cycle with fewer than one error per 100,000 bits",
-        "Smart compression transmits only when neurons are active, cutting data volume more than 10x and reducing heat and power for long-term implants"
-      ],
-      "tldr_bullets_fa": [
-        "پروژهٔ اروپایی IoN دادهٔ عصبی را از بافت خود بدن می‌فرستد (ارتباط کانال بدنی گالوانیکی ترنس‌دورال) نه با موج رادیویی",
-        "اعتبارسنجی در سر جسد انسان به ۵۰۰ مگابیت بر ثانیه با چرخهٔ کاری ۲۰٪ و کمتر از یک خطا در هر ۱۰۰ هزار بیت رسید",
-        "فشرده‌سازی هوشمند فقط هنگام فعالیت نورون‌ها می‌فرستد و حجم داده را بیش از ۱۰ برابر کم و گرما و توان ایمپلنت بلندمدت را کاهش می‌دهد"
-      ],
-      "url": "https://cordis.europa.eu/article/id/467331-the-smart-chip-revolutionising-brain-implants"
-    },
-    {
-      "author": "Brown University / Mass General Brigham, BrainGate",
-      "difficulty": "intermediate",
-      "discussion_url": null,
-      "external_id": "research:braingate-rapid-typing-bci-2026",
-      "id": "research:braingate-rapid-typing-bci-2026",
-      "published_at": "2026-12-30T02:28:00+00:00",
-      "score": 98,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Neuroscience",
-        "Hardware"
-      ],
-      "title": "BrainGate typing BCI: attempted finger movements type at 22 words per minute (2026)",
-      "tldr_bullets": [
-        "Microelectrode sensors in motor cortex decode attempted finger movements mapped onto a QWERTY keyboard",
-        "Two participants (ALS and cervical spinal cord injury) calibrated with as few as 30 sentences; top speed 110 characters / 22 words per minute at 1.6% word error rate",
-        "Published in Nature Neuroscience; decoding finger movement also points toward restoring reach-and-grasp"
-      ],
-      "tldr_bullets_fa": [
-        "حسگرهای میکروالکترودی در قشر حرکتی، حرکت‌های تلاش‌شدهٔ انگشت را که روی صفحه‌کلید QWERTY نگاشت شده‌اند رمزگشایی می‌کنند",
-        "دو شرکت‌کننده (ALS و آسیب نخاع گردنی) با فقط ۳۰ جمله کالیبره شدند؛ سرعت برتر ۱۱۰ نویسه / ۲۲ کلمه بر دقیقه با خطای واژهٔ ۱٫۶٪",
-        "در Nature Neuroscience منتشر شد؛ رمزگشایی حرکت انگشت راه بازگردانی گرفتن و رساندن دست را هم نشان می‌دهد"
-      ],
-      "url": "https://www.brown.edu/news/2026-03-16/braingate-rapid-communication"
-    },
-    {
-      "author": "Zhang et al., Chip (2025)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:gan-synaptic-nanodevice-2025",
-      "id": "research:gan-synaptic-nanodevice-2025",
-      "published_at": "2026-12-30T02:27:00+00:00",
-      "score": 97,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Neuroscience"
-      ],
-      "title": "Electric-stimulated synaptic GaN nanodevice for neuromorphic computing (2025)",
-      "tldr_bullets": [
-        "A gallium nitride nanowire artificial synapse, aligned onto electrodes in 10 minutes by dielectrophoresis",
-        "Mimics excitatory postsynaptic current, paired-pulse facilitation, spike-timing-dependent plasticity and short/long-term memory, with a ~7 V threshold",
-        "A simulated three-layer network using its conductance reached stable 95% recognition after 13 training cycles"
-      ],
-      "tldr_bullets_fa": [
-        "سیناپس مصنوعی نانوسیم نیترید گالیوم که با دی‌الکتروفورز در ۱۰ دقیقه روی الکترودها هم‌تراز می‌شود",
-        "جریان پس‌سیناپسی تحریکی، تسهیل جفت‌پالس، پلاستیسیتهٔ وابسته به زمان اسپایک و حافظهٔ کوتاه/بلندمدت را تقلید می‌کند، با آستانهٔ حدود ۷ ولت",
-        "شبکهٔ سه‌لایهٔ شبیه‌سازی‌شده با رسانایی آن پس از ۱۳ چرخهٔ آموزش به شناسایی پایدار ۹۵٪ رسید"
-      ],
-      "url": "https://www.researching.cn/ArticlePdf/m00136/2025/4/4/100149.pdf"
-    },
-    {
-      "id": "arxiv:2612.47574",
-      "external_id": "arxiv:2612.47574",
-      "source": "arxiv",
-      "title": "Quantum Key Distribution with Time-Bin Entangled Photon Pairs from Quantum Dots",
-      "url": "https://arxiv.org/abs/2612.47574",
-      "discussion_url": "https://arxiv.org/abs/2612.47574",
-      "author": "Urmimala Dewan, Parvendra Kumar, Amarendra K. Sarma",
-      "source_meta": {
-        "arxiv_id": "2612.47574",
-        "categories": [
-          "quant-ph"
-        ],
-        "authors": [
-          "Urmimala Dewan",
-          "Parvendra Kumar",
-          "Amarendra K. Sarma"
-        ]
-      },
-      "tldr_bullets": [
-        "Quantum key distribution with time-bin entangled photon pairs from quantum dots",
-        "arXiv 2612.47574, quant-ph; theory with polaron treatment of phonon coupling",
-        "Analyzes how phonon-bath temperature degrades time-bin entanglement, then BBM92-style QKD"
-      ],
-      "tldr_bullets_fa": [
-        "توزیع کلید کوانتومی با جفت‌فوتون‌های درهم‌تنیدهٔ time-bin از نقاط کوانتومی",
-        "arXiv 2612.47574 در quant-ph؛ نظریه با رفتار پولارونی جفت‌شدگی فونون",
-        "بررسی می‌کند دمای حمام فونون درهم‌تنیدگی time-bin را چطور خراب می‌کند، و بعد QKD به سبک BBM92"
-      ],
-      "tags": [
-        "Research",
-        "Quantum",
-        "Hardware"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T01:52:46Z"
-    },
-    {
-      "id": "arxiv:2612.47572",
-      "external_id": "arxiv:2612.47572",
-      "source": "arxiv",
-      "title": "Exact realization of quantum natural gradient descent by directly measuring the quantum Fisher information matrix",
-      "url": "https://arxiv.org/abs/2612.47572",
-      "discussion_url": "https://arxiv.org/abs/2612.47572",
-      "author": "Qian Xie, Ben Wang, Qianyi Wang",
-      "source_meta": {
-        "arxiv_id": "2612.47572",
-        "categories": [
-          "quant-ph"
-        ],
-        "authors": [
-          "Qian Xie",
-          "Ben Wang",
-          "Qianyi Wang",
-          "Lijian Zhang"
-        ]
-      },
-      "tldr_bullets": [
-        "Exact quantum natural gradient descent by directly measuring the quantum Fisher information matrix",
-        "arXiv 2612.47572, quant-ph; for variational quantum algorithms on NISQ devices",
-        "Better parametrization and optimization can sharply speed up cost-function convergence"
-      ],
-      "tldr_bullets_fa": [
-        "گرادیان‌نزولی طبیعی کوانتومی دقیق با اندازه‌گیری مستقیم ماتریس اطلاعات فیشر کوانتومی",
-        "arXiv 2612.47572 در quant-ph؛ برای الگوریتم‌های کوانتومی وردشی روی دستگاه‌های NISQ",
-        "پارامتری‌سازی و بهینه‌سازی بهتر می‌تواند همگرایی تابع هزینه را به‌تندی سرعت دهد"
-      ],
-      "tags": [
-        "Research",
-        "Quantum",
-        "AI/ML"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T01:52:43Z"
     }
   ]
 }
