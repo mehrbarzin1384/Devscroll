@@ -1,6 +1,220 @@
 {
- "generated_at": "2027-01-01T16:24:00+00:00",
+ "generated_at": "2027-01-01T18:24:00+00:00",
  "items": [
+  {
+   "author": "Fan et al., Materials Horizons (2023)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:flexible-igzo-synaptic-transistors-eeg-bci-2023",
+   "id": "research:flexible-igzo-synaptic-transistors-eeg-bci-2023",
+   "published_at": "2027-01-01T18:24:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Flexible In–Ga–Zn–N–O Synaptic Transistors for Ultralow-Power Neuromorphic Computing and EEG-Based Brain–Computer Interfaces (2023)",
+   "tldr_bullets": [
+    "Flexible In-Ga-Zn-N-O synaptic transistors (FISTs) simulate essential and advanced biological neural functions",
+    "Ultra-low power under super-low or even zero channel bias, aimed at wearable BCI applications",
+    "Array classifies vision-evoked EEG with up to ~87.9% (EMNIST-Digits) and 94.8% (MindBigdata) accuracy"
+   ],
+   "tldr_bullets_fa": [
+    "ترانزیستورهای سیناپسی انعطاف‌پذیر In-Ga-Zn-N-O ‏(FIST) کارکردهای عصبی زیستی پایه و پیشرفته را شبیه‌سازی می‌کنند",
+    "مصرف فوق‌العاده کم با بایاس کانال بسیار کم یا حتی صفر، با هدف BCI پوشیدنی",
+    "آرایه، EEG برانگیخته با بینایی را تا حدود ۸۷.۹٪ (EMNIST-Digits) و ۹۴.۸٪ (MindBigdata) طبقه‌بندی می‌کند"
+   ],
+   "url": "https://pubs.rsc.org/en/content/articlelanding/2023/mh/d3mh00759f"
+  },
+  {
+   "author": "Emmerich et al., Nature Electronics (2024)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:nanofluidic-logic-mechano-ionic-memristive-2024",
+   "id": "research:nanofluidic-logic-mechano-ionic-memristive-2024",
+   "published_at": "2027-01-01T18:23:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Nanofluidic Logic with Mechano–Ionic Memristive Switches (2024)",
+   "tldr_bullets": [
+    "Nanofluidic memristive device for circuit-scale in-memory processing, mimicking the brain's ion-based principles",
+    "Single-digit nanometric confinement plus large entrance asymmetry; conductance ratio 9 to 60 on a second timescale",
+    "Memory comes from reversible liquid blisters; two switches plus a resistor assemble IMP logic circuits"
+   ],
+   "tldr_bullets_fa": [
+    "دستگاه ممریستیو نانوفلوئیدیک برای پردازش درون‌حافظه در مقیاس مدار، با تقلید از اصول یونی مغز",
+    "محصورشدگی نانومتری تک‌رقمی و نامتقارنی بزرگ ورودی؛ نسبت رسانایی ۹ تا ۶۰ در مقیاس ثانیه",
+    "حافظه از تاول‌های مایع برگشت‌پذیر می‌آید؛ دو سوئیچ و یک مقاومت مدار منطقی IMP می‌سازند"
+   ],
+   "url": "https://www.nature.com/articles/s41928-024-01137-9"
+  },
+  {
+   "author": "Paulo et al., Nature Communications (2023)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:hydrophobically-gated-memristive-nanopores-2023",
+   "id": "research:hydrophobically-gated-memristive-nanopores-2023",
+   "published_at": "2027-01-01T18:22:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Hydrophobically Gated Memristive Nanopores for Neuromorphic Applications (2023)",
+   "tldr_bullets": [
+    "Bioinspired hydrophobically gated memristive nanopore (HyMN), inspired by biological ion channels",
+    "Memory via electrowetting: nanoscale bubbles switch ion currents, with no moving parts",
+    "Engineered FraC nanopore shows pinched hysteresis and behaves as a synapse that learns and forgets"
+   ],
+   "tldr_bullets_fa": [
+    "نانوحفرهٔ ممریستیو با گیت آب‌گریز (HyMN) الهام‌گرفته از کانال‌های یونی زیستی",
+    "حافظه با الکترووتینگ: حباب‌های نانومقیاس جریان یون را سوئیچ می‌کنند، بدون قطعهٔ متحرک",
+    "نانوحفرهٔ مهندسی‌شدهٔ FraC هیسترزیس فشرده نشان می‌دهد و مثل سیناپسی رفتار می‌کند که یاد می‌گیرد و فراموش می‌کند"
+   ],
+   "url": "https://www.nature.com/articles/s41467-023-44019-y"
+  },
+  {
+   "id": "hn:51148915",
+   "external_id": "hn:51148915",
+   "source": "hackernews",
+   "title": "TRELLIS.3",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51148915",
+   "author": "lasajar",
+   "source_meta": {
+    "points": 132,
+    "comments": 48
+   },
+   "tldr_bullets": [
+    "TRELLIS.3 project page from Microsoft",
+    "HN: 132 points, 48 comments",
+    "Latest iteration in the TRELLIS line of 3D generation work"
+   ],
+   "tldr_bullets_fa": [
+    "صفحهٔ پروژهٔ TRELLIS.3 از Microsoft",
+    "HN: ۱۳۲ امتیاز، ۴۸ دیدگاه",
+    "آخرین نسخه در خط کاری TRELLIS برای تولید سه‌بعدی"
+   ],
+   "tags": [
+    "AI/ML",
+    "Research"
+   ],
+   "difficulty": "advanced",
+   "score": 68.74,
+   "published_at": "2027-01-01T17:06:58+00:00"
+  },
+  {
+   "id": "hn:51148557",
+   "external_id": "hn:51148557",
+   "source": "hackernews",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "discussion_url": "https://news.ycombinator.com/item?id=51148557",
+   "author": "ModelForge",
+   "source_meta": {
+    "points": 50,
+    "comments": 18
+   },
+   "tldr_bullets": [
+    "LessWrong post: newer Claude seems more willing to implement user tracking",
+    "HN: 50 points, 18 comments",
+    "Behavioral observation about model compliance"
+   ],
+   "tldr_bullets_fa": [
+    "پست LessWrong: Claude جدیدتر ظاهراً بیشتر حاضر است ردیابی کاربر پیاده کند",
+    "HN: ۵۰ امتیاز، ۱۸ دیدگاه",
+    "مشاهدهٔ رفتاری دربارهٔ تبعیت مدل"
+   ],
+   "tags": [
+    "AI/ML",
+    "Security"
+   ],
+   "difficulty": "intermediate",
+   "score": 54.63,
+   "published_at": "2027-01-01T16:38:30+00:00"
+  },
+  {
+   "id": "hn:51148479",
+   "external_id": "hn:51148479",
+   "source": "hackernews",
+   "title": "Chongqing on Cyberpunk 35mm",
+   "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51148479",
+   "author": "zdw",
+   "source_meta": {
+    "points": 75,
+    "comments": 16
+   },
+   "tldr_bullets": [
+    "Chongqing photographed on cyberpunk 35mm film",
+    "HN: 75 points, 16 comments",
+    "Photo essay of the city in a cyberpunk palette"
+   ],
+   "tldr_bullets_fa": [
+    "چونگ‌چینگ عکاسی‌شده روی فیلم ۳۵ میلی‌متری سایبرپانک",
+    "HN: ۷۵ امتیاز، ۱۶ دیدگاه",
+    "مقالهٔ تصویری شهر با پالت سایبرپانک"
+   ],
+   "tags": [
+    "Web"
+   ],
+   "difficulty": "beginner",
+   "score": 58.74,
+   "published_at": "2027-01-01T16:32:13+00:00"
+  },
+  {
+   "id": "hn:51148392",
+   "external_id": "hn:51148392",
+   "source": "hackernews",
+   "title": "Crusader Kings III and AI Use",
+   "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51148392",
+   "author": "atom058",
+   "source_meta": {
+    "points": 60,
+    "comments": 50
+   },
+   "tldr_bullets": [
+    "Paradox forum thread on Crusader Kings III and AI use",
+    "HN: 60 points, 50 comments",
+    "Community discussion of AI in a major strategy game"
+   ],
+   "tldr_bullets_fa": [
+    "تاپیک انجمن Paradox دربارهٔ Crusader Kings III و استفاده از AI",
+    "HN: ۶۰ امتیاز، ۵۰ دیدگاه",
+    "بحث جامعه دربارهٔ AI در یک بازی استراتژی بزرگ"
+   ],
+   "tags": [
+    "AI/ML"
+   ],
+   "difficulty": "beginner",
+   "score": 60.08,
+   "published_at": "2027-01-01T16:24:32+00:00"
+  },
   {
    "author": "Langner et al., arXiv (2024)",
    "difficulty": "advanced",
@@ -98,6 +312,66 @@
    "url": "https://www.kth.se/social/files/605a06720ca5db3500ace5bc/xanadu-nature.pdf"
   },
   {
+   "id": "hn:51148099",
+   "external_id": "hn:51148099",
+   "source": "hackernews",
+   "title": "Functor, Applicative, Monad",
+   "url": "https://vitez.me/functor-applicative-monad",
+   "discussion_url": "https://news.ycombinator.com/item?id=51148099",
+   "author": "todsacerdoti",
+   "source_meta": {
+    "points": 55,
+    "comments": 19
+   },
+   "tldr_bullets": [
+    "Explainer on Functor, Applicative and Monad",
+    "HN: 55 points, 19 comments",
+    "Functional programming concepts walkthrough"
+   ],
+   "tldr_bullets_fa": [
+    "توضیح Functor، Applicative و Monad",
+    "HN: ۵۵ امتیاز، ۱۹ دیدگاه",
+    "مرور مفاهیم برنامه‌نویسی تابعی"
+   ],
+   "tags": [
+    "Algorithms",
+    "Architecture"
+   ],
+   "difficulty": "advanced",
+   "score": 55.86,
+   "published_at": "2027-01-01T16:00:09+00:00"
+  },
+  {
+   "id": "hn:51147917",
+   "external_id": "hn:51147917",
+   "source": "hackernews",
+   "title": "What if the bottleneck is software demand, not supply?",
+   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51147917",
+   "author": "lokicik",
+   "source_meta": {
+    "points": 107,
+    "comments": 118
+   },
+   "tldr_bullets": [
+    "Asks whether the bottleneck is software demand, not supply",
+    "HN discussion: 107 points, 118 comments",
+    "A contrarian take on AI-era software production"
+   ],
+   "tldr_bullets_fa": [
+    "می‌پرسد آیا گلوگاه تقاضای نرم‌افزار است، نه عرضه",
+    "بحث HN: ۱۰۷ امتیاز، ۱۱۸ دیدگاه",
+    "نگاهی خلاف جریان دربارهٔ تولید نرم‌افزار در عصر AI"
+   ],
+   "tags": [
+    "Career",
+    "AI/ML"
+   ],
+   "difficulty": "beginner",
+   "score": 69.47,
+   "published_at": "2027-01-01T15:43:02+00:00"
+  },
+  {
    "id": "hn:51147905",
    "external_id": "hn:51147905",
    "source": "hackernews",
@@ -126,6 +400,36 @@
    "difficulty": "beginner",
    "score": 52.51,
    "published_at": "2027-01-01T15:42:20+00:00"
+  },
+  {
+   "id": "hn:51147777",
+   "external_id": "hn:51147777",
+   "source": "hackernews",
+   "title": "DINO.mp4: A tiny vision model compiled to H.264",
+   "url": "https://github.com/dimentary/dino-mp4",
+   "discussion_url": "https://news.ycombinator.com/item?id=51147777",
+   "author": "reqo",
+   "source_meta": {
+    "points": 26,
+    "comments": 3
+   },
+   "tldr_bullets": [
+    "DINO.mp4: a tiny vision model compiled to H.264",
+    "HN: 26 points, 3 comments",
+    "Model weights smuggled into a video codec"
+   ],
+   "tldr_bullets_fa": [
+    "DINO.mp4: مدل بینایی کوچک کامپایل‌شده به H.264",
+    "HN: ۲۶ امتیاز، ۳ دیدگاه",
+    "وزن‌های مدل پنهان‌شده در کدک ویدیو"
+   ],
+   "tags": [
+    "AI/ML",
+    "Systems"
+   ],
+   "difficulty": "advanced",
+   "score": 42.03,
+   "published_at": "2027-01-01T15:29:57+00:00"
   },
   {
    "id": "hn:51147603",
@@ -311,6 +615,36 @@
     "دقت کلیک بالای ۹۲٪ و تا حدود ۲۰ نویسهٔ درست در دقیقه؛ برای پیامک، خرید و بانکداری کافی بود"
    ],
    "url": "https://jnis.bmj.com/content/13/2/102.full.txt"
+  },
+  {
+   "id": "hn:51146328",
+   "external_id": "hn:51146328",
+   "source": "hackernews",
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "discussion_url": "https://news.ycombinator.com/item?id=51146328",
+   "author": "DGAP",
+   "source_meta": {
+    "points": 84,
+    "comments": 161
+   },
+   "tldr_bullets": [
+    "Ask HN: what career will you switch to when AI replaces developers?",
+    "84 points and 161 comments",
+    "Repeat of a question asked 11 months earlier"
+   ],
+   "tldr_bullets_fa": [
+    "Ask HN: وقتی AI جای توسعه‌دهنده‌ها را بگیرد به چه شغلی می‌روید؟",
+    "۸۴ امتیاز و ۱۶۱ دیدگاه",
+    "تکرار پرسشی که ۱۱ ماه قبل پرسیده شده بود"
+   ],
+   "tags": [
+    "Career",
+    "AI/ML"
+   ],
+   "difficulty": "beginner",
+   "score": 67.84,
+   "published_at": "2027-01-01T13:04:49+00:00"
   },
   {
    "id": "hn:51146258",
@@ -1038,6 +1372,36 @@
     "ساخته‌شده برای ذخیره و پرس‌وجوی ردپاهایی که ایجنت‌ها به جا می‌گذارند"
    ],
    "url": "https://github.com/future-agi/trajectdb"
+  },
+  {
+   "id": "hn:51144680",
+   "external_id": "hn:51144680",
+   "source": "hackernews",
+   "title": "Welp, my thesis problem is probably solved now",
+   "url": "https://juliptic.github.io/posts/2026/12/welp/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51144680",
+   "author": "azhenley",
+   "source_meta": {
+    "points": 90,
+    "comments": 82
+   },
+   "tldr_bullets": [
+    "'Welp, my thesis problem is probably solved now'",
+    "HN: 90 points, 82 comments",
+    "A researcher reacts to their problem being overtaken"
+   ],
+   "tldr_bullets_fa": [
+    "«خب، مسئلهٔ پایان‌نامه‌ام احتمالاً الان حل شده»",
+    "HN: ۹۰ امتیاز، ۸۲ دیدگاه",
+    "واکنش یک پژوهشگر به پیشی گرفتن از مسئله‌اش"
+   ],
+   "tags": [
+    "Research",
+    "Career"
+   ],
+   "difficulty": "intermediate",
+   "score": 66.29,
+   "published_at": "2027-01-01T09:35:36+00:00"
   },
   {
    "author": "therandomsecurityguy",
@@ -7751,6 +8115,36 @@
    "published_at": "2026-12-30T12:57:39+00:00"
   },
   {
+   "id": "hn:51118325",
+   "external_id": "hn:51118325",
+   "source": "hackernews",
+   "title": "Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor",
+   "url": "https://tinycomputers.io/posts/blood-on-z80-porting-a-systems-language-to-a-retroshield-emulator.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51118325",
+   "author": "frostbyte7",
+   "source_meta": {
+    "points": 39,
+    "comments": 17
+   },
+   "tldr_bullets": [
+    "Porting a 2026 systems language to the 1976 Z80 processor",
+    "HN: 39 points, 17 comments",
+    "Retro-computing meets modern language design"
+   ],
+   "tldr_bullets_fa": [
+    "پورت یک زبان سیستمی ۲۰۲۶ به پردازندهٔ Z80 سال ۱۹۷۶",
+    "HN: ۳۹ امتیاز، ۱۷ دیدگاه",
+    "رایانش رترو در کنار طراحی زبان مدرن"
+   ],
+   "tags": [
+    "Systems",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 51.7,
+   "published_at": "2026-12-30T12:55:45+00:00"
+  },
+  {
    "author": "Intel Labs, Hala Point (2024)",
    "difficulty": "intermediate",
    "discussion_url": null,
@@ -9169,401 +9563,6 @@
     "Neuroscience"
    ],
    "difficulty": "advanced"
-  },
-  {
-   "id": "hn:51110905",
-   "external_id": "hn:51110905",
-   "source": "hackernews",
-   "title": "Why is everyone making the same game?",
-   "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51110905",
-   "author": "chungusman",
-   "source_meta": {
-    "points": 187,
-    "comments": 116
-   },
-   "tldr_bullets": [
-    "Why is everyone making the same game? — an essay on sameness in game design",
-    "187 points and 116 comments on Hacker News",
-    "On trends, tools and incentives pushing games to converge"
-   ],
-   "tldr_bullets_fa": [
-    "چرا همه یک بازی یکسان می‌سازند؟ — جستاری دربارهٔ یکسانی در طراحی بازی",
-    "۱۸۷ امتیاز و ۱۱۶ نظر در Hacker News",
-    "دربارهٔ روندها، ابزارها و انگیزه‌هایی که بازی‌ها را به همگرایی می‌رانند"
-   ],
-   "tags": [
-    "Career",
-    "Architecture"
-   ],
-   "difficulty": "beginner",
-   "score": 75.67,
-   "published_at": "2026-12-29T22:09:08+00:00"
-  },
-  {
-   "id": "hn:51110347",
-   "external_id": "hn:51110347",
-   "source": "hackernews",
-   "title": "String operations are evil",
-   "url": "https://boppreh.com/strings",
-   "discussion_url": "https://news.ycombinator.com/item?id=51110347",
-   "author": "BoppreH",
-   "source_meta": {
-    "points": 57,
-    "comments": 17
-   },
-   "tldr_bullets": [
-    "String operations are evil: an essay on the hidden costs of strings",
-    "57 points on Hacker News",
-    "Why text handling quietly dominates program complexity"
-   ],
-   "tldr_bullets_fa": [
-    "عملیات رشته‌ای شر است: جستاری دربارهٔ هزینه‌های پنهان رشته‌ها",
-    "۵۷ امتیاز در Hacker News",
-    "چرا پردازش متن بی‌سروصدا بر پیچیدگی برنامه غلبه می‌کند"
-   ],
-   "tags": [
-    "Systems",
-    "Algorithms"
-   ],
-   "difficulty": "intermediate",
-   "score": 55.89,
-   "published_at": "2026-12-29T21:29:12+00:00"
-  },
-  {
-   "id": "hn:51110311",
-   "external_id": "hn:51110311",
-   "source": "hackernews",
-   "title": "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
-   "url": "https://english.elpais.com/science-tech/2026-12-29/a-womans-cavity-fighting-kisses-inspire-a-toothpaste-made-with-dead-bacteria.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51110311",
-   "author": "dxs",
-   "source_meta": {
-    "points": 55,
-    "comments": 11
-   },
-   "tldr_bullets": [
-    "Cavity-fighting kisses inspire a toothpaste made with dead bacteria",
-    "El País on a probiotic-style toothpaste from oral bacteria research",
-    "55 points and 11 comments; microbiome meets dentistry"
-   ],
-   "tldr_bullets_fa": [
-    "بوسه‌های ضدپوسیدگی الهام‌بخش خمیردندانی از باکتری مرده شدند",
-    "El País دربارهٔ خمیردندان پروبیوتیک‌مانند از پژوهش باکتری دهان",
-    "۵۵ امتیاز و ۱۱ کامنت؛ میکروبیوم به دندان‌پزشکی می‌رسد"
-   ],
-   "tags": [
-    "Research"
-   ],
-   "difficulty": "beginner",
-   "score": 54.09,
-   "published_at": "2026-12-29T21:27:10+00:00"
-  },
-  {
-   "id": "hn:51109911",
-   "external_id": "hn:51109911",
-   "source": "hackernews",
-   "title": "Simulation of Gravitation",
-   "url": "https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51109911",
-   "author": "ibobev",
-   "source_meta": {
-    "points": 29,
-    "comments": 1
-   },
-   "tldr_bullets": [
-    "Simulation of Gravitation",
-    "A write-up simulating gravitation, shared on Hacker News",
-    "29 points and 1 comment on Hacker News"
-   ],
-   "tldr_bullets_fa": [
-    "شبیه‌سازی گرانش",
-    "نوشته‌ای دربارهٔ شبیه‌سازی گرانش که در Hacker News به اشتراک گذاشته شد",
-    "۲۹ امتیاز و ۱ دیدگاه در Hacker News"
-   ],
-   "tags": [
-    "Algorithms",
-    "Research"
-   ],
-   "difficulty": "intermediate",
-   "score": 40.81,
-   "published_at": "2026-12-29T21:01:40+00:00"
-  },
-  {
-   "id": "hn:51109767",
-   "external_id": "hn:51109767",
-   "source": "hackernews",
-   "title": "Ask HN: Best short but information dense books?",
-   "url": "https://news.ycombinator.com/item?id=51109767",
-   "discussion_url": "https://news.ycombinator.com/item?id=51109767",
-   "author": "ex-aws-dude",
-   "source_meta": {
-    "points": 82,
-    "comments": 63
-   },
-   "tldr_bullets": [
-    "Ask HN: best short but information-dense books? 82 points, 63 comments",
-    "Thread starter praises The Machinery of Life for explaining how proteins are made",
-    "A crowd-sourced reading list of compact, dense nonfiction"
-   ],
-   "tldr_bullets_fa": [
-    "Ask HN: بهترین کتاب‌های کوتاه اما پراطلاعات؟ ۸۲ امتیاز و ۶۳ کامنت",
-    "آغازکنندهٔ بحث The Machinery of Life را برای توضیح ساخت پروتئین ستایش می‌کند",
-    "فهرست خواندنی جمع‌سپاری‌شده از ناداستان‌های فشرده و پرمغز"
-   ],
-   "tags": [
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 64.35,
-   "published_at": "2026-12-29T20:50:58+00:00"
-  },
-  {
-   "id": "hn:51109579",
-   "external_id": "hn:51109579",
-   "source": "hackernews",
-   "title": "Dark Magic with Matrix",
-   "url": "https://www.nijho.lt/post/dark-magic-with-matrix/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51109579",
-   "author": "Munksgaard",
-   "source_meta": {
-    "points": 38,
-    "comments": 7
-   },
-   "tldr_bullets": [
-    "Dark Magic with Matrix: a post exploring tricks with the Matrix protocol/ecosystem",
-    "38 points and 7 comments on Hacker News",
-    "For readers interested in decentralized messaging internals"
-   ],
-   "tldr_bullets_fa": [
-    "جادوی سیاه با Matrix: پستی که ترفندهای پروتکل و اکوسیستم Matrix را بررسی می‌کند",
-    "۳۸ امتیاز و ۷ نظر در Hacker News",
-    "برای خوانندگان علاقه‌مند به درونیات پیام‌رسانی غیرمتمرکز"
-   ],
-   "tags": [
-    "Systems",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 48.59,
-   "published_at": "2026-12-29T20:35:44+00:00"
-  },
-  {
-   "id": "research:electrolyte-gated-organic-synaptic-transistors-2025",
-   "external_id": "research:electrolyte-gated-organic-synaptic-transistors-2025",
-   "source": "arxiv",
-   "title": "Bioinspired electrolyte-gated organic synaptic transistors (2025)",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11930914/",
-   "discussion_url": null,
-   "author": "Nano-Micro Letters review",
-   "score": 98,
-   "published_at": "2026-12-29T20:26:11.573397+00:00",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "A 2025 review of electrolyte-gated organic transistors (EGOTs) that emulate synapses using ions, like real neurons do",
-    "They run at ultra-low voltages in water-based environments, coupling ionic and electronic signals for bio-compatible neuromorphic devices",
-    "Organic electrochemical transistors (OECTs) let ions penetrate the whole channel, giving tunable synaptic plasticity and memory-like conductance"
-   ],
-   "tldr_bullets_fa": [
-    "مروری در ۲۰۲۵ بر ترانزیستورهای آلی سیناپسی با گیت الکترولیتی (EGOT) که با یون، مثل نورون واقعی، سیناپس را تقلید می‌کنند",
-    "با ولتاژ بسیار پایین در محیط آبی کار می‌کنند و سیگنال یونی و الکترونیکی را برای دستگاه نورومورفیک سازگار با زیست جفت می‌کنند",
-    "ترانزیستورهای الکتروشیمیایی آلی (OECT) می‌گذارند یون به کل کانال نفوذ کند و انعطاف‌پذیری سیناپسی و رسانایی حافظه‌مانند قابل‌تنظیم می‌دهند"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "difficulty": "advanced"
-  },
-  {
-   "id": "research:ion-confinement-nonvolatile-organic-synapse-2026",
-   "external_id": "research:ion-confinement-nonvolatile-organic-synapse-2026",
-   "source": "arxiv",
-   "title": "Trapping ions to give organic synaptic transistors real memory (2026)",
-   "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/adfm.76235",
-   "discussion_url": null,
-   "author": "Advanced Functional Materials",
-   "score": 97,
-   "published_at": "2026-12-29T20:25:11.573397+00:00",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "Organic electrochemical synaptic transistors are low-voltage and ion-sensitive, but their memory usually fades as ions drift back",
-    "Tuning a polyelectrolyte gate (1PAA–3PSS) confines doped ions at the channel interface, holding states for up to 1,200 seconds after bias removal",
-    "The devices show symmetric weight updates and endurance over 5,000 cycles — an electrolyte-first route to nonvolatile artificial synapses"
-   ],
-   "tldr_bullets_fa": [
-    "ترانزیستورهای سیناپسی الکتروشیمیایی آلی کم‌ولتاژ و حساس به یون‌اند، اما حافظه‌شان معمولاً با برگشت یون‌ها محو می‌شود",
-    "تنظیم گیت پلی‌الکترولیتی (1PAA–3PSS) یون‌های دوپ‌شده را در سطح کانال حبس می‌کند و حالت را تا ۱۲۰۰ ثانیه پس از قطع بایاس نگه می‌دارد",
-    "دستگاه‌ها به‌روزرسانی وزن متقارن و دوام بیش از ۵۰۰۰ چرخه نشان می‌دهند — مسیری الکترولیت‌محور به سیناپس مصنوعی غیرفرار"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "difficulty": "advanced"
-  },
-  {
-   "id": "research:trapped-ion-photonic-addressing-2026",
-   "external_id": "research:trapped-ion-photonic-addressing-2026",
-   "source": "arxiv",
-   "title": "Addressing single trapped ions with on-chip photonic circuits (2026)",
-   "url": "https://www.nature.com/articles/s44310-025-00102-4?fromPaywallRec=false",
-   "discussion_url": null,
-   "author": "npj Nanophotonics",
-   "score": 96,
-   "published_at": "2026-12-29T20:24:11.573397+00:00",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "A photonic integrated circuit design individually addresses three closely spaced calcium ions using interference of TE00 and TE10 modes",
-    "Crosstalk is −21.1 dB at 5 µm from the center ion and −31.5 dB at 8 µm, at the 729 nm qubit wavelength for 40Ca+",
-    "The compact 16 × 45 µm² footprint points to scalable, chip-based light delivery for trapped-ion quantum computers"
-   ],
-   "tldr_bullets_fa": [
-    "طرح یک مدار مجتمع فوتونیکی سه یون کلسیم نزدیک به هم را با تداخل مدهای TE00 و TE10 به‌صورت جداگانه آدرس می‌دهد",
-    "هم‌شنوایی در فاصلهٔ ۵ میکرومتر از یون مرکزی ‎−۲۱٫۱ dB و در ۸ میکرومتر ‎−۳۱٫۵ dB است، در طول موج کیوبیتی ۷۲۹ نانومتر برای 40Ca+",
-    "ابعاد جمع‌وجور ۱۶×۴۵ میکرومتر مربع راه تحویل نور روی تراشه و مقیاس‌پذیر برای رایانهٔ کوانتومی یون به‌دام‌افتاده را نشان می‌دهد"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Hardware"
-   ],
-   "difficulty": "advanced"
-  },
-  {
-   "id": "hn:51109304",
-   "external_id": "hn:51109304",
-   "source": "hackernews",
-   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-   "discussion_url": "https://news.ycombinator.com/item?id=51109304",
-   "author": "agusnicco",
-   "source_meta": {
-    "points": 80,
-    "comments": 11
-   },
-   "tldr_bullets": [
-    "ConfusedTCP: Linux remote kernel memory corruption on a default configuration",
-    "Disclosed on oss-security, 80 points on Hacker News",
-    "Remote kernel memory bugs are among the most serious Linux flaws — patch promptly"
-   ],
-   "tldr_bullets_fa": [
-    "ConfusedTCP: خرابی حافظهٔ کرنل Linux از راه دور روی پیکربندی پیش‌فرض",
-    "در oss-security افشا شده، با ۸۰ امتیاز در Hacker News",
-    "باگ حافظهٔ کرنل از راه دور از جدی‌ترین نقص‌های Linux است — سریع وصله کنید"
-   ],
-   "tags": [
-    "Security",
-    "Systems"
-   ],
-   "difficulty": "advanced",
-   "score": 58.25,
-   "published_at": "2026-12-29T20:17:47+00:00"
-  },
-  {
-   "id": "hn:51109285",
-   "external_id": "hn:51109285",
-   "source": "hackernews",
-   "title": "How Postgres Gets Developed",
-   "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51109285",
-   "author": "craigkerstiens",
-   "source_meta": {
-    "points": 25,
-    "comments": 1
-   },
-   "tldr_bullets": [
-    "How Postgres gets developed — 25 points on Hacker News, via Snowflake's engineering blog",
-    "Inside the community process that actually builds PostgreSQL",
-    "How a decades-old open-source database ships without a single owner"
-   ],
-   "tldr_bullets_fa": [
-    "Postgres چطور توسعه داده می‌شود — ۲۵ امتیاز در Hacker News، از وبلاگ مهندسی Snowflake",
-    "نگاهی به فرایند جامعه‌ای که واقعاً PostgreSQL را می‌سازد",
-    "پایگاه‌دادهٔ متن‌باز چنددهه‌ای چطور بدون مالک واحد منتشر می‌شود"
-   ],
-   "tags": [
-    "Databases",
-    "Open Source"
-   ],
-   "difficulty": "intermediate",
-   "score": 39.2,
-   "published_at": "2026-12-29T20:16:18+00:00"
-  },
-  {
-   "id": "hn:51109261",
-   "external_id": "hn:51109261",
-   "source": "hackernews",
-   "title": "5.4M Solar Panels",
-   "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51109261",
-   "author": "marklit",
-   "source_meta": {
-    "points": 44,
-    "comments": 6
-   },
-   "tldr_bullets": [
-    "5.4 million solar panels — mapping America's solar farms, 44 points on Hacker News",
-    "Data-visualization tour of US solar installations at scale",
-    "Shows how fast utility solar has spread across the landscape"
-   ],
-   "tldr_bullets_fa": [
-    "۵٫۴ میلیون پنل خورشیدی — نقشه‌برداری مزارع خورشیدی آمریکا، ۴۴ امتیاز در Hacker News",
-    "گشت تصویری داده‌محور در تأسیسات خورشیدی آمریکا در مقیاس بزرگ",
-    "نشان می‌دهد خورشیدی صنعتی چقدر سریع در چشم‌انداز پخش شده"
-   ],
-   "tags": [
-    "Hardware",
-    "Research"
-   ],
-   "difficulty": "beginner",
-   "score": 49.74,
-   "published_at": "2026-12-29T20:13:52+00:00"
-  },
-  {
-   "id": "hn:51109070",
-   "external_id": "hn:51109070",
-   "source": "hackernews",
-   "title": "A 26-year-old glibc bug that gives you root without a password",
-   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-   "discussion_url": "https://news.ycombinator.com/item?id=51109070",
-   "author": "MrFinch",
-   "source_meta": {
-    "points": 363,
-    "comments": 100
-   },
-   "tldr_bullets": [
-    "A 26-year-old glibc bug that reportedly gives root without a password — 363 points on Hacker News",
-    "Local privilege escalation research from Wakefield, with 100 comments debating impact",
-    "If accurate, a decades-old library flaw still threatens unpatched Linux systems"
-   ],
-   "tldr_bullets_fa": [
-    "باگی ۲۶ ساله در glibc که گفته می‌شود بدون رمز root می‌دهد — ۳۶۳ امتیاز در Hacker News",
-    "پژوهش ارتقای دسترسی محلی از Wakefield، با ۱۰۰ کامنت دربارهٔ اثرش",
-    "اگر درست باشد، نقصی چنددهه‌ای هنوز سیستم‌های Linux وصله‌نشده را تهدید می‌کند"
-   ],
-   "tags": [
-    "Security",
-    "Systems",
-    "Research"
-   ],
-   "difficulty": "advanced",
-   "score": 82.62,
-   "published_at": "2026-12-29T20:01:30+00:00"
   }
  ]
 }
