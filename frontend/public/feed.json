@@ -1,6 +1,356 @@
 {
- "generated_at": "2027-01-01T10:24:00+00:00",
+ "generated_at": "2027-01-01T12:24:00+00:00",
  "items": [
+  {
+   "author": "Kagan, Kitchen, Tran et al., Neuron (2022)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:dishbrain-pong-neurons-2022",
+   "id": "research:dishbrain-pong-neurons-2022",
+   "published_at": "2027-01-01T12:24:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "In vitro neurons learn and exhibit sentience when embodied in a simulated game-world — DishBrain (2022)",
+   "tldr_bullets": [
+    "DishBrain wires living human or mouse cortical neurons on a high-density multielectrode array into a simulated Pong world",
+    "With closed-loop structured feedback the cultures showed apparent learning within five minutes of real-time gameplay",
+    "The authors call it synthetic biological intelligence: neurons self-organizing activity toward a goal from sparse sensory input"
+   ],
+   "tldr_bullets_fa": [
+    "DishBrain نورون‌های زندهٔ قشر مغز انسان یا موش را روی آرایهٔ چندالکترودی چگال به دنیای شبیه‌سازی‌شدهٔ Pong وصل می‌کند",
+    "با بازخورد ساخت‌یافتهٔ حلقه‌بسته، کشت‌های عصبی در پنج دقیقه بازی بلادرنگ نشانهٔ یادگیری نشان دادند",
+    "نویسندگان آن را هوش زیستی مصنوعی می‌نامند: نورون‌ها فعالیتشان را از ورودی حسی کم، هدفمند سازمان می‌دهند"
+   ],
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9747182/"
+  },
+  {
+   "author": "Brown, Chad, Kamarudin, Bin, Dugan & Furber, IEEE Trans. Multiscale Comput. Syst. (2017)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:spinnaker-event-simulation-2017",
+   "id": "research:spinnaker-event-simulation-2017",
+   "published_at": "2027-01-01T12:23:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "SpiNNaker: event-based simulation — quantitative behaviour (2017)",
+   "tldr_bullets": [
+    "SpiNNaker is a mesh of 240x240 nodes with 18 ARM9 processors each — over a million cores for real-time neural simulation",
+    "It breaks three computer-design axioms: non-deterministic communication, no global synchronisation, incoherent distributed state",
+    "Simulation time scaled 1:1 with wallclock up to nine million synaptic connections on a 768-core subsystem"
+   ],
+   "tldr_bullets_fa": [
+    "SpiNNaker شبکه‌ای ۲۴۰×۲۴۰ گرهی با ۱۸ پردازندهٔ ARM9 در هر گره است؛ بیش از یک میلیون هسته برای شبیه‌سازی عصبی بلادرنگ",
+    "سه اصل طراحی رایانه را کنار می‌گذارد: ارتباط نامعین، نبود همگام‌سازی سراسری و حالت توزیع‌شدهٔ ناسازگار",
+    "زمان شبیه‌سازی تا نه میلیون اتصال سیناپسی روی زیرسامانهٔ ۷۶۸ هسته‌ای، یک‌به‌یک با زمان واقعی پیش رفت"
+   ],
+   "url": "https://eprints.soton.ac.uk/id/eprint/413671/"
+  },
+  {
+   "author": "Shi, Ha, Zhou, Schoofs & Ramanathan, Nature Communications (2013)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:correlated-nickelate-synaptic-transistor-2013",
+   "id": "research:correlated-nickelate-synaptic-transistor-2013",
+   "published_at": "2027-01-01T12:22:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "A correlated nickelate synaptic transistor (2013)",
+   "tldr_bullets": [
+    "Harvard's synaptic transistor uses samarium nickelate (SmNiO3), a correlated electron material, as the synapse channel",
+    "Oxygen ions slipping in and out of the 80nm film raise or lower conductance, mimicking synaptic plasticity and timing dependence",
+    "It works in analog mode with non-volatile memory, from room temperature to at least 160°C"
+   ],
+   "tldr_bullets_fa": [
+    "ترانزیستور سیناپسی هاروارد از نیکلات ساماریوم (SmNiO3)، مادهٔ الکترون‌همبسته، به‌عنوان کانال سیناپس استفاده می‌کند",
+    "یون‌های اکسیژن با ورود و خروج از لایهٔ ۸۰ نانومتری رسانایی را کم‌وزیاد می‌کنند و پلاستیسیته و وابستگی زمانی سیناپس را تقلید می‌کنند",
+    "در حالت آنالوگ با حافظهٔ غیرفرار کار می‌کند، از دمای اتاق تا دست‌کم ۱۶۰ درجهٔ سانتی‌گراد"
+   ],
+   "url": "https://www.edn.com/synaptic-transistor-adapts-as-it-computes/"
+  },
+  {
+   "external_id": "gh:416714911",
+   "source": "github",
+   "title": "free-nodes/v2rayfree",
+   "url": "https://github.com/free-nodes/v2rayfree",
+   "discussion_url": "https://github.com/free-nodes/v2rayfree",
+   "author": "free-nodes",
+   "source_meta": {
+    "stars": 16340,
+    "forks": 1603,
+    "language": "Unknown",
+    "topics": [
+     "fanqiang",
+     "gfw",
+     "lantern",
+     "ss",
+     "ssr"
+    ]
+   },
+   "score": 100.0,
+   "published_at": "2027-01-01T12:14:00+00:00",
+   "id": "gh:416714911",
+   "tldr_bullets": [
+    "free-nodes/v2rayfree: a popular repo collecting free V2Ray, Shadowsocks and Trojan proxy nodes",
+    "About 16.3k stars and 1.6k forks; node subscription links are updated daily",
+    "Free public nodes are convenient but untrusted — never send sensitive traffic through them"
+   ],
+   "tldr_bullets_fa": [
+    "free-nodes/v2rayfree: مخزن پرطرفداری برای جمع‌آوری نودهای رایگان V2Ray و Shadowsocks و Trojan",
+    "حدود ۱۶٫۳ هزار ستاره و ۱٫۶ هزار فورک؛ لینک‌های اشتراک نودها روزانه به‌روز می‌شوند",
+    "نودهای عمومی رایگان راحت‌اند اما قابل اعتماد نیستند؛ ترافیک حساس را از آن‌ها رد نکنید"
+   ],
+   "tags": [
+    "Security",
+    "Open Source"
+   ],
+   "difficulty": "beginner"
+  },
+  {
+   "external_id": "gh:1278676884",
+   "source": "github",
+   "title": "NVIDIA/SkillEvaluator",
+   "url": "https://github.com/NVIDIA/SkillEvaluator",
+   "discussion_url": "https://github.com/NVIDIA/SkillEvaluator",
+   "author": "NVIDIA",
+   "source_meta": {
+    "stars": 5425,
+    "forks": 487,
+    "language": "Python",
+    "topics": [
+     "agent-evaluation",
+     "agent-plugins",
+     "agent-security",
+     "agent-skills",
+     "agentic-ai"
+    ]
+   },
+   "score": 89.63,
+   "published_at": "2027-01-01T12:04:00+00:00",
+   "id": "gh:1278676884",
+   "tldr_bullets": [
+    "NVIDIA/SkillEvaluator: a multi-tier framework for evaluating AI agent skills and plugins",
+    "Quality gates, security scanning, harness compatibility checks and semantic overlap detection",
+    "Generates synthetic evaluation datasets, measures how skills change agent behaviour live, and ships reusable CI templates"
+   ],
+   "tldr_bullets_fa": [
+    "NVIDIA/SkillEvaluator: چارچوب چندلایهٔ NVIDIA برای ارزیابی مهارت‌ها و افزونه‌های ایجنت‌های AI",
+    "دروازه‌های کیفیت، اسکن امنیتی، بررسی سازگاری هارنس و تشخیص هم‌پوشانی معنایی",
+    "دادهٔ ارزیابی مصنوعی می‌سازد، اثر مهارت‌ها بر رفتار ایجنت را زنده می‌سنجد و قالب‌های CI آماده دارد"
+   ],
+   "tags": [
+    "AI/ML",
+    "Security",
+    "Python"
+   ],
+   "difficulty": "advanced"
+  },
+  {
+   "external_id": "gh:1034573460",
+   "source": "github",
+   "title": "cwuom/NeriPlayer",
+   "url": "https://github.com/cwuom/NeriPlayer",
+   "discussion_url": "https://github.com/cwuom/NeriPlayer",
+   "author": "cwuom",
+   "source_meta": {
+    "stars": 5394,
+    "forks": 219,
+    "language": "Kotlin",
+    "topics": [
+     "android",
+     "equalizer",
+     "exoplayer",
+     "glsl",
+     "jetpack-compose"
+    ]
+   },
+   "score": 89.57,
+   "published_at": "2027-01-01T11:54:00+00:00",
+   "id": "gh:1034573460",
+   "tldr_bullets": [
+    "cwuom/NeriPlayer: a native Android audio player built with Kotlin and Jetpack Compose",
+    "Multi-source streaming, local library control, rich karaoke-style lyrics and an equalizer",
+    "Self-hosted sync and listen-together features; about 5.4k stars"
+   ],
+   "tldr_bullets_fa": [
+    "cwuom/NeriPlayer: پخش‌کنندهٔ صوتی بومی اندروید با Kotlin و Jetpack Compose",
+    "استریم چندمنبعی، مدیریت کتابخانهٔ محلی، متن ترانهٔ غنی به سبک کارائوکه و اکولایزر",
+    "همگام‌سازی خودمیزبان و گوش‌دادن گروهی؛ حدود ۵٫۴ هزار ستاره"
+   ],
+   "tags": [
+    "Open Source",
+    "Frontend"
+   ],
+   "difficulty": "intermediate"
+  },
+  {
+   "external_id": "gh:1393831015",
+   "source": "github",
+   "title": "everyinfra/seo-skills",
+   "url": "https://github.com/everyinfra/seo-skills",
+   "discussion_url": "https://github.com/everyinfra/seo-skills",
+   "author": "everyinfra",
+   "source_meta": {
+    "stars": 2692,
+    "forks": 42,
+    "language": "Python",
+    "topics": [
+     "agent-skills",
+     "ai-seo",
+     "answer-engine-optimization",
+     "backlinks",
+     "claude-code"
+    ]
+   },
+   "score": 82.33,
+   "published_at": "2027-01-01T11:44:00+00:00",
+   "id": "gh:1393831015",
+   "tldr_bullets": [
+    "everyinfra/seo-skills: a free global SEO/GEO skill for Claude Code, Codex and 10 agent hosts",
+    "18 market portals, 56 stdlib Python scripts and 672 golden tests with CI gates",
+    "Multilingual GEO, programmatic SEO, Core Web Vitals and penalty recovery, with a self-update intel loop"
+   ],
+   "tldr_bullets_fa": [
+    "everyinfra/seo-skills: مهارت رایگان و جهانی SEO/GEO برای Claude Code و Codex و ۱۰ میزبان ایجنت",
+    "۱۸ پورتال بازار، ۵۶ اسکریپت Python با کتابخانهٔ استاندارد و ۶۷۲ تست طلایی با دروازه‌های CI",
+    "GEO چندزبانه، سئوی برنامه‌ای، Core Web Vitals و بازیابی از جریمه، همراه حلقهٔ به‌روزرسانی خودکار"
+   ],
+   "tags": [
+    "AI/ML",
+    "Open Source",
+    "Python"
+   ],
+   "difficulty": "intermediate"
+  },
+  {
+   "external_id": "gh:948019708",
+   "source": "github",
+   "title": "UniClipboard/UniClipboard",
+   "url": "https://github.com/UniClipboard/UniClipboard",
+   "discussion_url": "https://github.com/UniClipboard/UniClipboard",
+   "author": "UniClipboard",
+   "source_meta": {
+    "stars": 2331,
+    "forks": 137,
+    "language": "Go",
+    "topics": [
+     "clipboard-manager",
+     "clipboard-sync",
+     "clipboardsync",
+     "cross-platform",
+     "e2ee"
+    ]
+   },
+   "score": 80.83,
+   "published_at": "2027-01-01T11:34:00+00:00",
+   "id": "gh:948019708",
+   "tldr_bullets": [
+    "UniClipboard: real-time clipboard sync across all your devices, written in Go",
+    "Local-first and peer-to-peer with end-to-end encryption",
+    "No account, no cloud dependency and no central server; about 2.3k stars"
+   ],
+   "tldr_bullets_fa": [
+    "UniClipboard: همگام‌سازی بلادرنگ کلیپ‌بورد میان همهٔ دستگاه‌ها، نوشته‌شده با Go",
+    "محلی‌محور و همتا‌به‌همتا با رمزنگاری سرتاسری",
+    "بدون حساب، بدون وابستگی به ابر و بدون سرور مرکزی؛ حدود ۲٫۳ هزار ستاره"
+   ],
+   "tags": [
+    "Open Source",
+    "Security",
+    "Go"
+   ],
+   "difficulty": "intermediate"
+  },
+  {
+   "external_id": "hn:51081370",
+   "source": "hackernews",
+   "title": "1950s television – 6 channels, live streaming",
+   "url": "https://1950stelevision.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51081370",
+   "author": "ggm",
+   "source_meta": {
+    "points": 51,
+    "comments": 16
+   },
+   "score": 54.46,
+   "published_at": "2027-01-01T11:14:00+00:00",
+   "id": "hn:51081370",
+   "tldr_bullets": [
+    "1950s television: a nostalgic site streaming six channels like a vintage TV set",
+    "Live-streaming channels presented through a retro 1950s television experience",
+    "51 points on Hacker News; a small, charming piece of web nostalgia"
+   ],
+   "tldr_bullets_fa": [
+    "تلویزیون دههٔ ۱۹۵۰: سایتی نوستالژیک با شش کانال، مثل یک تلویزیون قدیمی",
+    "کانال‌های پخش زنده در قالب تجربهٔ تلویزیون رتروی دههٔ پنجاه",
+    "۵۱ امتیاز در Hacker News؛ تکه‌ای کوچک و دلنشین از نوستالژی وب"
+   ],
+   "tags": [
+    "Web",
+    "Frontend"
+   ],
+   "difficulty": "beginner"
+  },
+  {
+   "external_id": "hn:51096951",
+   "source": "hackernews",
+   "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+   "url": "https://omalled.com/projects/apps/uncraq/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51096951",
+   "author": "omalled",
+   "source_meta": {
+    "points": 25,
+    "comments": 2
+   },
+   "score": 40.61,
+   "published_at": "2027-01-01T10:44:00+00:00",
+   "id": "hn:51096951",
+   "tldr_bullets": [
+    "Uncraq: a 29M-parameter model that removes craquelure cracks from old paintings, in the browser",
+    "The author says it beats larger image models at removing only the cracks on the Mona Lisa and Girl with a Pearl Earring",
+    "Runs with WebGPU, quickly even on a phone; crack patterns vary, so it is not universal"
+   ],
+   "tldr_bullets_fa": [
+    "Uncraq: مدلی ۲۹ میلیون‌پارامتری که ترک‌های ریز تابلوهای قدیمی را در مرورگر حذف می‌کند",
+    "سازنده می‌گوید در حذف فقط ترک‌ها روی مونالیزا و دختری با گوشوارهٔ مروارید از مدل‌های تصویری بزرگ‌تر بهتر است",
+    "با WebGPU اجرا می‌شود و حتی روی گوشی سریع است؛ الگوی ترک‌ها متنوع‌اند و همیشه جواب نمی‌دهد"
+   ],
+   "tags": [
+    "AI/ML",
+    "Web",
+    "Frontend"
+   ],
+   "difficulty": "intermediate"
+  },
   {
    "author": "Pei, Deng, Song et al., Nature (2019)",
    "difficulty": "advanced",
@@ -388,6 +738,36 @@
     "تشخیص خطی IL-6 از ۰٫۵ پیکومولار تا ۵۰ نانومولار، با اثر حافظه، فیلتر فرکانسی و تسهیل جفت‌پالس"
    ],
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12561412/"
+  },
+  {
+   "id": "hn:51144190",
+   "external_id": "hn:51144190",
+   "source": "hackernews",
+   "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+   "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+   "discussion_url": "https://news.ycombinator.com/item?id=51144190",
+   "author": "felineflock",
+   "source_meta": {
+    "points": 97,
+    "comments": 29
+   },
+   "tldr_bullets": [
+    "A toy phone sold on Amazon turned out to hide a program that checks in and sends texts",
+    "A teardown-style investigation into a children's toy that quietly phones home",
+    "97 points and 29 comments on Hacker News — a reminder to audit connected toys"
+   ],
+   "tldr_bullets_fa": [
+    "یک تلفن اسباب‌بازی فروخته‌شده در Amazon برنامهٔ پنهانی داشت که وصل می‌شد و پیامک می‌فرستاد",
+    "بررسی کالبدشکافانهٔ یک اسباب‌بازی کودک که بی‌صدا به سرور وصل می‌شود",
+    "۹۷ امتیاز و ۲۹ دیدگاه در Hacker News؛ یادآوری برای بررسی اسباب‌بازی‌های متصل"
+   ],
+   "tags": [
+    "Security",
+    "Hardware"
+   ],
+   "difficulty": "beginner",
+   "score": 63.59,
+   "published_at": "2027-01-01T08:13:18+00:00"
   },
   {
    "id": "hn:51143884",
@@ -4094,6 +4474,36 @@
    "difficulty": "intermediate",
    "score": 52.9,
    "published_at": "2026-12-31T06:05:35+00:00"
+  },
+  {
+   "id": "hn:51129161",
+   "external_id": "hn:51129161",
+   "source": "hackernews",
+   "title": "A new generation of futexes",
+   "url": "https://lwn.net/Articles/1102988/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51129161",
+   "author": "Georgelemental",
+   "source_meta": {
+    "points": 64,
+    "comments": 7
+   },
+   "tldr_bullets": [
+    "A new generation of futexes — LWN looks at where Linux's fast userspace mutexes go next",
+    "Futexes are the kernel primitive behind most userspace locking and condition variables",
+    "64 points on Hacker News; deep kernel-synchronization reading"
+   ],
+   "tldr_bullets_fa": [
+    "نسل جدید futexها؛ LWN بررسی می‌کند موتکس‌های سریع فضای کاربر در لینوکس به کجا می‌روند",
+    "futexها اولیهٔ هسته برای بیشتر قفل‌ها و متغیرهای شرطی فضای کاربر هستند",
+    "۶۴ امتیاز در Hacker News؛ خواندنی عمیق دربارهٔ همگام‌سازی در هسته"
+   ],
+   "tags": [
+    "Systems",
+    "Research"
+   ],
+   "difficulty": "advanced",
+   "score": 54.36,
+   "published_at": "2026-12-31T05:56:41+00:00"
   },
   {
    "id": "hn:51129158",
@@ -8636,6 +9046,36 @@
    "published_at": "2026-12-29T20:01:30+00:00"
   },
   {
+   "id": "hn:51108697",
+   "external_id": "hn:51108697",
+   "source": "hackernews",
+   "title": "\"Read Kierkegaard. And Flush.\"",
+   "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
+   "discussion_url": "https://news.ycombinator.com/item?id=51108697",
+   "author": "NaOH",
+   "source_meta": {
+    "points": 45,
+    "comments": 11
+   },
+   "tldr_bullets": [
+    "\"Read Kierkegaard. And Flush.\" — an Oldster Substack essay with a memorable title",
+    "A reflective read pairing the Danish philosopher with everyday life",
+    "45 points and 11 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "«کیرکگور بخوان. و سیفون را بکش.»؛ جستاری از Oldster در Substack با عنوانی به‌یادماندنی",
+    "خواندنی تأملی که فیلسوف دانمارکی را کنار زندگی روزمره می‌نشاند",
+    "۴۵ امتیاز و ۱۱ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "Research",
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 51.87,
+   "published_at": "2026-12-29T19:37:40+00:00"
+  },
+  {
    "id": "hn:51108402",
    "external_id": "hn:51108402",
    "source": "hackernews",
@@ -9172,415 +9612,6 @@
    "difficulty": "advanced",
    "score": 62.0,
    "published_at": "2026-12-29T17:50:36Z"
-  },
-  {
-   "id": "hn:51107070",
-   "external_id": "hn:51107070",
-   "source": "hackernews",
-   "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
-   "url": "https://github.com/kpdyer/dualcoll",
-   "discussion_url": "https://news.ycombinator.com/item?id=51107070",
-   "author": "kpdyer",
-   "source_meta": {
-    "points": 79,
-    "comments": 11
-   },
-   "tldr_bullets": [
-    "First reported collisions combining MD5 with SHA-1 and MD5 with SHA-0, code on GitHub",
-    "Shows how weak hash constructions can be chained into practical collisions",
-    "79 points on Hacker News; a cryptography research result with reproducible code"
-   ],
-   "tldr_bullets_fa": [
-    "اولین برخوردهای گزارش‌شدهٔ ترکیب MD5 با SHA-1 و MD5 با SHA-0، کدش روی GitHub است",
-    "نشان می‌دهد ساختارهای هش ضعیف چطور به برخورد عملی زنجیر می‌شوند",
-    "۷۹ امتیاز در Hacker News؛ نتیجهٔ پژوهش رمزنگاری با کد قابل‌بازتولید"
-   ],
-   "tags": [
-    "Security",
-    "Research",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 58.11,
-   "published_at": "2026-12-29T17:38:47+00:00"
-  },
-  {
-   "id": "arxiv:2612.46996",
-   "external_id": "arxiv:2612.46996",
-   "source": "arxiv",
-   "title": "Quantum Networks in Time",
-   "url": "https://arxiv.org/abs/2612.46996",
-   "discussion_url": "https://arxiv.org/abs/2612.46996",
-   "author": "Sudip Chakrabarty, Amit Kundu",
-   "source_meta": {
-    "arxiv_id": "2612.46996",
-    "categories": [
-     "quant-ph"
-    ],
-    "authors": [
-     "Sudip Chakrabarty",
-     "Amit Kundu"
-    ]
-   },
-   "tldr_bullets": [
-    "Quantum networks whose links run through time, not space",
-    "Particles are measured once, stored, then measured together later",
-    "Extends network nonlocality to correlations between measurements at different times"
-   ],
-   "tldr_bullets_fa": [
-    "شبکه‌های کوانتومی که پیوندهایشان در زمان می‌دود نه در فضا",
-    "ذره‌ها یک بار اندازه‌گیری، ذخیره و بعداً با هم اندازه‌گیری می‌شوند",
-    "ناموضعیت شبکه‌ای را به همبستگی بین اندازه‌گیری‌ها در زمان‌های مختلف گسترش می‌دهد"
-   ],
-   "tags": [
-    "Research",
-    "Quantum"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-29T17:28:12Z"
-  },
-  {
-   "id": "arxiv:2612.46988",
-   "external_id": "arxiv:2612.46988",
-   "source": "arxiv",
-   "title": "Quantum key distribution using high-dimensional photonic entanglement in the presence of broadband noise",
-   "url": "https://arxiv.org/abs/2612.46988",
-   "discussion_url": "https://arxiv.org/abs/2612.46988",
-   "author": "Vera Uzunova, Konrad Banaszek, Marcin Jarzyna",
-   "source_meta": {
-    "arxiv_id": "2612.46988",
-    "categories": [
-     "quant-ph"
-    ],
-    "authors": [
-     "Vera Uzunova",
-     "Konrad Banaszek",
-     "Marcin Jarzyna"
-    ]
-   },
-   "tldr_bullets": [
-    "High-dimensional photonic entanglement for quantum key distribution under broadband noise",
-    "Qudits extract multiple secret-key bits per detected photon pair",
-    "Especially relevant for photon-starved satellite communication"
-   ],
-   "tldr_bullets_fa": [
-    "درهم‌تنیدگی فوتونیکی بُعدبالا برای توزیع کلید کوانتومی زیر نویز پهن‌باند",
-    "کیودیت‌ها از هر جفت فوتون آشکارشده چند بیت کلید مخفی بیرون می‌کشند",
-    "به‌ویژه برای ارتباط ماهواره‌ای کم‌فوتون مهم است"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Hardware"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-29T17:20:15Z"
-  },
-  {
-   "id": "hn:51106701",
-   "external_id": "hn:51106701",
-   "source": "hackernews",
-   "title": "TexFont: A font that typesets LaTeX",
-   "url": "https://theblazehen.github.io/texfont/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51106701",
-   "author": "behnamoh",
-   "source_meta": {
-    "points": 42,
-    "comments": 7
-   },
-   "tldr_bullets": [
-    "TexFont: a font that typesets LaTeX",
-    "42 points on Hacker News",
-    "Typesetting math inside the font itself"
-   ],
-   "tldr_bullets_fa": [
-    "TexFont: فونتی که LaTeX را حروف‌چینی می‌کند",
-    "۴۲ امتیاز در Hacker News",
-    "حروف‌چینی ریاضی داخل خود فونت"
-   ],
-   "tags": [
-    "Web",
-    "Frontend"
-   ],
-   "difficulty": "intermediate",
-   "score": 49.69,
-   "published_at": "2026-12-29T17:13:12+00:00"
-  },
-  {
-   "id": "hn:51106581",
-   "external_id": "hn:51106581",
-   "source": "hackernews",
-   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-   "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-   "discussion_url": "https://news.ycombinator.com/item?id=51106581",
-   "author": "giuliomagnifico",
-   "source_meta": {
-    "points": 45,
-    "comments": 2
-   },
-   "tldr_bullets": [
-    "Japan engineer behind the QR code drew inspiration from Go board games with his father",
-    "45 points on Hacker News, via Mainichi",
-    "The QR code's finder patterns echo Go stones — a nice origin story"
-   ],
-   "tldr_bullets_fa": [
-    "مهندس ژاپنی پشت QR code از بازی Go با پدرش الهام گرفت",
-    "۴۵ امتیاز در Hacker News، از Mainichi",
-    "الگوهای یابندهٔ QR یادآور مهره‌های Go هستند — داستان خاستگاهی زیبا"
-   ],
-   "tags": [
-    "Hardware",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 47.05,
-   "published_at": "2026-12-29T17:06:32+00:00"
-  },
-  {
-   "id": "hn:51106419",
-   "external_id": "hn:51106419",
-   "source": "hackernews",
-   "title": "Europe's Electricity, Live",
-   "url": "https://380kv.eu/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51106419",
-   "author": "plurby",
-   "source_meta": {
-    "points": 117,
-    "comments": 26
-   },
-   "tldr_bullets": [
-    "Europe's Electricity, Live: a live map of the European power grid",
-    "117 points and 26 comments on Hacker News, linking 380kv.eu",
-    "Watch generation and flows across Europe's electricity network in real time"
-   ],
-   "tldr_bullets_fa": [
-    "برق اروپا، زنده: نقشهٔ زندهٔ شبکهٔ برق اروپا",
-    "۱۱۷ امتیاز و ۲۶ کامنت در Hacker News، با لینک به 380kv.eu",
-    "تولید و جریان برق در شبکهٔ اروپا را در لحظه ببین"
-   ],
-   "tags": [
-    "Web",
-    "Hardware"
-   ],
-   "difficulty": "beginner",
-   "score": 65.32,
-   "published_at": "2026-12-29T16:56:17+00:00"
-  },
-  {
-   "id": "hn:51106320",
-   "external_id": "hn:51106320",
-   "source": "hackernews",
-   "title": "TSMC is looking to raise prices by 5% to 10% next year",
-   "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51106320",
-   "author": "giuliomagnifico",
-   "source_meta": {
-    "points": 85,
-    "comments": 26
-   },
-   "tldr_bullets": [
-    "TSMC reportedly plans to raise prices 5% to 10% next year, per Neowin",
-    "A hike at the dominant chip foundry could push up PC and phone prices",
-    "85 points on Hacker News; the increase is reported, not officially confirmed"
-   ],
-   "tldr_bullets_fa": [
-    "طبق Neowin، TSMC قصد دارد سال آینده قیمت‌ها را ۵ تا ۱۰ درصد بالا ببرد",
-    "افزایش قیمت در فاندری غالب تراشه می‌تواند قیمت PC و گوشی را بالا ببرد",
-    "۸۵ امتیاز در Hacker News؛ این افزایش گزارش شده و رسماً تأیید نشده"
-   ],
-   "tags": [
-    "Hardware"
-   ],
-   "difficulty": "beginner",
-   "score": 61.75,
-   "published_at": "2026-12-29T16:49:53+00:00"
-  },
-  {
-   "id": "hn:51106096",
-   "external_id": "hn:51106096",
-   "source": "hackernews",
-   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51106096",
-   "author": "mikemo88",
-   "source_meta": {
-    "points": 35,
-    "comments": 0
-   },
-   "tldr_bullets": [
-    "GitHub's blog profiles Niels Provos on bcrypt, honeypots, AI agents and imagining how things go wrong",
-    "35 points on Hacker News; Provos co-created bcrypt and pioneered honeypot research",
-    "A security career retrospective with lessons for the AI-agent era"
-   ],
-   "tldr_bullets_fa": [
-    "وبلاگ GitHub نیلز پرووس را دربارهٔ bcrypt، هانی‌پات، ایجنت‌های AI و تصور خراب‌شدن امور معرفی می‌کند",
-    "۳۵ امتیاز در Hacker News؛ پرووس هم‌سازندهٔ bcrypt و پیشگام پژوهش هانی‌پات است",
-    "مروری بر مسیر امنیتی او با درس‌هایی برای دوران ایجنت‌های AI"
-   ],
-   "tags": [
-    "Security",
-    "Career"
-   ],
-   "difficulty": "intermediate",
-   "score": 42.87,
-   "published_at": "2026-12-29T16:35:56+00:00"
-  },
-  {
-   "id": "hn:51106023",
-   "external_id": "hn:51106023",
-   "source": "hackernews",
-   "title": "Building language models from scratch [video]",
-   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-   "discussion_url": "https://news.ycombinator.com/item?id=51106023",
-   "author": "freelaptops",
-   "source_meta": {
-    "points": 83,
-    "comments": 11
-   },
-   "tldr_bullets": [
-    "Building language models from scratch [video]",
-    "83 points and 11 comments on Hacker News, a CCC media talk",
-    "A small, quirky, needy walkthrough of training language models yourself"
-   ],
-   "tldr_bullets_fa": [
-    "ساختن مدل‌های زبانی از صفر [ویدیو]",
-    "۸۳ امتیاز و ۱۱ کامنت در Hacker News، سخنرانی CCC media",
-    "مرور کوچک و بامزهٔ آموزش مدل‌های زبانی توسط خودت"
-   ],
-   "tags": [
-    "AI/ML"
-   ],
-   "difficulty": "intermediate",
-   "score": 58.66,
-   "published_at": "2026-12-29T16:30:26+00:00"
-  },
-  {
-   "id": "research:nus-single-transistor-neuron-synapse-nsram-2025",
-   "external_id": "research:nus-single-transistor-neuron-synapse-nsram-2025",
-   "source": "arxiv",
-   "title": "One standard silicon transistor acting as both neuron and synapse — NS-RAM (2025)",
-   "url": "https://news.nus.edu.sg/advancing-semiconductor-devices-for-artificial-intelligence/",
-   "discussion_url": null,
-   "author": "National University of Singapore / Nature",
-   "score": 98,
-   "published_at": "2026-12-29T16:26:20.132902+00:00",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "NUS researchers showed a single standard silicon transistor can function like a biological neuron and synapse when operated unconventionally",
-    "Tuning the bulk-terminal resistance switches between punch-through impact ionisation (firing) and charge trapping (synaptic weight)",
-    "Their two-transistor NS-RAM cell uses commercial CMOS, a scalable path to neuromorphic chips"
-   ],
-   "tldr_bullets_fa": [
-    "پژوهشگران NUS نشان دادند یک ترانزیستور سیلیکونی استاندارد وقتی نامتعارف به کار رود می‌تواند مثل نورون و سیناپس زیستی عمل کند",
-    "تنظیم مقاومت ترمینال bulk بین یونش ضربه‌ای punch-through (شلیک) و به‌دام‌افتادن بار (وزن سیناپسی) جابه‌جا می‌شود",
-    "سلول دوترانزیستوری NS-RAM آن‌ها از CMOS تجاری استفاده می‌کند، مسیری مقیاس‌پذیر به تراشه‌های نورومورفیک"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "difficulty": "advanced"
-  },
-  {
-   "id": "research:finalspark-neuroplatform-wetware-2024",
-   "external_id": "research:finalspark-neuroplatform-wetware-2024",
-   "source": "arxiv",
-   "title": "FinalSpark Neuroplatform: remote experiments on living brain organoids (2024)",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/38756757/",
-   "discussion_url": null,
-   "author": "FinalSpark / Frontiers in Artificial Intelligence",
-   "score": 97,
-   "published_at": "2026-12-29T16:25:20.132902+00:00",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "The Neuroplatform lets researchers run electrophysiology experiments remotely on neural organoids living more than 100 days",
-    "Automated microfluidic medium flow keeps conditions stable; over 1,000 organoids and 18+ TB of data in three years",
-    "A Python API controls stimulation, recording, pumps, cameras and UV uncaging for wetware computing research"
-   ],
-   "tldr_bullets_fa": [
-    "Neuroplatform به پژوهشگران اجازه می‌دهد از راه دور روی ارگانوئیدهای عصبی با عمر بیش از ۱۰۰ روز آزمایش الکتروفیزیولوژی انجام دهند",
-    "جریان خودکار محیط کشت میکروفلوئیدیک شرایط را پایدار نگه می‌دارد؛ بیش از ۱۰۰۰ ارگانوئید و بیش از ۱۸ ترابایت داده در سه سال",
-    "یک API پایتونی تحریک، ثبت، پمپ‌ها، دوربین‌ها و آزادسازی UV را برای پژوهش wetware computing کنترل می‌کند"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "Hardware"
-   ],
-   "difficulty": "advanced"
-  },
-  {
-   "id": "research:solid-state-oxide-ion-synaptic-transistor-2025",
-   "external_id": "research:solid-state-oxide-ion-synaptic-transistor-2025",
-   "source": "arxiv",
-   "title": "Solid-state oxide-ion synaptic transistor for neuromorphic computing (2025)",
-   "url": "http://www.ncbi.nlm.nih.gov/pubmed/39722152",
-   "discussion_url": null,
-   "author": "Advanced Materials",
-   "score": 96,
-   "published_at": "2026-12-29T16:24:20.132902+00:00",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "An all-solid-state oxide-ion synaptic transistor works as an analog programmable resistor via deterministic ion insertion",
-    "It shows long/short-term potentiation, paired-pulse facilitation and post-tetanic potentiation like biological synapses",
-    "In an ANN simulation it reached 96% MNIST accuracy with linear, symmetric plasticity and low energy per pulse"
-   ],
-   "tldr_bullets_fa": [
-    "یک ترانزیستور سیناپسی اکسید-یونی تمام‌جامد از راه ورود قطعی یون مثل مقاومت آنالوگ قابل برنامه‌ریزی کار می‌کند",
-    "تقویت بلندمدت و کوتاه‌مدت، تسهیل جفت‌پالس و تقویت پس از تتانی را مثل سیناپس‌های زیستی نشان می‌دهد",
-    "در شبیه‌سازی ANN به دقت ۹۶٪ روی MNIST رسید، با پلاستیسیتهٔ خطی و متقارن و انرژی کم به ازای هر پالس"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "difficulty": "advanced"
-  },
-  {
-   "id": "hn:51105800",
-   "external_id": "hn:51105800",
-   "source": "hackernews",
-   "title": "F/OSS Comics #18: The Birth of 386BSD",
-   "url": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51105800",
-   "author": "so-cal-schemer",
-   "source_meta": {
-    "points": 25,
-    "comments": 0
-   },
-   "tldr_bullets": [
-    "F/OSS Comics #18: The Birth of 386BSD",
-    "25 points on Hacker News, from fosscomics.com",
-    "A comic retelling of how 386BSD, ancestor of the BSD family, was born"
-   ],
-   "tldr_bullets_fa": [
-    "F/OSS Comics شمارهٔ ۱۸: تولد 386BSD",
-    "۲۵ امتیاز در Hacker News، از fosscomics.com",
-    "بازگویی کمیک تولد 386BSD، جد خانوادهٔ BSD"
-   ],
-   "tags": [
-    "Systems",
-    "Open Source"
-   ],
-   "difficulty": "beginner",
-   "score": 39.2,
-   "published_at": "2026-12-29T16:15:51+00:00"
   }
  ]
 }
