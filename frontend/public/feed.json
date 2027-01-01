@@ -1,6 +1,221 @@
 {
- "generated_at": "2027-01-01T14:26:00+00:00",
+ "generated_at": "2027-01-01T16:24:00+00:00",
  "items": [
+  {
+   "author": "Langner et al., arXiv (2024)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:solid-state-oxide-ion-synaptic-transistor-2024",
+   "id": "research:solid-state-oxide-ion-synaptic-transistor-2024",
+   "published_at": "2027-01-01T16:24:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Solid-State Oxide-Ion Synaptic Transistor for Neuromorphic Computing (2024)",
+   "tldr_bullets": [
+    "An all-solid-state oxide-ion synaptic transistor using a BICUVOX electrolyte and a variable-resistance channel",
+    "Shows long/short-term potentiation, paired-pulse facilitation and post-tetanic potentiation like biological synapses",
+    "Linear symmetric plasticity, low energy per pulse, high endurance, and 96% MNIST accuracy in ANN simulation"
+   ],
+   "tldr_bullets_fa": [
+    "ترانزیستور سیناپسی یون‌اکسیدی تمام‌جامد با الکترولیت BICUVOX و کانال با مقاومت متغیر",
+    "تقویت بلند/کوتاه‌مدت، تسهیل جفت‌پالس و تقویت پس از تتانوس را مثل سیناپس زیستی نشان می‌دهد",
+    "پلاستیسیتهٔ خطی و متقارن، انرژی کم برای هر پالس، دوام بالا و دقت ۹۶٪ روی MNIST در شبیه‌سازی ANN"
+   ],
+   "url": "https://arxiv.org/html/2408.01469v1"
+  },
+  {
+   "author": "Sayyaparaju, Amer & Rose, ISQED (2018)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:bi-memristor-synapse-stdp-2018",
+   "id": "research:bi-memristor-synapse-stdp-2018",
+   "published_at": "2027-01-01T16:23:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "A Bi-Memristor Synapse with Spike-Timing-Dependent Plasticity for On-Chip Learning (2018)",
+   "tldr_bullets": [
+    "Two memristors make one non-volatile synapse whose weight can be positive or negative",
+    "Its exponential weight dependence is used to implement STDP for on-chip learning in spiking networks",
+    "Learning rate is tuned by clock frequency and duty cycle; demonstrated in a simulated 3x3 crossbar"
+   ],
+   "tldr_bullets_fa": [
+    "دو ممریستور یک سیناپس غیرفرار می‌سازند که وزنش می‌تواند مثبت یا منفی باشد",
+    "وابستگی نمایی وزن برای پیاده‌سازی STDP و یادگیری روی تراشه در شبکه‌های اسپایکی به کار می‌رود",
+    "نرخ یادگیری با فرکانس کلاک و duty cycle تنظیم می‌شود؛ در کراس‌بار ۳×۳ شبیه‌سازی‌شده نشان داده شد"
+   ],
+   "url": "https://seneca.eecs.utk.edu/publication/Sagar_ISQED.pdf"
+  },
+  {
+   "author": "Arrazola et al., Nature (2021)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:quantum-circuits-many-photons-nanophotonic-chip-2021",
+   "id": "research:quantum-circuits-many-photons-nanophotonic-chip-2021",
+   "published_at": "2027-01-01T16:22:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Quantum",
+    "Hardware"
+   ],
+   "title": "Quantum circuits with many photons on a programmable nanophotonic chip (2021)",
+   "tldr_bullets": [
+    "Xanadu's full-stack photonic system: a programmable nanophotonic chip at room temperature with automated control",
+    "Up to eight modes of squeezed vacuum, a general four-mode interferometer, and photon-number-resolving readout",
+    "Demonstrated Gaussian boson sampling, molecular vibronic spectra and graph similarity"
+   ],
+   "tldr_bullets_fa": [
+    "سامانهٔ فوتونیکی تمام‌استک Xanadu: تراشهٔ نانوفوتونیکی برنامه‌پذیر در دمای اتاق با کنترل خودکار",
+    "تا هشت مد خلأ فشرده، تداخل‌سنج چهارمدی عمومی و خوانش با تفکیک تعداد فوتون",
+    "نمونه‌برداری بوزونی گاوسی، طیف ارتعاشی مولکولی و شباهت گراف را نشان داد"
+   ],
+   "url": "https://www.kth.se/social/files/605a06720ca5db3500ace5bc/xanadu-nature.pdf"
+  },
+  {
+   "id": "hn:51147905",
+   "external_id": "hn:51147905",
+   "source": "hackernews",
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "discussion_url": "https://news.ycombinator.com/item?id=51147905",
+   "author": "tjansen",
+   "source_meta": {
+    "points": 42,
+    "comments": 17
+   },
+   "tldr_bullets": [
+    "The frustrations of Show HN in the AI age",
+    "A personal post on launching projects on Hacker News when AI-generated posts flood in",
+    "42 points and 17 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "ناامیدی‌های Show HN در عصر AI",
+    "نوشته‌ای شخصی دربارهٔ معرفی پروژه در Hacker News وقتی پست‌های ساختهٔ AI سرازیر می‌شوند",
+    "۴۲ امتیاز و ۱۷ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "Career",
+    "Open Source"
+   ],
+   "difficulty": "beginner",
+   "score": 52.51,
+   "published_at": "2027-01-01T15:42:20+00:00"
+  },
+  {
+   "id": "hn:51147603",
+   "external_id": "hn:51147603",
+   "source": "hackernews",
+   "title": "We exposed customer account details on December 30",
+   "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+   "discussion_url": "https://news.ycombinator.com/item?id=51147603",
+   "author": "tortilla",
+   "source_meta": {
+    "points": 42,
+    "comments": 17
+   },
+   "tldr_bullets": [
+    "37signals: we exposed customer account details on December 30 — post-mortem",
+    "A public incident report on a customer-data exposure",
+    "42 points and 17 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "37signals: در ۳۰ دسامبر جزئیات حساب مشتریان را افشا کردیم؛ گزارش پس از حادثه",
+    "گزارش عمومی یک حادثهٔ افشای دادهٔ مشتری",
+    "۴۲ امتیاز و ۱۷ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "Security",
+    "Backend"
+   ],
+   "difficulty": "intermediate",
+   "score": 52.51,
+   "published_at": "2027-01-01T15:11:12+00:00"
+  },
+  {
+   "id": "hn:51147592",
+   "external_id": "hn:51147592",
+   "source": "hackernews",
+   "title": "Public Domain Day 2027 in Literature",
+   "url": "https://standardebooks.org/blog/public-domain-day-2027",
+   "discussion_url": "https://news.ycombinator.com/item?id=51147592",
+   "author": "contact9879",
+   "source_meta": {
+    "points": 31,
+    "comments": 7
+   },
+   "tldr_bullets": [
+    "Public Domain Day 2027 in literature, from Standard Ebooks",
+    "Which works enter the public domain in 2027",
+    "31 points and 7 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "روز مالکیت عمومی ۲۰۲۷ در ادبیات، از Standard Ebooks",
+    "کدام آثار در ۲۰۲۷ وارد مالکیت عمومی می‌شوند",
+    "۳۱ امتیاز و ۷ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "Open Source"
+   ],
+   "difficulty": "beginner",
+   "score": 46.36,
+   "published_at": "2027-01-01T15:09:29+00:00"
+  },
+  {
+   "id": "hn:51147543",
+   "external_id": "hn:51147543",
+   "source": "hackernews",
+   "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51147543",
+   "author": "kordlessagain",
+   "source_meta": {
+    "points": 104,
+    "comments": 30
+   },
+   "tldr_bullets": [
+    "Silicon Valley's obsession with AI looks a lot like religion (2024), from MIT Press Reader",
+    "A critical essay on AI hype and belief in tech culture",
+    "104 points and 30 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "وسواس سیلیکون‌ولی نسبت به AI خیلی شبیه دین است (۲۰۲۴)، از MIT Press Reader",
+    "جستاری انتقادی دربارهٔ هیاهوی AI و باور در فرهنگ تکنولوژی",
+    "۱۰۴ امتیاز و ۳۰ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "AI/ML",
+    "Research"
+   ],
+   "difficulty": "intermediate",
+   "score": 64.48,
+   "published_at": "2027-01-01T15:04:49+00:00"
+  },
   {
    "author": "Sahu, Jetty & Jammalamadaka, Nanotechnology (2021)",
    "difficulty": "advanced",
@@ -96,6 +311,36 @@
     "دقت کلیک بالای ۹۲٪ و تا حدود ۲۰ نویسهٔ درست در دقیقه؛ برای پیامک، خرید و بانکداری کافی بود"
    ],
    "url": "https://jnis.bmj.com/content/13/2/102.full.txt"
+  },
+  {
+   "id": "hn:51146258",
+   "external_id": "hn:51146258",
+   "source": "hackernews",
+   "title": "My ears are getting worse and disk space is getting more expensive",
+   "url": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51146258",
+   "author": "upofadown",
+   "source_meta": {
+    "points": 34,
+    "comments": 28
+   },
+   "tldr_bullets": [
+    "My ears are getting worse and disk space is getting more expensive",
+    "A personal blog post mixing hearing, storage prices and everyday tech",
+    "34 points and 28 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "گوش‌هایم بدتر می‌شوند و فضای دیسک گران‌تر می‌شود",
+    "نوشته‌ای شخصی که شنوایی و قیمت ذخیره‌سازی و تکنولوژی روزمره را قاطی می‌کند",
+    "۳۴ امتیاز و ۲۸ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "Systems",
+    "Hardware"
+   ],
+   "difficulty": "beginner",
+   "score": 51.84,
+   "published_at": "2027-01-01T12:56:14+00:00"
   },
   {
    "id": "hn:51146184",
@@ -4564,6 +4809,35 @@
    "difficulty": "beginner",
    "score": 53.07,
    "published_at": "2026-12-31T07:40:04+00:00"
+  },
+  {
+   "id": "hn:51129413",
+   "external_id": "hn:51129413",
+   "source": "hackernews",
+   "title": "The Bomb-Maker next door",
+   "url": "https://www.theguardian.com/news/2026/dec/31/the-bomb-maker-next-door",
+   "discussion_url": "https://news.ycombinator.com/item?id=51129413",
+   "author": "ggm",
+   "source_meta": {
+    "points": 37,
+    "comments": 0
+   },
+   "tldr_bullets": [
+    "The Bomb-Maker next door — a Guardian long read (Dec 31, 2026)",
+    "Investigative reporting highlighted on Hacker News",
+    "37 points on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "بمب‌ساز همسایه؛ گزارش بلندی از Guardian (۳۱ دسامبر ۲۰۲۶)",
+    "گزارش تحقیقی که در Hacker News برجسته شده",
+    "۳۷ امتیاز در Hacker News"
+   ],
+   "tags": [
+    "Research"
+   ],
+   "difficulty": "intermediate",
+   "score": 43.48,
+   "published_at": "2026-12-31T06:40:06+00:00"
   },
   {
    "author": "Liu & Philamore, arXiv (2025)",
@@ -9290,304 +9564,6 @@
    "difficulty": "advanced",
    "score": 82.62,
    "published_at": "2026-12-29T20:01:30+00:00"
-  },
-  {
-   "id": "hn:51108697",
-   "external_id": "hn:51108697",
-   "source": "hackernews",
-   "title": "\"Read Kierkegaard. And Flush.\"",
-   "url": "https://oldster.substack.com/p/read-kierkegaard-and-flush",
-   "discussion_url": "https://news.ycombinator.com/item?id=51108697",
-   "author": "NaOH",
-   "source_meta": {
-    "points": 45,
-    "comments": 11
-   },
-   "tldr_bullets": [
-    "\"Read Kierkegaard. And Flush.\" — an Oldster Substack essay with a memorable title",
-    "A reflective read pairing the Danish philosopher with everyday life",
-    "45 points and 11 comments on Hacker News"
-   ],
-   "tldr_bullets_fa": [
-    "«کیرکگور بخوان. و سیفون را بکش.»؛ جستاری از Oldster در Substack با عنوانی به‌یادماندنی",
-    "خواندنی تأملی که فیلسوف دانمارکی را کنار زندگی روزمره می‌نشاند",
-    "۴۵ امتیاز و ۱۱ دیدگاه در Hacker News"
-   ],
-   "tags": [
-    "Research",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 51.87,
-   "published_at": "2026-12-29T19:37:40+00:00"
-  },
-  {
-   "id": "hn:51108402",
-   "external_id": "hn:51108402",
-   "source": "hackernews",
-   "title": "SBCL 2.7.0 Released",
-   "url": "https://sbcl.org/news.html#2.7.0",
-   "discussion_url": "https://news.ycombinator.com/item?id=51108402",
-   "author": "slyrus",
-   "source_meta": {
-    "points": 52,
-    "comments": 8
-   },
-   "tldr_bullets": [
-    "SBCL 2.7.0 released — Steel Bank Common Lisp, the high-performance Common Lisp compiler",
-    "52 points on Hacker News; SBCL compiles Lisp to native code with strong type inference",
-    "A staple release for the Common Lisp ecosystem"
-   ],
-   "tldr_bullets_fa": [
-    "SBCL 2.7.0 منتشر شد — Steel Bank Common Lisp، کامپایلر پرکارایی Common Lisp",
-    "۵۲ امتیاز در Hacker News؛ SBCL لیسپ را با استنتاج نوع قوی به کد بومی کامپایل می‌کند",
-    "انتشاری پایه‌ای برای اکوسیستم Common Lisp"
-   ],
-   "tags": [
-    "Open Source",
-    "Systems"
-   ],
-   "difficulty": "advanced",
-   "score": 52.47,
-   "published_at": "2026-12-29T19:14:39+00:00"
-  },
-  {
-   "id": "hn:51108394",
-   "external_id": "hn:51108394",
-   "source": "hackernews",
-   "title": "We have forgotten that privacy is a means, not a goal [video]",
-   "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-   "discussion_url": "https://news.ycombinator.com/item?id=51108394",
-   "author": "layer8",
-   "source_meta": {
-    "points": 92,
-    "comments": 32
-   },
-   "tldr_bullets": [
-    "'We have forgotten that privacy is a means, not a goal' — a CCC video talk, 92 points",
-    "Argues privacy should serve freedom and other ends, not be an end in itself",
-    "From media.ccc.de, the Chaos Computer Club's talk archive"
-   ],
-   "tldr_bullets_fa": [
-    "«فراموش کرده‌ایم حریم خصوصی وسیله است نه هدف» — سخنرانی ویدیویی CCC با ۹۲ امتیاز",
-    "می‌گوید حریم خصوصی باید در خدمت آزادی و هدف‌های دیگر باشد، نه خودش هدف باشد",
-    "از media.ccc.de، آرشیو سخنرانی‌های Chaos Computer Club"
-   ],
-   "tags": [
-    "Security"
-   ],
-   "difficulty": "intermediate",
-   "score": 63.33,
-   "published_at": "2026-12-29T19:14:09+00:00"
-  },
-  {
-   "id": "hn:51108351",
-   "external_id": "hn:51108351",
-   "source": "hackernews",
-   "title": "Troomi: \"Military-grade security\" for kids, zero-grade security in practice",
-   "url": "https://pentester.ca/blog/troomi",
-   "discussion_url": "https://news.ycombinator.com/item?id=51108351",
-   "author": "usdogu",
-   "source_meta": {
-    "points": 25,
-    "comments": 5
-   },
-   "tldr_bullets": [
-    "Troomi: 'military-grade security' for kids, zero-grade security in practice",
-    "25 points on Hacker News — a security teardown of a kids' phone product",
-    "Marketing claims versus real device security, examined hands-on"
-   ],
-   "tldr_bullets_fa": [
-    "Troomi: «امنیت نظامی» برای بچه‌ها، امنیت صفر در عمل",
-    "۲۵ امتیاز در Hacker News — کالبدشکافی امنیتی یک گوشی کودک",
-    "ادعاهای بازاریابی در برابر امنیت واقعی دستگاه، با بررسی عملی"
-   ],
-   "tags": [
-    "Security",
-    "Hardware"
-   ],
-   "difficulty": "intermediate",
-   "score": 43.01,
-   "published_at": "2026-12-29T19:11:52+00:00"
-  },
-  {
-   "id": "arxiv:2612.47243",
-   "external_id": "arxiv:2612.47243",
-   "source": "arxiv",
-   "title": "Towards Sex and Gender Equity in Brain Foundation Models: Going Beyond Data Balance",
-   "url": "https://arxiv.org/abs/2612.47243",
-   "discussion_url": "https://arxiv.org/abs/2612.47243",
-   "author": "Karim Jerbi, Vanessa Hadid, Maroussia Lévesque",
-   "source_meta": {
-    "arxiv_id": "2612.47243",
-    "categories": [
-     "q-bio.NC"
-    ],
-    "authors": [
-     "Karim Jerbi",
-     "Vanessa Hadid",
-     "Maroussia Lévesque",
-     "Islem Rekik",
-     "Tegan Maharaj",
-     "Robert-Paul Juster"
-    ]
-   },
-   "tldr_bullets": [
-    "Towards sex and gender equity in brain foundation models, beyond data balance (arXiv 2612.47243, q-bio.NC)",
-    "Biases embedded in pretraining propagate into every downstream scientific and clinical use",
-    "Balancing pretraining cohorts addresses only part of the risk"
-   ],
-   "tldr_bullets_fa": [
-    "به‌سوی برابری جنسی و جنسیتی در مدل‌های بنیادین مغز، فراتر از توازن داده (arXiv 2612.47243)",
-    "سوگیری‌های جاسازی‌شده در پیش‌آموزش به همهٔ کاربردهای علمی و بالینی بعدی سرایت می‌کنند",
-    "متوازن‌کردن گروه‌های پیش‌آموزش فقط بخشی از خطر را حل می‌کند"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "AI/ML"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-29T19:03:35Z"
-  },
-  {
-   "id": "hn:51108219",
-   "external_id": "hn:51108219",
-   "source": "hackernews",
-   "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
-   "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
-   "discussion_url": "https://news.ycombinator.com/item?id=51108219",
-   "author": "darklight1",
-   "source_meta": {
-    "points": 47,
-    "comments": 12
-   },
-   "tldr_bullets": [
-    "A Substack essay on Claude deleting a user's work while Anthropic files patents — who bears liability?",
-    "47 points on Hacker News, focused on accountability for AI agent actions",
-    "Opinion and legal-risk commentary rather than a court ruling"
-   ],
-   "tldr_bullets_fa": [
-    "مقالهٔ Substack دربارهٔ حذف کار کاربر توسط Claude درحالی‌که Anthropic پتنت ثبت می‌کند — مسئولیت با کیست؟",
-    "۴۷ امتیاز در Hacker News، با تمرکز بر پاسخ‌گویی بابت کنش‌های ایجنت AI",
-    "نظر و تحلیل ریسک حقوقی است، نه حکم دادگاه"
-   ],
-   "tags": [
-    "AI/ML",
-    "Career"
-   ],
-   "difficulty": "intermediate",
-   "score": 52.62,
-   "published_at": "2026-12-29T19:02:16+00:00"
-  },
-  {
-   "id": "arxiv:2612.47238",
-   "external_id": "arxiv:2612.47238",
-   "source": "arxiv",
-   "title": "Precision-Aware Training of Binary-Weight Classifiers on Coupled-Oscillator Ising Chips",
-   "url": "https://arxiv.org/abs/2612.47238",
-   "discussion_url": "https://arxiv.org/abs/2612.47238",
-   "author": "Ruihong Yin, Chris H. Kim",
-   "source_meta": {
-    "arxiv_id": "2612.47238",
-    "categories": [
-     "cs.ET",
-     "cs.AR",
-     "cs.LG"
-    ],
-    "authors": [
-     "Ruihong Yin",
-     "Chris H. Kim"
-    ]
-   },
-   "tldr_bullets": [
-    "PrecIsing: precision-aware training of binary-weight classifiers on coupled-oscillator Ising chips",
-    "arXiv 2612.47238, cs.ET; TSMC 28 nm CMOS Ising chip paired with an FPGA",
-    "Trains 45-weight binary linear classifiers on-chip; coefficient precision is the main obstacle"
-   ],
-   "tldr_bullets_fa": [
-    "PrecIsing: آموزش دقت‌آگاه طبقه‌بندهای وزن‌باینری روی چیپ‌های Ising نوسانگرجفت‌شده",
-    "arXiv 2612.47238 در cs.ET؛ چیپ Ising با CMOS بیست‌وهشت نانومتری TSMC کنار FPGA",
-    "طبقه‌بندهای خطی باینری ۴۵وزنی را روی چیپ آموزش می‌دهد؛ دقت ضرایب مانع اصلی است"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "AI/ML"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-29T19:01:21Z"
-  },
-  {
-   "id": "arxiv:2612.47183",
-   "external_id": "arxiv:2612.47183",
-   "source": "arxiv",
-   "title": "Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian",
-   "url": "https://arxiv.org/abs/2612.47183",
-   "discussion_url": "https://arxiv.org/abs/2612.47183",
-   "author": "Rishabh Bhardwaj, Cianan Conefrey-Shinozaki, Alexander Kunitsa",
-   "source_meta": {
-    "arxiv_id": "2612.47183",
-    "categories": [
-     "quant-ph"
-    ],
-    "authors": [
-     "Rishabh Bhardwaj",
-     "Cianan Conefrey-Shinozaki",
-     "Alexander Kunitsa",
-     "Diksha Dhawan",
-     "Torin F. Stetina",
-     "John Golden"
-    ]
-   },
-   "tldr_bullets": [
-    "Heavy elements break nonrelativistic chemistry: the X2C Hamiltonian captures relativistic and spin-orbit effects",
-    "Complex integrals penalize classical solvers but add no qubits under Jordan-Wigner",
-    "Uranium dimer ground state: qubitization needs 355 logical qubits, C-PRINT only 130"
-   ],
-   "tldr_bullets_fa": [
-    "عناصر سنگین شیمی غیرنسبیتی را می‌شکنند: همیلتونی X2C اثرهای نسبیتی و اسپین-مدار را می‌گیرد",
-    "انتگرال‌های مختلط حل‌کننده‌های کلاسیک را تنبیه می‌کنند اما زیر Jordan-Wigner کیوبیت اضافه نمی‌کنند",
-    "حالت پایهٔ دیمر اورانیوم: کیوبیتیزیشن ۳۵۵ کیوبیت منطقی می‌خواهد، C-PRINT فقط ۱۳۰"
-   ],
-   "tags": [
-    "Research",
-    "Quantum"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-29T18:59:14Z"
-  },
-  {
-   "id": "hn:51108037",
-   "external_id": "hn:51108037",
-   "source": "hackernews",
-   "title": "Discovery of radio emission from the exoplanet β Pictoris b",
-   "url": "https://arxiv.org/abs/2609.16720",
-   "discussion_url": "https://news.ycombinator.com/item?id=51108037",
-   "author": "taubek",
-   "source_meta": {
-    "points": 31,
-    "comments": 9
-   },
-   "tldr_bullets": [
-    "Astronomers report discovery of radio emission from the exoplanet β Pictoris b, via arXiv",
-    "31 points on Hacker News; radio signals from exoplanets are rare and hard to detect",
-    "A research preprint — findings await peer review and confirmation"
-   ],
-   "tldr_bullets_fa": [
-    "اخترشناسان کشف گسیل رادیویی از سیارهٔ فراخورشیدی β Pictoris b را گزارش کردند، از arXiv",
-    "۳۱ امتیاز در Hacker News؛ سیگنال رادیویی از سیاره‌های فراخورشیدی نادر و سخت‌یاب است",
-    "پیش‌چاپ پژوهشی است — یافته‌ها منتظر داوری و تأییدند"
-   ],
-   "tags": [
-    "Research"
-   ],
-   "difficulty": "advanced",
-   "score": 47.13,
-   "published_at": "2026-12-29T18:48:53+00:00"
   }
  ]
 }
