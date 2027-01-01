@@ -1,6 +1,102 @@
 {
- "generated_at": "2027-01-01T04:25:32.072219+00:00",
+ "generated_at": "2027-01-01T06:25:36.161886+00:00",
  "items": [
+  {
+   "author": "Furber et al., IEEE Micro (2018)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:spinnaker-million-core-2018",
+   "id": "research:spinnaker-million-core-2018",
+   "published_at": "2027-01-01T06:35:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "SpiNNaker: a million-core machine for real-time spiking-neural simulation (2018)",
+   "tldr_bullets": [
+    "A 240x240 mesh of nodes with 18 ARM9 processors each: over a million cores for neural simulation",
+    "Aims at a billion neurons in real time, ignoring global synchronisation and coherent shared memory",
+    "Simulation time scales 1:1 with wall-clock up to nine million synaptic connections on a small subsystem"
+   ],
+   "tldr_bullets_fa": [
+    "مش ۲۴۰×۲۴۰ گره با ۱۸ پردازندهٔ ARM9 در هر گره: بیش از یک میلیون هسته برای شبیه‌سازی عصبی",
+    "هدفش یک میلیارد نورون در زمان واقعی است، بدون همگام‌سازی سراسری و حافظهٔ اشتراکی منسجم",
+    "زمان شبیه‌سازی تا نه میلیون اتصال سیناپسی روی زیرسیستم کوچک با زمان واقعی یک‌به‌یک مقیاس می‌شود"
+   ],
+   "url": "https://www.computer.org/csdl/journal/mc/2018/03/08118143/13Jkr9Oz0GN"
+  },
+  {
+   "author": "Li et al., Nature Communications (2018)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:memristor-multilayer-in-situ-learning-2018",
+   "id": "research:memristor-multilayer-in-situ-learning-2018",
+   "published_at": "2027-01-01T06:34:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "AI/ML"
+   ],
+   "title": "Efficient in-situ learning in multilayer memristor neural networks (2018)",
+   "tldr_bullets": [
+    "Hafnium-oxide memristors monolithically integrated with a transistor array in a 128x64 crossbar",
+    "Trained on 80,000 MNIST samples, it classified 91.71% of 10,000 test images correctly",
+    "Self-adapts to hardware defects: 11% of devices were unresponsive and training was blind to it"
+   ],
+   "tldr_bullets_fa": [
+    "ممریستورهای اکسید هافنیوم یکپارچه با آرایهٔ ترانزیستور در کراس‌بار ۱۲۸×۶۴",
+    "با ۸۰ هزار نمونهٔ MNIST آموزش دید و ۹۱٫۷۱٪ از ۱۰ هزار تصویر آزمون را درست طبقه‌بندی کرد",
+    "با نقص‌های سخت‌افزار خودتطبیق می‌شود: ۱۱٪ ادوات پاسخ نمی‌دادند و آموزش از آن بی‌خبر بود"
+   ],
+   "url": "https://hub.hku.hk/bitstream/10722/286965/1/content.pdf"
+  },
+  {
+   "author": "Ling et al., Applied Physics Reviews (2020)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:electrolyte-gated-synaptic-transistors-2020",
+   "id": "research:electrolyte-gated-synaptic-transistors-2020",
+   "published_at": "2027-01-01T06:33:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Electrolyte-gated transistors for synaptic electronics and biointerfacing (2020)",
+   "tldr_bullets": [
+    "Mixed ionic-electronic electrolyte-gated transistors emulate synapses at ultralow voltage",
+    "Short/long-term plasticity, lateral coupling and analog memory for perceptron networks",
+    "Biocompatible, flexible devices that interface naturally with biological environments"
+   ],
+   "tldr_bullets_fa": [
+    "ترانزیستورهای الکترولیت‌گیت یونی-الکترونیکی سیناپس‌ها را با ولتاژ بسیار پایین تقلید می‌کنند",
+    "پلاستیسیتهٔ کوتاه و بلندمدت، کوپلینگ جانبی و حافظهٔ آنالوگ برای شبکه‌های پرسپترون",
+    "ادوات زیست‌سازگار و انعطاف‌پذیر که طبیعی با محیط‌های زیستی واسط می‌شوند"
+   ],
+   "url": "https://pubs.aip.org/aip/apr/article-abstract/7/1/011307/997396/Electrolyte-gated-transistors-for-synaptic?redirectedFrom=fulltext"
+  },
   {
    "author": "Davies et al., IEEE Micro (2018)",
    "difficulty": "advanced",
@@ -96,6 +192,35 @@
     "جفت‌کردن دو زمان نگه‌داری، یادگیری و فراموشی و حافظه در سطح سخت‌افزار می‌دهد"
    ],
    "url": "https://pubs.acs.org/aamick/article/18/43/59455/5456437/Interface-Engineered-Proton-Gated-Oxide"
+  },
+  {
+   "id": "hn:51142878",
+   "external_id": "hn:51142878",
+   "source": "hackernews",
+   "title": "The Joy of Kintsugi",
+   "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51142878",
+   "author": "Curiositry",
+   "source_meta": {
+    "points": 28,
+    "comments": 4
+   },
+   "tldr_bullets": [
+    "The joy of kintsugi, repairing with gold",
+    "28 points on Hacker News",
+    "The Japanese art of visible repair as a philosophy"
+   ],
+   "tldr_bullets_fa": [
+    "لذت کینتسوگی، تعمیر با طلا",
+    "۲۸ امتیاز در Hacker News",
+    "هنر ژاپنی تعمیر آشکار به‌عنوان یک فلسفه"
+   ],
+   "tags": [
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 43.61,
+   "published_at": "2027-01-01T04:28:53+00:00"
   },
   {
    "id": "hn:51142125",
@@ -282,6 +407,36 @@
    "difficulty": "beginner",
    "score": 44.28,
    "published_at": "2027-01-01T01:20:18+00:00"
+  },
+  {
+   "id": "hn:51141224",
+   "external_id": "hn:51141224",
+   "source": "hackernews",
+   "title": "Keeping SSH keys off my laptop",
+   "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51141224",
+   "author": "taubek",
+   "source_meta": {
+    "points": 59,
+    "comments": 15
+   },
+   "tldr_bullets": [
+    "Keeping SSH keys off your laptop",
+    "59 points and 15 comments on Hacker News",
+    "A practical setup for safer key storage while traveling/working"
+   ],
+   "tldr_bullets_fa": [
+    "نگه‌داشتن کلیدهای SSH بیرون از لپ‌تاپ",
+    "۵۹ امتیاز و ۱۵ کامنت در Hacker News",
+    "چیدمانی عملی برای ذخیرهٔ امن‌تر کلیدها"
+   ],
+   "tags": [
+    "Security",
+    "Systems"
+   ],
+   "difficulty": "intermediate",
+   "score": 55.86,
+   "published_at": "2027-01-01T01:13:03+00:00"
   },
   {
    "author": "Qiang et al., Nature Photonics (2018)",
@@ -863,6 +1018,36 @@
    "published_at": "2026-12-31T21:41:33+00:00"
   },
   {
+   "id": "hn:51139122",
+   "external_id": "hn:51139122",
+   "source": "hackernews",
+   "title": "Squid reveal a different evolutionary route to complex nervous systems",
+   "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51139122",
+   "author": "momentmaker",
+   "source_meta": {
+    "points": 45,
+    "comments": 0
+   },
+   "tldr_bullets": [
+    "Squid reveal a different evolutionary route to complex nervous systems",
+    "45 points on Hacker News",
+    "Cephalopod brains grew complex by another path"
+   ],
+   "tldr_bullets_fa": [
+    "ماهی مرکب مسیر تکاملی متفاوتی به سیستم‌های عصبی پیچیده نشان می‌دهد",
+    "۴۵ امتیاز در Hacker News",
+    "مغز سرپایان از راه دیگری پیچیده شد"
+   ],
+   "tags": [
+    "Research",
+    "Neuroscience"
+   ],
+   "difficulty": "beginner",
+   "score": 45.64,
+   "published_at": "2026-12-31T21:37:17+00:00"
+  },
+  {
    "id": "hn:51138850",
    "external_id": "hn:51138850",
    "source": "hackernews",
@@ -1164,6 +1349,36 @@
    "published_at": "2026-12-31T19:20:25+00:00"
   },
   {
+   "id": "hn:51137492",
+   "external_id": "hn:51137492",
+   "source": "hackernews",
+   "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+   "url": "https://thelastshelf.org/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51137492",
+   "author": "rzk",
+   "source_meta": {
+    "points": 185,
+    "comments": 29
+   },
+   "tldr_bullets": [
+    "The Last Shelf: a project to decentralize Anna's Archive",
+    "185 points and 29 comments on Hacker News",
+    "Decentralized preservation of a shadow-library collection"
+   ],
+   "tldr_bullets_fa": [
+    "The Last Shelf: پروژه‌ای برای غیرمتمرکزکردن Anna's Archive",
+    "۱۸۵ امتیاز و ۲۹ کامنت در Hacker News",
+    "حفظ غیرمتمرکز مجموعهٔ یک کتابخانهٔ سایه"
+   ],
+   "tags": [
+    "Open Source",
+    "Systems"
+   ],
+   "difficulty": "intermediate",
+   "score": 70.82,
+   "published_at": "2026-12-31T19:19:02+00:00"
+  },
+  {
    "id": "hn:51137223",
    "external_id": "hn:51137223",
    "source": "hackernews",
@@ -1194,6 +1409,181 @@
    "published_at": "2026-12-31T19:00:34+00:00"
   },
   {
+   "id": "hn:51137210",
+   "external_id": "hn:51137210",
+   "source": "hackernews",
+   "title": "Optimus Gen 3 plays soccer [video]",
+   "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+   "discussion_url": "https://news.ycombinator.com/item?id=51137210",
+   "author": "holler",
+   "source_meta": {
+    "points": 60,
+    "comments": 50
+   },
+   "tldr_bullets": [
+    "Optimus Gen 3 plays soccer, in video",
+    "60 points and 50 comments on Hacker News",
+    "Tesla's humanoid robot showing off ball skills"
+   ],
+   "tldr_bullets_fa": [
+    "Optimus نسل سوم فوتبال بازی می‌کند، در ویدیو",
+    "۶۰ امتیاز و ۵۰ کامنت در Hacker News",
+    "ربات انسان‌نمای تسلا مهارت با توپ را نمایش می‌دهد"
+   ],
+   "tags": [
+    "Hardware",
+    "AI/ML"
+   ],
+   "difficulty": "beginner",
+   "score": 60.08,
+   "published_at": "2026-12-31T19:00:02+00:00"
+  },
+  {
+   "id": "arxiv:2612.51165",
+   "external_id": "arxiv:2612.51165",
+   "source": "arxiv",
+   "title": "Activation of Network Steering for Two Qubits",
+   "url": "https://arxiv.org/abs/2612.51165",
+   "discussion_url": "https://arxiv.org/abs/2612.51165",
+   "author": "Samihr Hermes, Ha Eum Kim, Eric Chitambar",
+   "source_meta": {
+    "arxiv_id": "2612.51165",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Samihr Hermes",
+     "Ha Eum Kim",
+     "Eric Chitambar"
+    ]
+   },
+   "tldr_bullets": [
+    "Network steering can be activated even with two-qubit states",
+    "Unsteerable isotropic states become steerable in a network setting",
+    "Activation of network steering in the simplest case"
+   ],
+   "tldr_bullets_fa": [
+    "فرمان‌پذیری شبکه حتی با حالت‌های دوکیوبیتی قابل فعال‌سازی است",
+    "حالت‌های ایزوتروپیک فرمان‌ناپذیر در شبکه فرمان‌پذیر می‌شوند",
+    "فعال‌سازی فرمان‌پذیری شبکه در ساده‌ترین حالت"
+   ],
+   "tags": [
+    "Research",
+    "Quantum"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-31T18:54:03Z"
+  },
+  {
+   "id": "arxiv:2612.51148",
+   "external_id": "arxiv:2612.51148",
+   "source": "arxiv",
+   "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+   "url": "https://arxiv.org/abs/2612.51148",
+   "discussion_url": "https://arxiv.org/abs/2612.51148",
+   "author": "Shouvik Sur, Sayan Mitra, Chandan Setty",
+   "source_meta": {
+    "arxiv_id": "2612.51148",
+    "categories": [
+     "cond-mat.str-el",
+     "cs.LG",
+     "physics.comp-ph",
+     "quant-ph"
+    ],
+    "authors": [
+     "Shouvik Sur",
+     "Sayan Mitra",
+     "Chandan Setty"
+    ]
+   },
+   "tldr_bullets": [
+    "Neural networks extrapolate quantum many-body eigenstates to larger systems",
+    "Trained on exact diagonalization at affordable sizes",
+    "Tests generalization beyond exact-diagonalization reach"
+   ],
+   "tldr_bullets_fa": [
+    "شبکه‌های عصبی حالت‌های ویژهٔ چندجسمی کوانتومی را به سیستم‌های بزرگ‌تر برون‌یابی می‌کنند",
+    "روی قطری‌سازی دقیق در اندازه‌های قابل محاسبه آموزش دیده‌اند",
+    "تعمیم‌پذیری فراتر از دسترس قطری‌سازی دقیق را می‌سنجد"
+   ],
+   "tags": [
+    "Research",
+    "Quantum",
+    "AI/ML"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-31T18:50:58Z"
+  },
+  {
+   "id": "arxiv:2612.51129",
+   "external_id": "arxiv:2612.51129",
+   "source": "arxiv",
+   "title": "Optimal fermionic overlap estimation without classical shadows",
+   "url": "https://arxiv.org/abs/2612.51129",
+   "discussion_url": "https://arxiv.org/abs/2612.51129",
+   "author": "Aaron Fitzpatrick, Gerardo Adesso, Aaron Miller",
+   "source_meta": {
+    "arxiv_id": "2612.51129",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Aaron Fitzpatrick",
+     "Gerardo Adesso",
+     "Aaron Miller",
+     "Guillermo García-Pérez"
+    ]
+   },
+   "tldr_bullets": [
+    "Equinox: fermionic overlap estimation without classical shadows",
+    "One equatorial measurement setting for many Slater-determinant overlaps",
+    "Useful for quantum chemistry and materials algorithms"
+   ],
+   "tldr_bullets_fa": [
+    "Equinox: برآورد هم‌پوشانی فرمیونی بدون سایه‌های کلاسیک",
+    "یک تنظیم اندازه‌گیری استوایی برای هم‌پوشانی‌های زیاد دترمینان اسلیتر",
+    "برای الگوریتم‌های شیمی و مواد کوانتومی مفید است"
+   ],
+   "tags": [
+    "Research",
+    "Quantum"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-31T18:44:49Z"
+  },
+  {
+   "id": "hn:51136895",
+   "external_id": "hn:51136895",
+   "source": "hackernews",
+   "title": "Bliss lies on the other side of boredom",
+   "url": "https://www.henrikkarlsson.xyz/p/boredom",
+   "discussion_url": "https://news.ycombinator.com/item?id=51136895",
+   "author": "saikatsg",
+   "source_meta": {
+    "points": 48,
+    "comments": 4
+   },
+   "tldr_bullets": [
+    "Bliss lies on the other side of boredom",
+    "48 points on Hacker News",
+    "An essay on boredom as a gateway rather than a problem"
+   ],
+   "tldr_bullets_fa": [
+    "سعادت آن‌سوی کسالت است",
+    "۴۸ امتیاز در Hacker News",
+    "جستاری دربارهٔ کسالت به‌عنوان دروازه، نه مشکل"
+   ],
+   "tags": [
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 49.54,
+   "published_at": "2026-12-31T18:36:08+00:00"
+  },
+  {
    "id": "hn:51136885",
    "external_id": "hn:51136885",
    "source": "hackernews",
@@ -1222,6 +1612,42 @@
    "difficulty": "advanced",
    "score": 64.91,
    "published_at": "2026-12-31T18:35:42+00:00"
+  },
+  {
+   "id": "arxiv:2612.51099",
+   "external_id": "arxiv:2612.51099",
+   "source": "arxiv",
+   "title": "Violation of classical inequalities in space (and time)",
+   "url": "https://arxiv.org/abs/2612.51099",
+   "discussion_url": "https://arxiv.org/abs/2612.51099",
+   "author": "Daniel E. Salazar, Fabrice P. Laussy",
+   "source_meta": {
+    "arxiv_id": "2612.51099",
+    "categories": [
+     "quant-ph"
+    ],
+    "authors": [
+     "Daniel E. Salazar",
+     "Fabrice P. Laussy"
+    ]
+   },
+   "tldr_bullets": [
+    "When do spatial light fields violate classical Cauchy-Schwarz and Bell inequalities?",
+    "Necessary and sufficient conditions for structured Laguerre/Hermite-Gaussian beams",
+    "Entanglement in spatial modes drives the violation"
+   ],
+   "tldr_bullets_fa": [
+    "میدان‌های نور فضایی چه وقت نامساوی‌های کلاسیک کوشی-شوارتز و بل را نقض می‌کنند؟",
+    "شرایط لازم و کافی برای پرتوهای ساخت‌یافتهٔ لاگر و هرمیت-گاوسی",
+    "درهم‌تنیدگی در مدهای فضایی عامل نقض است"
+   ],
+   "tags": [
+    "Research",
+    "Quantum"
+   ],
+   "difficulty": "advanced",
+   "score": 62.0,
+   "published_at": "2026-12-31T18:34:51Z"
   },
   {
    "author": "Jordan, Kutter, Comby et al., Frontiers in AI (2024)",
@@ -1928,6 +2354,36 @@
    "published_at": "2026-12-31T14:48:13+00:00"
   },
   {
+   "id": "hn:51133319",
+   "external_id": "hn:51133319",
+   "source": "hackernews",
+   "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+   "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+   "discussion_url": "https://news.ycombinator.com/item?id=51133319",
+   "author": "downbad_",
+   "source_meta": {
+    "points": 47,
+    "comments": 19
+   },
+   "tldr_bullets": [
+    "Brain scans suggest children with ADHD fall into two opposite neurological profiles",
+    "47 points and 19 comments on Hacker News",
+    "Opposite brain patterns may need different approaches"
+   ],
+   "tldr_bullets_fa": [
+    "اسکن مغز نشان می‌دهد کودکان مبتلا به ADHD در دو پروفایل عصبی متضاد قرار می‌گیرند",
+    "۴۷ امتیاز و ۱۹ کامنت در Hacker News",
+    "الگوهای متضاد مغز شاید به رویکردهای متفاوت نیاز داشته باشند"
+   ],
+   "tags": [
+    "Research",
+    "Neuroscience"
+   ],
+   "difficulty": "intermediate",
+   "score": 54.12,
+   "published_at": "2026-12-31T14:36:05+00:00"
+  },
+  {
    "author": "CorTec / Weill Cornell Medicine (2026)",
    "difficulty": "advanced",
    "discussion_url": null,
@@ -2022,6 +2478,36 @@
     "ترانزیستورهای سیناپسی آلی نوشتن کم‌ولتاژ، رسانایی قابل‌تنظیم، زیست‌سازگاری و امکان ساخت ارزان در سطح بزرگ برای زیست‌الکترونیک می‌دهند"
    ],
    "url": "https://www.nature.com/articles/s41467-021-22680-5.pdf?error=cookies_not_supported&code=f4857b78-92a4-41fd-b259-dcf94b2c119c"
+  },
+  {
+   "id": "hn:51132961",
+   "external_id": "hn:51132961",
+   "source": "hackernews",
+   "title": "FreeBSD Is Ready for 2038",
+   "url": "https://vivianvoss.net/blog/freebsd-2038",
+   "discussion_url": "https://news.ycombinator.com/item?id=51132961",
+   "author": "Brajeshwar",
+   "source_meta": {
+    "points": 28,
+    "comments": 17
+   },
+   "tldr_bullets": [
+    "FreeBSD is ready for the year 2038 problem",
+    "28 points and 17 comments on Hacker News",
+    "64-bit time handling ahead of the 32-bit overflow deadline"
+   ],
+   "tldr_bullets_fa": [
+    "FreeBSD برای مشکل سال ۲۰۳۸ آماده است",
+    "۲۸ امتیاز و ۱۷ کامنت در Hacker News",
+    "مدیریت زمان ۶۴ بیتی پیش از مهلت سرریز ۳۲ بیتی"
+   ],
+   "tags": [
+    "Systems",
+    "Open Source"
+   ],
+   "difficulty": "intermediate",
+   "score": 48.06,
+   "published_at": "2026-12-31T14:10:22+00:00"
   },
   {
    "id": "arxiv:2612.50544",
@@ -2460,6 +2946,35 @@
    "difficulty": "intermediate",
    "score": 55.65,
    "published_at": "2026-12-31T12:15:39+00:00"
+  },
+  {
+   "id": "hn:51131345",
+   "external_id": "hn:51131345",
+   "source": "hackernews",
+   "title": "Decline of beavers might be responsible for the link between Uralic languages",
+   "url": "https://www.iflscience.com/the-decline-of-beavers-might-be-responsible-for-the-curious-link-between-finnish-estonian-and-hungarian-85554",
+   "discussion_url": "https://news.ycombinator.com/item?id=51131345",
+   "author": "0xdada",
+   "source_meta": {
+    "points": 25,
+    "comments": 1
+   },
+   "tldr_bullets": [
+    "Did declining beavers shape the link between Uralic languages?",
+    "25 points and 1 comment on Hacker News",
+    "Finnish, Estonian and Hungarian connections through ecology and trade"
+   ],
+   "tldr_bullets_fa": [
+    "آیا کاهش سمورها پیوند زبان‌های اورالی را شکل داد؟",
+    "۲۵ امتیاز و ۱ کامنت در Hacker News",
+    "ارتباط فنلاندی و استونیایی و مجاری از راه بوم‌شناسی و تجارت"
+   ],
+   "tags": [
+    "Research"
+   ],
+   "difficulty": "beginner",
+   "score": 39.2,
+   "published_at": "2026-12-31T11:20:51+00:00"
   },
   {
    "id": "hn:51131263",
@@ -9045,498 +9560,6 @@
    "difficulty": "intermediate",
    "score": 47.13,
    "published_at": "2026-12-29T13:33:18+00:00"
-  },
-  {
-   "id": "hn:51103319",
-   "external_id": "hn:51103319",
-   "source": "hackernews",
-   "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-   "url": "https://github.com/constantterm/gln/tree/main",
-   "discussion_url": "https://news.ycombinator.com/item?id=51103319",
-   "author": "hedgehog0",
-   "source_meta": {
-    "points": 35,
-    "comments": 6
-   },
-   "tldr_bullets": [
-    "Claimed Lean proofs of Langlands reciprocity and Grand Riemann results",
-    "35 points and 6 comments on Hacker News, linking the same repo",
-    "Formal Lean code is checkable in principle — the community is scrutinizing it"
-   ],
-   "tldr_bullets_fa": [
-    "ادعای اثبات‌های Lean برای تقابل Langlands و نتایج بزرگ ریمان",
-    "۳۵ امتیاز و ۶ کامنت در Hacker News، با لینک به همان ریپو",
-    "کد رسمی Lean در اصل قابل بررسی است — جامعه در حال موشکافی آن است"
-   ],
-   "tags": [
-    "Research",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 47.22,
-   "published_at": "2026-12-29T13:22:29+00:00"
-  },
-  {
-   "id": "hn:51103200",
-   "external_id": "hn:51103200",
-   "source": "hackernews",
-   "title": "Building a Statically Typed Shell",
-   "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51103200",
-   "author": "crowdhailer",
-   "source_meta": {
-    "points": 41,
-    "comments": 9
-   },
-   "tldr_bullets": [
-    "Building a statically typed shell",
-    "41 points and 9 comments on Hacker News",
-    "What changes when shell pipelines get compile-time types"
-   ],
-   "tldr_bullets_fa": [
-    "ساختن یک پوستهٔ (shell) با تایپ ایستا",
-    "۴۱ امتیاز و ۹ نظر در Hacker News",
-    "وقتی خط لوله‌های shell تایپ زمان کامپایل می‌گیرند چه عوض می‌شود"
-   ],
-   "tags": [
-    "Systems",
-    "CLI",
-    "Algorithms"
-   ],
-   "difficulty": "intermediate",
-   "score": 50.2,
-   "published_at": "2026-12-29T13:15:33+00:00"
-  },
-  {
-   "id": "hn:51103003",
-   "external_id": "hn:51103003",
-   "source": "hackernews",
-   "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
-   "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
-   "discussion_url": "https://news.ycombinator.com/item?id=51103003",
-   "author": "surprisetalk",
-   "source_meta": {
-    "points": 34,
-    "comments": 16
-   },
-   "tldr_bullets": [
-    "Omnifixo: a different design approach to 'helping hands' for soldering",
-    "34 points and 16 comments on Hacker News, via Core77",
-    "Rethinking the soldering helping-hands tool"
-   ],
-   "tldr_bullets_fa": [
-    "Omnifixo: رویکرد طراحی متفاوت به «دست‌های کمکی» لحیم‌کاری",
-    "۳۴ امتیاز و ۱۶ کامنت در Hacker News، از راه Core77",
-    "بازاندیشی ابزار دست‌کمکی لحیم‌کاری"
-   ],
-   "tags": [
-    "Hardware"
-   ],
-   "difficulty": "beginner",
-   "score": 49.99,
-   "published_at": "2026-12-29T13:00:09+00:00"
-  },
-  {
-   "id": "arxiv:2612.46501",
-   "external_id": "arxiv:2612.46501",
-   "source": "arxiv",
-   "title": "An analytically tractable spiking neuron model with tunable bandwidth and efficiency of population coding",
-   "url": "https://arxiv.org/abs/2612.46501",
-   "discussion_url": "https://arxiv.org/abs/2612.46501",
-   "author": "Wei Wei, Andreas Neef, Fred Wolf",
-   "source_meta": {
-    "arxiv_id": "2612.46501",
-    "categories": [
-     "q-bio.NC"
-    ],
-    "authors": [
-     "Wei Wei",
-     "Andreas Neef",
-     "Fred Wolf"
-    ]
-   },
-   "tldr_bullets": [
-    "An analytically solvable spiking neuron model with tunable population-coding bandwidth",
-    "Cortical populations code faster than single neurons' membrane constants or firing rates suggest",
-    "Fast action-potential initiation boosts high-frequency transmission and sharpens correlations"
-   ],
-   "tldr_bullets_fa": [
-    "مدل نورون اسپایکینگ با حل تحلیلی و پهنای باند قابل تنظیم برای کدگذاری جمعیتی",
-    "جمعیت‌های قشری سریع‌تر از آن کد می‌کنند که ثابت‌های غشا یا نرخ شلیک تک‌نورون‌ها نشان می‌دهد",
-    "شروع سریع پتانسیل عمل انتقال فرکانس بالا را تقویت و همبستگی‌ها را تیزتر می‌کند"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-29T12:29:43Z"
-  },
-  {
-   "author": "Frontiers in Neuroscience",
-   "difficulty": "advanced",
-   "discussion_url": null,
-   "external_id": "research:cmos-memristor-hybrid-synapse-snn-2025",
-   "id": "research:cmos-memristor-hybrid-synapse-snn-2025",
-   "score": 98,
-   "source": "arxiv",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "title": "CMOS-memristor hybrid synapse for noise-tolerant spiking networks (2025)",
-   "tldr_bullets": [
-    "A 1T1R synapse pairs a transistor with a memristor; whether the memristor sits at source or drain changes how it behaves",
-    "Using a SPICE model from fabricated devices, the team picked the optimal transistor and built a spiking inference accelerator",
-    "It classified reduced MNIST accurately in hardware, replacing ADC/DAC with DPI and LIF neurons for a compact, noise-tolerant design"
-   ],
-   "tldr_bullets_fa": [
-    "سیناپس 1T1R یک ترانزیستور را با memristor جفت می‌کند؛ اینکه memristor سمت source باشد یا drain رفتارش را عوض می‌کند",
-    "با مدل SPICE از دستگاه‌های ساخته‌شده، تیم ترانزیستور بهینه را انتخاب و شتاب‌دهندهٔ استنتاج spiking ساخت",
-    "MNIST کاهش‌یافته را دقیق در سخت‌افزار طبقه‌بندی کرد و ADC/DAC را با نورون‌های DPI و LIF جایگزین کرد برای طراحی فشرده و مقاوم به نویز"
-   ],
-   "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2025.1516971/full",
-   "published_at": "2026-12-29T12:26:32.242524+00:00"
-  },
-  {
-   "author": "Saha et al. / Advanced Science",
-   "difficulty": "advanced",
-   "discussion_url": null,
-   "external_id": "research:2d-iontronic-memtransistor-mos2-2026",
-   "id": "research:2d-iontronic-memtransistor-mos2-2026",
-   "score": 98,
-   "source": "arxiv",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "title": "Analog synaptic plasticity in 2D iontronic memtransistors (2026)",
-   "tldr_bullets": [
-    "A few-layer MoS2 channel with a solid polymer electrolyte gate couples slow ion migration to electronic transport",
-    "The device shows non-volatile analog memory, microsecond response and ultra-low energy, emulating EPSC/IPSC, paired-pulse effects and Hebbian learning",
-    "Its measured synaptic dynamics were plugged into a hybrid spiking-convolutional network for MNIST pattern recognition"
-   ],
-   "tldr_bullets_fa": [
-    "کانال MoS2 چندلایه با گیت الکترولیت پلیمری جامد، مهاجرت کند یون‌ها را به ترابرد الکترونی جفت می‌کند",
-    "دستگاه حافظهٔ آنالوگ غیرفرار، پاسخ میکروثانیه‌ای و انرژی فوق‌کم نشان می‌دهد و EPSC/IPSC و اثرات جفت‌پالس و یادگیری Hebbian را تقلید می‌کند",
-    "دینامیک سیناپسی اندازه‌گیری‌شده‌اش در شبکهٔ hybrid spiking-convolutional برای شناسایی الگوی MNIST به کار رفت"
-   ],
-   "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77150",
-   "published_at": "2026-12-29T12:25:32.242524+00:00"
-  },
-  {
-   "author": "IBM / IEEE Spectrum",
-   "difficulty": "intermediate",
-   "discussion_url": null,
-   "external_id": "research:ibm-truenorth-brainlike-efficiency-2014",
-   "id": "research:ibm-truenorth-brainlike-efficiency-2014",
-   "score": 98,
-   "source": "arxiv",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "title": "How IBM got brainlike efficiency from the TrueNorth chip (2014)",
-   "tldr_bullets": [
-    "TrueNorth packs 1 million programmable neurons and 256 million synapses into 4,096 neurosynaptic cores",
-    "Each core holds memory, computation and communication together — no von Neumann bottleneck",
-    "5.4 billion transistors, one of the largest CMOS chips of its time, running at a tiny fraction of conventional power"
-   ],
-   "tldr_bullets_fa": [
-    "TrueNorth یک میلیون نورون قابل‌برنامه‌ریزی و ۲۵۶ میلیون سیناپس را در ۴۰۹۶ هستهٔ neurosynaptic جا می‌دهد",
-    "هر هسته حافظه، محاسبه و ارتباط را با هم دارد — بدون گلوگاه von Neumann",
-    "۵٫۴ میلیارد ترانزیستور، یکی از بزرگ‌ترین تراشه‌های CMOS زمان خودش، با کسری کوچک از توان معمول"
-   ],
-   "url": "https://spectrum.ieee.org/how-ibm-got-brainlike-efficiency-from-the-truenorth-chip",
-   "published_at": "2026-12-29T12:24:32.242524+00:00"
-  },
-  {
-   "id": "hn:51102497",
-   "external_id": "hn:51102497",
-   "source": "hackernews",
-   "title": "Why Copenhagen is the coolest place to knit",
-   "url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
-   "discussion_url": "https://news.ycombinator.com/item?id=51102497",
-   "author": "lexoj",
-   "source_meta": {
-    "points": 30,
-    "comments": 20
-   },
-   "tldr_bullets": [
-    "Why Copenhagen is the coolest place to knit",
-    "30 points and 20 comments on Hacker News, via FT",
-    "Knitting culture as a window into the Danish capital"
-   ],
-   "tldr_bullets_fa": [
-    "چرا کپنهاگ باحال‌ترین جا برای بافتن است",
-    "۳۰ امتیاز و ۲۰ کامنت در Hacker News، از راه FT",
-    "فرهنگ بافندگی به‌عنوان پنجره‌ای به پایتخت دانمارک"
-   ],
-   "tags": [
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 49.35,
-   "published_at": "2026-12-29T12:12:20+00:00"
-  },
-  {
-   "id": "hn:51102377",
-   "external_id": "hn:51102377",
-   "source": "hackernews",
-   "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
-   "url": "https://github.com/constantterm/gln",
-   "discussion_url": "https://news.ycombinator.com/item?id=51102377",
-   "author": "eab-",
-   "source_meta": {
-    "points": 52,
-    "comments": 11
-   },
-   "tldr_bullets": [
-    "A claimed proof of Langlands reciprocity for GLn over number fields",
-    "Also claims the Grand Riemann Hypothesis; 52 points on Hacker News",
-    "Extraordinary claims in deep number theory — treat as unverified until experts check"
-   ],
-   "tldr_bullets_fa": [
-    "ادعای اثبات تقابل Langlands برای GLn روی میدان‌های عددی",
-    "فرضیهٔ بزرگ ریمان را هم ادعا می‌کند؛ ۵۲ امتیاز در Hacker News",
-    "ادعاهای خارق‌العاده در نظریهٔ اعداد عمیق — تا بررسی متخصصان، تأییدنشده بدان"
-   ],
-   "tags": [
-    "Research",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 53.46,
-   "published_at": "2026-12-29T11:58:22+00:00"
-  },
-  {
-   "id": "hn:51102346",
-   "external_id": "hn:51102346",
-   "source": "hackernews",
-   "title": "Terry A. Davis",
-   "url": "https://en.wikipedia.org/wiki/Terry_A._Davis",
-   "discussion_url": "https://news.ycombinator.com/item?id=51102346",
-   "author": "Purplestein",
-   "source_meta": {
-    "points": 90,
-    "comments": 43
-   },
-   "tldr_bullets": [
-    "Terry A. Davis — the Wikipedia page trending on Hacker News with 90 points",
-    "Creator of TempleOS, the single-developer operating system written in HolyC",
-    "A reminder of an extraordinary, tragic figure in computing history"
-   ],
-   "tldr_bullets_fa": [
-    "Terry A. Davis — صفحهٔ ویکی‌پدیای او با ۹۰ امتیاز در Hacker News داغ شده",
-    "سازندهٔ TempleOS، سیستم‌عاملی تک‌توسعه‌دهنده نوشته‌شده با HolyC",
-    "یادآوری چهره‌ای خارق‌العاده و تراژیک در تاریخ رایانش"
-   ],
-   "tags": [
-    "Systems",
-    "Career"
-   ],
-   "difficulty": "intermediate",
-   "score": 64.08,
-   "published_at": "2026-12-29T11:56:16+00:00"
-  },
-  {
-   "id": "hn:51102198",
-   "external_id": "hn:51102198",
-   "source": "hackernews",
-   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51102198",
-   "author": "g0xA52A2A",
-   "source_meta": {
-    "points": 77,
-    "comments": 34
-   },
-   "tldr_bullets": [
-    "Sony updated PlayStation's privacy policy with AI rules users cannot opt out of",
-    "77 points and 34 comments on Hacker News",
-    "Personal data can be used to train AI, with no opt-out offered"
-   ],
-   "tldr_bullets_fa": [
-    "Sony سیاست حریم خصوصی PlayStation را با قوانین AI به‌روز کرد که کاربر نمی‌تواند از آن‌ها انصراف دهد",
-    "۷۷ امتیاز و ۳۴ کامنت در Hacker News",
-    "دادهٔ شخصی می‌تواند برای آموزش AI استفاده شود، بدون امکان انصراف"
-   ],
-   "tags": [
-    "Security",
-    "AI/ML",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 61.55,
-   "published_at": "2026-12-29T11:37:46+00:00"
-  },
-  {
-   "id": "hn:51102137",
-   "external_id": "hn:51102137",
-   "source": "hackernews",
-   "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-   "url": "https://github.com/colombo-77/trapman",
-   "discussion_url": "https://news.ycombinator.com/item?id=51102137",
-   "author": "champike",
-   "source_meta": {
-    "points": 40,
-    "comments": 4
-   },
-   "tldr_bullets": [
-    "Trapman: endless honeypot maze for AI attack agents like ARTEX",
-    "A honeytrap/tarpit/maze that unravels on the fly to waste attacker tokens",
-    "Show HN, 40 points"
-   ],
-   "tldr_bullets_fa": [
-    "Trapman: هزارتوی هانی‌پات بی‌پایان برای عامل‌های حملهٔ AI مثل ARTEX",
-    "تله/تارپیت/هزارتویی که لحظه‌ای باز می‌شود تا توکن مهاجم را هدر دهد",
-    "Show HN با ۴۰ امتیاز"
-   ],
-   "tags": [
-    "Security",
-    "AI/ML"
-   ],
-   "difficulty": "intermediate",
-   "score": 47.52,
-   "published_at": "2026-12-29T11:30:35+00:00"
-  },
-  {
-   "id": "hn:51102057",
-   "external_id": "hn:51102057",
-   "source": "hackernews",
-   "title": "Show HN: Night Photography Planner",
-   "url": "https://starposure.com/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51102057",
-   "author": "brianhama",
-   "source_meta": {
-    "points": 26,
-    "comments": 3
-   },
-   "tldr_bullets": [
-    "Show HN: Night Photography Planner at starposure.com for planning astro shoots",
-    "26 points: plan Milky Way and star exposures before you drive out",
-    "A niche tool done well beats a generic weather app for photographers"
-   ],
-   "tldr_bullets_fa": [
-    "Show HN: برنامه‌ریز عکاسی شب در starposure.com برای برنامه‌ریزی عکاسی نجومی",
-    "۲۶ امتیاز: نوردهی راه شیری و ستاره‌ها را قبل از راه افتادن برنامه‌ریزی کن",
-    "ابزار تخصصیِ خوب برای عکاس‌ها از اپ آب‌وهوای عمومی بهتر است"
-   ],
-   "tags": [
-    "Web",
-    "Open Source"
-   ],
-   "difficulty": "beginner",
-   "score": 42.03,
-   "published_at": "2026-12-29T11:21:28+00:00"
-  },
-  {
-   "id": "hn:51102019",
-   "external_id": "hn:51102019",
-   "source": "hackernews",
-   "title": "Why is it so hard to buy things that work? (2022)",
-   "url": "https://danluu.com/nothing-works/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51102019",
-   "author": "mitxela",
-   "source_meta": {
-    "points": 88,
-    "comments": 59
-   },
-   "tldr_bullets": [
-    "Why is it so hard to buy things that work? (2022)",
-    "Dan Luu essay, 88 points on Hacker News",
-    "Incentives and complexity make reliable products surprisingly rare"
-   ],
-   "tldr_bullets_fa": [
-    "چرا خریدن چیزهایی که درست کار می‌کنند این‌قدر سخت است؟ (۲۰۲۲)",
-    "جستار Dan Luu با ۸۸ امتیاز در Hacker News",
-    "انگیزه‌ها و پیچیدگی، محصول قابل اعتماد را به‌طرز عجیبی کمیاب می‌کنند"
-   ],
-   "tags": [
-    "Career",
-    "Architecture"
-   ],
-   "difficulty": "beginner",
-   "score": 64.91,
-   "published_at": "2026-12-29T11:16:11+00:00"
-  },
-  {
-   "id": "hn:51101985",
-   "external_id": "hn:51101985",
-   "source": "hackernews",
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "discussion_url": "https://news.ycombinator.com/item?id=51101985",
-   "author": "frabjoused",
-   "source_meta": {
-    "points": 53,
-    "comments": 17
-   },
-   "tldr_bullets": [
-    "Anthropic removed a Claude feature that silently scanned your devices",
-    "53 points and 17 comments on Hacker News",
-    "The hidden 'umber finch' module scanned devices without telling users"
-   ],
-   "tldr_bullets_fa": [
-    "Anthropic قابلیتی از Claude را حذف کرد که بی‌سروصدا دستگاه‌هایت را اسکن می‌کرد",
-    "۵۳ امتیاز و ۱۷ کامنت در Hacker News",
-    "ماژول پنهان «umber finch» بدون اطلاع کاربر دستگاه‌ها را اسکن می‌کرد"
-   ],
-   "tags": [
-    "AI/ML",
-    "Security"
-   ],
-   "difficulty": "beginner",
-   "score": 55.08,
-   "published_at": "2026-12-29T11:12:53+00:00"
-  },
-  {
-   "id": "hn:51101836",
-   "external_id": "hn:51101836",
-   "source": "hackernews",
-   "title": "Those times the US military tried to shoot down the planet Venus",
-   "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51101836",
-   "author": "vincengomes",
-   "source_meta": {
-    "points": 59,
-    "comments": 4
-   },
-   "tldr_bullets": [
-    "Those times the US military tried to shoot down the planet Venus",
-    "59 points and 4 comments on Hacker News",
-    "Cold War radar and missile crews mistook Venus for a threat — more than once"
-   ],
-   "tldr_bullets_fa": [
-    "آن دفعاتی که ارتش آمریکا سعی کرد سیارهٔ زهره را سرنگون کند",
-    "۵۹ امتیاز و ۴ کامنت در Hacker News",
-    "رادارها و خدمهٔ موشکی جنگ سرد زهره را با تهدید اشتباه گرفتند — بیش از یک بار"
-   ],
-   "tags": [
-    "Research"
-   ],
-   "difficulty": "beginner",
-   "score": 51.82,
-   "published_at": "2026-12-29T10:54:19+00:00"
   }
  ]
 }
