@@ -1,6 +1,132 @@
 {
- "generated_at": "2027-01-01T12:24:00+00:00",
+ "generated_at": "2027-01-01T14:26:00+00:00",
  "items": [
+  {
+   "author": "Sahu, Jetty & Jammalamadaka, Nanotechnology (2021)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:graphene-oxide-synaptic-memristor-2021",
+   "id": "research:graphene-oxide-synaptic-memristor-2021",
+   "published_at": "2027-01-01T14:26:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Graphene oxide based synaptic memristor device for neuromorphic computing (2021)",
+   "tldr_bullets": [
+    "An Ag/graphene-oxide/fluorine-doped tin oxide memristor built to act as an electronic synapse",
+    "It shows analog memory, potentiation and depression, and mimics spike-timing-dependent plasticity (STDP)",
+    "Non-volatile endurance and retentivity make it a candidate device for brain-inspired neuromorphic systems"
+   ],
+   "tldr_bullets_fa": [
+    "ممریستور نقره/اکسید گرافن/اکسید قلع فلوئوردار که برای نقش سیناپس الکترونیکی ساخته شده",
+    "حافظهٔ آنالوگ، تقویت و تضعیف نشان می‌دهد و پلاستیسیتهٔ وابسته به زمان اسپایک (STDP) را تقلید می‌کند",
+    "دوام و ماندگاری غیرفرارش آن را نامزدی برای سامانه‌های نورومورفیک الهام‌گرفته از مغز می‌کند"
+   ],
+   "url": "https://iopscience.iop.org/article/10.1088/1361-6528/abd978"
+  },
+  {
+   "author": "Schottlender, Zhou, Volkova et al., arXiv (2026)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:synthetic-biological-intelligence-survey-2026",
+   "id": "research:synthetic-biological-intelligence-survey-2026",
+   "published_at": "2027-01-01T14:25:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Synthetic Biological Intelligence: system-level abstractions and adaptive bio-digital interaction (2026)",
+   "tldr_bullets": [
+    "A survey of Synthetic Biological Intelligence: living biological neural networks interfaced with hardware and software in a closed loop",
+    "It untangles the terminology — organoid intelligence, wetware computing, NeuroAI — and how they relate",
+    "Proposes a unified protocol across encoding, decoding, system engineering and benchmarking for bio-digital systems"
+   ],
+   "tldr_bullets_fa": [
+    "مروری بر هوش زیستی مصنوعی: شبکه‌های عصبی زیستی زنده که در حلقهٔ بسته به سخت‌افزار و نرم‌افزار وصل‌اند",
+    "اصطلاحات را روشن می‌کند — هوش ارگانوئیدی، رایانش وت‌ور، NeuroAI — و نسبت میانشان را",
+    "پروتکلی یکپارچه برای کدگذاری، کدگشایی، مهندسی سامانه و بنچمارک سامانه‌های زیستی-دیجیتال پیشنهاد می‌دهد"
+   ],
+   "url": "https://arxiv.org/html/2604.27933"
+  },
+  {
+   "author": "Oxley et al., J. NeuroInterventional Surgery (2021)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:stentrode-first-in-human-2021",
+   "id": "research:stentrode-first-in-human-2021",
+   "published_at": "2027-01-01T14:24:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Neuroscience",
+    "Hardware"
+   ],
+   "title": "Motor neuroprosthesis implanted with neurointerventional surgery: first in-human Stentrode experience (2021)",
+   "tldr_bullets": [
+    "Synchron's Stentrode — a stent-electrode array threaded through a vein to sit beside motor cortex, no open-brain surgery",
+    "Two ALS participants used wirelessly transmitted signals plus an eye-tracker to control Windows 10 at home",
+    "Click accuracy above 92% and up to about 20 correct characters per minute, enabling texting, shopping and banking"
+   ],
+   "tldr_bullets_fa": [
+    "Stentrode شرکت Synchron؛ آرایهٔ الکترودی استنت‌مانند که از راه رگ کنار قشر حرکتی می‌نشیند، بدون جراحی باز مغز",
+    "دو شرکت‌کنندهٔ مبتلا به ALS با سیگنال بی‌سیم و ردیاب چشم، Windows 10 را در خانه کنترل کردند",
+    "دقت کلیک بالای ۹۲٪ و تا حدود ۲۰ نویسهٔ درست در دقیقه؛ برای پیامک، خرید و بانکداری کافی بود"
+   ],
+   "url": "https://jnis.bmj.com/content/13/2/102.full.txt"
+  },
+  {
+   "id": "hn:51146184",
+   "external_id": "hn:51146184",
+   "source": "hackernews",
+   "title": "localhost has automatic subdomains",
+   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51146184",
+   "author": "michalc",
+   "source_meta": {
+    "points": 128,
+    "comments": 32
+   },
+   "tldr_bullets": [
+    "localhost has automatic subdomains — a development tip worth knowing",
+    "Subdomains of localhost resolve locally, handy for multi-tenant or cookie testing",
+    "128 points and 32 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "localhost زیر‌دامنه‌های خودکار دارد؛ نکته‌ای کاربردی برای توسعه",
+    "زیر‌دامنه‌های localhost به‌صورت محلی resolve می‌شوند و برای تست چندمستأجری یا کوکی مفیدند",
+    "۱۲۸ امتیاز و ۳۲ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "Web",
+    "Backend"
+   ],
+   "difficulty": "beginner",
+   "score": 67.02,
+   "published_at": "2027-01-01T12:46:10+00:00"
+  },
   {
    "author": "Kagan, Kitchen, Tran et al., Neuron (2022)",
    "difficulty": "advanced",
@@ -32,6 +158,36 @@
     "نویسندگان آن را هوش زیستی مصنوعی می‌نامند: نورون‌ها فعالیتشان را از ورودی حسی کم، هدفمند سازمان می‌دهند"
    ],
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9747182/"
+  },
+  {
+   "id": "hn:51146010",
+   "external_id": "hn:51146010",
+   "source": "hackernews",
+   "title": "How not to release historic source code (2024)",
+   "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51146010",
+   "author": "michalpleban",
+   "source_meta": {
+    "points": 35,
+    "comments": 12
+   },
+   "tldr_bullets": [
+    "How not to release historic source code (2024) — from the OS/2 Museum",
+    "A cautionary look at how old source releases can go wrong",
+    "35 points and 12 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "چطور سورس‌کد تاریخی را منتشر نکنیم (۲۰۲۴)؛ از موزهٔ OS/2",
+    "نگاهی هشداردهنده به اینکه انتشار سورس‌های قدیمی چطور می‌تواند خراب شود",
+    "۳۵ امتیاز و ۱۲ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "Systems",
+    "Research"
+   ],
+   "difficulty": "intermediate",
+   "score": 49.38,
+   "published_at": "2027-01-01T12:23:28+00:00"
   },
   {
    "author": "Brown, Chad, Kamarudin, Bin, Dugan & Furber, IEEE Trans. Multiscale Comput. Syst. (2017)",
@@ -173,6 +329,36 @@
     "Python"
    ],
    "difficulty": "advanced"
+  },
+  {
+   "id": "hn:51145835",
+   "external_id": "hn:51145835",
+   "source": "hackernews",
+   "title": "Tell HN: You can't ever change your Anthropic email",
+   "url": "https://news.ycombinator.com/item?id=51145835",
+   "discussion_url": "https://news.ycombinator.com/item?id=51145835",
+   "author": "azalemeth",
+   "source_meta": {
+    "points": 126,
+    "comments": 74
+   },
+   "tldr_bullets": [
+    "Tell HN: you can never change the email on a personal Anthropic account",
+    "The poster's partner was locked out of her mail; exports go to the inaccessible address",
+    "Support's answer: export data, cancel, delete the account and create a new one; 126 points, 74 comments"
+   ],
+   "tldr_bullets_fa": [
+    "Tell HN: ایمیل حساب شخصی Anthropic را هرگز نمی‌توان عوض کرد",
+    "شریک نویسنده از ایمیلش بیرون افتاده و خروجی داده‌ها به همان نشانی دست‌نیافتنی می‌رود",
+    "پاسخ پشتیبانی: داده را خروجی بگیرید، اشتراک را لغو و حساب را حذف کنید و حساب تازه بسازید؛ ۱۲۶ امتیاز و ۷۴ دیدگاه"
+   ],
+   "tags": [
+    "Career",
+    "Security"
+   ],
+   "difficulty": "beginner",
+   "score": 69.7,
+   "published_at": "2027-01-01T12:02:37+00:00"
   },
   {
    "external_id": "gh:1034573460",
@@ -319,6 +505,36 @@
     "Frontend"
    ],
    "difficulty": "beginner"
+  },
+  {
+   "id": "hn:51145206",
+   "external_id": "hn:51145206",
+   "source": "hackernews",
+   "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+   "url": "https://github.com/ianchitdas/Cadence",
+   "discussion_url": "https://news.ycombinator.com/item?id=51145206",
+   "author": "anchit555",
+   "source_meta": {
+    "points": 29,
+    "comments": 12
+   },
+   "tldr_bullets": [
+    "Show HN: Cadence — plan all 12 months on one screen like a wall calendar, no scrolling",
+    "A year-at-a-glance planner presented as a single wall-calendar view",
+    "29 points and 12 comments on Hacker News"
+   ],
+   "tldr_bullets_fa": [
+    "Show HN: Cadence؛ هر ۱۲ ماه را روی یک صفحه مثل تقویم دیواری برنامه‌ریزی کنید، بدون اسکرول",
+    "برنامه‌ریز نمای یک‌ساله در قالب یک تقویم دیواری واحد",
+    "۲۹ امتیاز و ۱۲ دیدگاه در Hacker News"
+   ],
+   "tags": [
+    "Frontend",
+    "Open Source"
+   ],
+   "difficulty": "beginner",
+   "score": 47.32,
+   "published_at": "2027-01-01T10:46:35+00:00"
   },
   {
    "external_id": "hn:51096951",
@@ -7831,6 +8047,36 @@
    "url": "https://med.stanford.edu/news/all-news/2023/08/brain-implant-speech-als.html"
   },
   {
+   "id": "hn:51114742",
+   "external_id": "hn:51114742",
+   "source": "hackernews",
+   "title": "Lisp Interpreter in SQL (2025)",
+   "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51114742",
+   "author": "turtleyacht",
+   "source_meta": {
+    "points": 25,
+    "comments": 0
+   },
+   "tldr_bullets": [
+    "Lisp Interpreter in SQL (2025) — Explain Extended's New Year tradition",
+    "A working Lisp interpreter implemented inside SQL queries",
+    "25 points on Hacker News; a fun deep-dive for SQL and language nerds"
+   ],
+   "tldr_bullets_fa": [
+    "مفسر Lisp در SQL (۲۰۲۵)؛ سنت سال نوی Explain Extended",
+    "یک مفسر Lisp کارآمد که داخل کوئری‌های SQL پیاده شده",
+    "۲۵ امتیاز در Hacker News؛ خواندنی سرگرم‌کننده و عمیق برای علاقه‌مندان SQL و زبان‌ها"
+   ],
+   "tags": [
+    "Algorithms",
+    "Databases"
+   ],
+   "difficulty": "advanced",
+   "score": 39.2,
+   "published_at": "2026-12-30T05:17:55+00:00"
+  },
+  {
    "id": "hn:51114644",
    "external_id": "hn:51114644",
    "source": "hackernews",
@@ -9342,276 +9588,6 @@
    "difficulty": "advanced",
    "score": 47.13,
    "published_at": "2026-12-29T18:48:53+00:00"
-  },
-  {
-   "id": "arxiv:2612.47138",
-   "external_id": "arxiv:2612.47138",
-   "source": "arxiv",
-   "title": "Projective Quantum Phase Estimation and Corresponding Fault Tolerant Cost",
-   "url": "https://arxiv.org/abs/2612.47138",
-   "discussion_url": "https://arxiv.org/abs/2612.47138",
-   "author": "Hussain Ali Razvi, Vysakh Sajeevkumar, I-Chi Chen",
-   "source_meta": {
-    "arxiv_id": "2612.47138",
-    "categories": [
-     "quant-ph"
-    ],
-    "authors": [
-     "Hussain Ali Razvi",
-     "Vysakh Sajeevkumar",
-     "I-Chi Chen",
-     "Ivana Miháliková"
-    ]
-   },
-   "tldr_bullets": [
-    "Symmetry projection plus quantum phase estimation for many-body ground-state energies",
-    "Extended from spin systems to fermions, with spin, charge and particle-number projection",
-    "Success probability jumps: Heisenberg 35.7% to 89.3%, Fermi-Hubbard 13.6% to 95.5%"
-   ],
-   "tldr_bullets_fa": [
-    "تصویرسازی تقارن به‌علاوهٔ تخمین فاز کوانتومی برای انرژی حالت پایهٔ سیستم‌های چندجسمی",
-    "از سیستم‌های اسپینی به فرمیون‌ها گسترش یافت، با تصویرسازی اسپین، بار و عدد ذره",
-    "احتمال موفقیت می‌پرد: هایزنبرگ ۳۵٫۷٪ به ۸۹٫۳٪، فرمی-هابارد ۱۳٫۶٪ به ۹۵٫۵٪"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-29T18:36:58Z"
-  },
-  {
-   "id": "hn:51107861",
-   "external_id": "hn:51107861",
-   "source": "hackernews",
-   "title": "The great de-skilling of tech workers",
-   "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51107861",
-   "author": "jpmcb",
-   "source_meta": {
-    "points": 87,
-    "comments": 96
-   },
-   "tldr_bullets": [
-    "An essay on the great de-skilling of tech workers, 87 points and 96 comments on Hacker News",
-    "Argues AI tooling is eroding deep engineering skill and judgment",
-    "A personal, angry take on how the profession is changing"
-   ],
-   "tldr_bullets_fa": [
-    "مقاله‌ای دربارهٔ مهارت‌زدایی بزرگ از نیروی فنی، ۸۷ امتیاز و ۹۶ کامنت در Hacker News",
-    "می‌گوید ابزارهای AI مهارت عمیق مهندسی و قضاوت را فرسوده می‌کنند",
-    "نگاهی شخصی و عصبانی به چگونگی تغییر این حرفه"
-   ],
-   "tags": [
-    "Career",
-    "AI/ML"
-   ],
-   "difficulty": "beginner",
-   "score": 66.45,
-   "published_at": "2026-12-29T18:35:58+00:00"
-  },
-  {
-   "id": "hn:51107845",
-   "external_id": "hn:51107845",
-   "source": "hackernews",
-   "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-   "url": "https://osano.ai/words/anthropic-is-evil",
-   "discussion_url": "https://news.ycombinator.com/item?id=51107845",
-   "author": "arlogilbert",
-   "source_meta": {
-    "points": 283,
-    "comments": 115
-   },
-   "tldr_bullets": [
-    "A sharply critical essay arguing Anthropic is a bad company, trending on Hacker News with 283 points",
-    "115 comments signal a heated debate about AI labs, safety claims and business practices",
-    "An opinion piece, not reporting — read it as one side of an argument"
-   ],
-   "tldr_bullets_fa": [
-    "مقاله‌ای تند و انتقادی که می‌گوید Anthropic شرکت بدی است، با ۲۸۳ امتیاز در Hacker News داغ شده",
-    "۱۱۵ کامنت نشان از بحث داغ دربارهٔ آزمایشگاه‌های AI، ادعاهای ایمنی و رویه‌های تجاری دارد",
-    "نوشتهٔ نظر شخصی است نه گزارش خبری — آن را یک طرف بحث بخوانید"
-   ],
-   "tags": [
-    "AI/ML",
-    "Career"
-   ],
-   "difficulty": "beginner",
-   "score": 80.3,
-   "published_at": "2026-12-29T18:35:08+00:00"
-  },
-  {
-   "id": "research:spinnaker-million-core-neuromorphic-2018",
-   "external_id": "research:spinnaker-million-core-neuromorphic-2018",
-   "source": "arxiv",
-   "title": "SpiNNaker: the million-core neuromorphic supercomputer switched on (2018)",
-   "url": "https://www.manchester.ac.uk/about/news/human-brain-supercomputer-with-1million-processors-switched-on-for-first-time/",
-   "discussion_url": null,
-   "author": "University of Manchester",
-   "score": 98,
-   "published_at": "2026-12-29T18:25:57.446730+00:00",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "SpiNNaker, built at Manchester, is a neuromorphic supercomputer with one million processor cores, switched on in November 2018",
-    "It mimics the brain's massively parallel communication, sending billions of small messages to thousands of destinations at once",
-    "It can model up to a billion biological neurons in real time — about 1% of the human brain, roughly a mouse brain"
-   ],
-   "tldr_bullets_fa": [
-    "SpiNNaker ساختهٔ منچستر یک ابررایانهٔ نورومورفیک با یک میلیون هستهٔ پردازشی است که در نوامبر ۲۰۱۸ روشن شد",
-    "ارتباط موازی گستردهٔ مغز را تقلید می‌کند و میلیاردها پیام کوچک را هم‌زمان به هزاران مقصد می‌فرستد",
-    "می‌تواند تا یک میلیارد نورون زیستی را در زمان واقعی مدل کند — حدود ۱٪ مغز انسان، تقریباً مغز موش"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "difficulty": "advanced"
-  },
-  {
-   "id": "research:dishbrain-neurons-play-pong-2022",
-   "external_id": "research:dishbrain-neurons-play-pong-2022",
-   "source": "arxiv",
-   "title": "DishBrain: 800,000 living brain cells in a dish learn to play Pong (2022)",
-   "url": "https://www.monash.edu/medicine/news/latest/2022-articles/brain-cells-in-a-dish-learn-to-play-pong",
-   "discussion_url": null,
-   "author": "Monash University / Cortical Labs / Neuron",
-   "score": 97,
-   "published_at": "2026-12-29T18:24:57.446730+00:00",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "A Melbourne team showed 800,000 brain cells living in a dish can perform goal-directed tasks — playing the game Pong",
-    "Electrodes stimulate the cells with ball position and read their activity to move the paddle; feedback teaches them to return the ball",
-    "Published in Neuron, DishBrain is a step toward biological computer chips and testing drugs on neural function"
-   ],
-   "tldr_bullets_fa": [
-    "تیمی در ملبورن نشان داد ۸۰۰ هزار سلول مغزی زنده در ظرف می‌توانند کار هدفمند انجام دهند — بازی Pong",
-    "الکترودها موقعیت توپ را به سلول‌ها تحریک می‌کنند و فعالیتشان را برای حرکت پارو می‌خوانند؛ بازخورد به آن‌ها یاد می‌دهد توپ را برگردانند",
-    "DishBrain که در Neuron منتشر شد گامی به سوی تراشه‌های رایانه‌ای زیستی و تست دارو روی عملکرد عصبی است"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "Hardware"
-   ],
-   "difficulty": "advanced"
-  },
-  {
-   "id": "research:psiquantum-photonic-quantum-platform-2025",
-   "external_id": "research:psiquantum-photonic-quantum-platform-2025",
-   "source": "arxiv",
-   "title": "PsiQuantum: a manufacturable photonic quantum computing platform (2025)",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12095036/",
-   "discussion_url": null,
-   "author": "PsiQuantum / Nature",
-   "score": 96,
-   "published_at": "2026-12-29T18:23:57.446730+00:00",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "PsiQuantum benchmarked silicon-photonics modules that generate, manipulate, network and detect photonic qubits, made in a commercial 300mm foundry",
-    "Dual-rail qubits hit 99.98% state preparation and measurement fidelity, 99.22% two-qubit fusion and 99.72% chip-to-chip interconnect, conditional on detection",
-    "Photons promise low noise, easy networking and mass manufacturing — the route PsiQuantum bets on for million-qubit fault-tolerant machines"
-   ],
-   "tldr_bullets_fa": [
-    "PsiQuantum ماژول‌های سیلیکون-فوتونیک را بنچمارک کرد که کیوبیت‌های فوتونی را تولید، دست‌کاری، شبکه و آشکار می‌کنند، ساخته‌شده در فاندری تجاری ۳۰۰ میلی‌متری",
-    "کیوبیت‌های dual-rail به وفاداری ۹۹٫۹۸٪ در آماده‌سازی و اندازه‌گیری حالت، ۹۹٫۲۲٪ در fusion دوکیوبیتی و ۹۹٫۷۲٪ در اتصال تراشه‌به‌تراشه رسیدند، مشروط به آشکارسازی",
-    "فوتون‌ها نویز کم، شبکه‌سازی آسان و تولید انبوه وعده می‌دهند — مسیری که PsiQuantum برای ماشین‌های خطاپذیر میلیون‌کیوبیتی رویش شرط بسته"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Hardware"
-   ],
-   "difficulty": "advanced"
-  },
-  {
-   "id": "arxiv:2612.47071",
-   "external_id": "arxiv:2612.47071",
-   "source": "arxiv",
-   "title": "Exponential Predictive Advantage of Qubits over Bits",
-   "url": "https://arxiv.org/abs/2612.47071",
-   "discussion_url": "https://arxiv.org/abs/2612.47071",
-   "author": "Anubhav Chaturvedi",
-   "source_meta": {
-    "arxiv_id": "2612.47071",
-    "categories": [
-     "quant-ph"
-    ],
-    "authors": [
-     "Anubhav Chaturvedi"
-    ]
-   },
-   "tldr_bullets": [
-    "A learner keeping q qubits can outscore the best learner with 2^(q/2) classical bits",
-    "Exponentially many more correct answers on average, though each step's gain is exponentially small",
-    "Four classical bits per qubit keep the per-step accuracy gain below one third"
-   ],
-   "tldr_bullets_fa": [
-    "یادگیرنده‌ای با q کیوبیت می‌تواند از بهترین یادگیرنده با 2^(q/2) بیت کلاسیک جلو بزند",
-    "به‌طور میانگین پاسخ درستِ نمایی بیشتر، هرچند سود هر گام نمایی کوچک است",
-    "چهار بیت کلاسیک به‌ازای هر کیوبیت سود دقت هر گام را زیر یک‌سوم نگه می‌دارد"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-29T18:03:00Z"
-  },
-  {
-   "id": "arxiv:2612.47042",
-   "external_id": "arxiv:2612.47042",
-   "source": "arxiv",
-   "title": "Universal Exact Unitary Synthesis with Programmable Multi-Qubit Gates",
-   "url": "https://arxiv.org/abs/2612.47042",
-   "discussion_url": "https://arxiv.org/abs/2612.47042",
-   "author": "Taiqi Zhou, Chen Huang, Zhiding Liang",
-   "source_meta": {
-    "arxiv_id": "2612.47042",
-    "categories": [
-     "quant-ph",
-     "cs.CC"
-    ],
-    "authors": [
-     "Taiqi Zhou",
-     "Chen Huang",
-     "Zhiding Liang"
-    ]
-   },
-   "tldr_bullets": [
-    "Exact three-qubit unitary synthesis in eight entangling steps instead of eleven",
-    "Simultaneous tunable ZZ couplings on all three pairs do the trick",
-    "Coplanar-ZZ decomposition realizes every SU(8) unitary without ancillas"
-   ],
-   "tldr_bullets_fa": [
-    "سنتز یکانی دقیق سه‌کیوبیتی در هشت گام درهم‌تننده به‌جای یازده گام",
-    "جفت‌شدگی‌های ZZ هم‌زمان و تنظیم‌پذیر روی هر سه جفت کار را انجام می‌دهند",
-    "تجزیهٔ Coplanar-ZZ هر یکانی SU(8) را بدون کیوبیت کمکی محقق می‌کند"
-   ],
-   "tags": [
-    "Research",
-    "Quantum",
-    "Algorithms"
-   ],
-   "difficulty": "advanced",
-   "score": 62.0,
-   "published_at": "2026-12-29T17:50:36Z"
   }
  ]
 }
