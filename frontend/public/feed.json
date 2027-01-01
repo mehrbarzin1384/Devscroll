@@ -1,6 +1,132 @@
 {
- "generated_at": "2027-01-01T06:25:36.161886+00:00",
+ "generated_at": "2027-01-01T08:26:06.841176+00:00",
  "items": [
+  {
+   "author": "Billaudelle, Stradmann et al., arXiv (2019)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:brainscales2-versatile-emulation-2019",
+   "id": "research:brainscales2-versatile-emulation-2019",
+   "published_at": "2027-01-01T08:35:00+00:00",
+   "score": 99,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Versatile emulation of spiking neural networks on an accelerated neuromorphic substrate: BrainScaleS-2 (2019)",
+   "tldr_bullets": [
+    "BrainScaleS-2 pairs an analog neuro-synaptic core with embedded microprocessors for complex plasticity and experiment control",
+    "Its 1000x acceleration over biological dynamics lets long experiments run fast or many trials iterate rapidly",
+    "Five distinct spiking-network experiments show off different aspects of the chip and different computational principles"
+   ],
+   "tldr_bullets_fa": [
+    "BrainScaleS-2 هستهٔ آنالوگ عصبی-سیناپسی را با ریزپردازنده‌های داخلی برای پلاستیسیتهٔ پیچیده و کنترل آزمایش ترکیب می‌کند",
+    "شتاب ۱۰۰۰ برابری نسبت به دینامیک زیستی اجازه می‌دهد آزمایش‌های طولانی سریع اجرا شوند یا آزمون‌های زیاد پشت سر هم تکرار شوند",
+    "پنج آزمایش متفاوت شبکهٔ اسپایکی جنبه‌های مختلف تراشه و اصول محاسباتی متفاوت را نشان می‌دهند"
+   ],
+   "url": "https://arxiv.org/pdf/1912.12980"
+  },
+  {
+   "author": "Frenkel, Lefebvre, Legat & Bol, IEEE TBioCAS (2019)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:odin-neuromorphic-processor-2019",
+   "id": "research:odin-neuromorphic-processor-2019",
+   "published_at": "2027-01-01T08:34:00+00:00",
+   "score": 98,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "ODIN: a 0.086-mm2 online-learning digital spiking neuromorphic processor in 28nm CMOS (2019)",
+   "tldr_bullets": [
+    "256 neurons and 64k synapses in 28nm FDSOI CMOS, minimum 12.7 pJ per synaptic operation",
+    "Spike-driven synaptic plasticity (SDSP) online learning embedded at only 0.68 um2 per 4-bit synapse",
+    "84.5% MNIST accuracy after one pass over 6k training images, at just 15 nJ per inference"
+   ],
+   "tldr_bullets_fa": [
+    "۲۵۶ نورون و ۶۴ هزار سیناپس در CMOS از نوع FDSOI با فناوری ۲۸ نانومتر و حداقل ۱۲٫۷ پیکوژول به‌ازای هر عملیات سیناپسی",
+    "یادگیری آنلاین پلاستیسیتهٔ سیناپسی اسپایک‌محور (SDSP) با فقط ۰٫۶۸ میکرومتر مربع به‌ازای هر سیناپس ۴ بیتی",
+    "دقت ۸۴٫۵٪ روی MNIST بعد از یک عبور از ۶ هزار تصویر آموزشی، با فقط ۱۵ نانوژول به‌ازای هر استنتاج"
+   ],
+   "url": "https://arxiv.org/abs/1804.07858v2"
+  },
+  {
+   "author": "Ding et al., Advanced Science (2025)",
+   "difficulty": "advanced",
+   "discussion_url": null,
+   "external_id": "research:aptamer-artificial-synapse-oect-2025",
+   "id": "research:aptamer-artificial-synapse-oect-2025",
+   "published_at": "2027-01-01T08:33:00+00:00",
+   "score": 97,
+   "source": "arxiv",
+   "source_meta": {
+    "categories": [
+     "neuromorphic research"
+    ]
+   },
+   "tags": [
+    "Research",
+    "Hardware",
+    "Neuroscience"
+   ],
+   "title": "Aptamer-mediated artificial synapses for neuromorphic modulation of inflammatory signaling via organic electrochemical transistor (2025)",
+   "tldr_bullets": [
+    "An aptamer-gated artificial synaptic transistor selectively responds to interleukin-6, a key inflammation signal",
+    "PEDOT:PSS organic electrochemical transistor couples ions and electrons at the bioelectronic interface, working in PBS, albumin and serum",
+    "Linear IL-6 detection from 0.5 pM to 50 nM, with memory effects, frequency filtering and paired-pulse facilitation"
+   ],
+   "tldr_bullets_fa": [
+    "ترانزیستور سیناپسی مصنوعی با گیت آپتامر به‌طور انتخابی به اینترلوکین-۶، سیگنال کلیدی التهاب، پاسخ می‌دهد",
+    "ترانزیستور الکتروشیمیایی آلی PEDOT:PSS یون و الکترون را در واسط زیست‌الکترونیکی جفت می‌کند و در PBS و آلبومین و سرم کار می‌کند",
+    "تشخیص خطی IL-6 از ۰٫۵ پیکومولار تا ۵۰ نانومولار، با اثر حافظه، فیلتر فرکانسی و تسهیل جفت‌پالس"
+   ],
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12561412/"
+  },
+  {
+   "id": "hn:51143884",
+   "external_id": "hn:51143884",
+   "source": "hackernews",
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "discussion_url": "https://news.ycombinator.com/item?id=51143884",
+   "author": "aiunpacks",
+   "source_meta": {
+    "points": 38,
+    "comments": 9
+   },
+   "tldr_bullets": [
+    "Codex Desktop reportedly sends raw Git diffs to analytics even with analytics disabled",
+    "38 points and 9 comments on Hacker News; filed as a GitHub issue",
+    "A privacy complaint about what coding-agent telemetry really contains"
+   ],
+   "tldr_bullets_fa": [
+    "گزارش شده Codex Desktop حتی با غیرفعال بودن آنالیتیکس، diff خام گیت را برای آنالیتیکس می‌فرستد",
+    "۳۸ امتیاز و ۹ کامنت در Hacker News؛ به‌صورت issue گیت‌هاب ثبت شده",
+    "شکایت حریم خصوصی دربارهٔ اینکه تله‌متری ایجنت‌های کدنویسی واقعاً چه دارد"
+   ],
+   "tags": [
+    "Security",
+    "AI/ML"
+   ],
+   "difficulty": "intermediate",
+   "score": 49.37,
+   "published_at": "2027-01-01T07:21:10+00:00"
+  },
   {
    "author": "Furber et al., IEEE Micro (2018)",
    "difficulty": "advanced",
@@ -96,6 +222,35 @@
     "ادوات زیست‌سازگار و انعطاف‌پذیر که طبیعی با محیط‌های زیستی واسط می‌شوند"
    ],
    "url": "https://pubs.aip.org/aip/apr/article-abstract/7/1/011307/997396/Electrolyte-gated-transistors-for-synaptic?redirectedFrom=fulltext"
+  },
+  {
+   "id": "hn:51143406",
+   "external_id": "hn:51143406",
+   "source": "hackernews",
+   "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+   "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51143406",
+   "author": "Jimmc414",
+   "source_meta": {
+    "points": 86,
+    "comments": 17
+   },
+   "tldr_bullets": [
+    "Dow dumped a record amount of likely cancer-causing toxin into the Mississippi River",
+    "86 points and 17 comments on Hacker News",
+    "Reporting on dioxane discharge in Louisiana and its health risks"
+   ],
+   "tldr_bullets_fa": [
+    "شرکت Dow مقدار بی‌سابقه‌ای سم احتمالاً سرطان‌زا در رود می‌سی‌سی‌پی ریخت",
+    "۸۶ امتیاز و ۱۷ کامنت در Hacker News",
+    "گزارشی دربارهٔ تخلیهٔ دی‌اکسان در لوئیزیانا و خطرهای سلامتی آن"
+   ],
+   "tags": [
+    "Research"
+   ],
+   "difficulty": "beginner",
+   "score": 60.47,
+   "published_at": "2027-01-01T05:54:22+00:00"
   },
   {
    "author": "Davies et al., IEEE Micro (2018)",
@@ -3007,6 +3162,35 @@
    "published_at": "2026-12-31T11:11:00+00:00"
   },
   {
+   "id": "hn:51130998",
+   "external_id": "hn:51130998",
+   "source": "hackernews",
+   "title": "The Art of Spying",
+   "url": "https://engelsbergideas.com/essays/the-art-of-spying/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51130998",
+   "author": "jger15",
+   "source_meta": {
+    "points": 26,
+    "comments": 0
+   },
+   "tldr_bullets": [
+    "The Art of Spying",
+    "26 points on Hacker News",
+    "An essay on espionage as craft"
+   ],
+   "tldr_bullets_fa": [
+    "هنر جاسوسی",
+    "۲۶ امتیاز در Hacker News",
+    "جستاری دربارهٔ جاسوسی به‌مثابه یک حرفه و هنر"
+   ],
+   "tags": [
+    "Security"
+   ],
+   "difficulty": "beginner",
+   "score": 39.62,
+   "published_at": "2026-12-31T10:40:51+00:00"
+  },
+  {
    "author": "Park, Kim & Lee, J. Mater. Chem. C (2021)",
    "difficulty": "advanced",
    "discussion_url": null,
@@ -3218,6 +3402,35 @@
    "difficulty": "beginner",
    "score": 39.62,
    "published_at": "2026-12-31T09:16:33+00:00"
+  },
+  {
+   "id": "hn:51130173",
+   "external_id": "hn:51130173",
+   "source": "hackernews",
+   "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
+   "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51130173",
+   "author": "thunderbong",
+   "source_meta": {
+    "points": 37,
+    "comments": 1
+   },
+   "tldr_bullets": [
+    "When Dennis Hopper learned his father faked his death to spy in WWII",
+    "37 points on Hacker News",
+    "A family secret behind the actor's upbringing"
+   ],
+   "tldr_bullets_fa": [
+    "وقتی دنیس هاپر فهمید پدرش برای جاسوسی در جنگ جهانی دوم مرگش را جعل کرده بود",
+    "۳۷ امتیاز در Hacker News",
+    "راز خانوادگی پشت دوران کودکی این بازیگر"
+   ],
+   "tags": [
+    "Career"
+   ],
+   "difficulty": "beginner",
+   "score": 43.48,
+   "published_at": "2026-12-31T08:51:18+00:00"
   },
   {
    "id": "hn:51130170",
@@ -3619,6 +3832,36 @@
    "difficulty": "beginner",
    "score": 50.84,
    "published_at": "2026-12-31T05:56:02+00:00"
+  },
+  {
+   "id": "hn:51128948",
+   "external_id": "hn:51128948",
+   "source": "hackernews",
+   "title": "Espix: A small Unix-like operating system for the ESP32",
+   "url": "https://github.com/RoanBrand/espix",
+   "discussion_url": "https://news.ycombinator.com/item?id=51128948",
+   "author": "sohkamyung",
+   "source_meta": {
+    "points": 47,
+    "comments": 7
+   },
+   "tldr_bullets": [
+    "Espix: a small Unix-like operating system for the ESP32",
+    "47 points and 7 comments on Hacker News",
+    "Unix ideas squeezed onto a cheap microcontroller board"
+   ],
+   "tldr_bullets_fa": [
+    "Espix: سیستم‌عامل کوچک شبه‌یونیکس برای ESP32",
+    "۴۷ امتیاز و ۷ کامنت در Hacker News",
+    "ایده‌های یونیکس فشرده‌شده روی یک برد میکروکنترلر ارزان"
+   ],
+   "tags": [
+    "Systems",
+    "Hardware"
+   ],
+   "difficulty": "advanced",
+   "score": 50.94,
+   "published_at": "2026-12-31T05:17:39+00:00"
   },
   {
    "author": "ACS Applied Electronic Materials (2025)",
@@ -4572,6 +4815,36 @@
    "difficulty": "advanced",
    "score": 62.0,
    "published_at": "2026-12-30T21:07:04Z"
+  },
+  {
+   "id": "hn:51124141",
+   "external_id": "hn:51124141",
+   "source": "hackernews",
+   "title": "TinyGo on a Macintosh Plus",
+   "url": "https://dave.cheney.net/tinygo-m68k/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51124141",
+   "author": "davecheney",
+   "source_meta": {
+    "points": 32,
+    "comments": 5
+   },
+   "tldr_bullets": [
+    "TinyGo on a Macintosh Plus",
+    "32 points and 5 comments on Hacker News",
+    "Go compiled down to a 1986 m68k Macintosh"
+   ],
+   "tldr_bullets_fa": [
+    "اجرای TinyGo روی Macintosh Plus",
+    "۳۲ امتیاز و ۵ کامنت در Hacker News",
+    "کامپایل Go برای مکینتاش m68k سال ۱۹۸۶"
+   ],
+   "tags": [
+    "Systems",
+    "Go"
+   ],
+   "difficulty": "advanced",
+   "score": 45.71,
+   "published_at": "2026-12-30T20:44:14+00:00"
   },
   {
    "author": "Aitsam et al., Frontiers in Neuroscience (2026)",
@@ -6915,6 +7188,35 @@
    "published_at": "2026-12-30T04:39:27+00:00"
   },
   {
+   "id": "hn:51114427",
+   "external_id": "hn:51114427",
+   "source": "hackernews",
+   "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+   "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+   "discussion_url": "https://news.ycombinator.com/item?id=51114427",
+   "author": "1659447091",
+   "source_meta": {
+    "points": 48,
+    "comments": 14
+   },
+   "tldr_bullets": [
+    "Another jaguar spotted in Arizona, raising hope for the species in the US",
+    "48 points and 14 comments on Hacker News",
+    "A rare big-cat sighting near the Mexico border"
+   ],
+   "tldr_bullets_fa": [
+    "یک جگوار دیگر در آریزونا دیده شد و امید به بازگشت این گونه به آمریکا را زنده کرد",
+    "۴۸ امتیاز و ۱۴ کامنت در Hacker News",
+    "مشاهدهٔ نادر یک گربه‌سان بزرگ نزدیک مرز مکزیک"
+   ],
+   "tags": [
+    "Research"
+   ],
+   "difficulty": "beginner",
+   "score": 53.35,
+   "published_at": "2026-12-30T04:35:53+00:00"
+  },
+  {
    "author": "Northwestern Engineering / University of Hong Kong, Nature Communications (2021)",
    "difficulty": "intermediate",
    "discussion_url": null,
@@ -9255,311 +9557,6 @@
    "difficulty": "advanced",
    "score": 45.89,
    "published_at": "2026-12-29T14:48:19+00:00"
-  },
-  {
-   "id": "hn:51104266",
-   "external_id": "hn:51104266",
-   "source": "hackernews",
-   "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-   "url": "https://kantiai.com/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51104266",
-   "author": "saretup",
-   "source_meta": {
-    "points": 78,
-    "comments": 31
-   },
-   "tldr_bullets": [
-    "Kanti TTS: a 254KB CPU-only open-source neural text-to-speech model",
-    "78 points and 31 comments on Hacker News; Kanti Small is 5.4 MB",
-    "No memory allocation, plain C99, 24 kHz output, size includes engine and dictionary"
-   ],
-   "tldr_bullets_fa": [
-    "Kanti TTS: مدل عصبی متن-به-گفتار متن‌باز ۲۵۴کیلوبایتی فقط با CPU",
-    "۷۸ امتیاز و ۳۱ کامنت در Hacker News؛ نسخهٔ Kanti Small پنج و چهار دهم مگابایت است",
-    "بدون تخصیص حافظه، C99 ساده، خروجی ۲۴ کیلوهرتز، حجم شامل موتور و دیکشنری است"
-   ],
-   "tags": [
-    "AI/ML",
-    "Open Source"
-   ],
-   "difficulty": "advanced",
-   "score": 61.38,
-   "published_at": "2026-12-29T14:34:56+00:00"
-  },
-  {
-   "id": "hn:51104263",
-   "external_id": "hn:51104263",
-   "source": "hackernews",
-   "title": "1700 rave tapes uploaded to the Internet Archive",
-   "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
-   "discussion_url": "https://news.ycombinator.com/item?id=51104263",
-   "author": "cainxinth",
-   "source_meta": {
-    "points": 33,
-    "comments": 8
-   },
-   "tldr_bullets": [
-    "1,700 rave tapes uploaded to the Internet Archive",
-    "33 points and 8 comments on Hacker News",
-    "A huge slice of rave history preserved online"
-   ],
-   "tldr_bullets_fa": [
-    "۱۷۰۰ نوار ریو در Internet Archive آپلود شد",
-    "۳۳ امتیاز و ۸ کامنت در Hacker News",
-    "بخش بزرگی از تاریخ ریو آنلاین حفظ شد"
-   ],
-   "tags": [
-    "Web"
-   ],
-   "difficulty": "beginner",
-   "score": 47.45,
-   "published_at": "2026-12-29T14:34:50+00:00"
-  },
-  {
-   "id": "hn:51104151",
-   "external_id": "hn:51104151",
-   "source": "hackernews",
-   "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
-   "url": "https://github.com/dndx/phantun",
-   "discussion_url": "https://news.ycombinator.com/item?id=51104151",
-   "author": "znano",
-   "source_meta": {
-    "points": 27,
-    "comments": 2
-   },
-   "tldr_bullets": [
-    "phantun: a lightweight, fast UDP-to-TCP obfuscator in Rust",
-    "27 points on Hacker News",
-    "Wraps UDP traffic in TCP to get past networks that throttle or block UDP"
-   ],
-   "tldr_bullets_fa": [
-    "phantun: مبهم‌ساز سبک و سریع UDP به TCP با Rust",
-    "۲۷ امتیاز در Hacker News",
-    "ترافیک UDP را در TCP می‌پیچد تا از شبکه‌هایی که UDP را کند یا مسدود می‌کنند بگذرد"
-   ],
-   "tags": [
-    "Rust",
-    "Systems",
-    "Security"
-   ],
-   "difficulty": "advanced",
-   "score": 41.44,
-   "published_at": "2026-12-29T14:27:01+00:00"
-  },
-  {
-   "id": "hn:51104148",
-   "external_id": "hn:51104148",
-   "source": "hackernews",
-   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-   "discussion_url": "https://news.ycombinator.com/item?id=51104148",
-   "author": "mudil",
-   "source_meta": {
-    "points": 217,
-    "comments": 87
-   },
-   "tldr_bullets": [
-    "\"I'm starting to feel like I need a lawyer present when talking to Claude\"",
-    "217 points and 87 comments on Hacker News",
-    "A viral take on how carefully people now phrase things to AI assistants"
-   ],
-   "tldr_bullets_fa": [
-    "«کم‌کم حس می‌کنم موقع حرف‌زدن با Claude باید وکیل حاضر باشد»",
-    "۲۱۷ امتیاز و ۸۷ کامنت در Hacker News",
-    "برداشت وایرال از اینکه مردم چقدر با احتیاط با دستیارهای AI حرف می‌زنند"
-   ],
-   "tags": [
-    "AI/ML"
-   ],
-   "difficulty": "beginner",
-   "score": 76.36,
-   "published_at": "2026-12-29T14:26:54+00:00"
-  },
-  {
-   "id": "research:brainoware-organoid-reservoir-2023",
-   "external_id": "research:brainoware-organoid-reservoir-2023",
-   "source": "arxiv",
-   "title": "Brainoware: a living brain organoid as an AI reservoir computer (2023)",
-   "url": "https://phys.org/news/2023-12-bioengineers-intersection-organoids-ai-brainoware.html",
-   "discussion_url": null,
-   "author": "Indiana University / Nature Electronics",
-   "score": 98,
-   "published_at": "2026-12-29T14:25:57.259889+00:00",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "Brainoware mounts a human brain organoid on a high-density multielectrode array to send and receive information",
-    "Electrical stimulation reshapes the organoid's functional connectivity — unsupervised learning in living tissue",
-    "It recognized speech vowel patterns and predicted nonlinear equations in a reservoir-computing setup"
-   ],
-   "tldr_bullets_fa": [
-    "Brainoware یک ارگانوئید مغزی انسان را روی آرایهٔ چندالکترودی چگال سوار می‌کند تا اطلاعات بفرستد و بگیرد",
-    "تحریک الکتریکی اتصال عملکردی ارگانوئید را بازشکل می‌دهد — یادگیری بدون نظارت در بافت زنده",
-    "در چیدمان reservoir computing الگوهای واکهٔ گفتار را شناخت و معادلات غیرخطی را پیش‌بینی کرد"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "Hardware"
-   ],
-   "difficulty": "advanced"
-  },
-  {
-   "id": "research:long-term-intracortical-bci-speech-2026",
-   "external_id": "research:long-term-intracortical-bci-speech-2026",
-   "source": "arxiv",
-   "title": "Long-term independent use of an intracortical BCI for speech and cursor control (2026)",
-   "url": "https://www.nature.com/articles/s41591-026-04414-6",
-   "discussion_url": null,
-   "author": "Nature Medicine",
-   "score": 97,
-   "published_at": "2026-12-29T14:24:57.259889+00:00",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "A man with ALS used an intracortical brain-computer interface at home nearly every day for 19 months, over 3,800 hours",
-    "A transformer brain-to-text decoder hit 99.2% word accuracy on a 125,000-word vocabulary with little daily calibration",
-    "He communicated over 180,000 sentences and ran his PC — messages, browsing, video calls, full-time work"
-   ],
-   "tldr_bullets_fa": [
-    "مردی مبتلا به ALS به‌مدت ۱۹ ماه تقریباً هر روز در خانه از رابط مغز-رایانهٔ داخل‌قشری استفاده کرد، بیش از ۳۸۰۰ ساعت",
-    "رمزگشای transformer مغز-به-متن به دقت کلمهٔ ۹۹٫۲٪ روی واژگان ۱۲۵هزارکلمه‌ای رسید، با کالیبراسیون روزانهٔ کم",
-    "بیش از ۱۸۰هزار جمله ارتباط برقرار کرد و رایانه‌اش را اداره کرد — پیام، مرور وب، تماس ویدیویی و کار تمام‌وقت"
-   ],
-   "tags": [
-    "Research",
-    "Neuroscience",
-    "AI/ML"
-   ],
-   "difficulty": "advanced"
-  },
-  {
-   "id": "research:interface-memristor-artificial-synapse-2023",
-   "external_id": "research:interface-memristor-artificial-synapse-2023",
-   "source": "arxiv",
-   "title": "Emergent interface memristor boosts neuromorphic computing (2023)",
-   "url": "https://www.energy.gov/science/bes/articles/emergent-device-boosts-neuromorphic-computing",
-   "discussion_url": null,
-   "author": "Los Alamos National Laboratory / DOE",
-   "score": 96,
-   "published_at": "2026-12-29T14:23:57.259889+00:00",
-   "source_meta": {
-    "categories": [
-     "neuromorphic research"
-    ]
-   },
-   "tldr_bullets": [
-    "A metal-dielectric-metal memristor remembers signal history with analog states between 0 and 1, like a synapse",
-    "The metal-dielectric interface turned out to be critical for stable switching and synaptic weight control",
-    "A simulated network with these devices recognized MNIST digits with high accuracy after few training cycles"
-   ],
-   "tldr_bullets_fa": [
-    "یک memristor فلز-دی‌الکتریک-فلز تاریخچهٔ سیگنال را با حالت‌های آنالوگ بین ۰ و ۱ به یاد می‌سپارد، مثل سیناپس",
-    "رابط فلز-دی‌الکتریک برای سوئیچینگ پایدار و کنترل وزن سیناپسی حیاتی از آب درآمد",
-    "شبکهٔ شبیه‌سازی‌شده با این دستگاه‌ها ارقام MNIST را بعد از چند چرخهٔ آموزش با دقت بالا شناخت"
-   ],
-   "tags": [
-    "Research",
-    "Hardware",
-    "Neuroscience"
-   ],
-   "difficulty": "advanced"
-  },
-  {
-   "id": "hn:51104011",
-   "external_id": "hn:51104011",
-   "source": "hackernews",
-   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51104011",
-   "author": "acossta",
-   "source_meta": {
-    "points": 559,
-    "comments": 309
-   },
-   "tldr_bullets": [
-    "Google says an attacker copied Gemini 4 Hydrogen and Carbon code",
-    "559 points and 309 comments on Hacker News, linking Google's own blog",
-    "Unauthorized exfiltration from a testing environment — a major AI security story"
-   ],
-   "tldr_bullets_fa": [
-    "گوگل می‌گوید مهاجمی کد Gemini 4 Hydrogen و Carbon را کپی کرده است",
-    "۵۵۹ امتیاز و ۳۰۹ کامنت در Hacker News، با لینک به وبلاگ خود گوگل",
-    "خروج غیرمجاز داده از محیط تست — داستان مهم امنیت AI"
-   ],
-   "tags": [
-    "AI/ML",
-    "Security"
-   ],
-   "difficulty": "intermediate",
-   "score": 91.38,
-   "published_at": "2026-12-29T14:16:35+00:00"
-  },
-  {
-   "id": "hn:51103957",
-   "external_id": "hn:51103957",
-   "source": "hackernews",
-   "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
-   "url": "https://foxmot.com/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51103957",
-   "author": "pell",
-   "source_meta": {
-    "points": 31,
-    "comments": 13
-   },
-   "tldr_bullets": [
-    "Show HN: a word-folding puzzle featuring a daily fox cartoon",
-    "A daily word puzzle with a fox cartoon, shared as a Show HN",
-    "31 points and 13 comments on Hacker News"
-   ],
-   "tldr_bullets_fa": [
-    "Show HN: پازل تا کردن واژه با کارتون روزانهٔ روباه",
-    "پازل روزانهٔ واژه با کارتون روباه، به‌صورت Show HN به اشتراک گذاشته شد",
-    "۳۱ امتیاز و ۱۳ دیدگاه در Hacker News"
-   ],
-   "tags": [
-    "Frontend",
-    "Web"
-   ],
-   "difficulty": "beginner",
-   "score": 48.3,
-   "published_at": "2026-12-29T14:11:20+00:00"
-  },
-  {
-   "id": "hn:51103500",
-   "external_id": "hn:51103500",
-   "source": "hackernews",
-   "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-   "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-   "discussion_url": "https://news.ycombinator.com/item?id=51103500",
-   "author": "bookofjoe",
-   "source_meta": {
-    "points": 31,
-    "comments": 9
-   },
-   "tldr_bullets": [
-    "Researcher used an iPhone camera and AI to reconstruct sound from a vinyl record",
-    "Imaging the grooves and using AI to recover audio without playing the record normally",
-    "31 points and 9 comments on Hacker News, via PetaPixel"
-   ],
-   "tldr_bullets_fa": [
-    "پژوهشگری با دوربین iPhone و هوش مصنوعی صدا را از صفحهٔ وینیل بازسازی کرد",
-    "تصویربرداری از شیارها و استفاده از AI برای بازیابی صدا بدون پخش معمول صفحه",
-    "۳۱ امتیاز و ۹ دیدگاه در Hacker News، از PetaPixel"
-   ],
-   "tags": [
-    "AI/ML",
-    "Hardware"
-   ],
-   "difficulty": "intermediate",
-   "score": 47.13,
-   "published_at": "2026-12-29T13:33:18+00:00"
   }
  ]
 }
