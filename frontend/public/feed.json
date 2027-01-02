@@ -1,6 +1,163 @@
 {
-  "generated_at": "2027-01-02T04:24:00+00:00",
+  "generated_at": "2027-01-02T06:30:00+00:00",
   "items": [
+    {
+      "id": "research:blast-graphene-synaptic-2022",
+      "external_id": "research:blast-graphene-synaptic-2022",
+      "source": "arxiv",
+      "title": "Biocompatible graphene synaptic transistors with metaplasticity (2022)",
+      "url": "https://arxiv.org/pdf/2203.04389",
+      "discussion_url": null,
+      "author": "Kireev et al., arXiv (2022)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 99,
+      "published_at": "2027-01-02T06:30:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "BLAST: bilayer graphene artificial synaptic transistors with a dry ion-selective Nafion membrane, mimicking synaptic behaviour",
+        "~50 aJ/um2 switching energy, at least 10x lower than earlier 2D-material synapses and well below the ~1 fJ per biological synapse",
+        "Metaplasticity helps generalisation: in simulations metaplastic BLASTs beat ideal linear synapses on image classification"
+      ],
+      "tldr_bullets_fa": [
+        "BLAST: ترانزیستورهای سیناپسی مصنوعی گرافن دولایه با غشای خشک یون‌گزین Nafion که رفتار سیناپس را تقلید می‌کنند",
+        "انرژی سوئیچینگ حدود ۵۰ آتوژول بر میکرومتر مربع، دست‌کم ۱۰ برابر کمتر از سیناپس‌های دوبعدی قبلی و زیر ۱ فمتوژول سیناپس زیستی",
+        "متاپلاستیسیته به تعمیم کمک می‌کند: در شبیه‌سازی، BLAST متاپلاستیک از سیناپس خطی ایده‌آل در طبقه‌بندی تصویر بهتر بود"
+      ]
+    },
+    {
+      "id": "research:indivieri-memristor-synapses-2013",
+      "external_id": "research:indivieri-memristor-synapses-2013",
+      "source": "arxiv",
+      "title": "Integration of nanoscale memristor synapses in neuromorphic architectures (2013)",
+      "url": "http://arxiv.org/abs/1302.7007",
+      "discussion_url": null,
+      "author": "Indiveri et al., arXiv (2013)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 98,
+      "published_at": "2027-01-02T06:29:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "Classic 2013 review/proposal: nanoscale memristors as multi-bit, low-energy models of biological synapses",
+        "Proposes a hybrid memristor-CMOS neuromorphic circuit emulating real synapse biophysics and temporal dynamics",
+        "Argues this is a building block for brain-inspired probabilistic computing that is robust to variability and faults"
+      ],
+      "tldr_bullets_fa": [
+        "مرور/پیشنهاد کلاسیک ۲۰۱۳: ممریستورهای نانومقیاس به‌عنوان مدل چندبیتی و کم‌مصرف سیناپس‌های زیستی",
+        "مدار نورومورفیک هیبریدی ممریستور-CMOS پیشنهاد می‌کند که بیوفیزیک و دینامیک زمانی سیناپس واقعی را تقلید می‌کند",
+        "می‌گوید این بلوک سازندهٔ محاسبات احتمالی الهام‌گرفته از مغز است که در برابر تغییرپذیری و خطا مقاوم است"
+      ]
+    },
+    {
+      "id": "research:dense-single-photon-trapped-ion-2026",
+      "external_id": "research:dense-single-photon-trapped-ion-2026",
+      "source": "arxiv",
+      "title": "A dense single-photon interconnect architecture for modular trapped-ion quantum computing (2026)",
+      "url": "https://pubs.aip.org/aip/apq/article/3/4/040901/3410492/A-dense-single-photon-interconnect-architecture",
+      "discussion_url": null,
+      "author": "APL Quantum (2026)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 97,
+      "published_at": "2027-01-02T06:28:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Research",
+        "Quantum",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "Modular trapped-ion machines are bottlenecked by linking modules: shared entanglement rate, density and fidelity",
+        "Combines single-photon heralding, recoil correction, projective distillation and trap-integrated photonics in one architecture",
+        "Projects 99.9% Bell-pair fidelity at rates/densities compatible with fault-tolerant operation, ~2000x the entanglement rate per module footprint"
+      ],
+      "tldr_bullets_fa": [
+        "گلوگاه ماشین‌های یون به‌دام‌افتادهٔ ماژولار، اتصال ماژول‌هاست: نرخ، چگالی و وفاداری درهم‌تنیدگی مشترک",
+        "اعلان تک‌فوتونی، اصلاح پس‌زنی، تقطیر تصویری و فوتونیک یکپارچه با تله را در یک معماری ترکیب می‌کند",
+        "وفاداری جفت بل ۹۹.۹٪ با نرخ و چگالی سازگار با تحمل خطا پیش‌بینی می‌کند، حدود ۲۰۰۰ برابر نرخ درهم‌تنیدگی در هر ردپای ماژول"
+      ]
+    },
+    {
+      "id": "hn:exsul-40c3",
+      "external_id": "hn:exsul-40c3",
+      "source": "hackernews",
+      "title": "The Kernel is Optional: Running Wi-Fi Drivers in Userspace (40C3)",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace/",
+      "discussion_url": null,
+      "author": "Edoardo Mantovani",
+      "source_meta": {
+        "points": 15,
+        "comments": 0
+      },
+      "score": 88,
+      "published_at": "2027-01-02T06:25:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Systems",
+        "Security",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "Exsul loads a real upstream Realtek rtw89 Wi-Fi 7 USB driver and runs it as an ordinary userspace process",
+        "It reimplements workqueues, cfg80211/mac80211 and firmware loading, reads struct layouts from DWARF, uses libusb for transport",
+        "Userspace execution enables debuggers, sanitizers and coverage-guided fuzzing without risking kernel memory"
+      ],
+      "tldr_bullets_fa": [
+        "Exsul درایور واقعی Realtek rtw89 وای‌فای ۷ USB را بارگذاری و مثل یک پردازش معمولی userspace اجرا می‌کند",
+        "workqueueها، cfg80211/mac80211 و بارگذاری firmware را بازپیاده‌سازی می‌کند، چیدمان structها را از DWARF می‌خواند و با libusb وصل می‌شود",
+        "اجرای userspace دیباگر، sanitizer و fuzzing پوشش‌محور را بدون خطر برای حافظهٔ کرنل ممکن می‌کند"
+      ]
+    },
+    {
+      "id": "hn:vim-cve-2026-160591",
+      "external_id": "hn:vim-cve-2026-160591",
+      "source": "hackernews",
+      "title": "Vim flaw lets a crafted text file run commands when opened (CVE-2026-160591)",
+      "url": "https://news.0xhw.com/en/posts/vim-flaw-allows-linux-macos-command-execution-when-opening-files-e2fe346f",
+      "discussion_url": null,
+      "author": "Vim project",
+      "source_meta": {
+        "points": 192,
+        "comments": 49
+      },
+      "score": 91,
+      "published_at": "2027-01-02T06:22:00+00:00",
+      "difficulty": "intermediate",
+      "tags": [
+        "Security",
+        "CLI"
+      ],
+      "tldr_bullets": [
+        "Terminal Vim before 9.2.1608 on Unix-like systems could run OS commands just by opening a crafted text file, no keystroke needed",
+        "Modelines could set terminal key codes, bypassing modelinestrict; GUI Vim is not affected by this issue",
+        "Patch to 9.2.1608 or later (9.2.1611+ for the full Dec 27 batch); set nomodeline is only a partial mitigation"
+      ],
+      "tldr_bullets_fa": [
+        "Vim ترمینالی قبل از 9.2.1608 روی سیستم‌های شبه‌یونیکس می‌توانست فقط با باز کردن فایل متنی ساخته‌شده دستور سیستم اجرا کند، بدون هیچ کلیدی",
+        "modelineها می‌توانستند کد کلید ترمینال را تنظیم و modelinestrict را دور بزنند؛ Vim گرافیکی از این مورد اثر نمی‌گیرد",
+        "به 9.2.1608 یا بالاتر به‌روز کنید (9.2.1611+ برای کل بستهٔ ۲۷ دسامبر)؛ nomodeline فقط کاهش جزئی خطر است"
+      ]
+    },
     {
       "author": "Congia et al., arXiv (2026)",
       "difficulty": "advanced",
@@ -9324,169 +9481,6 @@
         "یک تلهٔ کامل در ۱۴ ساعت چاپ می‌شود — یا فقط الکترودها در ۳۰ دقیقه — راهی برای تله‌های زیاد روی یک تراشه"
       ],
       "url": "https://www.nanotechnologyworld.org/post/3d-printed-ion-trap-for-quantum-computing"
-    },
-    {
-      "id": "hn:51119124",
-      "external_id": "hn:51119124",
-      "source": "hackernews",
-      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
-      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51119124",
-      "author": "cainxinth",
-      "source_meta": {
-        "points": 54,
-        "comments": 38
-      },
-      "tldr_bullets": [
-        "'I'd like to speak to a human' — soon a right in California",
-        "Washington Post, 54 points on Hacker News",
-        "Customers would gain a legal right to reach a person, not just a bot"
-      ],
-      "tldr_bullets_fa": [
-        "«می‌خواهم با یک انسان صحبت کنم» — به‌زودی یک حق در کالیفرنیا",
-        "واشنگتن‌پست، با ۵۴ امتیاز در Hacker News",
-        "مشتری‌ها حق قانونی رسیدن به یک انسان را پیدا می‌کنند، نه فقط یک بات"
-      ],
-      "tags": [
-        "AI/ML",
-        "Career"
-      ],
-      "difficulty": "beginner",
-      "score": 57.98,
-      "published_at": "2026-12-30T14:15:09+00:00"
-    },
-    {
-      "id": "hn:51119028",
-      "external_id": "hn:51119028",
-      "source": "hackernews",
-      "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
-      "url": "https://github.com/pgmesa/raxis",
-      "discussion_url": "https://news.ycombinator.com/item?id=51119028",
-      "author": "pgmesa",
-      "source_meta": {
-        "points": 34,
-        "comments": 0
-      },
-      "tldr_bullets": [
-        "Show HN: Raxis — I rebuilt PyTorch's core to understand how it works",
-        "Rebuilding tensor operations from scratch to learn why PyTorch is fast",
-        "34 points on Hacker News"
-      ],
-      "tldr_bullets_fa": [
-        "Show HN: Raxis — هستهٔ PyTorch را از نو ساختم تا بفهمم چطور کار می‌کند",
-        "بازسازی عملیات تنسور از صفر برای یادگیری اینکه چرا PyTorch سریع است",
-        "۳۴ امتیاز در Hacker News"
-      ],
-      "tags": [
-        "AI/ML",
-        "Systems",
-        "Python"
-      ],
-      "difficulty": "advanced",
-      "score": 42.55,
-      "published_at": "2026-12-30T14:05:21+00:00"
-    },
-    {
-      "id": "arxiv:2612.48458",
-      "external_id": "arxiv:2612.48458",
-      "source": "arxiv",
-      "title": "Toward Panel-Scale AI Systems",
-      "url": "https://arxiv.org/abs/2612.48458",
-      "discussion_url": "https://arxiv.org/abs/2612.48458",
-      "author": "Jason Miller, Haoxiang Huang, Alex Lozano",
-      "source_meta": {
-        "arxiv_id": "2612.48458",
-        "categories": [
-          "cs.AR",
-          "cs.ET"
-        ],
-        "authors": [
-          "Jason Miller",
-          "Haoxiang Huang",
-          "Alex Lozano",
-          "Boan Fang",
-          "William Taylor",
-          "Hakam Atassi"
-        ]
-      },
-      "tldr_bullets": [
-        "Toward panel-scale AI systems",
-        "arXiv 2612.48458, cs.AR/cs.ET",
-        "Datacenters scale outward and pay an infrastructure tax in bandwidth mismatch and networking hardware; panel-scale computing is proposed as a different scaling unit for AI training and serving"
-      ],
-      "tldr_bullets_fa": [
-        "به‌سوی سامانه‌های AI در مقیاس پنل",
-        "arXiv 2612.48458 در cs.AR و cs.ET",
-        "مراکز داده به بیرون مقیاس می‌گیرند و مالیات زیرساخت در ناهماهنگی پهنای‌باند و سخت‌افزار شبکه می‌پردازند؛ محاسبات مقیاس‌پنل به‌عنوان واحد مقیاس دیگری برای آموزش و سرویس AI پیشنهاد می‌شود"
-      ],
-      "tags": [
-        "Research",
-        "Hardware",
-        "AI/ML"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T13:40:44Z"
-    },
-    {
-      "id": "hn:51118740",
-      "external_id": "hn:51118740",
-      "source": "hackernews",
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-      "discussion_url": "https://news.ycombinator.com/item?id=51118740",
-      "author": "ryan-c",
-      "source_meta": {
-        "points": 70,
-        "comments": 24
-      },
-      "tldr_bullets": [
-        "Fingerprinting the terminally online via TERM=xterm-256color [video]",
-        "CCC talk, 70 points on Hacker News",
-        "How terminal settings can leak a fingerprint of your setup"
-      ],
-      "tldr_bullets_fa": [
-        "شناسایی کاربران همیشه‌آنلاین از راه TERM=xterm-256color [ویدیو]",
-        "سخنرانی CCC با ۷۰ امتیاز در Hacker News",
-        "تنظیمات ترمینال چطور می‌تواند اثر انگشتی از پیکربندی شما لو بدهد"
-      ],
-      "tags": [
-        "Security",
-        "CLI"
-      ],
-      "difficulty": "advanced",
-      "score": 59.32,
-      "published_at": "2026-12-30T13:37:33+00:00"
-    },
-    {
-      "id": "hn:51118354",
-      "external_id": "hn:51118354",
-      "source": "hackernews",
-      "title": "The end of coding, and the beginning of doing",
-      "url": "https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51118354",
-      "author": "Fizzadar",
-      "source_meta": {
-        "points": 48,
-        "comments": 78
-      },
-      "tldr_bullets": [
-        "The end of coding, and the beginning of doing",
-        "An essay drawing 78 comments on Hacker News",
-        "What changes for developers when writing code stops being the bottleneck"
-      ],
-      "tldr_bullets_fa": [
-        "پایان کدنویسی و آغاز انجام‌دادن",
-        "جستاری با ۷۸ کامنت در Hacker News",
-        "وقتی نوشتن کد دیگر گلوگاه نیست، برای توسعه‌دهنده‌ها چه عوض می‌شود"
-      ],
-      "tags": [
-        "AI/ML",
-        "Career"
-      ],
-      "difficulty": "beginner",
-      "score": 59.13,
-      "published_at": "2026-12-30T12:57:39+00:00"
     }
   ]
 }
