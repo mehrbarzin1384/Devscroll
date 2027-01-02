@@ -1,6 +1,132 @@
 {
-  "generated_at": "2027-01-02T12:24:00+00:00",
+  "generated_at": "2027-01-02T14:25:00+00:00",
   "items": [
+    {
+      "id": "research:fenet-bci-feature-extraction-2024",
+      "external_id": "research:fenet-bci-feature-extraction-2024",
+      "source": "arxiv",
+      "title": "Enhanced BCI control in tetraplegic participants via neural-network feature extraction — FENet (2024)",
+      "url": "https://www.mics.caltech.edu/wp-content/uploads/2024/12/Haghi_et_al-2024-Nature_Biomedical_Engineering.pdf",
+      "discussion_url": null,
+      "author": "Haghi et al., Nature Biomedical Engineering (2024)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 99,
+      "published_at": "2027-01-02T14:25:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "A convolutional neural network (FENet) maps broadband signals from implanted electrode arrays to neural features, jointly optimizing extraction and decoding with shared parameters across all electrodes",
+        "In three tetraplegic participants it improved offline and online cursor control on every metric, beating threshold crossings and wavelet decomposition",
+        "The trained network transfers without modification to new datasets, brain areas and participants"
+      ],
+      "tldr_bullets_fa": [
+        "یک شبکهٔ عصبی کانولوشنی (FENet) سیگنال‌های پهن‌باند آرایه‌های الکترودی کاشته‌شده را به ویژگی‌های عصبی نگاشت می‌کند و استخراج و دیکود را با پارامترهای مشترک بین همهٔ الکترودها هم‌زمان بهینه می‌کند",
+        "در سه شرکت‌کنندهٔ تتراپلژیک، کنترل آفلاین و آنلاین نشانگر را در همهٔ معیارها بهتر کرد و از threshold crossing و تجزیهٔ wavelet جلو زد",
+        "شبکهٔ آموزش‌دیده بدون هیچ تغییری به دیتاست‌ها، نواحی مغزی و شرکت‌کننده‌های جدید منتقل می‌شود"
+      ]
+    },
+    {
+      "id": "research:rtd-photonic-neuromorphic-2026",
+      "external_id": "research:rtd-photonic-neuromorphic-2026",
+      "source": "arxiv",
+      "title": "Neuromorphic photonic processing and memory with spiking resonant tunneling diode neurons (2026)",
+      "url": "https://eprints.gla.ac.uk/379593/1/379593.pdf",
+      "discussion_url": null,
+      "author": "Owen-Newns et al., Advanced Intelligent Systems (2026)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 98,
+      "published_at": "2027-01-02T14:24:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "Optically triggered resonant tunneling diode (RTD) neurons replicate excitable spiking and refractoriness at high speed, low energy and compact footprint",
+        "Demonstrated as single-element edge detectors, a two-layer photonic spiking network for complex classification, and coupled neurons forming an adjustable optical spiking memory",
+        "A building block for event-based neuromorphic systems where light carries the spikes"
+      ],
+      "tldr_bullets_fa": [
+        "نورون‌های دیود تونل‌زنی رزونانسی (RTD) که با نور تحریک می‌شوند، اسپایک تحریک‌پذیر و دورهٔ تحریک‌ناپذیری را با سرعت بالا، انرژی کم و ابعاد کوچک تقلید می‌کنند",
+        "به‌صورت آشکارساز لبهٔ تک‌المانی، شبکهٔ اسپایکی فوتونیکی دولایه برای طبقه‌بندی پیچیده، و نورون‌های کوپل‌شده به‌عنوان حافظهٔ اسپایکی نوری قابل تنظیم نشان داده شده‌اند",
+        "یک بلوک سازنده برای سیستم‌های نورومورفیک رویدادمحور که در آن نور اسپایک‌ها را حمل می‌کند"
+      ]
+    },
+    {
+      "id": "research:wukong-surface-code-logical-gates-2025",
+      "external_id": "research:wukong-surface-code-logical-gates-2025",
+      "source": "arxiv",
+      "title": "Universal logical gate set in error-detecting surface codes on the Wukong superconducting processor (2025)",
+      "url": "https://www.nature.com/articles/s41534-025-01118-6",
+      "discussion_url": null,
+      "author": "npj Quantum Information (2025)",
+      "source_meta": {
+        "categories": [
+          "quantum hardware research"
+        ]
+      },
+      "score": 97,
+      "published_at": "2027-01-02T14:23:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Research",
+        "Quantum",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "Distance-2 error-detecting surface code on the superconducting processor Wukong implements a complete universal logical gate set, including arbitrary single-qubit rotations and CNOT",
+        "Two logical qubits are encoded in a 2x4 physical-qubit region; the logical CNOT is transversal, done as four physical CNOTs between corresponding qubits",
+        "Error detection uses measurement and post-selection at the end of the circuit"
+      ],
+      "tldr_bullets_fa": [
+        "کد سطحی خطاآشکارساز با فاصلهٔ ۲ روی پردازندهٔ ابررسانای Wukong یک مجموعهٔ کامل گیت منطقی یونیورسال را پیاده می‌کند، شامل چرخش‌های دلخواه تک‌کیوبیتی و CNOT",
+        "دو کیوبیت منطقی در ناحیه‌ای ۲×۴ از کیوبیت‌های فیزیکی کدگذاری می‌شوند؛ CNOT منطقی transversal است و با چهار CNOT فیزیکی بین کیوبیت‌های متناظر انجام می‌شود",
+        "آشکارسازی خطا با اندازه‌گیری و post-selection در پایان مدار انجام می‌شود"
+      ]
+    },
+    {
+      "id": "hn:51159838",
+      "external_id": "hn:51159838",
+      "source": "hackernews",
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
+      "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51159838",
+      "author": "zerof1l",
+      "source_meta": {
+        "points": 54,
+        "comments": 11
+      },
+      "tldr_bullets": [
+        "CoMaps 2026.12.27 release adds indoor maps to the offline maps app",
+        "54 points on Hacker News",
+        "Privacy-friendly offline navigation keeps gaining the features people expect"
+      ],
+      "tldr_bullets_fa": [
+        "نسخهٔ 2026.12.27 کو‌مپس نقشه‌های داخلی را به اپ نقشهٔ آفلاین اضافه می‌کند",
+        "۵۴ امتیاز در Hacker News",
+        "ناوبری آفلاینِ حریم‌خصوصی‌محور دارد قابلیت‌های مورد انتظار را یکی‌یکی می‌گیرد"
+      ],
+      "tags": [
+        "Open Source",
+        "Systems"
+      ],
+      "difficulty": "beginner",
+      "score": 53.88,
+      "published_at": "2027-01-02T13:29:44+00:00"
+    },
     {
       "id": "research:oxide-memtransistor-ag-2025",
       "external_id": "research:oxide-memtransistor-ag-2025",
@@ -96,6 +222,97 @@
         "وفاداری گیت اندازه‌گیری‌شده ۹۸.۲٪ ± ۱.۲٪ که طبق تحلیل خطای عددی محدود به نقص‌های فنی است",
         "ماژول گیت درهم‌تنندهٔ خودکفا و مقیاس‌پذیر برای معماری quantum CCD"
       ]
+    },
+    {
+      "id": "hn:51159201",
+      "external_id": "hn:51159201",
+      "source": "hackernews",
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "url": "https://42-decks.vercel.app/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51159201",
+      "author": "NKosmatos",
+      "source_meta": {
+        "points": 95,
+        "comments": 31
+      },
+      "tldr_bullets": [
+        "Interactive 3D cutaway of the USS Enterprise-D, deck by deck",
+        "95 points on Hacker News",
+        "Fan-made technical illustration you can orbit in the browser"
+      ],
+      "tldr_bullets_fa": [
+        "برش سه‌بعدی تعاملی از USS Enterprise-D، عرشه به عرشه",
+        "۹۵ امتیاز در Hacker News",
+        "تصویرسازی فنی هواداری که در مرورگر می‌توانی دورش بچرخی"
+      ],
+      "tags": [
+        "Frontend",
+        "Web"
+      ],
+      "difficulty": "beginner",
+      "score": 63.58,
+      "published_at": "2027-01-02T12:08:03+00:00"
+    },
+    {
+      "id": "hn:51159124",
+      "external_id": "hn:51159124",
+      "source": "hackernews",
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "url": "https://data.pewdiepie.com/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51159124",
+      "author": "wiradikusuma",
+      "source_meta": {
+        "points": 127,
+        "comments": 103
+      },
+      "tldr_bullets": [
+        "PewDiePie fine-tuned Qwen 3.5 9B into 'Ajax' and put it online",
+        "127 points and 103 comments on Hacker News",
+        "Creator-scale fine-tuning is now a weekend project, not a lab program"
+      ],
+      "tldr_bullets_fa": [
+        "پیودی‌پای مدل Qwen 3.5 9B را فاین‌تیون کرده و «Ajax» را آنلاین گذاشته",
+        "۱۲۷ امتیاز و ۱۰۳ کامنت در Hacker News",
+        "فاین‌تیون در مقیاس یک کریتور حالا پروژهٔ یک آخر هفته است، نه برنامهٔ یک آزمایشگاه"
+      ],
+      "tags": [
+        "AI/ML",
+        "Open Source"
+      ],
+      "difficulty": "intermediate",
+      "score": 70.92,
+      "published_at": "2027-01-02T11:58:16+00:00"
+    },
+    {
+      "id": "hn:51159069",
+      "external_id": "hn:51159069",
+      "source": "hackernews",
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51159069",
+      "author": "nemoniac",
+      "source_meta": {
+        "points": 41,
+        "comments": 34
+      },
+      "tldr_bullets": [
+        "ACM opinion piece on teaching beginners to program when AI agents write code",
+        "41 points and 34 comments on Hacker News",
+        "What should novices still learn by hand when agents do the typing?"
+      ],
+      "tldr_bullets_fa": [
+        "یادداشت ACM دربارهٔ آموزش برنامه‌نویسی به تازه‌کارها وقتی ایجنت‌های AI کد می‌نویسند",
+        "۴۱ امتیاز و ۳۴ کامنت در Hacker News",
+        "وقتی ایجنت‌ها تایپ می‌کنند، تازه‌کارها هنوز چه چیزی را باید دستی یاد بگیرند؟"
+      ],
+      "tags": [
+        "Career",
+        "AI/ML",
+        "Research"
+      ],
+      "difficulty": "beginner",
+      "score": 54.56,
+      "published_at": "2027-01-02T11:48:35+00:00"
     },
     {
       "id": "research:fefet-synaptic-plasticity-2021",
@@ -9206,231 +9423,6 @@
       "difficulty": "beginner",
       "score": 76.52,
       "published_at": "2026-12-30T17:52:33+00:00"
-    },
-    {
-      "id": "hn:51121539",
-      "external_id": "hn:51121539",
-      "source": "hackernews",
-      "title": "'Artificial' Is the True, Terrifying Sequel to 'The Social Network'",
-      "url": "https://www.gq.com/story/artificial-movie-the-social-network",
-      "discussion_url": "https://news.ycombinator.com/item?id=51121539",
-      "author": "thm",
-      "source_meta": {
-        "points": 55,
-        "comments": 37
-      },
-      "tldr_bullets": [
-        "'Artificial' is pitched as the terrifying sequel to 'The Social Network'",
-        "GQ on the upcoming film, 55 points on Hacker News",
-        "Hollywood turns to the AI boom for its next tech morality tale"
-      ],
-      "tldr_bullets_fa": [
-        "«Artificial» به‌عنوان دنبالهٔ ترسناک «The Social Network» معرفی می‌شود",
-        "GQ دربارهٔ فیلم آینده، با ۵۵ امتیاز در Hacker News",
-        "هالیوود برای قصهٔ اخلاقی بعدی فناوری سراغ موج AI می‌رود"
-      ],
-      "tags": [
-        "AI/ML",
-        "Career"
-      ],
-      "difficulty": "beginner",
-      "score": 58.09,
-      "published_at": "2026-12-30T17:35:24+00:00"
-    },
-    {
-      "id": "hn:51121469",
-      "external_id": "hn:51121469",
-      "source": "hackernews",
-      "title": "Withings' reverses banning GrapheneOS after pressure",
-      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-      "discussion_url": "https://news.ycombinator.com/item?id=51121469",
-      "author": "privacyishuman",
-      "source_meta": {
-        "points": 121,
-        "comments": 37
-      },
-      "tldr_bullets": [
-        "Withings reverses banning GrapheneOS after pressure",
-        "121 points on Hacker News, via a Withings community post",
-        "A win for users of the privacy-focused Android fork after pushback"
-      ],
-      "tldr_bullets_fa": [
-        "Withings پس از فشار کاربران، ممنوعیت GrapheneOS را برمی‌گرداند",
-        "با ۱۲۱ امتیاز در Hacker News، از راه پست انجمن Withings",
-        "بردی برای کاربران فورک حریم‌خصوصی‌محور Android پس از اعتراض‌ها"
-      ],
-      "tags": [
-        "Security",
-        "Systems"
-      ],
-      "difficulty": "beginner",
-      "score": 66.88,
-      "published_at": "2026-12-30T17:30:17+00:00"
-    },
-    {
-      "id": "gh:1518415022",
-      "external_id": "gh:1518415022",
-      "source": "github",
-      "title": "DeadInternetStudios/wet-pixels",
-      "url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "discussion_url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "author": "DeadInternetStudios",
-      "source_meta": {
-        "stars": 1853,
-        "forks": 189,
-        "language": "Python",
-        "topics": [
-          "2d-graphics",
-          "agent-skills",
-          "ai-agents",
-          "aseprite",
-          "claude-code"
-        ]
-      },
-      "tldr_bullets": [
-        "wet-pixels: pixel art with dynamic lighting, as an AI agent skill",
-        "Python toolkit, ~1.9k stars; works with Aseprite and any game engine",
-        "Real-time 3D lighting and weather for pixel art in Godot"
-      ],
-      "tldr_bullets_fa": [
-        "wet-pixels: پیکسل‌آرت با نورپردازی پویا، به‌صورت اسکیل ایجنت AI",
-        "ابزار Python با حدود ۱٫۹ هزار ستاره؛ با Aseprite و هر موتور بازی کار می‌کند",
-        "نورپردازی سه‌بعدی و آب‌وهوای بلادرنگ برای پیکسل‌آرت در Godot"
-      ],
-      "tags": [
-        "AI/ML",
-        "Python",
-        "Open Source"
-      ],
-      "difficulty": "intermediate",
-      "score": 78.43,
-      "published_at": "2026-12-30T17:21:59Z"
-    },
-    {
-      "id": "hn:51121362",
-      "external_id": "hn:51121362",
-      "source": "hackernews",
-      "title": "Embracing USB-C",
-      "url": "https://chuck.is/usb-c/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51121362",
-      "author": "speckx",
-      "source_meta": {
-        "points": 73,
-        "comments": 17
-      },
-      "tldr_bullets": [
-        "Embracing USB-C: a personal take on the one-cable life",
-        "73 points on Hacker News",
-        "What changes when one connector tries to do charging, data and display at once"
-      ],
-      "tldr_bullets_fa": [
-        "پذیرفتن USB-C: نگاهی شخصی به زندگی تک‌کابلی",
-        "با ۷۳ امتیاز در Hacker News",
-        "وقتی یک کانکتور می‌خواهد شارژ، داده و نمایش را با هم انجام دهد چه عوض می‌شود"
-      ],
-      "tags": [
-        "Hardware",
-        "Systems"
-      ],
-      "difficulty": "beginner",
-      "score": 58.64,
-      "published_at": "2026-12-30T17:21:28+00:00"
-    },
-    {
-      "id": "arxiv:2612.48849",
-      "external_id": "arxiv:2612.48849",
-      "source": "arxiv",
-      "title": "Local Filtering Makes Quantum Steering One-Way for Any Given Number of Pairs",
-      "url": "https://arxiv.org/abs/2612.48849",
-      "discussion_url": "https://arxiv.org/abs/2612.48849",
-      "author": "Qiu-Cheng Song, Joonwoo Bae",
-      "source_meta": {
-        "arxiv_id": "2612.48849",
-        "categories": [
-          "quant-ph"
-        ],
-        "authors": [
-          "Qiu-Cheng Song",
-          "Joonwoo Bae"
-        ]
-      },
-      "tldr_bullets": [
-        "Local filtering makes quantum steering one-way for any number of pairs",
-        "arXiv 2612.48849, quant-ph; steering certifies entanglement with one trusted device",
-        "A local filter on Bob's qubits restores one-way steering even for many jointly measured pairs"
-      ],
-      "tldr_bullets_fa": [
-        "فیلتر محلی فرمان‌پذیری کوانتومی را برای هر تعداد جفت یک‌طرفه می‌کند",
-        "arXiv 2612.48849 در quant-ph؛ فرمان‌پذیری درهم‌تنیدگی را با یک دستگاه مورداعتماد گواهی می‌کند",
-        "فیلتر محلی روی کیوبیت‌های Bob فرمان‌پذیری یک‌طرفه را حتی برای جفت‌های زیادِ اندازه‌گیری‌شدهٔ مشترک برمی‌گرداند"
-      ],
-      "tags": [
-        "Research",
-        "Quantum"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T16:53:06Z"
-    },
-    {
-      "id": "hn:51120999",
-      "external_id": "hn:51120999",
-      "source": "hackernews",
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51120999",
-      "author": "frabjoused",
-      "source_meta": {
-        "points": 354,
-        "comments": 136
-      },
-      "tldr_bullets": [
-        "Ladybird, the independent browser, is now available for Windows",
-        "Windows alpha announced on ladybird.org, 354 points on Hacker News",
-        "A from-scratch browser engine reaching another major platform"
-      ],
-      "tldr_bullets_fa": [
-        "Ladybird، مرورگر مستقل، حالا برای Windows هم هست",
-        "نسخهٔ آلفای Windows در ladybird.org اعلام شد، با ۳۵۴ امتیاز در Hacker News",
-        "موتور مرورگری که از صفر ساخته شده به یک سکوی بزرگ دیگر رسید"
-      ],
-      "tags": [
-        "Web",
-        "Open Source",
-        "Frontend"
-      ],
-      "difficulty": "intermediate",
-      "score": 83.4,
-      "published_at": "2026-12-30T16:50:14+00:00"
-    },
-    {
-      "id": "hn:51120890",
-      "external_id": "hn:51120890",
-      "source": "hackernews",
-      "title": "Vegetables are now half as nutritious than 60 years ago",
-      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-      "discussion_url": "https://news.ycombinator.com/item?id=51120890",
-      "author": "Tomte",
-      "source_meta": {
-        "points": 143,
-        "comments": 59
-      },
-      "tldr_bullets": [
-        "Vegetables are now half as nutritious as 60 years ago",
-        "143 points and 59 comments on Hacker News, via The Independent",
-        "Soil-quality decline is blamed for falling nutrient levels in crops like carrots"
-      ],
-      "tldr_bullets_fa": [
-        "سبزیجات حالا نصف ۶۰ سال پیش مغذی‌اند",
-        "۱۴۳ امتیاز و ۵۹ کامنت در Hacker News، از راه The Independent",
-        "افت کیفیت خاک مقصر کاهش مواد مغذی محصول‌هایی مثل هویج دانسته می‌شود"
-      ],
-      "tags": [
-        "Research"
-      ],
-      "difficulty": "beginner",
-      "score": 70.34,
-      "published_at": "2026-12-30T16:38:42+00:00"
     }
   ]
 }
