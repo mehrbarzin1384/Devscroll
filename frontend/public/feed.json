@@ -1,6 +1,102 @@
 {
-  "generated_at": "2027-01-02T06:30:00+00:00",
+  "generated_at": "2027-01-02T08:26:00+00:00",
   "items": [
+    {
+      "id": "research:srtio3-memristor-synapse-2024",
+      "external_id": "research:srtio3-memristor-synapse-2024",
+      "source": "arxiv",
+      "title": "Single neuromorphic memristor closely emulates multiple synaptic mechanisms (2024)",
+      "url": "https://doi.org/10.1038/s41467-024-51093-3",
+      "discussion_url": null,
+      "author": "Weilenmann et al., Nature Communications (2024)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 99,
+      "published_at": "2027-01-02T08:26:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "SrTiO3 memristive nano-devices inherently emulate long/short-term memory, short-term plasticity and meta-plasticity in one synapse",
+        "Non-filamentary, low-conductance operation makes them stable and energy-efficient hardware synapses for bio-inspired DNNs",
+        "Trained to play Atari Pong, the memristive DNN used ~100x less energy than a pure GPU implementation"
+      ],
+      "tldr_bullets_fa": [
+        "نانودستگاه‌های ممریستیو SrTiO3 ذاتاً حافظهٔ بلند/کوتاه‌مدت، پلاستیسیتهٔ کوتاه‌مدت و متاپلاستیسیته را در یک سیناپس تقلید می‌کنند",
+        "عملکرد غیررشته‌ای و کم‌رسانایی آن‌ها را سیناپس سخت‌افزاری پایدار و کم‌مصرف برای DNNهای الهام‌گرفته از مغز می‌کند",
+        "DNN ممریستیو که برای بازی Pong آتاری آموزش دید، حدود ۱۰۰ برابر کمتر از پیاده‌سازی خالص GPU انرژی مصرف کرد"
+      ]
+    },
+    {
+      "id": "research:cdse-mos2-optoelectronic-synapse-2024",
+      "external_id": "research:cdse-mos2-optoelectronic-synapse-2024",
+      "source": "arxiv",
+      "title": "Artificial optoelectronic synapse: CdSe nanobelt photosensitized MoS2 transistor (2024)",
+      "url": "https://www.researchgate.net/publication/383525662_Artificial_optoelectronic_synapse_based_on_CdSe_nanobelt_photosensitized_MoS2_transistor_with_long_retention_time_for_neuromorphic_application",
+      "discussion_url": null,
+      "author": "Song et al., Nanophotonics (2024)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 98,
+      "published_at": "2027-01-02T08:25:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "CdSe nanobelt on a 2D MoS2 transistor makes an optoelectronic synapse: light potentiates, electricity habituates",
+        "High photosensitivity plus long retention over 1,500 s from charge trapping at the hetero-interface",
+        "Simulated ANN reaches 89.2-93.8% recognition on file-type and digit datasets, 91.9% on large MNIST digits"
+      ],
+      "tldr_bullets_fa": [
+        "نانوبلت CdSe روی ترانزیستور دوبعدی MoS2 یک سیناپس اپتوالکترونیکی می‌سازد: نور تقویت می‌کند و برق عادت می‌دهد",
+        "حساسیت نوری بالا و ماندگاری بیش از ۱۵۰۰ ثانیه از به‌دام‌افتادن بار در فصل مشترک ناهمگون می‌آید",
+        "ANN شبیه‌سازی‌شده روی داده‌های نوع فایل و ارقام به ۸۹.۲ تا ۹۳.۸٪ و روی ارقام بزرگ MNIST به ۹۱.۹٪ دقت می‌رسد"
+      ]
+    },
+    {
+      "id": "research:sbi-companies-2026",
+      "external_id": "research:sbi-companies-2026",
+      "source": "arxiv",
+      "title": "5 organizations building synthetic biological intelligence (2026)",
+      "url": "https://rossdawson.com/futurist/companies-creating-future/synthetic-biological-intelligence-companies/",
+      "discussion_url": null,
+      "author": "Ross Dawson (2026)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 97,
+      "published_at": "2027-01-02T08:24:00+00:00",
+      "difficulty": "intermediate",
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "Wetware map: Cortical Labs' CL1 biological computer, FinalSpark's cloud Neuroplatform and academic organoid-intelligence programs",
+        "Cortical Labs: ~800k neurons learned Pong in 2022; CL1 now sold (~$35k) and offered via cloud, 120-unit prototype in Melbourne",
+        "FinalSpark: 16 brain organoids (~160k neurons) online since May 2024, trained with light-released dopamine rewards"
+      ],
+      "tldr_bullets_fa": [
+        "نقشهٔ وت‌ور: کامپیوتر زیستی CL1 شرکت Cortical Labs، Neuroplatform ابری FinalSpark و برنامه‌های دانشگاهی هوش ارگانوئیدی",
+        "Cortical Labs: حدود ۸۰۰ هزار نورون در ۲۰۲۲ بازی Pong را یاد گرفتند؛ CL1 حالا فروخته می‌شود (حدود ۳۵ هزار دلار) و ابری هم هست، نمونهٔ ۱۲۰ واحدی در ملبورن",
+        "FinalSpark: شانزده ارگانوئید مغزی (حدود ۱۶۰ هزار نورون) از مه ۲۰۲۴ آنلاین‌اند و با پاداش دوپامینِ آزادشده با نور آموزش می‌بینند"
+      ]
+    },
     {
       "id": "research:blast-graphene-synaptic-2022",
       "external_id": "research:blast-graphene-synaptic-2022",
@@ -159,6 +255,66 @@
       ]
     },
     {
+      "id": "hn:51156787",
+      "external_id": "hn:51156787",
+      "source": "hackernews",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "discussion_url": "https://news.ycombinator.com/item?id=51156787",
+      "author": "ai_critic",
+      "source_meta": {
+        "points": 72,
+        "comments": 24
+      },
+      "tldr_bullets": [
+        "fschutt audits Blood language's launch benchmarks and finds them largely broken",
+        "Claims checked: terminal ~60% faster than libghostty, compression ~40% faster than libdeflate, JSON ~20% faster than simdjson",
+        "Independent numbers are far smaller (terminal ~1.12-1.25x) and some wins come from different algorithms or disabled rival features"
+      ],
+      "tldr_bullets_fa": [
+        "fschutt بنچمارک‌های معرفی زبان Blood را بررسی می‌کند و بیشترشان را خراب می‌یابد",
+        "ادعاهای بررسی‌شده: ترمینال حدود ۶۰٪ سریع‌تر از libghostty، فشرده‌سازی حدود ۴۰٪ سریع‌تر از libdeflate، JSON حدود ۲۰٪ سریع‌تر از simdjson",
+        "عددهای مستقل خیلی کوچک‌ترند (ترمینال حدود ۱.۱۲ تا ۱.۲۵ برابر) و بعضی بردها از الگوریتم متفاوت یا خاموش کردن قابلیت رقیب می‌آید"
+      ],
+      "tags": [
+        "Systems",
+        "Rust"
+      ],
+      "difficulty": "advanced",
+      "score": 59.63,
+      "published_at": "2027-01-02T05:49:21+00:00"
+    },
+    {
+      "id": "hn:51156396",
+      "external_id": "hn:51156396",
+      "source": "hackernews",
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "discussion_url": "https://news.ycombinator.com/item?id=51156396",
+      "author": "Jimmc414",
+      "source_meta": {
+        "points": 38,
+        "comments": 20
+      },
+      "tldr_bullets": [
+        "CSB final report: Nov 12, 2024 explosion at Givaudan Sense Colour in Louisville killed two workers",
+        "A 2,500-gallon caramel-coloring reactor had a runaway sugar decomposition; relief system needed to be ~4x larger",
+        "Control room 40 feet away was not blast-resistant; ~$40M damage, plant demolished, 12 recommendations issued"
+      ],
+      "tldr_bullets_fa": [
+        "گزارش نهایی CSB: انفجار ۱۲ نوامبر ۲۰۲۴ در Givaudan Sense Colour در Louisville دو کارگر را کشت",
+        "راکتور ۲۵۰۰ گالنی رنگ کارامل دچار تجزیهٔ افسارگسیختهٔ شکر شد؛ سیستم تخلیهٔ فشار باید حدود ۴ برابر بزرگ‌تر می‌بود",
+        "اتاق کنترل در ۱۲ متری ضد انفجار نبود؛ حدود ۴۰ میلیون دلار خسارت، کارخانه تخریب شد و ۱۲ توصیه صادر شد"
+      ],
+      "tags": [
+        "Security",
+        "Research"
+      ],
+      "difficulty": "intermediate",
+      "score": 51.95,
+      "published_at": "2027-01-02T04:43:15+00:00"
+    },
+    {
       "author": "Congia et al., arXiv (2026)",
       "difficulty": "advanced",
       "discussion_url": null,
@@ -253,6 +409,36 @@
         "مسیری به زنجیره‌های یونی به‌دلخواه بلند برای محاسبات تحمل‌پذیر خطا و شبیه‌سازی کوانتومی آنالوگ"
       ],
       "url": "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.14.041017"
+    },
+    {
+      "id": "hn:51156201",
+      "external_id": "hn:51156201",
+      "source": "hackernews",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "url": "https://ghost.hack.build",
+      "discussion_url": "https://news.ycombinator.com/item?id=51156201",
+      "author": "virgilvox",
+      "source_meta": {
+        "points": 135,
+        "comments": 42
+      },
+      "tldr_bullets": [
+        "Fan restoration of Blizzard/Nihilistic's cancelled StarCraft: Ghost, playable in the browser",
+        "Built from a May 8, 2004 Xbox prototype: seven surviving levels run on their original scripts",
+        "Lost levels and story gaps were reconstructed (with AI help) from briefings, cutscenes and menu art; new lines are text-only and marked"
+      ],
+      "tldr_bullets_fa": [
+        "بازسازی طرفداری بازی لغوشدهٔ StarCraft: Ghost از Blizzard/Nihilistic، قابل بازی در مرورگر",
+        "از نمونهٔ Xbox مورخ ۸ مه ۲۰۰۴ ساخته شده: هفت مرحلهٔ باقی‌مانده با اسکریپت اصلی خودشان اجرا می‌شوند",
+        "مرحله‌های گمشده و خلأهای داستان (با کمک AI) از briefingها، میان‌پرده‌ها و آرت منو بازسازی شده‌اند؛ دیالوگ‌های جدید فقط متنی و علامت‌گذاری‌شده‌اند"
+      ],
+      "tags": [
+        "Web",
+        "AI/ML"
+      ],
+      "difficulty": "intermediate",
+      "score": 68.54,
+      "published_at": "2027-01-02T04:13:42+00:00"
     },
     {
       "id": "hn:51155532",
@@ -6676,6 +6862,39 @@
       "published_at": "2026-12-31T07:40:04+00:00"
     },
     {
+      "id": "gh:1519128102",
+      "external_id": "gh:1519128102",
+      "source": "github",
+      "title": "yasirnoori/unslop-dashboard",
+      "url": "https://github.com/yasirnoori/unslop-dashboard",
+      "discussion_url": "https://github.com/yasirnoori/unslop-dashboard",
+      "author": "yasirnoori",
+      "source_meta": {
+        "stars": 1482,
+        "forks": 80,
+        "language": "CSS",
+        "topics": []
+      },
+      "tldr_bullets": [
+        "Unslop: a Claude skill that turns a vibecoded dashboard into one that looks designed",
+        "CSS-based, ~1.5k stars within days of its Dec 31 launch",
+        "Targets the generic AI-generated dashboard look and restyles it with real design intent"
+      ],
+      "tldr_bullets_fa": [
+        "Unslop: یک اسکیل Claude که داشبورد vibecode شده را به چیزی تبدیل می‌کند که طراحی‌شده به نظر برسد",
+        "مبتنی بر CSS و حدود ۱.۵ هزار ستاره در چند روز از انتشار ۳۱ دسامبر",
+        "ظاهر کلیشه‌ای داشبوردهای ساختهٔ AI را هدف می‌گیرد و با قصد طراحی واقعی بازطراحی می‌کند"
+      ],
+      "tags": [
+        "Frontend",
+        "AI/ML",
+        "Web"
+      ],
+      "difficulty": "beginner",
+      "score": 76.11,
+      "published_at": "2026-12-31T07:01:02Z"
+    },
+    {
       "id": "hn:51129413",
       "external_id": "hn:51129413",
       "source": "hackernews",
@@ -8351,6 +8570,36 @@
       "published_at": "2026-12-30T18:58:40+00:00"
     },
     {
+      "id": "hn:51122560",
+      "external_id": "hn:51122560",
+      "source": "hackernews",
+      "title": "3D printing: How we print our own server parts",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51122560",
+      "author": "_____k",
+      "source_meta": {
+        "points": 77,
+        "comments": 27
+      },
+      "tldr_bullets": [
+        "Hetzner 3D-prints its own server parts: air ducts, drive mounts and brackets, 100k+ parts so far",
+        "40+ Prusa XL printers run ~20h/day making ~1,000 PETG air ducts a week in a former butcher shop",
+        "Custom-fit parts in-house save time and money and cut long supply chains"
+      ],
+      "tldr_bullets_fa": [
+        "Hetzner قطعات سرور خودش را چاپ سه‌بعدی می‌کند: کانال هوا، پایهٔ هارد و براکت، تا حالا بیش از ۱۰۰ هزار قطعه",
+        "بیش از ۴۰ پرینتر Prusa XL حدود ۲۰ ساعت در روز کار می‌کنند و هفته‌ای حدود ۱۰۰۰ کانال هوای PETG در یک قصابی سابق می‌سازند",
+        "قطعات دقیق و داخلی زمان و هزینه را کم می‌کند و زنجیرهٔ تأمین طولانی را حذف می‌کند"
+      ],
+      "tags": [
+        "Hardware",
+        "DevOps"
+      ],
+      "difficulty": "beginner",
+      "score": 60.77,
+      "published_at": "2026-12-30T18:55:50+00:00"
+    },
+    {
       "id": "arxiv:2612.49127",
       "external_id": "arxiv:2612.49127",
       "source": "arxiv",
@@ -9217,270 +9466,6 @@
       "difficulty": "beginner",
       "score": 55.16,
       "published_at": "2026-12-30T15:42:51+00:00"
-    },
-    {
-      "id": "arxiv:2612.48624",
-      "external_id": "arxiv:2612.48624",
-      "source": "arxiv",
-      "title": "Fully asynchronous simulation of sparse spiking networks",
-      "url": "https://arxiv.org/abs/2612.48624",
-      "discussion_url": "https://arxiv.org/abs/2612.48624",
-      "author": "Leo Nguyen, Francisco Ferreira Ruiz, Anand Subramoney",
-      "source_meta": {
-        "arxiv_id": "2612.48624",
-        "categories": [
-          "cs.NE",
-          "cs.DC"
-        ],
-        "authors": [
-          "Leo Nguyen",
-          "Francisco Ferreira Ruiz",
-          "Anand Subramoney"
-        ]
-      },
-      "tldr_bullets": [
-        "Fully asynchronous simulation of sparse spiking networks",
-        "arXiv 2612.48624, cs.NE/cs.DC",
-        "Conventional SNN simulators use globally synchronised time steps; asynchronous execution aims to exploit sparsity instead of stepping every neuron"
-      ],
-      "tldr_bullets_fa": [
-        "شبیه‌سازی کاملاً ناهمگام شبکه‌های اسپایکی تنک",
-        "arXiv 2612.48624 در cs.NE و cs.DC",
-        "شبیه‌سازهای معمول SNN از گام‌های زمانی همگام سراسری استفاده می‌کنند؛ اجرای ناهمگام می‌کوشد از تنکی بهره ببرد، نه اینکه هر نورون را گام‌به‌گام جلو ببرد"
-      ],
-      "tags": [
-        "Research",
-        "Neuroscience",
-        "Hardware"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T15:18:10Z"
-    },
-    {
-      "id": "arxiv:2612.48607",
-      "external_id": "arxiv:2612.48607",
-      "source": "arxiv",
-      "title": "Parallel, information-efficient characterization of qubit coherence, frequency offset and gate error with calibrated uncertainties and drift detection",
-      "url": "https://arxiv.org/abs/2612.48607",
-      "discussion_url": "https://arxiv.org/abs/2612.48607",
-      "author": "Kanishka Singh",
-      "source_meta": {
-        "arxiv_id": "2612.48607",
-        "categories": [
-          "quant-ph",
-          "cs.ET",
-          "physics.app-ph"
-        ],
-        "authors": [
-          "Kanishka Singh"
-        ]
-      },
-      "tldr_bullets": [
-        "Parallel characterization of qubit coherence, frequency offset and gate error",
-        "arXiv 2612.48607, quant-ph/cs.ET; with calibrated uncertainties and drift detection",
-        "Qubits drift over minutes or hours, so one-off calibration snapshots go stale"
-      ],
-      "tldr_bullets_fa": [
-        "مشخصه‌یابی موازی همدوسی، آفست فرکانس و خطای گیت کیوبیت",
-        "arXiv 2612.48607 در quant-ph و cs.ET؛ با عدم‌قطعیت کالیبره‌شده و تشخیص رانش",
-        "کیوبیت‌ها در چند دقیقه یا ساعت رانش می‌کنند، پس عکس‌های لحظه‌ای کالیبراسیون کهنه می‌شوند"
-      ],
-      "tags": [
-        "Research",
-        "Quantum",
-        "Hardware"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T15:09:45Z"
-    },
-    {
-      "id": "hn:51119713",
-      "external_id": "hn:51119713",
-      "source": "hackernews",
-      "title": "Who Gets the Moon's Radio Spectrum?",
-      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
-      "discussion_url": "https://news.ycombinator.com/item?id=51119713",
-      "author": "pseudolus",
-      "source_meta": {
-        "points": 51,
-        "comments": 9
-      },
-      "tldr_bullets": [
-        "Who gets the Moon's radio spectrum?",
-        "IEEE Spectrum, 51 points on Hacker News",
-        "As lunar missions multiply, frequencies on and around the Moon need rules"
-      ],
-      "tldr_bullets_fa": [
-        "طیف رادیویی ماه به چه کسی می‌رسد؟",
-        "IEEE Spectrum، با ۵۱ امتیاز در Hacker News",
-        "با بیشترشدن مأموریت‌های قمری، فرکانس‌های روی ماه و اطرافش به قانون نیاز دارند"
-      ],
-      "tags": [
-        "Hardware",
-        "Research"
-      ],
-      "difficulty": "intermediate",
-      "score": 52.62,
-      "published_at": "2026-12-30T15:06:49+00:00"
-    },
-    {
-      "id": "hn:51119503",
-      "external_id": "hn:51119503",
-      "source": "hackernews",
-      "title": "JD.com to train 100k engineers to run robots remotely",
-      "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51119503",
-      "author": "ilamont",
-      "source_meta": {
-        "points": 55,
-        "comments": 48
-      },
-      "tldr_bullets": [
-        "JD.com plans to train 100,000 engineers to operate robots remotely",
-        "Remote robot operation at large scale, with engineers as the human operators",
-        "55 points and 48 comments on Hacker News"
-      ],
-      "tldr_bullets_fa": [
-        "JD.com قصد دارد ۱۰۰٬۰۰۰ مهندس را برای ادارهٔ ربات‌ها از راه دور آموزش دهد",
-        "ادارهٔ ربات از راه دور در مقیاس بزرگ، با مهندسان به‌عنوان اپراتور انسانی",
-        "۵۵ امتیاز و ۴۸ دیدگاه در Hacker News"
-      ],
-      "tags": [
-        "AI/ML",
-        "Hardware",
-        "Career"
-      ],
-      "difficulty": "beginner",
-      "score": 58.97,
-      "published_at": "2026-12-30T14:51:36+00:00"
-    },
-    {
-      "id": "hn:51119282",
-      "external_id": "hn:51119282",
-      "source": "hackernews",
-      "title": "Debunking the cats vs. snakes response time myth",
-      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51119282",
-      "author": "pombo",
-      "source_meta": {
-        "points": 38,
-        "comments": 25
-      },
-      "tldr_bullets": [
-        "Debunking the cats vs. snakes response-time myth",
-        "38 points on Hacker News, 25 comments",
-        "A closer look at those viral reaction-speed comparisons"
-      ],
-      "tldr_bullets_fa": [
-        "رد افسانهٔ زمان واکنش گربه در برابر مار",
-        "با ۳۸ امتیاز در Hacker News و ۲۵ نظر",
-        "نگاهی دقیق‌تر به آن مقایسه‌های وایرال سرعت واکنش"
-      ],
-      "tags": [
-        "Research",
-        "Neuroscience"
-      ],
-      "difficulty": "beginner",
-      "score": 52.69,
-      "published_at": "2026-12-30T14:28:52+00:00"
-    },
-    {
-      "author": "MIT News / Nature Nanotechnology (2020)",
-      "difficulty": "intermediate",
-      "discussion_url": null,
-      "external_id": "research:mit-memristor-brain-chip-2020",
-      "id": "research:mit-memristor-brain-chip-2020",
-      "published_at": "2026-12-30T14:28:00+00:00",
-      "score": 99,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Neuroscience"
-      ],
-      "title": "MIT's brain-on-a-chip: tens of thousands of artificial synapses (2020)",
-      "tldr_bullets": [
-        "A confetti-sized chip patterned with tens of thousands of memristors — artificial brain synapses — made from silver-copper alloys and silicon",
-        "Borrowing from metallurgy, copper stabilizes the silver-silicon interface so ions flow fast and reliably between electrodes",
-        "The chip remembered and reproduced an image many times, a step toward portable brain-inspired AI hardware"
-      ],
-      "tldr_bullets_fa": [
-        "تراشه‌ای به اندازهٔ یک تکه کاغذ رنگی با ده‌ها هزار ممریستور — سیناپس مصنوعی مغز — از آلیاژ نقره-مس و سیلیکون",
-        "با الهام از متالورژی، مس فصل مشترک نقره-سیلیکون را پایدار می‌کند تا یون‌ها سریع و مطمئن بین الکترودها جریان یابند",
-        "تراشه تصویری را به خاطر سپرد و بارها بازتولید کرد؛ گامی به‌سوی سخت‌افزار AI مغزالهام قابل حمل"
-      ],
-      "url": "https://meche.mit.edu/node/2594"
-    },
-    {
-      "author": "Matter (2022)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:mxene-neuronal-synaptic-transistors-2022",
-      "id": "research:mxene-neuronal-synaptic-transistors-2022",
-      "published_at": "2026-12-30T14:27:00+00:00",
-      "score": 98,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Neuroscience"
-      ],
-      "title": "Programmable neuronal-synaptic transistors based on 2D MXene (2022)",
-      "tldr_bullets": [
-        "One MXene transistor structure programmable as either a synapse or a neuron — no separate modules needed",
-        "Training weight and topology together gives faster convergence and redistributes hardware resources in the network",
-        "A facial-recognition system built from these devices reached about 80% accuracy with simple fabrication"
-      ],
-      "tldr_bullets_fa": [
-        "یک ساختار ترانزیستوری MXene که به‌صورت سیناپس یا نورون برنامه‌ریزی می‌شود — بدون ماژول جدا",
-        "آموزش هم‌زمان وزن و توپولوژی همگرایی را سریع‌تر و منابع سخت‌افزاری شبکه را بازتوزیع می‌کند",
-        "سیستم تشخیص چهره ساخته‌شده از این قطعات با ساخت ساده به دقت حدود ۸۰٪ رسید"
-      ],
-      "url": "https://www.cell.com/matter/fulltext/S2590-2385(22)00304-6"
-    },
-    {
-      "author": "LLNL / UC Berkeley et al., Nature (2026)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:3d-printed-ion-trap-2026",
-      "id": "research:3d-printed-ion-trap-2026",
-      "published_at": "2026-12-30T14:26:00+00:00",
-      "score": 97,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "quantum hardware research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Quantum"
-      ],
-      "title": "3D-printed ion trap for quantum computing (2026)",
-      "tldr_bullets": [
-        "Millimeter-scale quadrupole ion traps 3D-printed with two-photon polymerization confine forty calcium ions between four poles",
-        "Competitive confinement frequencies, coherence and error rates, with a two-qubit entangling gate at 98% fidelity",
-        "A full trap prints in 14 hours — or 30 minutes for electrodes alone — opening many-traps-per-chip scaling"
-      ],
-      "tldr_bullets_fa": [
-        "تله‌های یونی چهارقطبی میلی‌متری با چاپ سه‌بعدی دوفوتونی، چهل یون کلسیم را میان چهار قطب نگه می‌دارند",
-        "فرکانس محبوس‌سازی، همدوسی و نرخ خطای رقابتی، با گیت درهم‌تنندهٔ دوکیوبیتی با وفاداری ۹۸٪",
-        "یک تلهٔ کامل در ۱۴ ساعت چاپ می‌شود — یا فقط الکترودها در ۳۰ دقیقه — راهی برای تله‌های زیاد روی یک تراشه"
-      ],
-      "url": "https://www.nanotechnologyworld.org/post/3d-printed-ion-trap-for-quantum-computing"
     }
   ]
 }
