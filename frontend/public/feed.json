@@ -1,6 +1,131 @@
 {
-  "generated_at": "2027-01-02T02:23:00+00:00",
+  "generated_at": "2027-01-02T04:24:00+00:00",
   "items": [
+    {
+      "author": "Congia et al., arXiv (2026)",
+      "difficulty": "advanced",
+      "discussion_url": null,
+      "external_id": "research:integrated-quantum-frequency-processor-2026",
+      "id": "research:integrated-quantum-frequency-processor-2026",
+      "published_at": "2027-01-02T04:24:00+00:00",
+      "score": 99,
+      "source": "arxiv",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tags": [
+        "Research",
+        "Quantum",
+        "Hardware"
+      ],
+      "title": "Fully integrated quantum frequency processor on a silicon chip (2026)",
+      "tldr_bullets": [
+        "First fully integrated quantum frequency processor on one silicon photonic chip, 4x7 mm2",
+        "Integrates a biphoton frequency-comb source, pump filter, phase modulators and a four-channel pulse shaper",
+        "Tunable frequency beamsplitters above 94% success and 99.9% fidelity; Bell-state tomography at 95.7% fidelity"
+      ],
+      "tldr_bullets_fa": [
+        "اولین پردازندهٔ فرکانس کوانتومی کاملاً یکپارچه روی یک چیپ فوتونیک سیلیکونی، ۴×۷ میلی‌متر مربع",
+        "منبع شانهٔ فرکانسی دوفوتونی، فیلتر پمپ، مدولاتورهای فاز و شکل‌دهندهٔ پالس چهارکاناله را یکجا دارد",
+        "تقسیم‌گرهای فرکانسی قابل تنظیم با موفقیت بالای ۹۴٪ و وفاداری ۹۹.۹٪؛ توموگرافی حالت بل با وفاداری ۹۵.۷٪"
+      ],
+      "url": "https://arxiv.org/abs/2602.14240v1"
+    },
+    {
+      "author": "Zhu et al., Nature (2023)",
+      "difficulty": "advanced",
+      "discussion_url": null,
+      "external_id": "research:hybrid-2d-cmos-memristive-microchips-2023",
+      "id": "research:hybrid-2d-cmos-memristive-microchips-2023",
+      "published_at": "2027-01-02T04:23:00+00:00",
+      "score": 98,
+      "source": "arxiv",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tags": [
+        "Research",
+        "Hardware",
+        "Neuroscience"
+      ],
+      "title": "Hybrid 2D/CMOS microchips for memristive applications (2023)",
+      "tldr_bullets": [
+        "Multilayer h-BN transferred onto 180 nm CMOS back-end wiring to make hybrid 2D/CMOS memristive chips",
+        "CMOS transistors control h-BN memristor currents, reaching about 5 million cycles endurance at ~0.053 um2",
+        "Demonstrates in-memory logic gates and STDP signals for spiking neural networks"
+      ],
+      "tldr_bullets_fa": [
+        "h-BN چندلایه روی سیم‌کشی پشتی CMOS با نود ۱۸۰ نانومتر منتقل شد تا چیپ‌های ممریستیو هیبریدی 2D/CMOS ساخته شود",
+        "ترانزیستورهای CMOS جریان ممریستورهای h-BN را کنترل می‌کنند و به حدود ۵ میلیون چرخه دوام در ~۰٫۰۵۳ میکرومتر مربع می‌رسند",
+        "گیت‌های منطقی درون‌حافظه‌ای و سیگنال‌های STDP برای شبکه‌های عصبی اسپایکی نمایش داده شد"
+      ],
+      "url": "https://doi.org/10.1038/s41586-023-05973-1"
+    },
+    {
+      "author": "Schwerdt et al., Physical Review X (2024)",
+      "difficulty": "advanced",
+      "discussion_url": null,
+      "external_id": "research:trapped-ion-rf-optical-potentials-2024",
+      "id": "research:trapped-ion-rf-optical-potentials-2024",
+      "published_at": "2027-01-02T04:22:00+00:00",
+      "score": 97,
+      "source": "arxiv",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tags": [
+        "Research",
+        "Quantum",
+        "Hardware"
+      ],
+      "title": "Scalable trapped-ion quantum computing with rf traps and dynamic optical potentials (2024)",
+      "tldr_bullets": [
+        "Optical tweezers segment one long ion crystal in an rf trap into manageable cells",
+        "Cells act as nearly independent quantum registers, allowing parallel entangling gates across all cells",
+        "A route to arbitrarily long ion chains for fault-tolerant computing and analog quantum simulation"
+      ],
+      "tldr_bullets_fa": [
+        "موچین‌های نوری یک بلور یونی بلند در تلهٔ rf را به سلول‌های قابل مدیریت تقسیم می‌کنند",
+        "سلول‌ها تقریباً مثل رجیسترهای کوانتومی مستقل عمل می‌کنند و گیت‌های درهم‌تنندهٔ موازی روی همهٔ سلول‌ها ممکن می‌شود",
+        "مسیری به زنجیره‌های یونی به‌دلخواه بلند برای محاسبات تحمل‌پذیر خطا و شبیه‌سازی کوانتومی آنالوگ"
+      ],
+      "url": "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.14.041017"
+    },
+    {
+      "id": "hn:51155532",
+      "external_id": "hn:51155532",
+      "source": "hackernews",
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=51155532",
+      "author": "loganfrederick",
+      "source_meta": {
+        "points": 117,
+        "comments": 22
+      },
+      "tldr_bullets": [
+        "Stewart Brand has died, the New York Times reports",
+        "117 points and 22 comments on Hacker News",
+        "A farewell thread for a defining figure of counterculture and tech"
+      ],
+      "tldr_bullets_fa": [
+        "استوارت برند درگذشت، به گزارش نیویورک تایمز",
+        "۱۱۷ امتیاز و ۲۲ کامنت در Hacker News",
+        "رشته‌ای برای خداحافظی با چهره‌ای تعیین‌کننده در فرهنگ و فناوری"
+      ],
+      "tags": [
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 64.76,
+      "published_at": "2027-01-02T02:42:33+00:00"
+    },
     {
       "author": "Pradhan et al., arXiv (2025)",
       "difficulty": "advanced",
@@ -125,6 +250,35 @@
       "difficulty": "intermediate",
       "score": 53.79,
       "published_at": "2027-01-02T01:59:26+00:00"
+    },
+    {
+      "id": "hn:51154827",
+      "external_id": "hn:51154827",
+      "source": "hackernews",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51154827",
+      "author": "simonw",
+      "source_meta": {
+        "points": 92,
+        "comments": 38
+      },
+      "tldr_bullets": [
+        "Simon Willison reviews 2026 in LLMs: the year of tools in a loop",
+        "His annual roundup of how language models changed over the year",
+        "92 points and 38 comments on Hacker News"
+      ],
+      "tldr_bullets_fa": [
+        "سایمون ویلیسون ۲۰۲۶ در LLMها را مرور می‌کند: سال ابزارها در حلقه",
+        "جمع‌بندی سالانهٔ او از تغییر مدل‌های زبانی در طول سال",
+        "۹۲ امتیاز و ۳۸ کامنت در Hacker News"
+      ],
+      "tags": [
+        "AI/ML"
+      ],
+      "difficulty": "intermediate",
+      "score": 63.91,
+      "published_at": "2027-01-02T01:14:47+00:00"
     },
     {
       "id": "hn:51154626",
@@ -6120,6 +6274,36 @@
       "published_at": "2026-12-31T08:50:46+00:00"
     },
     {
+      "id": "hn:51130128",
+      "external_id": "hn:51130128",
+      "source": "hackernews",
+      "title": "Turn your Mermaid architecture into claymotion",
+      "url": "https://suvirbhargav.github.io/claymaid/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51130128",
+      "author": "suvirb",
+      "source_meta": {
+        "points": 45,
+        "comments": 7
+      },
+      "tldr_bullets": [
+        "claymaid turns your Mermaid architecture diagrams into claymotion",
+        "A playful web tool that animates diagrams like clay animation",
+        "45 points and 7 comments on Hacker News"
+      ],
+      "tldr_bullets_fa": [
+        "claymaid نمودارهای معماری Mermaid شما را به claymotion تبدیل می‌کند",
+        "ابزار وب بازیگوشی که نمودارها را مثل انیمیشن خمیری متحرک می‌کند",
+        "۴۵ امتیاز و ۷ کامنت در Hacker News"
+      ],
+      "tags": [
+        "Web",
+        "Frontend"
+      ],
+      "difficulty": "beginner",
+      "score": 50.46,
+      "published_at": "2026-12-31T08:43:21+00:00"
+    },
+    {
       "author": "Trejo Pizzo, arXiv (2025)",
       "difficulty": "advanced",
       "discussion_url": null,
@@ -9303,193 +9487,6 @@
       "difficulty": "beginner",
       "score": 59.13,
       "published_at": "2026-12-30T12:57:39+00:00"
-    },
-    {
-      "id": "hn:51118325",
-      "external_id": "hn:51118325",
-      "source": "hackernews",
-      "title": "Blood on Z80: Porting a 2026 Systems Language to a 1976 Processor",
-      "url": "https://tinycomputers.io/posts/blood-on-z80-porting-a-systems-language-to-a-retroshield-emulator.html",
-      "discussion_url": "https://news.ycombinator.com/item?id=51118325",
-      "author": "frostbyte7",
-      "source_meta": {
-        "points": 39,
-        "comments": 17
-      },
-      "tldr_bullets": [
-        "Porting a 2026 systems language to the 1976 Z80 processor",
-        "HN: 39 points, 17 comments",
-        "Retro-computing meets modern language design"
-      ],
-      "tldr_bullets_fa": [
-        "پورت یک زبان سیستمی ۲۰۲۶ به پردازندهٔ Z80 سال ۱۹۷۶",
-        "HN: ۳۹ امتیاز، ۱۷ دیدگاه",
-        "رایانش رترو در کنار طراحی زبان مدرن"
-      ],
-      "tags": [
-        "Systems",
-        "Hardware"
-      ],
-      "difficulty": "advanced",
-      "score": 51.7,
-      "published_at": "2026-12-30T12:55:45+00:00"
-    },
-    {
-      "author": "Intel Labs, Hala Point (2024)",
-      "difficulty": "intermediate",
-      "discussion_url": null,
-      "external_id": "research:intel-hala-point-2024",
-      "id": "research:intel-hala-point-2024",
-      "published_at": "2026-12-30T12:27:00+00:00",
-      "score": 99,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Neuroscience"
-      ],
-      "title": "Intel Hala Point: 1.15 billion neurons, the largest neuromorphic system (2024)",
-      "tldr_bullets": [
-        "1,152 Loihi 2 processors in a microwave-sized chassis: 1.15 billion neurons and 128 billion synapses, roughly an owl brain",
-        "Up to 20 petaops at over 15 TOPS/W on mainstream AI workloads, max 2,600 watts",
-        "Deployed at Sandia National Laboratories as a research prototype for brain-inspired, continuously learning AI"
-      ],
-      "tldr_bullets_fa": [
-        "۱٬۱۵۲ پردازندهٔ Loihi 2 در بدنه‌ای به اندازهٔ مایکروویو: ۱٫۱۵ میلیارد نورون و ۱۲۸ میلیارد سیناپس، تقریباً یک مغز جغد",
-        "تا ۲۰ پتااپس با بیش از ۱۵ TOPS/W در بارهای رایج AI و حداکثر ۲٬۶۰۰ وات",
-        "در آزمایشگاه ملی Sandia به‌عنوان نمونهٔ پژوهشی AI مغزالهام و همیشه‌درحال‌یادگیری مستقر شد"
-      ],
-      "url": "https://venturebeat.com/ai/intel-unveils-hala-point-its-second-generation-neuromorphic-computing-system"
-    },
-    {
-      "author": "McGarrity & Zhao, IEEE Trans. Electron Devices (2026)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:honey-gated-synaptic-transistor-2026",
-      "id": "research:honey-gated-synaptic-transistor-2026",
-      "published_at": "2026-12-30T12:26:00+00:00",
-      "score": 98,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Neuroscience"
-      ],
-      "title": "A synaptic transistor gated by plain honey (2026)",
-      "tldr_bullets": [
-        "Unmodified clover honey as the gate electrolyte in a laterally coupled electrolyte-gated transistor with an ITO channel",
-        "Inhibitory synaptic behavior: postsynaptic currents recover in ~1 second, paired-pulse facilitation reaches ~170%",
-        "Potentiation, depression and spike-number/voltage/rate plasticity — honey's viscosity gives biologically relevant timescales"
-      ],
-      "tldr_bullets_fa": [
-        "عسل شبدرِ دست‌نخورده به‌عنوان الکترولیت گیت در یک ترانزیستور الکترولیت‌گیت با کانال ITO",
-        "رفتار سیناپسی مهاری: جریان‌های پس‌سیناپسی در حدود ۱ ثانیه بازیابی می‌شوند و تسهیل جفت‌پالس به حدود ۱۷۰٪ می‌رسد",
-        "تقویت، تضعیف و پلاستیسیتهٔ وابسته به تعداد/ولتاژ/نرخ اسپایک — گرانروی عسل مقیاس زمانی زیست‌شناختی می‌دهد"
-      ],
-      "url": "https://scholarsmine.mst.edu/ele_comeng_facwork/7500"
-    },
-    {
-      "author": "Mohanty et al., ACS Appl. Mater. Interfaces (2023)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:proton-gated-nafion-synaptic-transistor-2023",
-      "id": "research:proton-gated-nafion-synaptic-transistor-2023",
-      "published_at": "2026-12-30T12:25:00+00:00",
-      "score": 97,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware"
-      ],
-      "title": "Proton-gated synaptic transistors with a Nafion electrolyte (2023)",
-      "tldr_bullets": [
-        "Gate pulses inject or extract protons between a Nafion electrolyte film and an indium-zinc-oxide channel, changing conductance like a synapse",
-        "Shows short/long-term plasticity, paired-pulse effects, Hebbian STDP and even Pavlovian associative learning",
-        "A network built from these transistors recognized handwritten digits at ~84% accuracy"
-      ],
-      "tldr_bullets_fa": [
-        "پالس‌های گیت پروتون‌ها را بین فیلم الکترولیت Nafion و کانال اکسید ایندیم-روی وارد یا خارج می‌کنند و رسانایی را مثل سیناپس تغییر می‌دهند",
-        "پلاستیسیتهٔ کوتاه/بلندمدت، اثر جفت‌پالس، STDP هبی و حتی یادگیری تداعی پاولوفی نشان می‌دهد",
-        "شبکه‌ای از این ترانزیستورها ارقام دست‌نویس را با دقت حدود ۸۴٪ شناخت"
-      ],
-      "url": "https://pubs.acs.org/aamick/article-abstract/15/15/19279/1226129/Proton-Gated-Synaptic-Transistors-Based-on-an?redirectedFrom=fulltext"
-    },
-    {
-      "id": "hn:51117176",
-      "external_id": "hn:51117176",
-      "source": "hackernews",
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51117176",
-      "author": "hubraumhugo",
-      "source_meta": {
-        "points": 67,
-        "comments": 40
-      },
-      "tldr_bullets": [
-        "Websites that closed for the holidays for security reasons",
-        "Show HN, 67 points, 40 comments",
-        "Some sites shut down over holidays to cut attack surface"
-      ],
-      "tldr_bullets_fa": [
-        "وب‌سایت‌هایی که تعطیلات را به دلایل امنیتی بستند",
-        "Show HN با ۶۷ امتیاز و ۴۰ نظر",
-        "بعضی سایت‌ها تعطیلات را برای کم‌کردن سطح حمله خاموش می‌شوند"
-      ],
-      "tags": [
-        "Security",
-        "Web"
-      ],
-      "difficulty": "beginner",
-      "score": 60.55,
-      "published_at": "2026-12-30T10:37:45+00:00"
-    },
-    {
-      "author": "Google Quantum AI, Nature (2024)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:google-willow-2024",
-      "id": "research:google-willow-2024",
-      "published_at": "2026-12-30T10:31:00+00:00",
-      "score": 98,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Quantum",
-        "Hardware"
-      ],
-      "title": "Google Willow: quantum error correction below threshold at last (2024)",
-      "tldr_bullets": [
-        "105-qubit superconducting chip: enlarging the surface code from distance 3 to 5 to 7 cut logical errors ~2.14x each step",
-        "Distance-7 logical qubit lived ~291 microseconds, outliving its best physical qubit — beyond break-even",
-        "A 30-year goal since Shor's 1995 codes; Willow also ran a benchmark in under 5 minutes vs an estimated 10 septillion years classically"
-      ],
-      "tldr_bullets_fa": [
-        "تراشهٔ ابررسانای ۱۰۵ کیوبیتی: بزرگ‌کردن کد سطحی از فاصلهٔ ۳ به ۵ به ۷، خطای منطقی را هر بار حدود ۲٫۱۴ برابر کم کرد",
-        "کیوبیت منطقی فاصلهٔ ۷ حدود ۲۹۱ میکروثانیه زنده ماند، بیشتر از بهترین کیوبیت فیزیکی‌اش — فراتر از نقطهٔ سربه‌سر",
-        "هدفی ۳۰ ساله از کدهای Shor در ۱۹۹۵؛ Willow بنچمارکی را هم در کمتر از ۵ دقیقه اجرا کرد در برابر برآورد ۱۰ سپتیلیون سال کلاسیک"
-      ],
-      "url": "https://glorvixs.com/google-willow-chip-explained/"
     }
   ]
 }
