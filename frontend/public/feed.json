@@ -1,6 +1,192 @@
 {
-  "generated_at": "2027-01-02T14:25:00+00:00",
+  "generated_at": "2027-01-02T16:25:00+00:00",
   "items": [
+    {
+      "id": "research:liquid-fluidic-memristor-logic-2024",
+      "external_id": "research:liquid-fluidic-memristor-logic-2024",
+      "source": "arxiv",
+      "title": "Will liquid circuits enable brain-imitating computers? Fluidic memristors form logic gates (2024)",
+      "url": "https://spectrum.ieee.org/neuromorphic-computing-liquid-memristor",
+      "discussion_url": null,
+      "author": "IEEE Spectrum / EPFL, Nature Electronics (2024)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 99,
+      "published_at": "2027-01-02T16:25:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "EPFL fluidic memristors shuffle ions in a watery potassium solution through a ~100 nm pore, mimicking how synapses change conductivity",
+        "Two devices were connected to form a logic gate (AND/OR/NOT) — the first circuit of multiple fluidic memristors",
+        "Catch: setting or resetting a device takes about two seconds; small nanofluidic neural networks are the 5–10 year goal"
+      ],
+      "tldr_bullets_fa": [
+        "مِم‌ریستورهای سیالی EPFL یون‌ها را در محلول آبی پتاسیم از یک منفذ حدود ۱۰۰ نانومتری جابه‌جا می‌کنند و تغییر رسانایی سیناپس‌ها را تقلید می‌کنند",
+        "دو دستگاه به هم وصل شدند تا یک گیت منطقی (AND/OR/NOT) بسازند — اولین مدار از چند مِم‌ریستور سیالی",
+        "نکتهٔ منفی: تنظیم یا بازنشانی هر دستگاه حدود دو ثانیه طول می‌کشد؛ هدف ۵ تا ۱۰ سال آینده شبکه‌های عصبی نانوفلوئیدیکی کوچک است"
+      ]
+    },
+    {
+      "id": "research:single-memristor-neuron-nbo2-2020",
+      "external_id": "research:single-memristor-neuron-nbo2-2020",
+      "source": "arxiv",
+      "title": "Memristor breakthrough: first single device to act like a neuron (2020)",
+      "url": "https://spectrum.ieee.org/memristor-first-single-device-to-act-like-a-neuron",
+      "discussion_url": null,
+      "author": "IEEE Spectrum / HP Labs, Nature (2020)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 98,
+      "published_at": "2027-01-02T16:24:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "A single device combining resistance, capacitance and a Mott memristor (thin NbO2 layer) outputs full neural activity — spike bursts and self-sustained oscillations — from a simple DC voltage",
+        "Heating in the NbO2 sliver flips it insulating-to-conducting, dumping stored charge as a spike, then it cools and resets",
+        "Tested in spiking NAND/NOR logic gates and a small analog optimization circuit; the ~800 °C hotspot is the scaling worry"
+      ],
+      "tldr_bullets_fa": [
+        "یک دستگاه تنها که مقاومت، خازن و مِم‌ریستور Mott (لایهٔ نازک NbO2) را ترکیب می‌کند، از یک ولتاژ DC ساده فعالیت عصبی کامل می‌دهد — انفجارهای اسپایک و نوسان‌های خودپایدار",
+        "گرم‌شدن در لایهٔ باریک NbO2 آن را از عایق به رسانا می‌برد، بار ذخیره‌شده را به‌صورت اسپایک خالی می‌کند، بعد خنک و بازنشانی می‌شود",
+        "در گیت‌های منطقی اسپایکی NAND/NOR و یک مدار بهینه‌سازی آنالوگ کوچک تست شد؛ نقطهٔ داغ حدود ۸۰۰ درجه نگرانی مقیاس‌پذیری است"
+      ]
+    },
+    {
+      "id": "research:finalspark-neuroplatform-living-processor-2024",
+      "external_id": "research:finalspark-neuroplatform-living-processor-2024",
+      "source": "arxiv",
+      "title": "Swiss startup FinalSpark sets out to develop the world's first living processor (2024)",
+      "url": "https://www.allaboutcircuits.com/news/swiss-startup-finalspark-sets-out-develop-worlds-first-living-processor",
+      "discussion_url": null,
+      "author": "All About Circuits / FinalSpark (2024)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 97,
+      "published_at": "2027-01-02T16:23:00+00:00",
+      "difficulty": "intermediate",
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "FinalSpark's Neuroplatform rents remote access to 16 living human brain organoids on multi-electrode arrays as 'bioprocessors'",
+        "Closed-loop microfluidics feeds the organoids and cameras watch each array, while electrodes stimulate and record activity",
+        "Wetware computing bet: a brain runs on ~20 W, so living neurons could one day compute far more efficiently than silicon"
+      ],
+      "tldr_bullets_fa": [
+        "Neuroplatform فاینال‌اسپارک دسترسی راه دور به ۱۶ ارگانوئید زندهٔ مغز انسان روی آرایه‌های چندالکترودی را به‌عنوان «زیست‌پردازنده» اجاره می‌دهد",
+        "میکروفلوئیدیک حلقه‌بسته ارگانوئیدها را تغذیه می‌کند و دوربین‌ها هر آرایه را زیر نظر دارند، در حالی که الکترودها تحریک و ثبت می‌کنند",
+        "شرط‌بندی محاسبات وت‌ور: مغز با حدود ۲۰ وات کار می‌کند، پس نورون‌های زنده روزی می‌توانند بسیار کارآمدتر از سیلیکون محاسبه کنند"
+      ]
+    },
+    {
+      "id": "hn:51161166",
+      "external_id": "hn:51161166",
+      "source": "hackernews",
+      "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
+      "url": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
+      "discussion_url": "https://news.ycombinator.com/item?id=51161166",
+      "author": "g-b-r",
+      "source_meta": {
+        "points": 67,
+        "comments": 11
+      },
+      "tldr_bullets": [
+        "France pushes more online ID checks while its ID agency ANTS was hacked again",
+        "67 points and 11 comments on Hacker News",
+        "The agency asking for your identity keeps losing it"
+      ],
+      "tldr_bullets_fa": [
+        "فرانسه بررسی هویت آنلاین بیشتری می‌خواهد، در حالی که آژانس هویتی‌اش ANTS دوباره هک شده",
+        "۶۷ امتیاز و ۱۱ کامنت در Hacker News",
+        "آژانسی که هویتت را می‌خواهد، مدام آن را از دست می‌دهد"
+      ],
+      "tags": [
+        "Security"
+      ],
+      "difficulty": "beginner",
+      "score": 56.28,
+      "published_at": "2027-01-02T15:42:35+00:00"
+    },
+    {
+      "id": "hn:51160922",
+      "external_id": "hn:51160922",
+      "source": "hackernews",
+      "title": "Old Dell Optiplex running 27B model at 15 tps",
+      "url": "https://blog.georgovassilis.com/2026/12/31/dell-optiplex-9010-as-an-ai-server/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51160922",
+      "author": "1broseidon",
+      "source_meta": {
+        "points": 40,
+        "comments": 24
+      },
+      "tldr_bullets": [
+        "An old Dell Optiplex 9010 turned into an AI server running a 27B model at 15 tokens/sec",
+        "40 points and 24 comments on Hacker News",
+        "Yesterday's office PC is today's local LLM box"
+      ],
+      "tldr_bullets_fa": [
+        "یک Dell Optiplex 9010 قدیمی به سرور AI تبدیل شده و مدل 27B را با ۱۵ توکن بر ثانیه اجرا می‌کند",
+        "۴۰ امتیاز و ۲۴ کامنت در Hacker News",
+        "کامپیوتر اداری دیروز، جعبهٔ LLM محلی امروز است"
+      ],
+      "tags": [
+        "AI/ML",
+        "Hardware",
+        "Systems"
+      ],
+      "difficulty": "intermediate",
+      "score": 53.12,
+      "published_at": "2027-01-02T15:19:13+00:00"
+    },
+    {
+      "id": "hn:51160450",
+      "external_id": "hn:51160450",
+      "source": "hackernews",
+      "title": "I don't get the 'Weight-Space Programming' hype",
+      "url": "https://char.lt/blog/2027/01/on-weight-space-programming/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51160450",
+      "author": "g0xA52A2A",
+      "source_meta": {
+        "points": 52,
+        "comments": 33
+      },
+      "tldr_bullets": [
+        "A skeptical take on 'weight-space programming' — writing programs directly in neural-network weights",
+        "52 points and 33 comments on Hacker News",
+        "Is programming in weight space a real paradigm or a demo trick?"
+      ],
+      "tldr_bullets_fa": [
+        "نگاهی بدبینانه به «برنامه‌نویسی در فضای وزن‌ها» — نوشتن برنامه مستقیم در وزن‌های شبکهٔ عصبی",
+        "۵۲ امتیاز و ۳۳ کامنت در Hacker News",
+        "برنامه‌نویسی در فضای وزن‌ها پارادایمی واقعی است یا ترفند نمایشی؟"
+      ],
+      "tags": [
+        "AI/ML",
+        "Research"
+      ],
+      "difficulty": "advanced",
+      "score": 57.08,
+      "published_at": "2027-01-02T14:31:53+00:00"
+    },
     {
       "id": "research:fenet-bci-feature-extraction-2024",
       "external_id": "research:fenet-bci-feature-extraction-2024",
@@ -126,6 +312,36 @@
       "difficulty": "beginner",
       "score": 53.88,
       "published_at": "2027-01-02T13:29:44+00:00"
+    },
+    {
+      "id": "hn:51159760",
+      "external_id": "hn:51159760",
+      "source": "hackernews",
+      "title": "Greece becomes first EU country to ban social media for children under 15",
+      "url": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15",
+      "discussion_url": "https://news.ycombinator.com/item?id=51159760",
+      "author": "muhuhuhaha",
+      "source_meta": {
+        "points": 152,
+        "comments": 143
+      },
+      "tldr_bullets": [
+        "Greece bans social media for children under 15, a first in the EU",
+        "152 points and 143 comments on Hacker News",
+        "Age limits online move from debate to law in Europe"
+      ],
+      "tldr_bullets_fa": [
+        "یونان شبکه‌های اجتماعی را برای کودکان زیر ۱۵ سال ممنوع کرد؛ اولین کشور در اتحادیهٔ اروپا",
+        "۱۵۲ امتیاز و ۱۴۳ کامنت در Hacker News",
+        "محدودیت سنی آنلاین در اروپا از بحث به قانون می‌رسد"
+      ],
+      "tags": [
+        "Security",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 74.07,
+      "published_at": "2027-01-02T13:19:07+00:00"
     },
     {
       "id": "research:oxide-memtransistor-ag-2025",
@@ -4825,6 +5041,44 @@
       "published_at": "2026-12-31T21:00:27+00:00"
     },
     {
+      "id": "gh:1519913642",
+      "external_id": "gh:1519913642",
+      "source": "github",
+      "title": "indahcajames65/wan-video-cost-comparison",
+      "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
+      "discussion_url": "https://github.com/indahcajames65/wan-video-cost-comparison",
+      "author": "indahcajames65",
+      "source_meta": {
+        "stars": 2321,
+        "forks": 6,
+        "language": "HTML",
+        "topics": [
+          "ai-futanari-generator",
+          "image-to-video",
+          "spicy-ai-video-generator",
+          "text-to-video-generation",
+          "uncensored-ai-image-video-generator"
+        ]
+      },
+      "tldr_bullets": [
+        "HTML cost-comparison page for Wan image-to-video / text-to-video generation options",
+        "~2.3k stars",
+        "A price sheet for AI video generation routes"
+      ],
+      "tldr_bullets_fa": [
+        "صفحهٔ HTML مقایسهٔ هزینهٔ گزینه‌های تولید ویدیوی Wan از تصویر و متن",
+        "حدود ۲.۳ هزار ستاره",
+        "برگهٔ قیمت مسیرهای تولید ویدیو با AI"
+      ],
+      "tags": [
+        "AI/ML",
+        "Web"
+      ],
+      "difficulty": "beginner",
+      "score": 80.78,
+      "published_at": "2026-12-31T20:44:38Z"
+    },
+    {
       "id": "hn:51138528",
       "external_id": "hn:51138528",
       "source": "hackernews",
@@ -8682,6 +8936,36 @@
       "published_at": "2026-12-30T20:44:14+00:00"
     },
     {
+      "id": "hn:51124004",
+      "external_id": "hn:51124004",
+      "source": "hackernews",
+      "title": "Toronto Subway (Typeface)",
+      "url": "https://en.wikipedia.org/wiki/Toronto_Subway_(typeface)",
+      "discussion_url": "https://news.ycombinator.com/item?id=51124004",
+      "author": "tripdout",
+      "source_meta": {
+        "points": 45,
+        "comments": 8
+      },
+      "tldr_bullets": [
+        "The Toronto Subway typeface, the lettering of the TTC, on Wikipedia",
+        "45 points and 8 comments on Hacker News",
+        "A transit system's hand-drawn identity, letter by letter"
+      ],
+      "tldr_bullets_fa": [
+        "فونت Toronto Subway، حروف‌نگاری TTC، در ویکی‌پدیا",
+        "۴۵ امتیاز و ۸ کامنت در Hacker News",
+        "هویت دست‌کشیدهٔ یک سیستم حمل‌ونقل، حرف به حرف"
+      ],
+      "tags": [
+        "Frontend",
+        "Web"
+      ],
+      "difficulty": "beginner",
+      "score": 50.87,
+      "published_at": "2026-12-30T20:33:37+00:00"
+    },
+    {
       "author": "Aitsam et al., Frontiers in Neuroscience (2026)",
       "difficulty": "advanced",
       "discussion_url": null,
@@ -9127,302 +9411,6 @@
       "difficulty": "beginner",
       "score": 60.77,
       "published_at": "2026-12-30T18:55:50+00:00"
-    },
-    {
-      "id": "arxiv:2612.49127",
-      "external_id": "arxiv:2612.49127",
-      "source": "arxiv",
-      "title": "When Do Topological $\\mathbb Z_N$ CSS Codes Decompose into Toric Codes?",
-      "url": "https://arxiv.org/abs/2612.49127",
-      "discussion_url": "https://arxiv.org/abs/2612.49127",
-      "author": "Hao Song",
-      "source_meta": {
-        "arxiv_id": "2612.49127",
-        "categories": [
-          "quant-ph",
-          "cond-mat.str-el",
-          "math-ph"
-        ],
-        "authors": [
-          "Hao Song"
-        ]
-      },
-      "tldr_bullets": [
-        "When do topological Z_N CSS codes decompose into toric codes?",
-        "arXiv 2612.49127, quant-ph/cond-mat.str-el/math-ph",
-        "A finite-depth local unitary decomposition exists iff every excitation layer in one Pauli sector is finite; also gives minimum universal cell volume for every N"
-      ],
-      "tldr_bullets_fa": [
-        "کدهای توپولوژیک Z_N CSS چه وقت به کدهای توریک تجزیه می‌شوند؟",
-        "arXiv 2612.49127 در quant-ph و cond-mat.str-el و math-ph",
-        "تجزیه با مدار موضعی عمق‌محدود وجود دارد اگر و تنها اگر هر لایهٔ برانگیختگی در یک بخش پائولی متناهی باشد؛ حجم کمینهٔ سلول جهانی برای هر N هم داده می‌شود"
-      ],
-      "tags": [
-        "Research",
-        "Quantum"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T18:53:43Z"
-    },
-    {
-      "id": "arxiv:2612.49110",
-      "external_id": "arxiv:2612.49110",
-      "source": "arxiv",
-      "title": "On the Problem of Three-Qubit Unitary Synthesis with CNOT Gates",
-      "url": "https://arxiv.org/abs/2612.49110",
-      "discussion_url": "https://arxiv.org/abs/2612.49110",
-      "author": "Zhaohui Yang, Ruiyun Zhang, Yingjian Liu",
-      "source_meta": {
-        "arxiv_id": "2612.49110",
-        "categories": [
-          "quant-ph"
-        ],
-        "authors": [
-          "Zhaohui Yang",
-          "Ruiyun Zhang",
-          "Yingjian Liu",
-          "Yuan Xie"
-        ]
-      },
-      "tldr_bullets": [
-        "Three-qubit unitary synthesis with CNOT gates, now constructive at 16",
-        "arXiv 2612.49110, quant-ph; worst case needs 14 CNOTs, constructive methods needed at least 17",
-        "Lowers the constructive upper bound to 16 CNOTs; succeeded on all 15,619 Haar-random, structured and near-singular unitaries tested"
-      ],
-      "tldr_bullets_fa": [
-        "سنتز یکانی سه‌کیوبیتی با گیت‌های CNOT، حالا سازنده با ۱۶ گیت",
-        "arXiv 2612.49110 در quant-ph؛ بدترین حالت ۱۴ CNOT می‌خواهد و روش‌های سازنده دست‌کم ۱۷ می‌خواستند",
-        "کران بالای سازنده را به ۱۶ CNOT پایین می‌آورد؛ روی هر ۱۵٬۶۱۹ یکانی تصادفی هار، ساخت‌یافته و نزدیک‌تکین آزموده‌شده موفق بود"
-      ],
-      "tags": [
-        "Research",
-        "Quantum",
-        "Algorithms"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T18:49:58Z"
-    },
-    {
-      "id": "arxiv:2612.49108",
-      "external_id": "arxiv:2612.49108",
-      "source": "arxiv",
-      "title": "Quantum limit on fringe narrowing in interferometry with photon-number-resolving detection",
-      "url": "https://arxiv.org/abs/2612.49108",
-      "discussion_url": "https://arxiv.org/abs/2612.49108",
-      "author": "Christoph F. Wildfeuer",
-      "source_meta": {
-        "arxiv_id": "2612.49108",
-        "categories": [
-          "quant-ph"
-        ],
-        "authors": [
-          "Christoph F. Wildfeuer"
-        ]
-      },
-      "tldr_bullets": [
-        "Quantum limit on fringe narrowing in interferometry",
-        "arXiv 2612.49108, quant-ph; photon-number-resolving, parity and on-off detection make fringes narrower than classical (super-resolution)",
-        "Any full-contrast fringe is at least pi/sqrt(F_Q) wide, a Mandelstam-Tamm form; coherent light cannot reach it, optimum 3.33/sqrt(F_Q) via simple on-off detection"
-      ],
-      "tldr_bullets_fa": [
-        "حد کوانتومی باریک‌شدن فریز در تداخل‌سنجی",
-        "arXiv 2612.49108 در quant-ph؛ تشخیص تفکیک‌کنندهٔ شمار فوتون، پاریته و روشن/خاموش فریزها را باریک‌تر از کلاسیک می‌کند (ابرتفکیک)",
-        "هر فریز با کنتراست کامل دست‌کم pi/sqrt(F_Q) پهنا دارد، صورتی از کران ماندلشتام-تام؛ نور همدوس به آن نمی‌رسد و بهینه‌اش 3.33/sqrt(F_Q) با تشخیص سادهٔ روشن/خاموش است"
-      ],
-      "tags": [
-        "Research",
-        "Quantum",
-        "Hardware"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T18:49:48Z"
-    },
-    {
-      "author": "UNIST / Advanced Science (2026)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:unist-3d-artificial-synapse-2026",
-      "id": "research:unist-3d-artificial-synapse-2026",
-      "published_at": "2026-12-30T18:27:00+00:00",
-      "score": 99,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Neuroscience"
-      ],
-      "title": "UNIST builds a 3D artificial synapse with a 34-fold wider current range (2026)",
-      "tldr_bullets": [
-        "A three-dimensional electrochemical memtransistor covers a current modulation range ~34x wider than flat designs, on the same footprint",
-        "A honeycomb-like SU-8 lattice coated with zinc oxide widens the ion contact area without growing the device",
-        "Survived 10,000+ signals; simulations hit 91.0% handwritten-digit accuracy, 89.2% in reservoir computing"
-      ],
-      "tldr_bullets_fa": [
-        "ممترانزیستور الکتروشیمیایی سه‌بعدی، بازهٔ مدولاسیون جریانی حدود ۳۴ برابر پهن‌تر از طرح‌های تخت دارد، روی همان سطح",
-        "شبکهٔ لانه‌زنبوری SU-8 با پوشش اکسید روی، سطح تماس یونی را بدون بزرگ‌ترشدن قطعه بیشتر می‌کند",
-        "بیش از ۱۰٬۰۰۰ سیگنال را تاب آورد؛ شبیه‌سازی‌ها به دقت ۹۱٫۰٪ در ارقام دست‌نویس و ۸۹٫۲٪ در محاسبات مخزنی رسیدند"
-      ],
-      "url": "https://diesignal.com/articles/unist-builds-3d-artificial-synapse-with-34-fold-wider-current-range"
-    },
-    {
-      "author": "Springer Nature Research Communities (2019)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:floating-gate-memristor-synapse-2019",
-      "id": "research:floating-gate-memristor-synapse-2019",
-      "published_at": "2026-12-30T18:26:00+00:00",
-      "score": 98,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Neuroscience"
-      ],
-      "title": "Bridging memristor and floating-gate transistor for neuromorphic computing (2019)",
-      "tldr_bullets": [
-        "A two-terminal floating-gate transistor made in a standard commercial 180 nm CMOS process, with no extra masks, operated as a memristive synapse",
-        "Gradual, linearized switching gives an analog nonvolatile memory whose conductance mimics a biological synapse",
-        "Demonstrated on integrated arrays: spike-timing-dependent plasticity, vector-matrix multiplication, associative memory and supervised classification"
-      ],
-      "tldr_bullets_fa": [
-        "ترانزیستور گیت‌شناور دوپایانه‌ای ساخته‌شده در فرایند استاندارد تجاری CMOS با گره ۱۸۰ نانومتر، بدون ماسک اضافه، به‌عنوان سیناپس ممریستیوی کار می‌کند",
-        "سوئیچینگ تدریجی و خطی‌شده، حافظهٔ آنالوگ غیرفرّاری می‌دهد که رسانایی‌اش سیناپس زیستی را تقلید می‌کند",
-        "روی آرایه‌های مجتمع نشان داده شد: پلاستیسیتهٔ وابسته به زمان اسپایک، ضرب بردار-ماتریس، حافظهٔ تداعی‌گر و طبقه‌بندی نظارت‌شده"
-      ],
-      "url": "https://communities.springernature.com/amp/posts/bridging-the-gap-between-nano-scale-analogue-memory-devices-memristor-and-floating-gate-transistor-for-neuromorphic-computing"
-    },
-    {
-      "author": "Berkeley Ions / Xu et al., Nature (2025)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:3d-printed-ion-traps-berkeley-2025",
-      "id": "research:3d-printed-ion-traps-berkeley-2025",
-      "published_at": "2026-12-30T18:25:00+00:00",
-      "score": 97,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "quantum hardware research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Quantum"
-      ],
-      "title": "3D-printed micro ion traps for scalable quantum processors (2025)",
-      "tldr_bullets": [
-        "Berkeley and collaborators pioneered ion traps made by two-photon direct laser writing, reported in Nature 645, 362-368 (2025)",
-        "The 3D-printed design keeps the deep trapping potential and high trap frequency of macroscopic traps while staying as scalable as surface traps",
-        "On-chip integrated photonics — 3D-printed micro-optics and grating couplers — aims to deliver laser light to many ions at once"
-      ],
-      "tldr_bullets_fa": [
-        "برکلی و همکارانش تله‌های یونی ساخته‌شده با نوشتن مستقیم لیزری دوفوتونی را پیشگام شدند؛ در Nature جلد ۶۴۵، صفحات ۳۶۲ تا ۳۶۸ (۲۰۲۵)",
-        "طرح چاپ سه‌بعدی، پتانسیل عمیق و فرکانس بالای تله‌های ماکروسکوپی را نگه می‌دارد و به‌اندازهٔ تله‌های سطحی مقیاس‌پذیر می‌ماند",
-        "فوتونیک مجتمع روی تراشه — میکرواپتیک چاپ سه‌بعدی و کوپلرهای گریتینگ — می‌خواهد نور لیزر را هم‌زمان به یون‌های زیادی برساند"
-      ],
-      "url": "https://ions.berkeley.edu/research/trap-technology/"
-    },
-    {
-      "id": "hn:51121955",
-      "external_id": "hn:51121955",
-      "source": "hackernews",
-      "title": "SpaceX covertly used Anthropic AI to train Grok",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "discussion_url": "https://news.ycombinator.com/item?id=51121955",
-      "author": "mraniki",
-      "source_meta": {
-        "points": 228,
-        "comments": 151
-      },
-      "tldr_bullets": [
-        "Report: SpaceX covertly used Anthropic AI to train Grok",
-        "New York Times story, 228 points and 151 comments on Hacker News",
-        "A closely watched claim about rival AI labs' models and training data"
-      ],
-      "tldr_bullets_fa": [
-        "گزارش: SpaceX مخفیانه از AI شرکت Anthropic برای آموزش Grok استفاده کرده",
-        "گزارش نیویورک‌تایمز، با ۲۲۸ امتیاز و ۱۵۱ کامنت در Hacker News",
-        "ادعایی پرسر و صدا دربارهٔ مدل‌ها و دادهٔ آموزش آزمایشگاه‌های رقیب AI"
-      ],
-      "tags": [
-        "AI/ML",
-        "Career"
-      ],
-      "difficulty": "beginner",
-      "score": 78.81,
-      "published_at": "2026-12-30T18:09:34+00:00"
-    },
-    {
-      "id": "hn:51121923",
-      "external_id": "hn:51121923",
-      "source": "hackernews",
-      "title": "Safety recall: Oru woodstove temperature monitors",
-      "url": "https://www.getoru.com/recall#refund",
-      "discussion_url": "https://news.ycombinator.com/item?id=51121923",
-      "author": "0xWTF",
-      "source_meta": {
-        "points": 47,
-        "comments": 20
-      },
-      "tldr_bullets": [
-        "Safety recall: Oru woodstove temperature monitors",
-        "47 points and 20 comments on Hacker News",
-        "Official recall and refund notice for the woodstove temperature monitors"
-      ],
-      "tldr_bullets_fa": [
-        "فراخوان ایمنی: مانیتورهای دمای اجاق چوبی Oru",
-        "۴۷ امتیاز و ۲۰ کامنت در Hacker News",
-        "اطلاعیهٔ رسمی فراخوان و بازپرداخت برای مانیتورهای دمای اجاق چوبی"
-      ],
-      "tags": [
-        "Hardware"
-      ],
-      "difficulty": "beginner",
-      "score": 54.29,
-      "published_at": "2026-12-30T18:06:46+00:00"
-    },
-    {
-      "id": "hn:51121758",
-      "external_id": "hn:51121758",
-      "source": "hackernews",
-      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-      "discussion_url": "https://news.ycombinator.com/item?id=51121758",
-      "author": "duhast",
-      "source_meta": {
-        "points": 197,
-        "comments": 125
-      },
-      "tldr_bullets": [
-        "IBM ends U.S. visa sponsorship for most consulting positions",
-        "197 points and 125 comments on Hacker News",
-        "A policy change with a December 31 deadline, per the linked report"
-      ],
-      "tldr_bullets_fa": [
-        "IBM حمایت ویزای آمریکا را برای بیشتر موقعیت‌های مشاوره پایان می‌دهد",
-        "با ۱۹۷ امتیاز و ۱۲۵ کامنت در Hacker News",
-        "تغییر سیاستی با مهلت ۳۱ دسامبر، طبق گزارش لینک‌شده"
-      ],
-      "tags": [
-        "Career"
-      ],
-      "difficulty": "beginner",
-      "score": 76.52,
-      "published_at": "2026-12-30T17:52:33+00:00"
     }
   ]
 }
