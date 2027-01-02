@@ -1,6 +1,102 @@
 {
-  "generated_at": "2027-01-02T10:24:00+00:00",
+  "generated_at": "2027-01-02T12:24:00+00:00",
   "items": [
+    {
+      "id": "research:oxide-memtransistor-ag-2025",
+      "external_id": "research:oxide-memtransistor-ag-2025",
+      "source": "arxiv",
+      "title": "Optically/electrically controlled Ag+ metallization in oxide memtransistors (2025)",
+      "url": "https://pubs.rsc.org/en/content/articlepdf/2025/nr/d5nr03811a",
+      "discussion_url": null,
+      "author": "Chakraborty et al., Nanoscale (2025)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 99,
+      "published_at": "2027-01-02T12:24:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "Solution-processed oxide memtransistor (LiInSnO4 gate dielectric, SnO2 channel, Ag+-exchanged LiV3O8 switching layer) tunable by both gate voltage and light",
+        "Replicates paired-pulse facilitation and short/long-term plasticity at ultra-low energy: 193 pJ optical, 540 pJ electrical",
+        "Pavlovian conditioning plus 98%/95% optical/electrical recognition accuracy in network simulations"
+      ],
+      "tldr_bullets_fa": [
+        "مِم‌ترانزیستور اکسیدی محلول‌پردازش‌شده (دی‌الکتریک گیت LiInSnO4، کانال SnO2 و لایهٔ سوئیچینگ LiV3O8 تبادل‌یافته با Ag+) که با ولتاژ گیت و نور هر دو تنظیم می‌شود",
+        "paired-pulse facilitation و پلاستیسیتهٔ کوتاه/بلندمدت را با انرژی خیلی کم تقلید می‌کند: ۱۹۳ پیکوژول نوری و ۵۴۰ پیکوژول الکتریکی",
+        "شرطی‌سازی پاولوفی به‌علاوهٔ دقت شناسایی ۹۸٪/۹۵٪ نوری/الکتریکی در شبیه‌سازی شبکه"
+      ]
+    },
+    {
+      "id": "research:oxide-ion-synaptic-transistor-2025",
+      "external_id": "research:oxide-ion-synaptic-transistor-2025",
+      "source": "arxiv",
+      "title": "Solid-state oxide-ion synaptic transistor for neuromorphic computing (2025)",
+      "url": "https://digital.csic.es/bitstream/10261/430342/1/Langner_AdvMat_2025_pretprint.pdf",
+      "discussion_url": null,
+      "author": "Langner et al., CSIC (2025)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 98,
+      "published_at": "2027-01-02T12:23:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "All-solid-state ECRAM-style synapse: Bi2V0.9Cu0.1O5.35 oxide-ion conductor electrolyte with a La0.5Sr0.5FO3-delta variable-resistance channel",
+        "Shows long/short-term potentiation, paired-pulse and post-tetanic potentiation with linear, symmetric plasticity and low cycle variation",
+        "96% MNIST handwritten-digit accuracy in ANN simulation using the measured device properties"
+      ],
+      "tldr_bullets_fa": [
+        "سیناپس کاملاً جامد به سبک ECRAM: الکترولیت رسانای یون اکسیدی Bi2V0.9Cu0.1O5.35 با کانال مقاومت متغیر La0.5Sr0.5FO3-δ",
+        "پتانسیاسیون بلند/کوتاه‌مدت، paired-pulse و post-tetanic را با پلاستیسیتهٔ خطی و متقارن و تغییرات کم بین چرخه‌ها نشان می‌دهد",
+        "دقت ۹۶٪ روی MNIST در شبیه‌سازی ANN با خواص اندازه‌گیری‌شدهٔ دستگاه"
+      ]
+    },
+    {
+      "id": "research:be-ion-trap-multiqubit-gate-2019",
+      "external_id": "research:be-ion-trap-multiqubit-gate-2019",
+      "source": "arxiv",
+      "title": "Integrated 9Be+ multi-qubit gate device for the ion-trap quantum computer (2019)",
+      "url": "https://www.nature.com/articles/s41534-019-0184-5.pdf?origin=ppub",
+      "discussion_url": null,
+      "author": "Hahn et al., npj Quantum Information (2019)",
+      "source_meta": {
+        "categories": [
+          "quantum hardware research"
+        ]
+      },
+      "score": 97,
+      "published_at": "2027-01-02T12:22:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Research",
+        "Quantum",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "Two-qubit Molmer-Sorensen gate on 9Be+ ions driven by microwave near-fields from a single conductor embedded in a surface-electrode trap",
+        "Measured gate fidelity 98.2% +/- 1.2%, limited by technical imperfections per numerical error analysis",
+        "A self-contained, scalable entangling-gate module for the quantum CCD architecture"
+      ],
+      "tldr_bullets_fa": [
+        "گیت دوکیوبیتی Mølmer–Sørensen روی یون‌های 9Be+ با میدان‌های نزدیک مایکروویو از یک رسانای تعبیه‌شده در تلهٔ الکترود سطحی",
+        "وفاداری گیت اندازه‌گیری‌شده ۹۸.۲٪ ± ۱.۲٪ که طبق تحلیل خطای عددی محدود به نقص‌های فنی است",
+        "ماژول گیت درهم‌تنندهٔ خودکفا و مقیاس‌پذیر برای معماری quantum CCD"
+      ]
+    },
     {
       "id": "research:fefet-synaptic-plasticity-2021",
       "external_id": "research:fefet-synaptic-plasticity-2021",
@@ -9335,109 +9431,6 @@
       "difficulty": "beginner",
       "score": 70.34,
       "published_at": "2026-12-30T16:38:42+00:00"
-    },
-    {
-      "id": "hn:51120884",
-      "external_id": "hn:51120884",
-      "source": "hackernews",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51120884",
-      "author": "jonathanhuang",
-      "source_meta": {
-        "points": 188,
-        "comments": 25
-      },
-      "tldr_bullets": [
-        "How LLMs work: an intuitive and visual guide",
-        "188 points on Hacker News, by Jonathan Huang",
-        "A visual walkthrough of large language models without drowning in math"
-      ],
-      "tldr_bullets_fa": [
-        "LLMها چطور کار می‌کنند: راهنمای شهودی و تصویری",
-        "با ۱۸۸ امتیاز در Hacker News، از Jonathan Huang",
-        "گردشی تصویری در مدل‌های زبانی بزرگ، بدون غرق‌شدن در ریاضی"
-      ],
-      "tags": [
-        "AI/ML",
-        "Research"
-      ],
-      "difficulty": "beginner",
-      "score": 70.51,
-      "published_at": "2026-12-30T16:38:29+00:00"
-    },
-    {
-      "id": "hn:51120843",
-      "external_id": "hn:51120843",
-      "source": "hackernews",
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "discussion_url": "https://news.ycombinator.com/item?id=51120843",
-      "author": "idempotent_",
-      "source_meta": {
-        "points": 61,
-        "comments": 14
-      },
-      "tldr_bullets": [
-        "Shrooms.md — 'recreational drugs for your agent'",
-        "A playful GitHub project, 61 points on Hacker News",
-        "Markdown files meant to make AI agents behave a little less predictably"
-      ],
-      "tldr_bullets_fa": [
-        "Shrooms.md — «مواد تفریحی برای ایجنت شما»",
-        "پروژه‌ای بازیگوش در GitHub، با ۶۱ امتیاز در Hacker News",
-        "فایل‌های Markdown برای اینکه ایجنت‌های AI کمی کمتر قابل‌پیش‌بینی رفتار کنند"
-      ],
-      "tags": [
-        "AI/ML",
-        "Open Source"
-      ],
-      "difficulty": "beginner",
-      "score": 56.01,
-      "published_at": "2026-12-30T16:34:35+00:00"
-    },
-    {
-      "id": "arxiv:2612.48797",
-      "external_id": "arxiv:2612.48797",
-      "source": "arxiv",
-      "title": "Self-evolving AI agents acquire and transfer experimental know-how",
-      "url": "https://arxiv.org/abs/2612.48797",
-      "discussion_url": "https://arxiv.org/abs/2612.48797",
-      "author": "Kailu Zhou, Abdur-Raheem Al-Hallak, Logan Sundaram",
-      "source_meta": {
-        "arxiv_id": "2612.48797",
-        "categories": [
-          "physics.optics",
-          "cs.AI",
-          "quant-ph"
-        ],
-        "authors": [
-          "Kailu Zhou",
-          "Abdur-Raheem Al-Hallak",
-          "Logan Sundaram",
-          "Ruhi Yusuf",
-          "Jianyao Gu",
-          "James Hu"
-        ]
-      },
-      "tldr_bullets": [
-        "Self-evolving AI agents acquire and transfer experimental know-how",
-        "arXiv 2612.48797, physics.optics/cs.AI/quant-ph",
-        "Experimental know-how is tacit and travels with people; agents aim to capture and transfer it"
-      ],
-      "tldr_bullets_fa": [
-        "ایجنت‌های AI خودتکامل‌یاب دانش تجربی را کسب و منتقل می‌کنند",
-        "arXiv 2612.48797 در physics.optics و cs.AI و quant-ph",
-        "دانش تجربی ضمنی است و با آدم‌ها جابه‌جا می‌شود؛ ایجنت‌ها می‌کوشند آن را بگیرند و منتقل کنند"
-      ],
-      "tags": [
-        "Research",
-        "AI/ML",
-        "Quantum"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T16:34:07Z"
     }
   ]
 }
