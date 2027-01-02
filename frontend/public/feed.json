@@ -1,6 +1,162 @@
 {
-  "generated_at": "2027-01-02T18:24:00+00:00",
+  "generated_at": "2027-01-02T20:26:00+00:00",
   "items": [
+    {
+      "id": "research:triboelectric-ferroelectric-synaptic-transistor-2026",
+      "external_id": "research:triboelectric-ferroelectric-synaptic-transistor-2026",
+      "source": "arxiv",
+      "title": "Touch itself programs the synapse: triboelectric ferroelectric synaptic transistor (2026)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13548939/",
+      "discussion_url": null,
+      "author": "Lee et al., Small (2026)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 99,
+      "published_at": "2027-01-02T20:26:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "A MoS2/HfO2/PZT ferroelectric transistor is programmed directly by rectified triboelectric pulses — mechanical touch writes the synaptic weight",
+        "Cumulative, nonvolatile conductance modulation at about 1.95 V gives memory-assisted tactile perception, force- and frequency-dependent",
+        "The encoding framework also classified ECG signals, turning temporal bio-signals into conductance features"
+      ],
+      "tldr_bullets_fa": [
+        "یک ترانزیستور فروالکتریک MoS2/HfO2/PZT مستقیم با پالس‌های تریبوالکتریک یکسوشده برنامه‌ریزی می‌شود — خودِ لمس مکانیکی وزن سیناپسی را می‌نویسد",
+        "تغییر تجمعی و غیرفرار رسانایی در حدود ۱٫۹۵ ولت، ادراک لمسیِ همراه با حافظه و وابسته به نیرو و فرکانس می‌دهد",
+        "چارچوب کدگذاری آن سیگنال‌های ECG را هم طبقه‌بندی کرد و سیگنال‌های زیستی زمانی را به ویژگی‌های رسانایی تبدیل کرد"
+      ]
+    },
+    {
+      "id": "research:mtj-hebbian-learning-synapses-2025",
+      "external_id": "research:mtj-hebbian-learning-synapses-2025",
+      "source": "arxiv",
+      "title": "Magnetic tunnel junction synapses that learn by Hebbian stochastic switching (2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12322246/",
+      "discussion_url": null,
+      "author": "Zhou et al., Communications Engineering (2025)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 98,
+      "published_at": "2027-01-02T20:25:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Research",
+        "Hardware",
+        "Neuroscience"
+      ],
+      "tldr_bullets": [
+        "Binary MTJ resistance states give precise inference, while stochastic spin-transfer-torque switching provides the analog randomness for learning",
+        "The team experimentally demonstrated a network with MTJ synapses doing both inference and spike-timing-dependent plasticity",
+        "Simulations reached competitive MNIST accuracy — a path to hardware that learns autonomously with extreme efficiency"
+      ],
+      "tldr_bullets_fa": [
+        "حالت‌های مقاومتی دودویی MTJ استنتاج دقیق می‌دهند، و سوئیچینگ تصادفی spin-transfer torque تصادفی‌بودن آنالوگ لازم برای یادگیری را فراهم می‌کند",
+        "تیم به‌صورت تجربی شبکه‌ای با سیناپس‌های MTJ نشان داد که هم استنتاج و هم پلاستیسیتهٔ وابسته به زمان اسپایک انجام می‌دهد",
+        "شبیه‌سازی‌ها به دقت رقابتی روی MNIST رسیدند — مسیری به سخت‌افزاری که خودکار و با کارایی افراطی یاد می‌گیرد"
+      ]
+    },
+    {
+      "id": "research:sputtered-electrolyte-gated-synaptic-transistor-2022",
+      "external_id": "research:sputtered-electrolyte-gated-synaptic-transistor-2022",
+      "source": "arxiv",
+      "title": "Temperature tunes memory: sputtered electrolyte-gated synaptic transistor (2022)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9245437/",
+      "discussion_url": null,
+      "author": "ACS Applied Electronic Materials (2022)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 97,
+      "published_at": "2027-01-02T20:24:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "An IGZO thin-film transistor gated by sputtered SiO2 electrolyte mimics synaptic plasticity through ion drift in the electrolyte",
+        "Warming from 303 to 323 K cut electrolyte capacitance and collapsed post-synaptic current retention from 5.1×10^2 to 2.5 ms",
+        "A physical model of ion drift and diffusion explains it — temperature as a knob for pattern learning and forgetting"
+      ],
+      "tldr_bullets_fa": [
+        "یک ترانزیستور فیلم نازک IGZO با گیت الکترولیتی SiO2 اسپاترشده، با رانش یون در الکترولیت پلاستیسیتهٔ سیناپسی را تقلید می‌کند",
+        "گرم‌کردن از ۳۰۳ تا ۳۲۳ کلوین ظرفیت الکترولیت را کم کرد و نگهداری جریان پس‌سیناپسی را از ۵٫۱×۱۰^۲ به ۲٫۵ میلی‌ثانیه فرو ریخت",
+        "مدل فیزیکی رانش و پخش یون آن را توضیح می‌دهد — دما به‌عنوان دکمهٔ تنظیم یادگیری الگو و فراموشی"
+      ]
+    },
+    {
+      "id": "hn:51164186",
+      "external_id": "hn:51164186",
+      "source": "hackernews",
+      "title": "6 Years of Work Stolen with AI: Felt Like \"A Stab in the Chest\"",
+      "url": "https://www.levelup.com/en/news/6-years-of-work-stolen-with-ai-creator-of-popular-game-ui-database-says-scraped-clone-felt-like-a-stab-in-the-chest/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51164186",
+      "author": "mistyrobin",
+      "source_meta": {
+        "points": 149,
+        "comments": 74
+      },
+      "tldr_bullets": [
+        "The creator of a popular game UI database says an AI-scraped clone stole six years of work",
+        "'Felt like a stab in the chest' — 149 points and 74 comments on HN",
+        "The scraping-versus-creation fight now hits small curated databases too"
+      ],
+      "tldr_bullets_fa": [
+        "سازندهٔ یک دیتابیس محبوب UI بازی می‌گوید کلون اسکرپ‌شده با AI شش سال کارش را دزدیده است",
+        "«مثل خنجر در سینه بود» — ۱۴۹ امتیاز و ۷۴ کامنت در HN",
+        "دعوای اسکرپینگ در برابر خلق حالا به دیتابیس‌های کوچک و گزینش‌شده هم رسیده است"
+      ],
+      "tags": [
+        "AI/ML",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 71.58,
+      "published_at": "2027-01-02T19:36:04+00:00"
+    },
+    {
+      "id": "hn:51163807",
+      "external_id": "hn:51163807",
+      "source": "hackernews",
+      "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+      "url": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
+      "discussion_url": "https://news.ycombinator.com/item?id=51163807",
+      "author": "yubblegum",
+      "source_meta": {
+        "points": 73,
+        "comments": 39
+      },
+      "tldr_bullets": [
+        "China's draft AI law calls for strict controls to curb 'extreme risks', AP reports",
+        "73 points on HN — regulation framed around security, not just consumer safety",
+        "AI governance is hardening into law in major jurisdictions"
+      ],
+      "tldr_bullets_fa": [
+        "پیش‌نویس قانون AI چین خواستار کنترل‌های سخت برای مهار «ریسک‌های افراطی» است، به گزارش AP",
+        "۷۳ امتیاز در HN — مقررات با محور امنیت، نه فقط ایمنی مصرف‌کننده",
+        "حکمرانی AI در حوزه‌های بزرگ دارد به قانون تبدیل می‌شود"
+      ],
+      "tags": [
+        "AI/ML",
+        "Security"
+      ],
+      "difficulty": "beginner",
+      "score": 61.42,
+      "published_at": "2027-01-02T19:05:16+00:00"
+    },
     {
       "id": "research:nus-single-transistor-neuron-synapse-nsram-2025",
       "external_id": "research:nus-single-transistor-neuron-synapse-nsram-2025",
@@ -96,6 +252,36 @@
         "NorthPole (۲۰۲۳) محاسبه را با حافظهٔ روی تراشه درهم می‌تند تا گلوگاه von Neumann را حذف کند — حدود ۴۰۰۰ برابر سریع‌تر از TrueNorth",
         "IBM کارایی انرژی حدود ۲۵ برابر بهتر از GPUهای مشابه در تشخیص تصویر گزارش کرد؛ NorthPole فقط برای inference است، نه آموزش"
       ]
+    },
+    {
+      "id": "hn:51162751",
+      "external_id": "hn:51162751",
+      "source": "hackernews",
+      "title": "ElbowsApp: Built for the Canada. Nothing is encrypted and nothing is deleted",
+      "url": "https://elbowsapp.ca/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51162751",
+      "author": "da02",
+      "source_meta": {
+        "points": 313,
+        "comments": 67
+      },
+      "tldr_bullets": [
+        "ElbowsApp pitches itself as built for Canada: 'nothing is encrypted and nothing is deleted'",
+        "313 points on HN — the anti-privacy slogan reads as satire about data retention",
+        "A sharp reminder to ask what platforms keep, and for how long"
+      ],
+      "tldr_bullets_fa": [
+        "ElbowsApp خودش را ساخته‌شده برای کانادا معرفی می‌کند: «هیچ‌چیز رمزنگاری نمی‌شود و هیچ‌چیز حذف نمی‌شود»",
+        "۳۱۳ امتیاز در HN — شعار ضدحریم‌خصوصی مثل طنزی دربارهٔ نگهداری داده خوانده می‌شود",
+        "یادآوری تیزی است که بپرسیم پلتفرم‌ها چه چیزی را و تا کی نگه می‌دارند"
+      ],
+      "tags": [
+        "Security",
+        "Web"
+      ],
+      "difficulty": "beginner",
+      "score": 79.58,
+      "published_at": "2027-01-02T17:43:10+00:00"
     },
     {
       "id": "hn:51162146",
@@ -214,6 +400,35 @@
       "difficulty": "beginner",
       "score": 79.93,
       "published_at": "2027-01-02T16:32:42+00:00"
+    },
+    {
+      "id": "hn:51161680",
+      "external_id": "hn:51161680",
+      "source": "hackernews",
+      "title": "The oldest hummus recipe in the world, from a 13th-century Syrian manuscript",
+      "url": "https://nawalcooking.blogspot.com/2015/05",
+      "discussion_url": "https://news.ycombinator.com/item?id=51161680",
+      "author": "ohjeez",
+      "source_meta": {
+        "points": 29,
+        "comments": 4
+      },
+      "tldr_bullets": [
+        "The oldest known hummus recipe, from a 13th-century Syrian manuscript",
+        "29 points — food history from primary sources, via a cooking blog",
+        "HN's periodic reminder that the internet is also a library"
+      ],
+      "tldr_bullets_fa": [
+        "قدیمی‌ترین دستور حمص شناخته‌شده، از نسخهٔ خطی سوری قرن سیزدهم",
+        "۲۹ امتیاز — تاریخ غذا از منابع دست‌اول، از یک وبلاگ آشپزی",
+        "یادآوری دوره‌ای HN که اینترنت کتابخانه هم هست"
+      ],
+      "tags": [
+        "Research"
+      ],
+      "difficulty": "beginner",
+      "score": 44.0,
+      "published_at": "2027-01-02T16:25:45+00:00"
     },
     {
       "id": "research:liquid-fluidic-memristor-logic-2024",
@@ -805,6 +1020,36 @@
       "published_at": "2027-01-02T11:48:35+00:00"
     },
     {
+      "id": "hn:51158697",
+      "external_id": "hn:51158697",
+      "source": "hackernews",
+      "title": "Diffusion models embedded in SVG file",
+      "url": "https://twitter.com/daveytea/status/2139314403984244843",
+      "discussion_url": "https://news.ycombinator.com/item?id=51158697",
+      "author": "daveytea",
+      "source_meta": {
+        "points": 33,
+        "comments": 2
+      },
+      "tldr_bullets": [
+        "Diffusion models embedded inside an SVG file — the image format as a model container",
+        "33 points; a demo SVG you can open in the browser",
+        "Wild format abuse: vector graphics carrying generative-model weights"
+      ],
+      "tldr_bullets_fa": [
+        "مدل‌های diffusion داخل یک فایل SVG جاسازی شده‌اند — قالب تصویر به‌عنوان ظرف مدل",
+        "۳۳ امتیاز؛ یک SVG نمایشی که در مرورگر باز می‌شود",
+        "سوءاستفادهٔ عجیب از قالب: گرافیک برداری که وزن‌های مدل مولد را حمل می‌کند"
+      ],
+      "tags": [
+        "AI/ML",
+        "Web"
+      ],
+      "difficulty": "advanced",
+      "score": 43.64,
+      "published_at": "2027-01-02T10:56:12+00:00"
+    },
+    {
       "id": "research:fefet-synaptic-plasticity-2021",
       "external_id": "research:fefet-synaptic-plasticity-2021",
       "source": "arxiv",
@@ -1027,6 +1272,36 @@
       "published_at": "2027-01-02T08:15:53+00:00"
     },
     {
+      "id": "hn:51157337",
+      "external_id": "hn:51157337",
+      "source": "hackernews",
+      "title": "Peking University’s new electron lithography teases 4nm chips",
+      "url": "https://wccftech.com/forget-asml-peking-universitys-new-electron-lithography-teases-4nm-chips-for-china-at-532-wafers-per-hour/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51157337",
+      "author": "peter_d_sherman",
+      "source_meta": {
+        "points": 27,
+        "comments": 7
+      },
+      "tldr_bullets": [
+        "Peking University's electron lithography reportedly teases 4nm-class chips at high wafer throughput",
+        "27 points on HN — treat the headline claims with caution until peer review lands",
+        "Lithography alternatives matter because ASML-class tools are export-controlled"
+      ],
+      "tldr_bullets_fa": [
+        "لیتوگرافی الکترونی دانشگاه پکن ظاهراً تراشه‌های کلاس ۴ نانومتر با توان ویفر بالا را نوید می‌دهد",
+        "۲۷ امتیاز در HN — تا داوری علمی منتشر شود، ادعاهای تیتر را با احتیاط بخوانید",
+        "جایگزین‌های لیتوگرافی مهم‌اند چون ابزارهای کلاس ASML تحت کنترل صادرات‌اند"
+      ],
+      "tags": [
+        "Hardware",
+        "Research"
+      ],
+      "difficulty": "advanced",
+      "score": 44.85,
+      "published_at": "2027-01-02T07:24:10+00:00"
+    },
+    {
       "id": "research:blast-graphene-synaptic-2022",
       "external_id": "research:blast-graphene-synaptic-2022",
       "source": "arxiv",
@@ -1214,6 +1489,36 @@
       "published_at": "2027-01-02T05:49:21+00:00"
     },
     {
+      "id": "hn:51156409",
+      "external_id": "hn:51156409",
+      "source": "hackernews",
+      "title": "Life before the invention of AutoCAD, 1950-1980 (2020)",
+      "url": "https://rarehistoricalphotos.com/life-before-autocad-1950-1980/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51156409",
+      "author": "o4c",
+      "source_meta": {
+        "points": 29,
+        "comments": 9
+      },
+      "tldr_bullets": [
+        "Photos of drafting offices before AutoCAD, 1950–1980: rows of drawing boards",
+        "29 points — CAD replaced an entire physical workflow within a generation",
+        "A visual reminder of how completely software can erase a profession's tools"
+      ],
+      "tldr_bullets_fa": [
+        "عکس‌های دفاتر نقشه‌کشی پیش از AutoCAD، ۱۹۵۰ تا ۱۹۸۰: ردیف‌های میز نقشه‌کشی",
+        "۲۹ امتیاز — CAD در یک نسل کل یک گردش‌کار فیزیکی را جایگزین کرد",
+        "یادآوری تصویری از اینکه نرم‌افزار چطور می‌تواند ابزارهای یک حرفه را کامل پاک کند"
+      ],
+      "tags": [
+        "Career",
+        "Hardware"
+      ],
+      "difficulty": "beginner",
+      "score": 46.41,
+      "published_at": "2027-01-02T04:46:45+00:00"
+    },
+    {
       "id": "hn:51156396",
       "external_id": "hn:51156396",
       "source": "hackernews",
@@ -1397,6 +1702,36 @@
       "difficulty": "beginner",
       "score": 64.76,
       "published_at": "2027-01-02T02:42:33+00:00"
+    },
+    {
+      "id": "hn:51155449",
+      "external_id": "hn:51155449",
+      "source": "hackernews",
+      "title": "Retransmission – A fork of the Transmission BitTorrent client",
+      "url": "https://github.com/retransmission/retransmission/discussions/1255",
+      "discussion_url": "https://news.ycombinator.com/item?id=51155449",
+      "author": "fishgoesblub",
+      "source_meta": {
+        "points": 45,
+        "comments": 16
+      },
+      "tldr_bullets": [
+        "Retransmission is a fork of the Transmission BitTorrent client, announced on HN",
+        "45 points — forks appear when users want a different direction than upstream",
+        "BitTorrent clients are small, stable and still actively maintained by communities"
+      ],
+      "tldr_bullets_fa": [
+        "Retransmission فورکی از کلاینت BitTorrent به نام Transmission است که در HN معرفی شد",
+        "۴۵ امتیاز — وقتی کاربرها مسیری متفاوت از upstream می‌خواهند، فورک پدید می‌آید",
+        "کلاینت‌های BitTorrent کوچک و پایدارند و هنوز جامعه‌ها فعالانه نگه‌شان می‌دارند"
+      ],
+      "tags": [
+        "Open Source",
+        "Systems"
+      ],
+      "difficulty": "intermediate",
+      "score": 53.08,
+      "published_at": "2027-01-02T02:31:28+00:00"
     },
     {
       "author": "Pradhan et al., arXiv (2025)",
@@ -1891,6 +2226,36 @@
       "difficulty": "beginner",
       "score": 66.78,
       "published_at": "2027-01-01T21:44:14+00:00"
+    },
+    {
+      "id": "hn:51152585",
+      "external_id": "hn:51152585",
+      "source": "hackernews",
+      "title": "Duplicity: Play Integrity API bypass for GrapheneOS",
+      "url": "https://github.com/vytskalt/Duplicity",
+      "discussion_url": "https://news.ycombinator.com/item?id=51152585",
+      "author": "vqtska",
+      "source_meta": {
+        "points": 26,
+        "comments": 13
+      },
+      "tldr_bullets": [
+        "Duplicity claims a Play Integrity API bypass for GrapheneOS",
+        "26 points — integrity checks are the wall between custom ROMs and banking apps",
+        "The cat-and-mouse game over Android attestation continues"
+      ],
+      "tldr_bullets_fa": [
+        "Duplicity ادعای دور زدن Play Integrity API برای GrapheneOS دارد",
+        "۲۶ امتیاز — بررسی‌های یکپارچگی دیوار میان ROMهای سفارشی و اپ‌های بانکی‌اند",
+        "بازی موش‌وگربه بر سر attestation اندروید ادامه دارد"
+      ],
+      "tags": [
+        "Security",
+        "Systems"
+      ],
+      "difficulty": "advanced",
+      "score": 46.38,
+      "published_at": "2027-01-01T21:41:37+00:00"
     },
     {
       "id": "hn:51152038",
@@ -5313,6 +5678,35 @@
       "difficulty": "beginner",
       "score": 58.39,
       "published_at": "2026-12-31T21:00:27+00:00"
+    },
+    {
+      "id": "hn:51138590",
+      "external_id": "hn:51138590",
+      "source": "hackernews",
+      "title": "Show HN: I hacked my Nothing Ear earbuds to measure my heart rate",
+      "url": "https://mohsin.xyz/blog/earbuds-that-hear-my-heartbeat",
+      "discussion_url": "https://news.ycombinator.com/item?id=51138590",
+      "author": "mohsinxyz",
+      "source_meta": {
+        "points": 46,
+        "comments": 10
+      },
+      "tldr_bullets": [
+        "Show HN: hacking Nothing Ear earbuds to measure heart rate from the ear",
+        "46 points — consumer earbuds hide sensors that firmware does not expose",
+        "A fun hardware-reverse-engineering read for wearable fans"
+      ],
+      "tldr_bullets_fa": [
+        "Show HN: هک کردن ایرباد Nothing Ear برای سنجش ضربان قلب از گوش",
+        "۴۶ امتیاز — ایربادهای مصرفی حسگرهایی پنهان دارند که فریم‌ور نشان‌شان نمی‌دهد",
+        "خواندنی جذاب از مهندسی معکوس سخت‌افزار برای علاقه‌مندان پوشیدنی‌ها"
+      ],
+      "tags": [
+        "Hardware"
+      ],
+      "difficulty": "intermediate",
+      "score": 51.81,
+      "published_at": "2026-12-31T20:52:28+00:00"
     },
     {
       "id": "gh:1519913642",
@@ -8793,6 +9187,35 @@
       "published_at": "2026-12-30T23:00:52+00:00"
     },
     {
+      "id": "hn:51125780",
+      "external_id": "hn:51125780",
+      "source": "hackernews",
+      "title": "Show HN: I built my ideal keyboard",
+      "url": "https://hackaday.io/project/208016-nianzu-keyboard",
+      "discussion_url": "https://news.ycombinator.com/item?id=51125780",
+      "author": "nianzu",
+      "source_meta": {
+        "points": 25,
+        "comments": 5
+      },
+      "tldr_bullets": [
+        "Show HN: building an ideal split keyboard after Corne connection issues",
+        "25 points on Hackaday — two years with a split board led to a custom design",
+        "Keyboard DIY remains the gateway drug of hardware tinkering"
+      ],
+      "tldr_bullets_fa": [
+        "Show HN: ساخت کیبورد split ایده‌آل بعد از مشکلات اتصال Corne",
+        "۲۵ امتیاز در Hackaday — دو سال با کیبورد split به یک طراحی سفارشی رسید",
+        "ساخت کیبورد DIY همچنان دروازهٔ ورود به دست‌کاری سخت‌افزار است"
+      ],
+      "tags": [
+        "Hardware"
+      ],
+      "difficulty": "intermediate",
+      "score": 43.01,
+      "published_at": "2026-12-30T22:52:36+00:00"
+    },
+    {
       "id": "hn:51125724",
       "external_id": "hn:51125724",
       "source": "hackernews",
@@ -8946,461 +9369,6 @@
         "طراحی هم‌زمان سخت‌افزار و الگوریتم، بیشترین بازده انرژی را برای یادگیری توالی در برابر ML معمولی هدف می‌گیرد"
       ],
       "url": "https://d-nb.info/1310811849/34"
-    },
-    {
-      "author": "ACS Materials Letters (2026)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:ionotronic-oxide-transistor-arrays-2026",
-      "id": "research:ionotronic-oxide-transistor-arrays-2026",
-      "published_at": "2026-12-30T22:25:00+00:00",
-      "score": 97,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Neuroscience"
-      ],
-      "title": "Ionotronic oxide neuromorphic transistor arrays with structural plasticity (2026)",
-      "tldr_bullets": [
-        "A chitosan electrolyte-gated indium zinc oxide (IZO) dual-channel transistor array shows structural plasticity and target learning",
-        "The shared bottom gate emulates one-to-many biological connections, enabling synchronized signal transmission and parallel processing",
-        "Coupled with a triboelectric nanogenerator, it forms an artificial mechano-nociceptive system mimicking peripheral sensitization and analgesia"
-      ],
-      "tldr_bullets_fa": [
-        "آرایهٔ ترانزیستور دوکانالهٔ اکسید ایندیوم روی (IZO) با گیت الکترولیتی کیتوزان، پلاستیسیتهٔ ساختاری و یادگیری هدف را نشان می‌دهد",
-        "گیت پایینی مشترک، اتصال‌های یک‌به‌چند زیستی را تقلید می‌کند و انتقال هم‌زمان سیگنال و پردازش موازی را ممکن می‌سازد",
-        "در ترکیب با نانوژنراتور تریبوالکتریک، سامانه‌ای مصنوعی برای حس درد مکانیکی می‌سازد که حساس‌سازی محیطی و بی‌دردی را تقلید می‌کند"
-      ],
-      "url": "https://pubs.acs.org/amlcef/article-abstract/8/7/1864/5114441/Ionotronic-Oxide-Neuromorphic-Transistor-Arrays?redirectedFrom=fulltext"
-    },
-    {
-      "id": "hn:51125366",
-      "external_id": "hn:51125366",
-      "source": "hackernews",
-      "title": "Amazon loads its lorries onto trains to cross the Alps",
-      "url": "https://www.railwaypro.com/wp/amazon-loads-its-lorries-onto-trains-to-cross-the-alps/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51125366",
-      "author": "edward",
-      "source_meta": {
-        "points": 56,
-        "comments": 28
-      },
-      "tldr_bullets": [
-        "Amazon loads its lorries onto trains to cross the Alps instead of driving the whole way",
-        "Rail freight for the mountain leg cuts road congestion and emissions on a brutal corridor",
-        "Logistics engineering at continental scale, via Railway Pro"
-      ],
-      "tldr_bullets_fa": [
-        "آمازون کامیون‌هایش را برای عبور از آلپ روی قطار بار می‌زند، به‌جای رانندگی در تمام مسیر",
-        "حمل ریلی در بخش کوهستانی ترافیک جاده و انتشار آلاینده را در این کریدور سخت کم می‌کند",
-        "مهندسی لجستیک در مقیاس قاره‌ای، از Railway Pro"
-      ],
-      "tags": [
-        "Systems"
-      ],
-      "difficulty": "beginner",
-      "score": 57.35,
-      "published_at": "2026-12-30T22:20:21+00:00"
-    },
-    {
-      "id": "hn:51125217",
-      "external_id": "hn:51125217",
-      "source": "hackernews",
-      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51125217",
-      "author": "ledoge",
-      "source_meta": {
-        "points": 119,
-        "comments": 39
-      },
-      "tldr_bullets": [
-        "US government follow-up joint statement on post-quantum cryptography",
-        "119 points and 39 comments on Hacker News, via NSA",
-        "Official guidance on migrating systems before quantum computers break current crypto"
-      ],
-      "tldr_bullets_fa": [
-        "بیانیهٔ مشترک تکمیلی دولت آمریکا دربارهٔ رمزنگاری پساکوانتومی",
-        "۱۱۹ امتیاز و ۳۹ کامنت در Hacker News، از راه NSA",
-        "راهنمای رسمی مهاجرت سامانه‌ها پیش از آن‌که کامپیوترهای کوانتومی رمز فعلی را بشکنند"
-      ],
-      "tags": [
-        "Security",
-        "Quantum"
-      ],
-      "difficulty": "intermediate",
-      "score": 66.88,
-      "published_at": "2026-12-30T22:10:02+00:00"
-    },
-    {
-      "id": "hn:51125212",
-      "external_id": "hn:51125212",
-      "source": "hackernews",
-      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "discussion_url": "https://news.ycombinator.com/item?id=51125212",
-      "author": "nickdrozd",
-      "source_meta": {
-        "points": 76,
-        "comments": 15
-      },
-      "tldr_bullets": [
-        "BBB(3,3) > 10^^^3: a new beeping busy beaver record",
-        "76 points and 15 comments on Hacker News",
-        "Pushing the Busy Beaver lower bound for 3-state machines to a tower of exponents"
-      ],
-      "tldr_bullets_fa": [
-        "BBB(3,3) > 10^^^3: رکورد جدید بیور پرکار بوق‌زن",
-        "۷۶ امتیاز و ۱۵ کامنت در Hacker News",
-        "بالابردن کران پایین بیور پرکار برای ماشین‌های سه‌حالته تا برجی از توان‌ها"
-      ],
-      "tags": [
-        "Algorithms",
-        "Research"
-      ],
-      "difficulty": "advanced",
-      "score": 58.68,
-      "published_at": "2026-12-30T22:09:49+00:00"
-    },
-    {
-      "id": "arxiv:2612.49403",
-      "external_id": "arxiv:2612.49403",
-      "source": "arxiv",
-      "title": "iQuantum2: An Integrated Toolkit with Multi-Architecture, Networking and Fault-Tolerance for Next-Generation Quantum Computing",
-      "url": "https://arxiv.org/abs/2612.49403",
-      "discussion_url": "https://arxiv.org/abs/2612.49403",
-      "author": "Koustav Kumar Mondal, Rajkumar Buyya",
-      "source_meta": {
-        "arxiv_id": "2612.49403",
-        "categories": [
-          "quant-ph",
-          "cs.DC",
-          "cs.ET"
-        ],
-        "authors": [
-          "Koustav Kumar Mondal",
-          "Rajkumar Buyya"
-        ]
-      },
-      "tldr_bullets": [
-        "iQuantum2: integrated toolkit for multi-architecture quantum clouds, networking and fault tolerance",
-        "Digital twins of seven commercial QPUs, repeater networks, QKD and surface-code planning on one event clock",
-        "Built on CloudSim 7 for next-generation quantum computing simulation"
-      ],
-      "tldr_bullets_fa": [
-        "iQuantum2: جعبه‌ابزار یکپارچه برای ابرهای کوانتومی چندمعماری، شبکه‌سازی و خطاپذیری",
-        "دوقلوهای دیجیتال هفت QPU تجاری، شبکه‌های تکرارکننده، QKD و برنامه‌ریزی کد سطحی روی یک ساعت رویداد",
-        "ساخته‌شده روی CloudSim 7 برای شبیه‌سازی رایانش کوانتومی نسل بعد"
-      ],
-      "tags": [
-        "Research",
-        "Quantum",
-        "Systems"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T22:06:18Z"
-    },
-    {
-      "id": "hn:51125096",
-      "external_id": "hn:51125096",
-      "source": "hackernews",
-      "title": "How to squeeze a ballet into 64KiB",
-      "url": "https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51125096",
-      "author": "zoenolan",
-      "source_meta": {
-        "points": 39,
-        "comments": 5
-      },
-      "tldr_bullets": [
-        "How to squeeze a ballet animation into just 64KiB",
-        "Demoscene-style size coding: procedural animation under a tiny budget",
-        "39 points and 5 comments"
-      ],
-      "tldr_bullets_fa": [
-        "چطور یک انیمیشن باله را در فقط 64KiB جا دهیم",
-        "کدنویسی سایز به سبک demoscene: انیمیشن رویه‌ای با بودجهٔ خیلی کوچک",
-        "۳۹ امتیاز و ۵ کامنت"
-      ],
-      "tags": [
-        "Algorithms",
-        "Frontend"
-      ],
-      "difficulty": "advanced",
-      "score": 47.88,
-      "published_at": "2026-12-30T22:02:08+00:00"
-    },
-    {
-      "id": "hn:51125003",
-      "external_id": "hn:51125003",
-      "source": "hackernews",
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-      "discussion_url": "https://news.ycombinator.com/item?id=51125003",
-      "author": "upofadown",
-      "source_meta": {
-        "points": 101,
-        "comments": 39
-      },
-      "tldr_bullets": [
-        "Cryptography's main-character-syndrome problem",
-        "101 points and 39 comments on Hacker News",
-        "A mailing-list essay on ego and attention in the crypto community"
-      ],
-      "tldr_bullets_fa": [
-        "مشکل سندرم شخصیت‌اصلی در رمزنگاری",
-        "۱۰۱ امتیاز و ۳۹ کامنت در Hacker News",
-        "نوشته‌ای در میلینگ‌لیست دربارهٔ خودبینی و توجه در جامعهٔ رمزنگاری"
-      ],
-      "tags": [
-        "Security",
-        "Career"
-      ],
-      "difficulty": "beginner",
-      "score": 65.04,
-      "published_at": "2026-12-30T21:55:29+00:00"
-    },
-    {
-      "id": "arxiv:2612.49388",
-      "external_id": "arxiv:2612.49388",
-      "source": "arxiv",
-      "title": "How Language Models Reconcile Grammatical Diversity with Shared Human Meaning",
-      "url": "https://arxiv.org/abs/2612.49388",
-      "discussion_url": "https://arxiv.org/abs/2612.49388",
-      "author": "Jingmin An, Qian Wang, Fang Fang",
-      "source_meta": {
-        "arxiv_id": "2612.49388",
-        "categories": [
-          "cs.CL",
-          "cs.NE"
-        ],
-        "authors": [
-          "Jingmin An",
-          "Qian Wang",
-          "Fang Fang"
-        ]
-      },
-      "tldr_bullets": [
-        "How language models reconcile grammatical diversity with shared human meaning across 60 languages",
-        "11 decoders from 5 families build similar meaning maps despite different grammars",
-        "Model states track human fMRI language responses beyond timing and subwords"
-      ],
-      "tldr_bullets_fa": [
-        "مدل‌های زبانی چطور تنوع گرامری را با معنای مشترک انسانی در ۶۰ زبان آشتی می‌دهند",
-        "۱۱ دیکودر از ۵ خانواده با وجود گرامرهای متفاوت نقشه‌های معنایی مشابه می‌سازند",
-        "حالت‌های مدل پاسخ‌های fMRI زبان انسان را فراتر از زمان‌بندی و زیرکلمه دنبال می‌کنند"
-      ],
-      "tags": [
-        "Research",
-        "AI/ML",
-        "Neuroscience"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T21:51:42Z"
-    },
-    {
-      "id": "arxiv:2612.49355",
-      "external_id": "arxiv:2612.49355",
-      "source": "arxiv",
-      "title": "Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning",
-      "url": "https://arxiv.org/abs/2612.49355",
-      "discussion_url": "https://arxiv.org/abs/2612.49355",
-      "author": "Viet Dung Nguyen, Alexander Ororbia",
-      "source_meta": {
-        "arxiv_id": "2612.49355",
-        "categories": [
-          "cs.NE",
-          "cs.AI",
-          "cs.LG",
-          "cs.RO"
-        ],
-        "authors": [
-          "Viet Dung Nguyen",
-          "Alexander Ororbia"
-        ]
-      },
-      "tldr_bullets": [
-        "Spiking active inference: neuromorphic joint-embedding learning for dynamic control",
-        "A spiking circuit that learns and infers purely through spike trains, balancing exploration and preferences",
-        "No model transfer or distillation; trained with surrogate gradients"
-      ],
-      "tldr_bullets_fa": [
-        "استنتاج فعال اسپایکی: یادگیری جاسازی مشترک نورومورفیک برای کنترل دینامیک",
-        "مدار اسپایکی که فقط با قطارهای اسپایک یاد می‌گیرد و استنتاج می‌کند و کاوش و ترجیح را متعادل می‌کند",
-        "بدون انتقال مدل یا تقطیر؛ با گرادیان جایگزین آموزش دیده"
-      ],
-      "tags": [
-        "Research",
-        "Neuroscience",
-        "AI/ML"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T21:07:04Z"
-    },
-    {
-      "id": "hn:51124141",
-      "external_id": "hn:51124141",
-      "source": "hackernews",
-      "title": "TinyGo on a Macintosh Plus",
-      "url": "https://dave.cheney.net/tinygo-m68k/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51124141",
-      "author": "davecheney",
-      "source_meta": {
-        "points": 32,
-        "comments": 5
-      },
-      "tldr_bullets": [
-        "TinyGo on a Macintosh Plus",
-        "32 points and 5 comments on Hacker News",
-        "Go compiled down to a 1986 m68k Macintosh"
-      ],
-      "tldr_bullets_fa": [
-        "اجرای TinyGo روی Macintosh Plus",
-        "۳۲ امتیاز و ۵ کامنت در Hacker News",
-        "کامپایل Go برای مکینتاش m68k سال ۱۹۸۶"
-      ],
-      "tags": [
-        "Systems",
-        "Go"
-      ],
-      "difficulty": "advanced",
-      "score": 45.71,
-      "published_at": "2026-12-30T20:44:14+00:00"
-    },
-    {
-      "id": "hn:51124004",
-      "external_id": "hn:51124004",
-      "source": "hackernews",
-      "title": "Toronto Subway (Typeface)",
-      "url": "https://en.wikipedia.org/wiki/Toronto_Subway_(typeface)",
-      "discussion_url": "https://news.ycombinator.com/item?id=51124004",
-      "author": "tripdout",
-      "source_meta": {
-        "points": 45,
-        "comments": 8
-      },
-      "tldr_bullets": [
-        "The Toronto Subway typeface, the lettering of the TTC, on Wikipedia",
-        "45 points and 8 comments on Hacker News",
-        "A transit system's hand-drawn identity, letter by letter"
-      ],
-      "tldr_bullets_fa": [
-        "فونت Toronto Subway، حروف‌نگاری TTC، در ویکی‌پدیا",
-        "۴۵ امتیاز و ۸ کامنت در Hacker News",
-        "هویت دست‌کشیدهٔ یک سیستم حمل‌ونقل، حرف به حرف"
-      ],
-      "tags": [
-        "Frontend",
-        "Web"
-      ],
-      "difficulty": "beginner",
-      "score": 50.87,
-      "published_at": "2026-12-30T20:33:37+00:00"
-    },
-    {
-      "author": "Aitsam et al., Frontiers in Neuroscience (2026)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:spiking-attractor-spinnaker2-2026",
-      "id": "research:spiking-attractor-spinnaker2-2026",
-      "published_at": "2026-12-30T20:27:00+00:00",
-      "score": 99,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Neuroscience"
-      ],
-      "title": "A spiking attractor network on SpiNNaker 2 guides a robot from event-camera input (2026)",
-      "tldr_bullets": [
-        "A Prophesee GenX320 event camera feeds a spiking continuous attractor network running on a single SpiNNaker 2 chip",
-        "The recurrent activity bump stays alive at least 8 s after input removal and tracks moving targets with 8.4 ms median latency",
-        "In closed-loop guidance with sensor dropout, recurrent trials reached the goal 1.50 s sooner on average"
-      ],
-      "tldr_bullets_fa": [
-        "دوربین رویدادی Prophesee GenX320 به شبکهٔ جاذب پیوستهٔ اسپایکی روی یک تراشهٔ SpiNNaker 2 خوراک می‌دهد",
-        "برآمدگی فعالیت بازگشتی دست‌کم ۸ ثانیه پس از حذف ورودی زنده می‌ماند و هدف متحرک را با تأخیر میانهٔ ۸٫۴ میلی‌ثانیه دنبال می‌کند",
-        "در هدایت حلقه‌بسته با قطعی حسگر، آزمایش‌های بازگشتی به‌طور میانگین ۱٫۵۰ ثانیه زودتر به هدف رسیدند"
-      ],
-      "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1910808/pdf"
-    },
-    {
-      "author": "Ideasthesia (2026)",
-      "difficulty": "intermediate",
-      "discussion_url": null,
-      "external_id": "research:organoid-intelligence-overview-2026",
-      "id": "research:organoid-intelligence-overview-2026",
-      "published_at": "2026-12-30T20:26:00+00:00",
-      "score": 98,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Neuroscience",
-        "Hardware"
-      ],
-      "title": "Organoid intelligence: lab-grown human brain tissue as a computing platform (2026)",
-      "tldr_bullets": [
-        "An overview of wetware computing, from DishBrain playing Pong in 2022 to Brainoware reservoir computing with 3D organoids",
-        "FinalSpark's Neuroplatform keeps human forebrain organoids alive past 100 days with remote access through a Python API",
-        "Living circuits reshape their own connectivity while processing, unlike static tensor weights in silicon AI"
-      ],
-      "tldr_bullets_fa": [
-        "مروری بر محاسبات وت‌ور، از DishBrain که در ۲۰۲۲ پانگ بازی کرد تا محاسبات مخزنی Brainoware با ارگانوئیدهای سه‌بعدی",
-        "پلتفرم Neuroplatform شرکت FinalSpark ارگانوئیدهای پیش‌مغز انسان را بیش از ۱۰۰ روز زنده نگه می‌دارد و با API پایتون دسترسی از راه دور می‌دهد",
-        "مدارهای زنده هنگام پردازش، اتصال‌های خودشان را بازشکل می‌دهند؛ برخلاف وزن‌های ثابت تنسوری در AI سیلیکونی"
-      ],
-      "url": "https://www.ideasthesia.org/organoid-intelligence/"
-    },
-    {
-      "author": "Caccavella et al., arXiv (2023)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:event-face-detection-speck-2023",
-      "id": "research:event-face-detection-speck-2023",
-      "published_at": "2026-12-30T20:25:00+00:00",
-      "score": 97,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Neuroscience"
-      ],
-      "title": "Low-power event-based face detection on the SynSense Speck neuromorphic chip (2023)",
-      "tldr_bullets": [
-        "First on-chip spiking neural network for event-based face detection, deployed on SynSense Speck with sensor and processor together",
-        "Multi-spike neurons bridge the gap between clock-driven training simulation and event-driven on-chip inference",
-        "Reached face-detection mAP around 0.6 while consuming only about 20 mW"
-      ],
-      "tldr_bullets_fa": [
-        "نخستین شبکهٔ عصبی اسپایکی روی تراشه برای تشخیص چهرهٔ رویدادمحور، روی SynSense Speck با حسگر و پردازنده در کنار هم",
-        "نورون‌های چنداسپایکی شکاف میان شبیه‌سازی آموزش ساعت‌محور و استنتاج رویدادمحور روی تراشه را پر می‌کنند",
-        "به mAP حدود ۰٫۶ در تشخیص چهره رسید، با مصرفی تنها حدود ۲۰ میلی‌وات"
-      ],
-      "url": "https://arxiv.org/html/2312.14261v1"
     }
   ]
 }
