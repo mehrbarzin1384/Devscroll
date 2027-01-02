@@ -1,6 +1,102 @@
 {
-  "generated_at": "2027-01-02T08:26:00+00:00",
+  "generated_at": "2027-01-02T10:24:00+00:00",
   "items": [
+    {
+      "id": "research:fefet-synaptic-plasticity-2021",
+      "external_id": "research:fefet-synaptic-plasticity-2021",
+      "source": "arxiv",
+      "title": "Intrinsic synaptic plasticity of ferroelectric FETs for online learning (2021)",
+      "url": "https://arxiv.org/html/2107.13088v1",
+      "discussion_url": null,
+      "author": "Saha et al., Penn State (2021)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 99,
+      "published_at": "2027-01-02T10:24:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "A 28nm ferroelectric FET's partial polarization switching mimics biological synaptic plasticity in the device physics itself",
+        "Decoupled read/write paths, ultra-low programming energy and cross-point arrays make it a real synaptic weight cell",
+        "Hardware-algorithm co-design suggests unsupervised local learning on edge devices with limited training data"
+      ],
+      "tldr_bullets_fa": [
+        "سوئیچینگ جزئی قطبش در یک FeFET با فناوری 28nm، پلاستیسیتهٔ سیناپسی زیستی را در خود فیزیک دستگاه تقلید می‌کند",
+        "مسیرهای خواندن/نوشتن جدا، انرژی برنامه‌ریزی خیلی کم و آرایه‌های cross-point آن را یک سلول وزن سیناپسی واقعی می‌کند",
+        "طراحی مشترک سخت‌افزار-الگوریتم نشان می‌دهد یادگیری محلی بدون نظارت روی دستگاه‌های edge با دادهٔ آموزشی کم ممکن است"
+      ]
+    },
+    {
+      "id": "research:psiquantum-photonic-platform-2025",
+      "external_id": "research:psiquantum-photonic-platform-2025",
+      "source": "arxiv",
+      "title": "A manufacturable platform for photonic quantum computing — PsiQuantum (2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov:443/40010377/",
+      "discussion_url": null,
+      "author": "PsiQuantum team, Nature (2025)",
+      "source_meta": {
+        "categories": [
+          "quantum hardware research"
+        ]
+      },
+      "score": 98,
+      "published_at": "2027-01-02T10:23:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Research",
+        "Quantum",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "Monolithically integrated silicon-photonics modules generate, manipulate, network and detect heralded photonic qubits",
+        "Benchmarks: 99.98% qubit state prep/measurement fidelity, 99.50% HOM interference visibility, 99.22% two-qubit fusion fidelity",
+        "Next-gen preview: low-loss SiN waveguides, photon-number-resolving detectors and BTO fast phase shifters"
+      ],
+      "tldr_bullets_fa": [
+        "ماژول‌های سیلیکون-فوتونیک یکپارچه، کیوبیت‌های فوتونی heralded را تولید، دست‌کاری، شبکه و آشکار می‌کنند",
+        "بنچمارک‌ها: وفاداری آماده‌سازی/اندازه‌گیری حالت کیوبیت ۹۹.۹۸٪، دید تداخل HOM برابر ۹۹.۵۰٪ و وفاداری فیوژن دوکیوبیتی ۹۹.۲۲٪",
+        "پیش‌نمایش نسل بعد: موج‌برهای کم‌تلفات SiN، آشکارسازهای تفکیک‌کنندهٔ تعداد فوتون و شیفت‌دهنده‌های فاز سریع BTO"
+      ]
+    },
+    {
+      "id": "research:northwestern-electronic-photonic-quantum-chip-2025",
+      "external_id": "research:northwestern-electronic-photonic-quantum-chip-2025",
+      "source": "arxiv",
+      "title": "First electronic-photonic quantum chip made in a commercial foundry (2025)",
+      "url": "https://news.northwestern.edu/stories/2025/07/first-electronic-photonic-quantum-chip-manufactured-in-commercial-foundry",
+      "discussion_url": null,
+      "author": "Northwestern / BU / UC Berkeley, Nature Electronics (2025)",
+      "source_meta": {
+        "categories": [
+          "quantum hardware research"
+        ]
+      },
+      "score": 97,
+      "published_at": "2027-01-02T10:22:00+00:00",
+      "difficulty": "intermediate",
+      "tags": [
+        "Research",
+        "Quantum",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "Quantum light sources and classical control electronics tightly integrated on one 1mm x 1mm silicon chip",
+        "A commercial foundry fabricated it, showing the design can be manufactured at large scale",
+        "On-chip sensors and heaters keep the entangled photon-pair stream stable without bulky lab gear"
+      ],
+      "tldr_bullets_fa": [
+        "منابع نور کوانتومی و الکترونیک کنترل کلاسیک روی یک چیپ سیلیکونی ۱ در ۱ میلی‌متری به‌تنگی یکپارچه شده‌اند",
+        "یک فاندری تجاری آن را ساخته و نشان داده طراحی در مقیاس بزرگ قابل تولید است",
+        "حسگرها و گرم‌کننده‌های روی چیپ، جریان جفت‌فوتون‌های درهم‌تنیده را بدون تجهیزات حجیم آزمایشگاه پایدار نگه می‌دارند"
+      ]
+    },
     {
       "id": "research:srtio3-memristor-synapse-2024",
       "external_id": "research:srtio3-memristor-synapse-2024",
@@ -96,6 +192,36 @@
         "Cortical Labs: حدود ۸۰۰ هزار نورون در ۲۰۲۲ بازی Pong را یاد گرفتند؛ CL1 حالا فروخته می‌شود (حدود ۳۵ هزار دلار) و ابری هم هست، نمونهٔ ۱۲۰ واحدی در ملبورن",
         "FinalSpark: شانزده ارگانوئید مغزی (حدود ۱۶۰ هزار نورون) از مه ۲۰۲۴ آنلاین‌اند و با پاداش دوپامینِ آزادشده با نور آموزش می‌بینند"
       ]
+    },
+    {
+      "id": "hn:51157653",
+      "external_id": "hn:51157653",
+      "source": "hackernews",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "url": "https://font.subf.dev/?v=8",
+      "discussion_url": "https://news.ycombinator.com/item?id=51157653",
+      "author": "gpessia",
+      "source_meta": {
+        "points": 56,
+        "comments": 15
+      },
+      "tldr_bullets": [
+        "Maple Mono 8: open-source rounded monospace font with variable weight",
+        "A coding font release shared on HN, 56 points and 15 comments",
+        "Variable weight means one font file covers light-to-bold terminal/editor styles"
+      ],
+      "tldr_bullets_fa": [
+        "Maple Mono 8: فونت مونواسپیس گرد متن‌باز با وزن متغیر",
+        "انتشار یک فونت کدنویسی که در HN به اشتراک گذاشته شد، ۵۶ امتیاز و ۱۵ کامنت",
+        "وزن متغیر یعنی یک فایل فونت از سبک تا بولد برای ترمینال/ویرایشگر را پوشش می‌دهد"
+      ],
+      "tags": [
+        "Frontend",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 55.29,
+      "published_at": "2027-01-02T08:15:53+00:00"
     },
     {
       "id": "research:blast-graphene-synaptic-2022",
@@ -932,6 +1058,36 @@
       "difficulty": "beginner",
       "score": 47.69,
       "published_at": "2027-01-01T22:17:40+00:00"
+    },
+    {
+      "id": "hn:51152617",
+      "external_id": "hn:51152617",
+      "source": "hackernews",
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "discussion_url": "https://news.ycombinator.com/item?id=51152617",
+      "author": "cwal37",
+      "source_meta": {
+        "points": 142,
+        "comments": 21
+      },
+      "tldr_bullets": [
+        "HN discussion: Grok's terms of service claim an irrevocable right to use, reproduce and redistribute your work",
+        "Points at SpaceXSI's legal terms page as the source text",
+        "142 points and 21 comments: read the licence you grant before uploading work"
+      ],
+      "tldr_bullets_fa": [
+        "بحث Hacker News: شرایط استفادهٔ Grok ادعای حق برگشت‌ناپذیر استفاده، بازتولید و توزیع دوبارهٔ کار تو را دارد",
+        "به صفحهٔ شرایط حقوقی SpaceXSI به‌عنوان متن منبع اشاره می‌کند",
+        "۱۴۲ امتیاز و ۲۱ کامنت: قبل از آپلود کار، مجوزی که می‌دهی را بخوان"
+      ],
+      "tags": [
+        "Security",
+        "AI/ML"
+      ],
+      "difficulty": "beginner",
+      "score": 66.78,
+      "published_at": "2027-01-01T21:44:14+00:00"
     },
     {
       "id": "hn:51152038",
@@ -6528,6 +6684,36 @@
       "published_at": "2026-12-31T09:42:04+00:00"
     },
     {
+      "id": "hn:51130398",
+      "external_id": "hn:51130398",
+      "source": "hackernews",
+      "title": "How many hours does it take to make a friend?",
+      "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+      "discussion_url": "https://news.ycombinator.com/item?id=51130398",
+      "author": "AFF87",
+      "source_meta": {
+        "points": 53,
+        "comments": 22
+      },
+      "tldr_bullets": [
+        "Journal article asking a simple question: how many hours does it take to make a friend?",
+        "Published in a Sage journals venue on friendship formation over time",
+        "53 points and 22 comments on HN: a social-science read between the tech posts"
+      ],
+      "tldr_bullets_fa": [
+        "مقالهٔ ژورنالی با یک پرسش ساده: چند ساعت طول می‌کشد تا یک دوست پیدا کنی؟",
+        "در نشریهٔ Sage دربارهٔ شکل‌گیری دوستی در طول زمان منتشر شده",
+        "۵۳ امتیاز و ۲۲ کامنت در HN: یک خواندنی علوم اجتماعی وسط پست‌های فنی"
+      ],
+      "tags": [
+        "Research",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 55.94,
+      "published_at": "2026-12-31T09:24:37+00:00"
+    },
+    {
       "id": "hn:51130327",
       "external_id": "hn:51130327",
       "source": "hackernews",
@@ -7666,6 +7852,36 @@
         "در کنترل بلادرنگ و حلقه‌بستهٔ نشانگر با آرایه‌های میکروالکترودی کاشته‌شده از ۶ سال پیش اعتبارسنجی شد"
       ],
       "url": "https://www.vis.caltech.edu/documents/34095/A_192-Channel_1D_CNN-Based_Neural_Feature_Extractor_in_65nm_CMOS_for_Brain-Machine_Interfaces.pdf"
+    },
+    {
+      "id": "hn:51126426",
+      "external_id": "hn:51126426",
+      "source": "hackernews",
+      "title": "My 250-kilowatt home radar system",
+      "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+      "discussion_url": "https://news.ycombinator.com/item?id=51126426",
+      "author": "beala",
+      "source_meta": {
+        "points": 42,
+        "comments": 3
+      },
+      "tldr_bullets": [
+        "'My 250-kilowatt home radar system': a DIY high-power radar build write-up",
+        "Shared via Substack, 42 points on HN",
+        "Extreme home hardware: radar at a power scale far beyond hobby electronics"
+      ],
+      "tldr_bullets_fa": [
+        "«سیستم رادار خانگی ۲۵۰ کیلوواتی من»: شرح ساخت یک رادار پرقدرت دست‌ساز",
+        "از Substack به اشتراک گذاشته شده، ۴۲ امتیاز در HN",
+        "سخت‌افزار خانگی افراطی: رادار در مقیاس توانی خیلی فراتر از الکترونیک سرگرمی"
+      ],
+      "tags": [
+        "Hardware",
+        "Systems"
+      ],
+      "difficulty": "intermediate",
+      "score": 47.29,
+      "published_at": "2026-12-30T23:56:19+00:00"
     },
     {
       "id": "hn:51125868",
@@ -9222,250 +9438,6 @@
       "difficulty": "advanced",
       "score": 62.0,
       "published_at": "2026-12-30T16:34:07Z"
-    },
-    {
-      "author": "Michigan Medicine / Paradromics (2026)",
-      "difficulty": "intermediate",
-      "discussion_url": null,
-      "external_id": "research:connexus-bci-speech-2026",
-      "id": "research:connexus-bci-speech-2026",
-      "published_at": "2026-12-30T16:27:00+00:00",
-      "score": 99,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "brain-computer interface research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Neuroscience"
-      ],
-      "title": "Connexus BCI turns imagined words into speech for a Michigan woman (2026)",
-      "tldr_bullets": [
-        "A woman losing speech to a motor neuron disease communicates by imagining words, decoded in real time by the Connexus implant",
-        "421 microelectrodes read individual motor neurons; signals pass via a chest transceiver to an external receiver",
-        "First long-term Connexus user in a national trial — a fully implantable, wireless BCI under FDA investigational exemption"
-      ],
-      "tldr_bullets_fa": [
-        "زنی که به‌خاطر بیماری نورون حرکتی گفتارش را از دست می‌دهد، با تصور کلمه‌ها ارتباط برقرار می‌کند و ایمپلنت Connexus آن‌ها را لحظه‌ای رمزگشایی می‌کند",
-        "۴۲۱ میکروالکترود نورون‌های حرکتی منفرد را می‌خوانند؛ سیگنال از فرستندهٔ سینه به گیرندهٔ بیرونی می‌رسد",
-        "نخستین کاربر بلندمدت Connexus در یک کارآزمایی ملی — BCI کاملاً کاشتنی و بی‌سیم با مجوز پژوهشی FDA"
-      ],
-      "url": "https://www.michiganmedicine.org/health-lab/new-brain-implant-helps-michigan-woman-communicate-converting-thoughts-speech"
-    },
-    {
-      "author": "IEEE Trans. Biomedical Circuits and Systems (2017)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:hybrid-cmos-memristor-synapse-2017",
-      "id": "research:hybrid-cmos-memristor-synapse-2017",
-      "published_at": "2026-12-30T16:26:00+00:00",
-      "score": 98,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Neuroscience"
-      ],
-      "title": "A hybrid CMOS-memristor neuromorphic synapse (2017)",
-      "tldr_bullets": [
-        "A nanoscale CMOS-memristor circuit mimicking key learning properties of biological synapses",
-        "Memristance shifts with pre/post spike timing, giving spike-timing-dependent plasticity (STDP), including higher-order interactions",
-        "About 600 µm² in a 0.35 µm process — ten times smaller than prior CMOS designs — ready for crossbar arrays with silicon neurons"
-      ],
-      "tldr_bullets_fa": [
-        "مدار نانومقیاس CMOS-ممریستور که ویژگی‌های کلیدی یادگیری سیناپس‌های زیستی را تقلید می‌کند",
-        "ممریستانس با زمان‌بندی اسپایک‌های قبل و بعد تغییر می‌کند و پلاستیسیتهٔ وابسته به زمان اسپایک (STDP) می‌دهد، از جمله برهم‌کنش‌های مرتبهٔ بالاتر",
-        "حدود ۶۰۰ میکرومتر مربع در فرایند ۰٫۳۵ میکرومتر — ده برابر کوچک‌تر از طرح‌های CMOS قبلی — آماده برای آرایه‌های کراس‌بار با نورون‌های سیلیکونی"
-      ],
-      "url": "https://portfolio.jcu.edu.au/publications/JCU157564"
-    },
-    {
-      "author": "Klawson et al., arXiv:2607.25062 (2026)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:broadband-photonic-trapped-ion-2026",
-      "id": "research:broadband-photonic-trapped-ion-2026",
-      "published_at": "2026-12-30T16:25:00+00:00",
-      "score": 97,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "quantum hardware research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Quantum"
-      ],
-      "title": "Broadband photonic chip addresses individual trapped ions (2026)",
-      "tldr_bullets": [
-        "A photonic integrated circuit combines a planar waveguide lens with a two-photon-polymerized micromirror, made at wafer scale",
-        "It addresses three individual ions across 405–880 nm with -27 dB average crosstalk at 5 µm pitch",
-        "Calcium and barium ions trapped above the chip, with individual repumping shown — monolithic optics for trapped-ion quantum hardware"
-      ],
-      "tldr_bullets_fa": [
-        "مدار مجتمع فوتونیکی، عدسی موجبر تخت را با میکروآینهٔ چاپ‌شده با پلیمریزاسیون دوفوتونی ترکیب می‌کند، در مقیاس ویفر",
-        "سه یون منفرد را در بازهٔ ۴۰۵ تا ۸۸۰ نانومتر با هم‌شنوایی میانگین ‎-27 dB‎ در گام ۵ میکرومتر خطاب می‌کند",
-        "یون‌های کلسیم و باریم بالای تراشه به دام افتادند و بازپمپاژ منفرد نشان داده شد — اپتیک یکپارچه برای سخت‌افزار کوانتومی یون به‌دام‌افتاده"
-      ],
-      "url": "https://arxiv.org/abs/2607.25062v1"
-    },
-    {
-      "id": "arxiv:2612.48775",
-      "external_id": "arxiv:2612.48775",
-      "source": "arxiv",
-      "title": "Locality-Redundancy Trade-Offs in Encoding (1+1)-Dimensional SU(N) Lattice Gauge Theories",
-      "url": "https://arxiv.org/abs/2612.48775",
-      "discussion_url": "https://arxiv.org/abs/2612.48775",
-      "author": "Tianyin Li",
-      "source_meta": {
-        "arxiv_id": "2612.48775",
-        "categories": [
-          "hep-lat",
-          "hep-ph",
-          "quant-ph"
-        ],
-        "authors": [
-          "Tianyin Li"
-        ]
-      },
-      "tldr_bullets": [
-        "Locality-redundancy trade-offs in encoding SU(N) lattice gauge theories",
-        "arXiv 2612.48775, hep-lat/hep-ph/quant-ph",
-        "Simulating lattice gauge theories trades off removing unphysical states against preserving locality"
-      ],
-      "tldr_bullets_fa": [
-        "موازنهٔ محلیت و افزونگی در کدگذاری نظریه‌های پیمانه‌ای شبکه‌ای SU(N)",
-        "arXiv 2612.48775 در hep-lat و hep-ph و quant-ph",
-        "شبیه‌سازی نظریه‌های پیمانه‌ای شبکه‌ای بین حذف حالت‌های نافیزیکی و حفظ محلیت موازنه دارد"
-      ],
-      "tags": [
-        "Research",
-        "Quantum"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T16:23:19Z"
-    },
-    {
-      "id": "arxiv:2612.48753",
-      "external_id": "arxiv:2612.48753",
-      "source": "arxiv",
-      "title": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
-      "url": "https://arxiv.org/abs/2612.48753",
-      "discussion_url": "https://arxiv.org/abs/2612.48753",
-      "author": "Johannes Roth, Josefine Zerbe, Heiko H. Schütt",
-      "source_meta": {
-        "arxiv_id": "2612.48753",
-        "categories": [
-          "q-bio.NC",
-          "cs.CV",
-          "cs.LG"
-        ],
-        "authors": [
-          "Johannes Roth",
-          "Josefine Zerbe",
-          "Heiko H. Schütt",
-          "Colin Conwell",
-          "Nikolaus Kriegeskorte",
-          "Martin N. Hebart"
-        ]
-      },
-      "tldr_bullets": [
-        "Discrimination-guided experiments reveal hidden differences among visual-cortex models",
-        "arXiv 2612.48753, q-bio.NC/cs.CV/cs.LG",
-        "Deep networks model human cortical representation, but similar scores can hide different principles; experiments designed to discriminate models expose those hidden differences"
-      ],
-      "tldr_bullets_fa": [
-        "آزمایش‌های تمایزمحور تفاوت‌های پنهان مدل‌های قشر بینایی را آشکار می‌کنند",
-        "arXiv 2612.48753 در q-bio.NC و cs.CV و cs.LG",
-        "شبکه‌های عمیق بازنمایی قشری انسان را مدل می‌کنند، ولی امتیازهای مشابه می‌توانند اصول متفاوت را پنهان کنند؛ آزمایش‌هایی که برای تمایز مدل‌ها طراحی شده‌اند آن تفاوت‌های پنهان را رو می‌کنند"
-      ],
-      "tags": [
-        "Research",
-        "Neuroscience",
-        "AI/ML"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T16:13:58Z"
-    },
-    {
-      "id": "arxiv:2612.48726",
-      "external_id": "arxiv:2612.48726",
-      "source": "arxiv",
-      "title": "Logarithmically bounded entanglement in asymmetrically constrained quantum circuits",
-      "url": "https://arxiv.org/abs/2612.48726",
-      "discussion_url": "https://arxiv.org/abs/2612.48726",
-      "author": "Maximilian Müllenbach, Tom Bienaimé, Shannon Whitlock",
-      "source_meta": {
-        "arxiv_id": "2612.48726",
-        "categories": [
-          "quant-ph",
-          "cond-mat.stat-mech"
-        ],
-        "authors": [
-          "Maximilian Müllenbach",
-          "Tom Bienaimé",
-          "Shannon Whitlock"
-        ]
-      },
-      "tldr_bullets": [
-        "Logarithmically bounded entanglement in asymmetrically constrained quantum circuits",
-        "arXiv 2612.48726, quant-ph/cond-mat.stat-mech",
-        "Operator Schmidt rank bounds classical simulation cost but usually grows exponentially; here it stays at most quadratic in system size at all times, for any gate"
-      ],
-      "tldr_bullets_fa": [
-        "درهم‌تنیدگی با کران لگاریتمی در مدارهای کوانتومی با قید نامتقارن",
-        "arXiv 2612.48726 در quant-ph و cond-mat.stat-mech",
-        "رتبهٔ اشمیت عملگر هزینهٔ شبیه‌سازی کلاسیک را کران می‌دهد ولی معمولاً نمایی رشد می‌کند؛ اینجا در همهٔ زمان‌ها و برای هر گیت حداکثر درجه‌دو نسبت به اندازهٔ سامانه می‌ماند"
-      ],
-      "tags": [
-        "Research",
-        "Quantum"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T16:03:21Z"
-    },
-    {
-      "id": "hn:51120164",
-      "external_id": "hn:51120164",
-      "source": "hackernews",
-      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
-      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51120164",
-      "author": "danirod",
-      "source_meta": {
-        "points": 47,
-        "comments": 26
-      },
-      "tldr_bullets": [
-        "Spain arrests a man suspected of an AI-powered cyberattack on its traffic authority",
-        "Reuters report, 47 points on Hacker News",
-        "Authorities say AI tooling was used against a government traffic system"
-      ],
-      "tldr_bullets_fa": [
-        "اسپانیا مردی را به ظن حملهٔ سایبری با AI به ادارهٔ ترافیک بازداشت کرد",
-        "گزارش Reuters، با ۴۷ امتیاز در Hacker News",
-        "مقام‌ها می‌گویند از ابزارهای AI علیه یک سامانهٔ دولتی ترافیک استفاده شده"
-      ],
-      "tags": [
-        "Security",
-        "AI/ML"
-      ],
-      "difficulty": "beginner",
-      "score": 55.16,
-      "published_at": "2026-12-30T15:42:51+00:00"
     }
   ]
 }
