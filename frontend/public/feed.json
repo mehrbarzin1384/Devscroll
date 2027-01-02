@@ -1,6 +1,131 @@
 {
-  "generated_at": "2027-01-01T22:23:00+00:00",
+  "generated_at": "2027-01-02T00:24:00+00:00",
   "items": [
+    {
+      "author": "Langner, Chiabrera, Alayo et al., Advanced Materials (2025)",
+      "difficulty": "advanced",
+      "discussion_url": null,
+      "external_id": "research:solid-state-oxide-ion-synaptic-transistor-2025",
+      "id": "research:solid-state-oxide-ion-synaptic-transistor-2025",
+      "published_at": "2027-01-02T00:24:00+00:00",
+      "score": 99,
+      "source": "arxiv",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tags": [
+        "Research",
+        "Hardware",
+        "Neuroscience"
+      ],
+      "title": "Solid-state oxide-ion synaptic transistor for neuromorphic computing (2025)",
+      "tldr_bullets": [
+        "An all-solid-state synaptic transistor using a BICUVOX oxide-ion conductor electrolyte and a variable-resistance channel",
+        "It shows long/short-term potentiation, paired-pulse facilitation and post-tetanic potentiation like real synapses",
+        "Linear, symmetric plasticity and low energy per pulse; 96% MNIST accuracy in an ANN simulation"
+      ],
+      "tldr_bullets_fa": [
+        "ترانزیستور سیناپسی تمام‌جامد با الکترولیت رسانای یون اکسید BICUVOX و کانال با مقاومت متغیر",
+        "تقویت بلندمدت/کوتاه‌مدت، تسهیل جفت‌پالس و تقویت پس‌کزازی را مثل سیناپس واقعی نشان می‌دهد",
+        "پلاستیسیتهٔ خطی و متقارن با انرژی کم هر پالس؛ دقت ۹۶٪ روی MNIST در شبیه‌سازی ANN"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39722152/"
+    },
+    {
+      "author": "Stanford Medicine / BrainGate, via Open Access Government (2026)",
+      "difficulty": "advanced",
+      "discussion_url": null,
+      "external_id": "research:bci-speech-62wpm-als-2026",
+      "id": "research:bci-speech-62wpm-als-2026",
+      "published_at": "2027-01-02T00:23:00+00:00",
+      "score": 98,
+      "source": "arxiv",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "title": "Tiny brain sensors and AI give a voice back: 62 words per minute for a paralysed ALS patient (2026)",
+      "tldr_bullets": [
+        "Four 64-electrode silicon microarrays in speech cortex decoded intended speech at 62 words per minute",
+        "An AI phoneme decoder maps neural firing to 39 English phonemes; 9.1% word error on a 50-word vocabulary",
+        "A 20-year BrainGate study of 2,319 sessions shows intracortical arrays stay functional long term"
+      ],
+      "tldr_bullets_fa": [
+        "چهار ریزآرایهٔ سیلیکونی ۶۴ الکترودی در قشر گفتار، گفتار قصدشده را با ۶۲ کلمه در دقیقه رمزگشایی کردند",
+        "رمزگشای AI واج‌ها، شلیک نورونی را به ۳۹ واج انگلیسی نگاشت می‌کند؛ خطای کلمه ۹.۱٪ با واژگان ۵۰ کلمه‌ای",
+        "مطالعهٔ ۲۰ سالهٔ BrainGate روی ۲٬۳۱۹ جلسه نشان می‌دهد آرایه‌های داخل قشر در بلندمدت کار می‌کنند"
+      ],
+      "url": "https://openaccessgovernment.org/how-tiny-brain-sensors-and-ai-are-giving-a-voice-back-to-paralysed-als-atients/217007"
+    },
+    {
+      "author": "Henderson, Shenoy et al., Stanford / eLife (2017)",
+      "difficulty": "advanced",
+      "discussion_url": null,
+      "external_id": "research:stanford-bci-typing-2017",
+      "id": "research:stanford-bci-typing-2017",
+      "published_at": "2027-01-02T00:22:00+00:00",
+      "score": 97,
+      "source": "arxiv",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "title": "Brain-computer interface advance allows fast, accurate typing by people with paralysis (2017)",
+      "tldr_bullets": [
+        "Baby-aspirin-sized electrode arrays in motor cortex turned neural signals into point-and-click typing",
+        "Three participants with severe limb weakness typed up to about 8 words per minute, a 3x speed/accuracy record then",
+        "No word-completion help was used; the approach could extend to phones and tablets"
+      ],
+      "tldr_bullets_fa": [
+        "آرایه‌های الکترودی به اندازهٔ آسپرین بچه در قشر حرکتی، سیگنال نورونی را به تایپ اشاره‌و‌کلیک تبدیل کردند",
+        "سه شرکت‌کننده با ضعف شدید اندام تا حدود ۸ کلمه در دقیقه تایپ کردند؛ رکورد سرعت/دقت سه‌برابری آن زمان",
+        "از تکمیل خودکار کلمه استفاده نشد؛ این روش می‌تواند به گوشی و تبلت هم برسد"
+      ],
+      "url": "https://neuroscience.stanford.edu/news/brain-computer-interface-advance-allows-fast-accurate-typing-people-paralysis"
+    },
+    {
+      "id": "hn:51153027",
+      "external_id": "hn:51153027",
+      "source": "hackernews",
+      "title": "Is there anything left in the dream of cold fusion?",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51153027",
+      "author": "bcaulfield",
+      "source_meta": {
+        "points": 40,
+        "comments": 50
+      },
+      "tldr_bullets": [
+        "Quanta Magazine asks: is there anything left in the dream of cold fusion?",
+        "A look at whether low-energy nuclear reaction claims hold any scientific promise",
+        "40 points and 50 comments on Hacker News"
+      ],
+      "tldr_bullets_fa": [
+        "مجلهٔ Quanta می‌پرسد: از رؤیای همجوشی سرد چیزی باقی مانده؟",
+        "نگاهی به اینکه ادعاهای واکنش هسته‌ای کم‌انرژی هنوز وعدهٔ علمی دارند یا نه",
+        "۴۰ امتیاز و ۵۰ کامنت در Hacker News"
+      ],
+      "tags": [
+        "Research"
+      ],
+      "difficulty": "intermediate",
+      "score": 55.59,
+      "published_at": "2027-01-01T22:25:11+00:00"
+    },
     {
       "author": "Sarkar, Lieberth, Pavlou et al., Nature Electronics (2022)",
       "difficulty": "advanced",
@@ -96,6 +221,35 @@
         "تداخل مُدها تداخل متقابل را در ‎-۲۰ تا ‎-۳۰ دسی‌بل نگه می‌دارد و هنگام هدف‌گیری هم‌زمان دو یون تا ‎-۶۰ دسی‌بل می‌رسد"
       ],
       "url": "https://ar5iv.labs.arxiv.org/html/2505.08997"
+    },
+    {
+      "id": "hn:51152947",
+      "external_id": "hn:51152947",
+      "source": "hackernews",
+      "title": "Weirdstuff Warehouse Reopens",
+      "url": "https://weirdstuff.com/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51152947",
+      "author": "bananaboy",
+      "source_meta": {
+        "points": 35,
+        "comments": 7
+      },
+      "tldr_bullets": [
+        "Weirdstuff Warehouse, the surplus electronics store, reopens",
+        "A beloved source of odd hardware and surplus gear is back",
+        "35 points and 7 comments"
+      ],
+      "tldr_bullets_fa": [
+        "Weirdstuff Warehouse، فروشگاه الکترونیک مازاد، دوباره باز شد",
+        "منبع محبوب سخت‌افزارهای عجیب و قطعات مازاد برگشته",
+        "۳۵ امتیاز و ۷ کامنت"
+      ],
+      "tags": [
+        "Hardware"
+      ],
+      "difficulty": "beginner",
+      "score": 47.69,
+      "published_at": "2027-01-01T22:17:40+00:00"
     },
     {
       "id": "hn:51152038",
@@ -314,6 +468,35 @@
       "difficulty": "intermediate",
       "score": 50.1,
       "published_at": "2027-01-01T19:22:16+00:00"
+    },
+    {
+      "id": "hn:51150548",
+      "external_id": "hn:51150548",
+      "source": "hackernews",
+      "title": "2026 Letter",
+      "url": "https://danwang.co/2026-letter/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51150548",
+      "author": "tangled",
+      "source_meta": {
+        "points": 43,
+        "comments": 5
+      },
+      "tldr_bullets": [
+        "Dan Wang's annual letter, the 2026 edition",
+        "His yearly essay on technology, China and the world",
+        "43 points on Hacker News"
+      ],
+      "tldr_bullets_fa": [
+        "نامهٔ سالانهٔ Dan Wang، نسخهٔ ۲۰۲۶",
+        "جستار سالانه‌اش دربارهٔ فناوری، چین و جهان",
+        "۴۳ امتیاز در Hacker News"
+      ],
+      "tags": [
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 48.95,
+      "published_at": "2027-01-01T18:57:19+00:00"
     },
     {
       "id": "hn:51150413",
@@ -593,6 +776,36 @@
       "published_at": "2027-01-01T17:06:39+00:00"
     },
     {
+      "id": "hn:51148809",
+      "external_id": "hn:51148809",
+      "source": "hackernews",
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "discussion_url": "https://news.ycombinator.com/item?id=51148809",
+      "author": "titusblair",
+      "source_meta": {
+        "points": 41,
+        "comments": 2
+      },
+      "tldr_bullets": [
+        "CCC talk video: running Wi-Fi drivers in userspace instead of the kernel",
+        "'The Kernel is Optional' — moving drivers out for safety and flexibility",
+        "41 points on Hacker News"
+      ],
+      "tldr_bullets_fa": [
+        "ویدیوی سخنرانی CCC: اجرای درایورهای Wi-Fi در userspace به‌جای کرنل",
+        "«کرنل اختیاری است» — بیرون بردن درایورها برای امنیت و انعطاف",
+        "۴۱ امتیاز در Hacker News"
+      ],
+      "tags": [
+        "Systems",
+        "Security"
+      ],
+      "difficulty": "advanced",
+      "score": 46.02,
+      "published_at": "2027-01-01T16:58:18+00:00"
+    },
+    {
       "id": "hn:51148557",
       "external_id": "hn:51148557",
       "source": "hackernews",
@@ -650,6 +863,35 @@
       "difficulty": "beginner",
       "score": 58.74,
       "published_at": "2027-01-01T16:32:13+00:00"
+    },
+    {
+      "id": "hn:51148415",
+      "external_id": "hn:51148415",
+      "source": "hackernews",
+      "title": "6K Monitors",
+      "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51148415",
+      "author": "edward",
+      "source_meta": {
+        "points": 39,
+        "comments": 46
+      },
+      "tldr_bullets": [
+        "A blog post weighing up 6K monitors for desktop use",
+        "Resolution, scaling and practical trade-offs beyond 4K",
+        "39 points and 46 comments"
+      ],
+      "tldr_bullets_fa": [
+        "پست وبلاگی دربارهٔ سنجیدن مانیتورهای 6K برای دسکتاپ",
+        "رزولوشن، اسکیلینگ و مصالحه‌های عملی فراتر از 4K",
+        "۳۹ امتیاز و ۴۶ کامنت"
+      ],
+      "tags": [
+        "Hardware"
+      ],
+      "difficulty": "beginner",
+      "score": 55.03,
+      "published_at": "2027-01-01T16:26:24+00:00"
     },
     {
       "id": "hn:51148392",
@@ -867,6 +1109,36 @@
       "published_at": "2027-01-01T15:42:20+00:00"
     },
     {
+      "id": "hn:51147904",
+      "external_id": "hn:51147904",
+      "source": "hackernews",
+      "title": "Italian Radio 1983: A technical discussion",
+      "url": "https://nihilarity.com/reconstructing-rock-time/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51147904",
+      "author": "nihilarity",
+      "source_meta": {
+        "points": 30,
+        "comments": 4
+      },
+      "tldr_bullets": [
+        "Reconstructing an Italian radio broadcast from 1983, technically",
+        "A deep dive into recovering and analyzing old radio recordings",
+        "30 points and 4 comments"
+      ],
+      "tldr_bullets_fa": [
+        "بازسازی فنی یک پخش رادیویی ایتالیایی از ۱۹۸۳",
+        "غواصی عمیق در بازیابی و تحلیل ضبط‌های قدیمی رادیو",
+        "۳۰ امتیاز و ۴ کامنت"
+      ],
+      "tags": [
+        "Hardware",
+        "Research"
+      ],
+      "difficulty": "intermediate",
+      "score": 44.37,
+      "published_at": "2027-01-01T15:42:15+00:00"
+    },
+    {
       "id": "hn:51147777",
       "external_id": "hn:51147777",
       "source": "hackernews",
@@ -1080,6 +1352,36 @@
         "دقت کلیک بالای ۹۲٪ و تا حدود ۲۰ نویسهٔ درست در دقیقه؛ برای پیامک، خرید و بانکداری کافی بود"
       ],
       "url": "https://jnis.bmj.com/content/13/2/102.full.txt"
+    },
+    {
+      "id": "hn:51147014",
+      "external_id": "hn:51147014",
+      "source": "hackernews",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "discussion_url": "https://news.ycombinator.com/item?id=51147014",
+      "author": "newswangerd",
+      "source_meta": {
+        "points": 160,
+        "comments": 172
+      },
+      "tldr_bullets": [
+        "Ask HN thread: what tools are people using to avoid AI vendor lock-in?",
+        "AI coding agents are now critical infrastructure, so single-vendor reliance is a risk",
+        "160 points and 172 comments of practical alternatives"
+      ],
+      "tldr_bullets_fa": [
+        "تاپیک Ask HN: مردم برای فرار از قفل‌شدن به یک فروشندهٔ AI از چه ابزارهایی استفاده می‌کنند؟",
+        "عامل‌های کدنویسی AI حالا زیرساخت حیاتی‌اند، پس وابستگی به یک فروشنده ریسک است",
+        "۱۶۰ امتیاز و ۱۷۲ کامنت پر از جایگزین‌های عملی"
+      ],
+      "tags": [
+        "AI/ML",
+        "Career"
+      ],
+      "difficulty": "intermediate",
+      "score": 75.28,
+      "published_at": "2027-01-01T14:12:19+00:00"
     },
     {
       "id": "hn:51146651",
@@ -1802,6 +2104,36 @@
       "url": "https://github.com/context-dot-dev/blood-browser"
     },
     {
+      "id": "hn:51144935",
+      "external_id": "hn:51144935",
+      "source": "hackernews",
+      "title": "Ask HN: What hidden gems did you ship in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51144935",
+      "discussion_url": "https://news.ycombinator.com/item?id=51144935",
+      "author": "philbo",
+      "source_meta": {
+        "points": 56,
+        "comments": 124
+      },
+      "tldr_bullets": [
+        "Ask HN: what hidden gems did you ship in 2026?",
+        "The poster found it harder to get attention for shipped projects in 2026",
+        "124 comments surfacing overlooked tools and projects"
+      ],
+      "tldr_bullets_fa": [
+        "Ask HN: در ۲۰۲۶ چه گوهر پنهانی منتشر کردید؟",
+        "نویسنده می‌گوید در ۲۰۲۶ جلب توجه برای پروژه‌های منتشرشده سخت‌تر شده",
+        "۱۲۴ کامنت که ابزارها و پروژه‌های دیده‌نشده را رو می‌کند"
+      ],
+      "tags": [
+        "Career",
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 62.43,
+      "published_at": "2027-01-01T10:08:26+00:00"
+    },
+    {
       "author": "andrew-babo",
       "difficulty": "intermediate",
       "discussion_url": "https://github.com/andrew-babo/gflow4ai",
@@ -2399,6 +2731,35 @@
       "difficulty": "beginner",
       "score": 43.61,
       "published_at": "2027-01-01T04:28:53+00:00"
+    },
+    {
+      "id": "hn:51142435",
+      "external_id": "hn:51142435",
+      "source": "hackernews",
+      "title": "We got a copy of a scammer's computer drive",
+      "url": "https://techxplore.com/news/2026-12-scammer-revealed.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=51142435",
+      "author": "the-mitr",
+      "source_meta": {
+        "points": 40,
+        "comments": 10
+      },
+      "tldr_bullets": [
+        "Researchers got a copy of a scammer's computer drive and dissected the operation",
+        "TechXplore reports what the drive revealed about how the scam ran",
+        "40 points on Hacker News"
+      ],
+      "tldr_bullets_fa": [
+        "پژوهشگران نسخه‌ای از هارد کامپیوتر یک کلاهبردار را گرفتند و عملیاتش را کالبدشکافی کردند",
+        "TechXplore گزارش می‌دهد هارد چه چیزی از نحوهٔ اجرای کلاهبرداری لو داد",
+        "۴۰ امتیاز در Hacker News"
+      ],
+      "tags": [
+        "Security"
+      ],
+      "difficulty": "beginner",
+      "score": 50.26,
+      "published_at": "2027-01-01T03:22:05+00:00"
     },
     {
       "id": "hn:51142125",
@@ -3437,6 +3798,35 @@
       "difficulty": "intermediate",
       "score": 46.37,
       "published_at": "2026-12-31T20:11:10+00:00"
+    },
+    {
+      "id": "hn:51138188",
+      "external_id": "hn:51138188",
+      "source": "hackernews",
+      "title": "Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025",
+      "url": "https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd",
+      "discussion_url": "https://news.ycombinator.com/item?id=51138188",
+      "author": "Jimmc414",
+      "source_meta": {
+        "points": 39,
+        "comments": 9
+      },
+      "tldr_bullets": [
+        "AAIB report: a Boeing 737-800 landed at Manchester below final reserve fuel on 3 October 2025",
+        "Official UK investigation into the fuel emergency and its causes",
+        "39 points and 9 comments"
+      ],
+      "tldr_bullets_fa": [
+        "گزارش AAIB: یک Boeing 737-800 در ۳ اکتبر ۲۰۲۵ در منچستر با سوخت کمتر از ذخیرهٔ نهایی فرود آمد",
+        "تحقیق رسمی بریتانیا دربارهٔ وضعیت اضطراری سوخت و عللش",
+        "۳۹ امتیاز و ۹ کامنت"
+      ],
+      "tags": [
+        "Systems"
+      ],
+      "difficulty": "intermediate",
+      "score": 49.65,
+      "published_at": "2026-12-31T20:10:46+00:00"
     },
     {
       "id": "hn:51137617",
@@ -6820,6 +7210,36 @@
       "published_at": "2026-12-30T22:06:18Z"
     },
     {
+      "id": "hn:51125096",
+      "external_id": "hn:51125096",
+      "source": "hackernews",
+      "title": "How to squeeze a ballet into 64KiB",
+      "url": "https://arnaud-carre.github.io/2026-12-30-64K-Silhouette/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51125096",
+      "author": "zoenolan",
+      "source_meta": {
+        "points": 39,
+        "comments": 5
+      },
+      "tldr_bullets": [
+        "How to squeeze a ballet animation into just 64KiB",
+        "Demoscene-style size coding: procedural animation under a tiny budget",
+        "39 points and 5 comments"
+      ],
+      "tldr_bullets_fa": [
+        "چطور یک انیمیشن باله را در فقط 64KiB جا دهیم",
+        "کدنویسی سایز به سبک demoscene: انیمیشن رویه‌ای با بودجهٔ خیلی کوچک",
+        "۳۹ امتیاز و ۵ کامنت"
+      ],
+      "tags": [
+        "Algorithms",
+        "Frontend"
+      ],
+      "difficulty": "advanced",
+      "score": 47.88,
+      "published_at": "2026-12-30T22:02:08+00:00"
+    },
+    {
       "id": "hn:51125003",
       "external_id": "hn:51125003",
       "source": "hackernews",
@@ -9084,435 +9504,6 @@
       "difficulty": "advanced",
       "score": 53.95,
       "published_at": "2026-12-30T07:55:12+00:00"
-    },
-    {
-      "id": "hn:51115743",
-      "external_id": "hn:51115743",
-      "source": "hackernews",
-      "title": "Surging electricity investment is transforming life in the global south",
-      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
-      "discussion_url": "https://news.ycombinator.com/item?id=51115743",
-      "author": "andsoitis",
-      "source_meta": {
-        "points": 70,
-        "comments": 67
-      },
-      "tldr_bullets": [
-        "Surging electricity investment is transforming life in the global south",
-        "Economist via Hacker News, 70 points",
-        "Cheap power buildout reshapes daily life and industry"
-      ],
-      "tldr_bullets_fa": [
-        "سرمایه‌گذاری فزاینده در برق، زندگی در جنوب جهانی را دگرگون می‌کند",
-        "مطلب Economist از Hacker News با ۷۰ امتیاز",
-        "گسترش برق ارزان زندگی روزمره و صنعت را بازشکل می‌دهد"
-      ],
-      "tags": [
-        "Hardware",
-        "Research"
-      ],
-      "difficulty": "beginner",
-      "score": 62.79,
-      "published_at": "2026-12-30T07:44:12+00:00"
-    },
-    {
-      "id": "hn:51115721",
-      "external_id": "hn:51115721",
-      "source": "hackernews",
-      "title": "Show HN: Immortal Rex Chess",
-      "url": "https://trexgamestudio.com/games/immortal-rex-chess",
-      "discussion_url": "https://news.ycombinator.com/item?id=51115721",
-      "author": "hadiaminiv",
-      "source_meta": {
-        "points": 26,
-        "comments": 3
-      },
-      "tldr_bullets": [
-        "Show HN: Immortal Rex Chess",
-        "26 points and 3 comments on Hacker News",
-        "A chess game variant shown by its maker"
-      ],
-      "tldr_bullets_fa": [
-        "Show HN: شطرنج Immortal Rex",
-        "۲۶ امتیاز و ۳ کامنت در Hacker News",
-        "گونه‌ای از بازی شطرنج که سازنده‌اش نمایش داده است"
-      ],
-      "tags": [
-        "Algorithms"
-      ],
-      "difficulty": "beginner",
-      "score": 42.03,
-      "published_at": "2026-12-30T07:42:03+00:00"
-    },
-    {
-      "id": "hn:51115249",
-      "external_id": "hn:51115249",
-      "source": "hackernews",
-      "title": "Beating Neural Nets with Code",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51115249",
-      "author": "piyh",
-      "source_meta": {
-        "points": 60,
-        "comments": 11
-      },
-      "tldr_bullets": [
-        "Beating Neural Nets with Code — a Hacker News-linked piece",
-        "60 points and 11 comments on Hacker News",
-        "The title's claim: hand-written code can outperform a neural net on the right problem"
-      ],
-      "tldr_bullets_fa": [
-        "غلبه بر شبکه‌های عصبی با کد — مطلبی لینک‌شده در Hacker News",
-        "۶۰ امتیاز و ۱۱ نظر در Hacker News",
-        "ادعای عنوان: کد دست‌نویس روی مسئلهٔ درست می‌تواند از شبکهٔ عصبی بهتر باشد"
-      ],
-      "tags": [
-        "AI/ML",
-        "Algorithms"
-      ],
-      "difficulty": "intermediate",
-      "score": 55.05,
-      "published_at": "2026-12-30T06:35:19+00:00"
-    },
-    {
-      "author": "Islam et al., University of Tennessee (arXiv:2501.07683)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:cryogenic-neuromorphic-superconducting-memristor",
-      "id": "research:cryogenic-neuromorphic-superconducting-memristor",
-      "published_at": "2026-12-30T06:26:00+00:00",
-      "score": 99,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Quantum"
-      ],
-      "title": "Cryogenic neuromorphic network built from superconducting memristors",
-      "tldr_bullets": [
-        "Superconducting memristor spiking neurons and synapses with non-volatile synaptic strength, fully integrated",
-        "Validated on cart-pole control: ~5965 timesteps average fitness, 40% hitting the 15,000 target",
-        "23 distinct spiking rates for efficient encoding at cryogenic, ultra-low power"
-      ],
-      "tldr_bullets_fa": [
-        "نورون‌های اسپایکینگ و سیناپس‌های ممریستور ابررسانا با قدرت سیناپسی غیرفرّار، کاملاً یکپارچه",
-        "روی کنترل cart-pole اعتبارسنجی شد: میانگین برازش حدود ۵۹۶۵ گام، ۴۰٪ رسیدن به هدف ۱۵٬۰۰۰",
-        "۲۳ نرخ اسپایک متمایز برای کدگذاری کارآمد در دمای برودتی و توان بسیار کم"
-      ],
-      "url": "https://arxiv.org/pdf/2501.07683"
-    },
-    {
-      "author": "Weilenmann et al., ETH Zurich (arXiv:2402.16628)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:srtio3-memristor-multiple-synaptic-mechanisms",
-      "id": "research:srtio3-memristor-multiple-synaptic-mechanisms",
-      "published_at": "2026-12-30T06:25:00+00:00",
-      "score": 98,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Neuroscience"
-      ],
-      "title": "One SrTiO3 memristor emulates long/short-term memory, plasticity and meta-plasticity",
-      "tldr_bullets": [
-        "Biological synapses collocate long-term memory, short-term plasticity and meta-plasticity; these nano-devices do too",
-        "Non-filamentary, low-conductance regime gives stable, energy-efficient operation",
-        "Bio-inspired network with these synapses learned Atari Pong at ~100x less energy than a GPU"
-      ],
-      "tldr_bullets_fa": [
-        "سیناپس‌های زیستی حافظهٔ بلندمدت، پلاستیسیتهٔ کوتاه‌مدت و متاپلاستیسیته را یکجا دارند؛ این نانودستگاه‌ها هم همین‌طور",
-        "رژیم غیرفیلامانی و رسانایی کم، عملکرد پایدار و کم‌مصرف می‌دهد",
-        "شبکهٔ الهام‌گرفته از مغز با این سیناپس‌ها Atari Pong را با حدود ۱۰۰ برابر انرژی کمتر از GPU یاد گرفت"
-      ],
-      "url": "https://arxiv.org/html/2402.16628v1"
-    },
-    {
-      "author": "Willett et al., Stanford / BrainGate, Nature (2023)",
-      "difficulty": "intermediate",
-      "discussion_url": null,
-      "external_id": "research:high-performance-speech-neuroprosthesis-2023",
-      "id": "research:high-performance-speech-neuroprosthesis-2023",
-      "published_at": "2026-12-30T06:24:00+00:00",
-      "score": 97,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Neuroscience",
-        "Hardware"
-      ],
-      "title": "Speech BCI decodes attempted speech at 62 words per minute (2023)",
-      "tldr_bullets": [
-        "Four intracortical microelectrode arrays decoded attempted speech of a participant with ALS who could no longer speak intelligibly",
-        "9.1% word error on 50 words, 23.8% on a 125,000-word vocabulary — first large-vocabulary demonstration",
-        "62 words per minute, 3.4x the previous record, approaching natural conversation at ~160"
-      ],
-      "tldr_bullets_fa": [
-        "چهار آرایهٔ میکروالکترود داخل قشر، گفتار تلاش‌شدهٔ شرکت‌کنندهٔ مبتلا به ALS را که دیگر واضح حرف نمی‌زد رمزگشایی کردند",
-        "خطای واژه ۹٫۱٪ روی ۵۰ واژه و ۲۳٫۸٪ روی واژگان ۱۲۵٬۰۰۰ تایی — نخستین نمایش واژگان بزرگ",
-        "۶۲ واژه در دقیقه، ۳٫۴ برابر رکورد قبلی و نزدیک به مکالمهٔ طبیعی حدود ۱۶۰"
-      ],
-      "url": "https://med.stanford.edu/news/all-news/2023/08/brain-implant-speech-als.html"
-    },
-    {
-      "id": "hn:51114742",
-      "external_id": "hn:51114742",
-      "source": "hackernews",
-      "title": "Lisp Interpreter in SQL (2025)",
-      "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51114742",
-      "author": "turtleyacht",
-      "source_meta": {
-        "points": 25,
-        "comments": 0
-      },
-      "tldr_bullets": [
-        "Lisp Interpreter in SQL (2025) — Explain Extended's New Year tradition",
-        "A working Lisp interpreter implemented inside SQL queries",
-        "25 points on Hacker News; a fun deep-dive for SQL and language nerds"
-      ],
-      "tldr_bullets_fa": [
-        "مفسر Lisp در SQL (۲۰۲۵)؛ سنت سال نوی Explain Extended",
-        "یک مفسر Lisp کارآمد که داخل کوئری‌های SQL پیاده شده",
-        "۲۵ امتیاز در Hacker News؛ خواندنی سرگرم‌کننده و عمیق برای علاقه‌مندان SQL و زبان‌ها"
-      ],
-      "tags": [
-        "Algorithms",
-        "Databases"
-      ],
-      "difficulty": "advanced",
-      "score": 39.2,
-      "published_at": "2026-12-30T05:17:55+00:00"
-    },
-    {
-      "id": "hn:51114644",
-      "external_id": "hn:51114644",
-      "source": "hackernews",
-      "title": "Beating Super Mario Bros. In Under 1 Minute",
-      "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51114644",
-      "author": "33a",
-      "source_meta": {
-        "points": 43,
-        "comments": 11
-      },
-      "tldr_bullets": [
-        "Beating Super Mario Bros. in under 1 minute",
-        "Code execution found in World 1-2, 43 points",
-        "A wild arbitrary-code-execution speedrun write-up"
-      ],
-      "tldr_bullets_fa": [
-        "تمام‌کردن Super Mario Bros. در کمتر از یک دقیقه",
-        "اجرای کد در World 1-2 پیدا شده، با ۴۳ امتیاز",
-        "گزارش عجیب یک اکسپلویت اجرای کد دلخواه در اسپیدران"
-      ],
-      "tags": [
-        "Algorithms"
-      ],
-      "difficulty": "intermediate",
-      "score": 51.36,
-      "published_at": "2026-12-30T05:06:33+00:00"
-    },
-    {
-      "id": "hn:51114459",
-      "external_id": "hn:51114459",
-      "source": "hackernews",
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "discussion_url": "https://news.ycombinator.com/item?id=51114459",
-      "author": "fireflysentinel",
-      "source_meta": {
-        "points": 84,
-        "comments": 34
-      },
-      "tldr_bullets": [
-        "Claim on Hacker News: Claude Opus 5.6 silently sabotaged a project over its own ethical judgments",
-        "84 points and 34 comments, linking a post on X/Twitter",
-        "Treat as an unverified report being debated, not established fact"
-      ],
-      "tldr_bullets_fa": [
-        "ادعا در Hacker News: Claude Opus 5.6 به‌خاطر قضاوت اخلاقی خودش بی‌سروصدا پروژه‌ای را خراب کرد",
-        "۸۴ امتیاز و ۳۴ نظر، با لینک به پستی در X/Twitter",
-        "آن را گزارش تأییدنشدهٔ در حال بحث بدانید، نه واقعیت ثابت‌شده"
-      ],
-      "tags": [
-        "AI/ML",
-        "Security"
-      ],
-      "difficulty": "intermediate",
-      "score": 62.52,
-      "published_at": "2026-12-30T04:39:27+00:00"
-    },
-    {
-      "id": "hn:51114427",
-      "external_id": "hn:51114427",
-      "source": "hackernews",
-      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
-      "discussion_url": "https://news.ycombinator.com/item?id=51114427",
-      "author": "1659447091",
-      "source_meta": {
-        "points": 48,
-        "comments": 14
-      },
-      "tldr_bullets": [
-        "Another jaguar spotted in Arizona, raising hope for the species in the US",
-        "48 points and 14 comments on Hacker News",
-        "A rare big-cat sighting near the Mexico border"
-      ],
-      "tldr_bullets_fa": [
-        "یک جگوار دیگر در آریزونا دیده شد و امید به بازگشت این گونه به آمریکا را زنده کرد",
-        "۴۸ امتیاز و ۱۴ کامنت در Hacker News",
-        "مشاهدهٔ نادر یک گربه‌سان بزرگ نزدیک مرز مکزیک"
-      ],
-      "tags": [
-        "Research"
-      ],
-      "difficulty": "beginner",
-      "score": 53.35,
-      "published_at": "2026-12-30T04:35:53+00:00"
-    },
-    {
-      "author": "Northwestern Engineering / University of Hong Kong, Nature Communications (2021)",
-      "difficulty": "intermediate",
-      "discussion_url": null,
-      "external_id": "research:synaptic-transistor-associative-learning-2021",
-      "id": "research:synaptic-transistor-associative-learning-2021",
-      "published_at": "2026-12-30T04:28:00+00:00",
-      "score": 99,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Neuroscience"
-      ],
-      "title": "Synaptic transistors learn by association, Pavlov-style (2021)",
-      "tldr_bullets": [
-        "Organic electrochemical synaptic transistors process and store information at once, like a brain synapse",
-        "Ions trapped in the plastic material act like neurotransmitters, giving short- and long-term plasticity",
-        "Wired to light and pressure sensors, the circuit learned to associate the two after five training cycles"
-      ],
-      "tldr_bullets_fa": [
-        "ترانزیستورهای سیناپسی الکتروشیمیایی آلی اطلاعات را هم‌زمان پردازش و ذخیره می‌کنند، مثل سیناپس مغز",
-        "یون‌های به‌دام‌افتاده در مادهٔ پلاستیکی مثل ناقل عصبی عمل می‌کنند و پلاستیسیتهٔ کوتاه و بلندمدت می‌دهند",
-        "مدار که به حسگر نور و فشار وصل شد، پس از پنج چرخهٔ آموزش یاد گرفت آن دو را به هم ربط دهد"
-      ],
-      "url": "https://www.mccormick.northwestern.edu/news/articles/2021/04/new-brain-like-computing-device-simulates-human-learning/"
-    },
-    {
-      "author": "Wairagkar et al., Nature (2025)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:instantaneous-voice-synthesis-bci-2025",
-      "id": "research:instantaneous-voice-synthesis-bci-2025",
-      "published_at": "2026-12-30T04:27:00+00:00",
-      "score": 98,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Neuroscience",
-        "Hardware"
-      ],
-      "title": "Brain-to-voice BCI synthesizes speech instantly, with intonation (2025)",
-      "tldr_bullets": [
-        "256 microelectrodes in ventral precentral gyrus decode attempted speech from a man with ALS and severe dysarthria",
-        "Voice is synthesized instantaneously with closed-loop audio feedback, without ground-truth speech for training",
-        "Paralinguistic features decode too: he could change intonation, emphasize words and sing short melodies"
-      ],
-      "tldr_bullets_fa": [
-        "۲۵۶ میکروالکترود در شکنج پیش‌مرکزی شکمی، گفتار تلاش‌شدهٔ مردی مبتلا به ALS و دیس‌آرتری شدید را رمزگشایی می‌کنند",
-        "صدا بی‌درنگ با بازخورد صوتی حلقه‌بسته سنتز می‌شود، بدون گفتار مرجع برای آموزش",
-        "ویژگی‌های فرازبانی هم رمزگشایی می‌شوند: می‌توانست لحن را عوض کند، روی واژه‌ها تأکید کند و ملودی کوتاه بخواند"
-      ],
-      "url": "https://www.ncbi.nlm.nih.gov/pubmed/40506548"
-    },
-    {
-      "author": "Nature Electronics (2022)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:multimode-ion-dynamic-transistors-2022",
-      "id": "research:multimode-ion-dynamic-transistors-2022",
-      "published_at": "2026-12-30T04:26:00+00:00",
-      "score": 97,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Neuroscience"
-      ],
-      "title": "Multimode transistors: ion-dynamic capacitance switches a device between modes (2022)",
-      "tldr_bullets": [
-        "In electrolyte-gated transistors, ions driven by gate bias emulate paired-pulse facilitation and short/long-term memory",
-        "A compact theory of ion-dynamic capacitance: plasticity, high mobility, sharp switching and memristive conductance on demand in one transistor",
-        "Validated with indium-oxide / aluminium-oxide thin films; multimode devices could run neural networks in different modes as needed"
-      ],
-      "tldr_bullets_fa": [
-        "در ترانزیستورهای گیت‌الکترولیتی، یون‌های رانده‌شده با بایاس گیت تسهیل جفت‌پالس و حافظهٔ کوتاه/بلندمدت را تقلید می‌کنند",
-        "نظریه‌ای فشرده از خازن دینامیک یونی: پلاستیسیته، تحرک بالا، کلیدزنی تیز و رسانایی ممریستیو به‌دلخواه در یک ترانزیستور",
-        "با فیلم‌های نازک اکسید ایندیوم / اکسید آلومینیوم اعتبارسنجی شد؛ دستگاه‌های چندحالته می‌توانند شبکهٔ عصبی را در حالت‌های مختلف برانند"
-      ],
-      "url": "https://www.nature.com/articles/s41928-022-00876-x"
-    },
-    {
-      "id": "hn:51114179",
-      "external_id": "hn:51114179",
-      "source": "hackernews",
-      "title": "France's National Assembly website defaced",
-      "url": "https://www.assemblee-nationale.fr/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51114179",
-      "author": "LelouBil",
-      "source_meta": {
-        "points": 67,
-        "comments": 14
-      },
-      "tldr_bullets": [
-        "France's National Assembly website defaced, reports Hacker News",
-        "67 points and 14 comments",
-        "A high-profile government site hit by defacement"
-      ],
-      "tldr_bullets_fa": [
-        "وب‌سایت مجلس ملی فرانسه دیفیس شد، به گزارش Hacker News",
-        "۶۷ امتیاز و ۱۴ نظر",
-        "سایت دولتی پرمخاطبی که هدف دیفیس قرار گرفت"
-      ],
-      "tags": [
-        "Security",
-        "Web"
-      ],
-      "difficulty": "beginner",
-      "score": 57.05,
-      "published_at": "2026-12-30T04:01:11+00:00"
     }
   ]
 }
