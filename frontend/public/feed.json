@@ -1,6 +1,220 @@
 {
-  "generated_at": "2027-01-02T16:25:00+00:00",
+  "generated_at": "2027-01-02T18:24:00+00:00",
   "items": [
+    {
+      "id": "research:nus-single-transistor-neuron-synapse-nsram-2025",
+      "external_id": "research:nus-single-transistor-neuron-synapse-nsram-2025",
+      "source": "arxiv",
+      "title": "A single standard silicon transistor mimics both neuron and synapse: NS-RAM (2025)",
+      "url": "https://news.nus.edu.sg/advancing-semiconductor-devices-for-artificial-intelligence",
+      "discussion_url": null,
+      "author": "NUS News / Nature (2025)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 99,
+      "published_at": "2027-01-02T18:24:00+00:00",
+      "difficulty": "advanced",
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "NUS researchers showed one standard silicon transistor, operated unconventionally, can replicate both neural firing and synaptic weight changes (Nature, 26 March 2025)",
+        "Tuning the bulk-terminal resistance controls punch-through impact ionisation and charge trapping — the two effects behind neuron and synapse modes",
+        "Their two-transistor NS-RAM cell uses commercial CMOS, avoiding exotic materials with uncertain manufacturability"
+      ],
+      "tldr_bullets_fa": [
+        "پژوهشگران NUS نشان دادند یک ترانزیستور سیلیکونی استاندارد، با کارکرد غیرمتعارف، می‌تواند هم شلیک عصبی و هم تغییر وزن سیناپسی را تقلید کند (Nature، ۲۶ مارس ۲۰۲۵)",
+        "تنظیم مقاومت ترمینال bulk دو اثر را کنترل می‌کند: یونیزاسیون ضربه‌ای punch-through و به‌دام‌افتادن بار — مبنای حالت‌های نورون و سیناپس",
+        "سلول دوترانزیستوری NS-RAM آن‌ها از CMOS تجاری استفاده می‌کند و از مواد عجیب با ساخت‌پذیری نامطمئن پرهیز می‌کند"
+      ]
+    },
+    {
+      "id": "research:cortical-labs-dishbrain-cl1-wetware",
+      "external_id": "research:cortical-labs-dishbrain-cl1-wetware",
+      "source": "arxiv",
+      "title": "Cortical Labs: from DishBrain Pong neurons (2022) to the CL1 biological computer (2025)",
+      "url": "https://en.wikipedia.org/wiki/Cortical_Labs",
+      "discussion_url": null,
+      "author": "Wikipedia / Cortical Labs, Neuron (2022)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 98,
+      "published_at": "2027-01-02T18:23:00+00:00",
+      "difficulty": "intermediate",
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "tldr_bullets": [
+        "DishBrain (2022): ~800,000 human neurons on electrodes learned to play Pong, trained by ordered vs random stimulation under the free-energy principle",
+        "CL1 (2025) turned it into a commercial biological computer: ~800,000 neurons on 59 input electrodes with life support, latency under a millisecond",
+        "A 30-unit rack uses 850–1000 W — the wetware pitch against power-hungry AI data centres, plus drug-testing uses"
+      ],
+      "tldr_bullets_fa": [
+        "DishBrain (۲۰۲۲): حدود ۸۰۰ هزار نورون انسانی روی الکترودها یاد گرفتند Pong بازی کنند، با تحریک منظم در برابر تصادفی طبق اصل انرژی آزاد",
+        "CL1 (۲۰۲۵) آن را به کامپیوتر زیستی تجاری تبدیل کرد: حدود ۸۰۰ هزار نورون روی ۵۹ الکترود ورودی با سیستم پشتیبانی حیات و تأخیر زیر یک میلی‌ثانیه",
+        "یک رک ۳۰ واحدی ۸۵۰ تا ۱۰۰۰ وات مصرف می‌کند — ادعای وت‌ور در برابر دیتاسنترهای پرمصرف AI، به‌علاوهٔ کاربرد تست دارو"
+      ]
+    },
+    {
+      "id": "research:ibm-truenorth-northpole-neuromorphic",
+      "external_id": "research:ibm-truenorth-northpole-neuromorphic",
+      "source": "arxiv",
+      "title": "IBM TrueNorth (2014) to NorthPole (2023): a million neurons, then memory fused with compute",
+      "url": "https://en.wikipedia.org/wiki/TrueNorth",
+      "discussion_url": null,
+      "author": "Wikipedia / IBM, Science (2014, 2023)",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "score": 97,
+      "published_at": "2027-01-02T18:22:00+00:00",
+      "difficulty": "intermediate",
+      "tags": [
+        "Research",
+        "Hardware",
+        "Neuroscience"
+      ],
+      "tldr_bullets": [
+        "TrueNorth (2014) packed 1 million neurons and 256 million synapses across 4,096 cores on 5.4 billion transistors, using about 70 milliwatts",
+        "NorthPole (2023) intertwines compute with on-chip memory to kill the von Neumann bottleneck — roughly 4,000x faster than TrueNorth",
+        "IBM reported ~25x better energy efficiency than comparable GPUs on image recognition; NorthPole is inference-only, not for training"
+      ],
+      "tldr_bullets_fa": [
+        "TrueNorth (۲۰۱۴) یک میلیون نورون و ۲۵۶ میلیون سیناپس را در ۴۰۹۶ هسته با ۵٫۴ میلیارد ترانزیستور جا داد و حدود ۷۰ میلی‌وات مصرف می‌کرد",
+        "NorthPole (۲۰۲۳) محاسبه را با حافظهٔ روی تراشه درهم می‌تند تا گلوگاه von Neumann را حذف کند — حدود ۴۰۰۰ برابر سریع‌تر از TrueNorth",
+        "IBM کارایی انرژی حدود ۲۵ برابر بهتر از GPUهای مشابه در تشخیص تصویر گزارش کرد؛ NorthPole فقط برای inference است، نه آموزش"
+      ]
+    },
+    {
+      "id": "hn:51162146",
+      "external_id": "hn:51162146",
+      "source": "hackernews",
+      "title": "'Dracula,' 'Frankenstein,' and More Classics Enter the Public Domain in 2027",
+      "url": "https://www.polygon.com/public-domain-list-2027/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51162146",
+      "author": "speckx",
+      "source_meta": {
+        "points": 94,
+        "comments": 23
+      },
+      "tldr_bullets": [
+        "Dracula, Frankenstein and more classics enter the public domain in 2027, per Polygon's list",
+        "Public-domain day each year frees a new batch of books, films and music for anyone to reuse",
+        "94 points — expect fresh editions, remixes and adaptations"
+      ],
+      "tldr_bullets_fa": [
+        "به‌گفتهٔ فهرست Polygon، دراکولا، فرانکنشتاین و کلاسیک‌های بیشتری در ۲۰۲۷ وارد مالکیت عمومی می‌شوند",
+        "روز مالکیت عمومی هر سال دستهٔ تازه‌ای از کتاب، فیلم و موسیقی را برای استفادهٔ همه آزاد می‌کند",
+        "۹۴ امتیاز — منتظر چاپ‌های تازه، ریمیکس و اقتباس باشید"
+      ],
+      "tags": [
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 62.46,
+      "published_at": "2027-01-02T17:01:50+00:00"
+    },
+    {
+      "id": "hn:51162049",
+      "external_id": "hn:51162049",
+      "source": "hackernews",
+      "title": "Tell HN: Going back to hand coding feels great in 2027",
+      "url": "https://news.ycombinator.com/item?id=51162049",
+      "discussion_url": "https://news.ycombinator.com/item?id=51162049",
+      "author": "pkrefta",
+      "source_meta": {
+        "points": 82,
+        "comments": 63
+      },
+      "tldr_bullets": [
+        "A developer went back to hand coding over the Christmas break — clean Linux, vim, no AI agents — and loved it",
+        "Updating side projects and smart-home stuff by hand felt like a revelation after 12–18 months of agents",
+        "63 comments of recognition: the craft satisfaction AI workflows can quietly remove"
+      ],
+      "tldr_bullets_fa": [
+        "یک توسعه‌دهنده در تعطیلات کریسمس به کدزنی دستی برگشت — لینوکس تمیز، vim، بدون ایجنت AI — و عاشقش شد",
+        "به‌روزرسانی پروژه‌های جانبی و خانهٔ هوشمند با دست، بعد از ۱۲ تا ۱۸ ماه ایجنت، حس کشف تازه داشت",
+        "۶۳ کامنت همدلی: رضایتِ craft که گردش‌کارهای AI می‌توانند بی‌سروصدا حذف کنند"
+      ],
+      "tags": [
+        "Career",
+        "AI/ML"
+      ],
+      "difficulty": "beginner",
+      "score": 64.35,
+      "published_at": "2027-01-02T16:56:33+00:00"
+    },
+    {
+      "id": "hn:51161788",
+      "external_id": "hn:51161788",
+      "source": "hackernews",
+      "title": "Secret Messages in the New York Times",
+      "url": "https://glthr.com/secret-messages-in-the-new-york-times",
+      "discussion_url": "https://news.ycombinator.com/item?id=51161788",
+      "author": "glth",
+      "source_meta": {
+        "points": 83,
+        "comments": 11
+      },
+      "tldr_bullets": [
+        "A hunt for secret messages hidden in the New York Times",
+        "83 points with only 11 comments — readers went off to check the puzzles themselves",
+        "A reminder that print-era steganography still delights the internet"
+      ],
+      "tldr_bullets_fa": [
+        "جستجویی برای پیام‌های مخفی پنهان‌شده در New York Times",
+        "۸۳ امتیاز با فقط ۱۱ کامنت — خواننده‌ها خودشان رفتند پازل‌ها را بررسی کنند",
+        "یادآوری اینکه استگانوگرافی دوران چاپ هنوز اینترنت را ذوق‌زده می‌کند"
+      ],
+      "tags": [
+        "Security"
+      ],
+      "difficulty": "beginner",
+      "score": 58.66,
+      "published_at": "2027-01-02T16:34:03+00:00"
+    },
+    {
+      "id": "hn:51161766",
+      "external_id": "hn:51161766",
+      "source": "hackernews",
+      "title": "AI doesn't seem to have lifted productivity",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "discussion_url": "https://news.ycombinator.com/item?id=51161766",
+      "author": "michaelchisari",
+      "source_meta": {
+        "points": 208,
+        "comments": 281
+      },
+      "tldr_bullets": [
+        "The Economist argues AI does not seem to have lifted productivity yet, despite huge investment",
+        "The HN thread (208 points, 281 comments) debates measurement lags versus real disappointment",
+        "A useful counterweight to vendor claims: adoption is not the same as output per worker"
+      ],
+      "tldr_bullets_fa": [
+        "Economist می‌گوید با وجود سرمایه‌گذاری عظیم، AI هنوز بهره‌وری را بالا نبرده است",
+        "بحث Hacker News با ۲۰۸ امتیاز و ۲۸۱ کامنت دربارهٔ تأخیر در سنجش در برابر ناامیدی واقعی است",
+        "ضدوزن خوبی برای ادعاهای فروشنده‌هاست: پذیرش فناوری با خروجی هر کارمند یکی نیست"
+      ],
+      "tags": [
+        "AI/ML",
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 79.93,
+      "published_at": "2027-01-02T16:32:42+00:00"
+    },
     {
       "id": "research:liquid-fluidic-memristor-logic-2024",
       "external_id": "research:liquid-fluidic-memristor-logic-2024",
@@ -158,6 +372,36 @@
       "published_at": "2027-01-02T15:19:13+00:00"
     },
     {
+      "id": "hn:51160796",
+      "external_id": "hn:51160796",
+      "source": "hackernews",
+      "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "discussion_url": "https://news.ycombinator.com/item?id=51160796",
+      "author": "emrekayalar",
+      "source_meta": {
+        "points": 83,
+        "comments": 35
+      },
+      "tldr_bullets": [
+        "Bloomberg reports Anthropic apologized for sharing Claude chat and location data",
+        "The story raises the obvious question: what exactly was shared, with whom, and for how long",
+        "83 points on HN — privacy incidents at AI labs get scrutinized fast"
+      ],
+      "tldr_bullets_fa": [
+        "Bloomberg گزارش می‌دهد Anthropic بابت اشتراک دادهٔ چت و موقعیت مکانی Claude عذرخواهی کرده است",
+        "سؤال بدیهی مطرح می‌شود: دقیقاً چه چیزی، با چه کسی و برای چه مدتی به اشتراک گذاشته شده بود",
+        "۸۳ امتیاز در HN — حوادث حریم خصوصی در آزمایشگاه‌های AI سریع زیر ذره‌بین می‌روند"
+      ],
+      "tags": [
+        "Security",
+        "AI/ML"
+      ],
+      "difficulty": "beginner",
+      "score": 62.48,
+      "published_at": "2027-01-02T15:07:19+00:00"
+    },
+    {
       "id": "hn:51160450",
       "external_id": "hn:51160450",
       "source": "hackernews",
@@ -282,6 +526,36 @@
         "دو کیوبیت منطقی در ناحیه‌ای ۲×۴ از کیوبیت‌های فیزیکی کدگذاری می‌شوند؛ CNOT منطقی transversal است و با چهار CNOT فیزیکی بین کیوبیت‌های متناظر انجام می‌شود",
         "آشکارسازی خطا با اندازه‌گیری و post-selection در پایان مدار انجام می‌شود"
       ]
+    },
+    {
+      "id": "hn:51160202",
+      "external_id": "hn:51160202",
+      "source": "hackernews",
+      "title": "CP/M 2.2 on Physical Hardware",
+      "url": "https://tinycomputers.io/posts/cpm-on-physical-retroshield-z80.html",
+      "discussion_url": "https://news.ycombinator.com/item?id=51160202",
+      "author": "AlexeyBrin",
+      "source_meta": {
+        "points": 27,
+        "comments": 3
+      },
+      "tldr_bullets": [
+        "CP/M 2.2 running on physical hardware, via a RetroShield Z80 setup",
+        "Not an emulator: the 1970s OS booting on real silicon you can probe",
+        "27 points of retro-computing joy from tinycomputers.io"
+      ],
+      "tldr_bullets_fa": [
+        "CP/M 2.2 روی سخت‌افزار واقعی اجرا می‌شود، با راه‌اندازی RetroShield Z80",
+        "شبیه‌ساز نیست: سیستم‌عامل دههٔ ۱۹۷۰ روی سیلیکون واقعی بوت می‌شود",
+        "۲۷ امتیاز لذت رترو-کامپیوتینگ از tinycomputers.io"
+      ],
+      "tags": [
+        "Hardware",
+        "Systems"
+      ],
+      "difficulty": "intermediate",
+      "score": 42.44,
+      "published_at": "2027-01-02T14:10:34+00:00"
     },
     {
       "id": "hn:51159838",
@@ -7164,6 +7438,44 @@
       "url": "https://authors.library.caltech.edu/records/9yv9c-y3685"
     },
     {
+      "id": "gh:1519318164",
+      "external_id": "gh:1519318164",
+      "source": "github",
+      "title": "chayanforyou/OpenScanner",
+      "url": "https://github.com/chayanforyou/OpenScanner",
+      "discussion_url": "https://github.com/chayanforyou/OpenScanner",
+      "author": "chayanforyou",
+      "source_meta": {
+        "stars": 2370,
+        "forks": 268,
+        "language": "Kotlin",
+        "topics": [
+          "android",
+          "compose-multiplatform",
+          "document-scanner",
+          "ios",
+          "kotlin"
+        ]
+      },
+      "tldr_bullets": [
+        "OpenScanner is a free, open-source alternative to paid scanner apps, 2.3k stars in days",
+        "Scan, clean up, edit and share documents on Android and iOS, fully offline with OCR",
+        "No account and no ads; built with Kotlin Multiplatform and Compose"
+      ],
+      "tldr_bullets_fa": [
+        "OpenScanner جایگزین رایگان و متن‌باز اپ‌های اسکنر پولی است و در چند روز ۲٫۳ هزار ستاره گرفته",
+        "اسکن، تمیزکاری، ویرایش و اشتراک اسناد روی Android و iOS، کاملاً آفلاین و با OCR",
+        "بدون حساب کاربری و بدون تبلیغ؛ با Kotlin Multiplatform و Compose ساخته شده"
+      ],
+      "tags": [
+        "Open Source",
+        "Frontend"
+      ],
+      "difficulty": "beginner",
+      "score": 81.0,
+      "published_at": "2026-12-31T10:15:46Z"
+    },
+    {
       "id": "hn:51130763",
       "external_id": "hn:51130763",
       "source": "hackernews",
@@ -8668,6 +8980,35 @@
       "url": "https://pubs.acs.org/amlcef/article-abstract/8/7/1864/5114441/Ionotronic-Oxide-Neuromorphic-Transistor-Arrays?redirectedFrom=fulltext"
     },
     {
+      "id": "hn:51125366",
+      "external_id": "hn:51125366",
+      "source": "hackernews",
+      "title": "Amazon loads its lorries onto trains to cross the Alps",
+      "url": "https://www.railwaypro.com/wp/amazon-loads-its-lorries-onto-trains-to-cross-the-alps/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51125366",
+      "author": "edward",
+      "source_meta": {
+        "points": 56,
+        "comments": 28
+      },
+      "tldr_bullets": [
+        "Amazon loads its lorries onto trains to cross the Alps instead of driving the whole way",
+        "Rail freight for the mountain leg cuts road congestion and emissions on a brutal corridor",
+        "Logistics engineering at continental scale, via Railway Pro"
+      ],
+      "tldr_bullets_fa": [
+        "آمازون کامیون‌هایش را برای عبور از آلپ روی قطار بار می‌زند، به‌جای رانندگی در تمام مسیر",
+        "حمل ریلی در بخش کوهستانی ترافیک جاده و انتشار آلاینده را در این کریدور سخت کم می‌کند",
+        "مهندسی لجستیک در مقیاس قاره‌ای، از Railway Pro"
+      ],
+      "tags": [
+        "Systems"
+      ],
+      "difficulty": "beginner",
+      "score": 57.35,
+      "published_at": "2026-12-30T22:20:21+00:00"
+    },
+    {
       "id": "hn:51125217",
       "external_id": "hn:51125217",
       "source": "hackernews",
@@ -9060,357 +9401,6 @@
         "به mAP حدود ۰٫۶ در تشخیص چهره رسید، با مصرفی تنها حدود ۲۰ میلی‌وات"
       ],
       "url": "https://arxiv.org/html/2312.14261v1"
-    },
-    {
-      "id": "hn:51123718",
-      "external_id": "hn:51123718",
-      "source": "hackernews",
-      "title": "RSS is the best social media network/platform/protocol, here's why",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "discussion_url": "https://news.ycombinator.com/item?id=51123718",
-      "author": "speckx",
-      "source_meta": {
-        "points": 198,
-        "comments": 70
-      },
-      "tldr_bullets": [
-        "RSS is the best social media network/platform/protocol, here's why",
-        "198 points and 70 comments on Hacker News",
-        "An argument for open feeds over algorithmic platforms"
-      ],
-      "tldr_bullets_fa": [
-        "RSS بهترین شبکه/پلتفرم/پروتکل شبکهٔ اجتماعی است، دلیلش اینجاست",
-        "۱۹۸ امتیاز و ۷۰ کامنت در Hacker News",
-        "استدلالی به نفع فیدهای باز در برابر پلتفرم‌های الگوریتمی"
-      ],
-      "tags": [
-        "Web",
-        "Career"
-      ],
-      "difficulty": "beginner",
-      "score": 74.58,
-      "published_at": "2026-12-30T20:12:23+00:00"
-    },
-    {
-      "id": "hn:51123381",
-      "external_id": "hn:51123381",
-      "source": "hackernews",
-      "title": "Terminal Graphics Kit",
-      "url": "https://www.tgk.dev/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51123381",
-      "author": "Rezo",
-      "source_meta": {
-        "points": 43,
-        "comments": 20
-      },
-      "tldr_bullets": [
-        "Terminal Graphics Kit",
-        "43 points and 20 comments on Hacker News",
-        "A toolkit for graphics in the terminal, via tgk.dev"
-      ],
-      "tldr_bullets_fa": [
-        "Terminal Graphics Kit",
-        "۴۳ امتیاز و ۲۰ کامنت در Hacker News",
-        "ابزاری برای گرافیک در ترمینال، از راه tgk.dev"
-      ],
-      "tags": [
-        "CLI",
-        "Systems"
-      ],
-      "difficulty": "intermediate",
-      "score": 53.31,
-      "published_at": "2026-12-30T19:51:05+00:00"
-    },
-    {
-      "id": "hn:51123175",
-      "external_id": "hn:51123175",
-      "source": "hackernews",
-      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-      "url": "https://massr.net/maths/two-synthetic-rh/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51123175",
-      "author": "Immediate-Paper",
-      "source_meta": {
-        "points": 57,
-        "comments": 35
-      },
-      "tldr_bullets": [
-        "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
-        "57 points and 35 comments on Hacker News",
-        "A maths write-up claiming two synthetic routes to the famous conjecture"
-      ],
-      "tldr_bullets_fa": [
-        "دو اثبات جدا برای فرضیهٔ ریمان در constantterm/gln، بدون Challenge.lean",
-        "۵۷ امتیاز و ۳۵ کامنت در Hacker News",
-        "نوشته‌ای ریاضی که دو مسیر ترکیبی تا این حدس مشهور ادعا می‌کند"
-      ],
-      "tags": [
-        "Research",
-        "Algorithms"
-      ],
-      "difficulty": "advanced",
-      "score": 58.3,
-      "published_at": "2026-12-30T19:38:51+00:00"
-    },
-    {
-      "id": "hn:51122943",
-      "external_id": "hn:51122943",
-      "source": "hackernews",
-      "title": "Past Imperfect: The art of telling the full story",
-      "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
-      "discussion_url": "https://news.ycombinator.com/item?id=51122943",
-      "author": "NaOH",
-      "source_meta": {
-        "points": 41,
-        "comments": 5
-      },
-      "tldr_bullets": [
-        "Past Imperfect: the art of telling the full story",
-        "41 points and 5 comments on Hacker News, via Yale Review",
-        "Yiyun Li on memoir, memory and incomplete stories"
-      ],
-      "tldr_bullets_fa": [
-        "گذشتهٔ ناقص: هنر گفتن داستان کامل",
-        "۴۱ امتیاز و ۵ کامنت در Hacker News، از راه Yale Review",
-        "یی‌یون لی دربارهٔ خاطره‌نویسی، حافظه و داستان‌های ناتمام"
-      ],
-      "tags": [
-        "Career"
-      ],
-      "difficulty": "beginner",
-      "score": 48.43,
-      "published_at": "2026-12-30T19:22:42+00:00"
-    },
-    {
-      "id": "hn:51122864",
-      "external_id": "hn:51122864",
-      "source": "hackernews",
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "discussion_url": "https://news.ycombinator.com/item?id=51122864",
-      "author": "jjeremycai",
-      "source_meta": {
-        "points": 40,
-        "comments": 14
-      },
-      "tldr_bullets": [
-        "Show HN: Strict – peer-to-peer Mac screen sharing powered by Tailscale",
-        "40 points and 14 comments on Hacker News",
-        "Direct Mac-to-Mac screen sharing over a Tailscale mesh"
-      ],
-      "tldr_bullets_fa": [
-        "نمایش HN: Strict – اشتراک صفحهٔ مک همتا‌به‌همتا با قدرت Tailscale",
-        "۴۰ امتیاز و ۱۴ کامنت در Hacker News",
-        "اشتراک مستقیم صفحهٔ مک‌به‌مک روی شبکهٔ مش Tailscale"
-      ],
-      "tags": [
-        "Systems",
-        "Security"
-      ],
-      "difficulty": "intermediate",
-      "score": 51.34,
-      "published_at": "2026-12-30T19:16:35+00:00"
-    },
-    {
-      "id": "hn:51122861",
-      "external_id": "hn:51122861",
-      "source": "hackernews",
-      "title": "My Dinner with Rasputin (1924)",
-      "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51122861",
-      "author": "firefax",
-      "source_meta": {
-        "points": 40,
-        "comments": 10
-      },
-      "tldr_bullets": [
-        "My Dinner with Rasputin (1924)",
-        "40 points and 10 comments on Hacker News, via Longreads",
-        "A 2016 Longreads piece revisiting a 1924 encounter with Rasputin"
-      ],
-      "tldr_bullets_fa": [
-        "شام من با راسپوتین (۱۹۲۴)",
-        "۴۰ امتیاز و ۱۰ کامنت در Hacker News، از راه Longreads",
-        "نوشته‌ای از Longreads در ۲۰۱۶ دربارهٔ دیداری در ۱۹۲۴ با راسپوتین"
-      ],
-      "tags": [
-        "Career"
-      ],
-      "difficulty": "beginner",
-      "score": 50.26,
-      "published_at": "2026-12-30T19:16:23+00:00"
-    },
-    {
-      "id": "hn:51122670",
-      "external_id": "hn:51122670",
-      "source": "hackernews",
-      "title": "Ask HN: Which Linux distros are your favs?",
-      "url": "https://news.ycombinator.com/item?id=51122670",
-      "discussion_url": "https://news.ycombinator.com/item?id=51122670",
-      "author": "herokaizer",
-      "source_meta": {
-        "points": 32,
-        "comments": 62
-      },
-      "tldr_bullets": [
-        "Ask HN: Which Linux distros are your favs?",
-        "32 points and 62 comments; poster uses CachyOS and Linux Mint, eyeing Arch",
-        "A community thread of distro recommendations and trade-offs"
-      ],
-      "tldr_bullets_fa": [
-        "از HN بپرس: توزیع‌های لینوکس محبوب‌تان کدام‌اند؟",
-        "۳۲ امتیاز و ۶۲ کامنت؛ نویسنده از CachyOS و Linux Mint استفاده می‌کند و به Arch فکر می‌کند",
-        "رشته‌ای انجمنی از پیشنهادهای توزیع و بده‌بستان‌هایشان"
-      ],
-      "tags": [
-        "Systems",
-        "Career"
-      ],
-      "difficulty": "beginner",
-      "score": 53.88,
-      "published_at": "2026-12-30T19:03:14+00:00"
-    },
-    {
-      "id": "arxiv:2612.49158",
-      "external_id": "arxiv:2612.49158",
-      "source": "arxiv",
-      "title": "Azimuthal Hanbury Brown--Twiss effect",
-      "url": "https://arxiv.org/abs/2612.49158",
-      "discussion_url": "https://arxiv.org/abs/2612.49158",
-      "author": "Panagiotis S. Karavelas, Alexandros Spiliotis, Jacob Ngaha",
-      "source_meta": {
-        "arxiv_id": "2612.49158",
-        "categories": [
-          "quant-ph",
-          "physics.optics"
-        ],
-        "authors": [
-          "Panagiotis S. Karavelas",
-          "Alexandros Spiliotis",
-          "Jacob Ngaha",
-          "Daniel E. Salazar",
-          "Natalia Armaou",
-          "Pavlos G. Savvidis"
-        ]
-      },
-      "tldr_bullets": [
-        "Azimuthal Hanbury Brown--Twiss effect",
-        "arXiv 2612.49158, quant-ph/physics.optics; photon bunching from thermal light",
-        "Reframes HBT angular correlations of photons on a vortex donut as statistical confounders, via Harsanyi dividends of a classical cooperative game"
-      ],
-      "tldr_bullets_fa": [
-        "اثر هانبری براون--تویس آزیموتی",
-        "arXiv 2612.49158 در quant-ph و physics.optics؛ دسته‌شدن فوتون‌ها از نور گرمایی",
-        "همبستگی‌های زاویه‌ای HBT فوتون‌ها روی دونات گردابی را به‌صورت عوامل مخدوش‌کنندهٔ آماری بازقاب می‌کند، با سودهای هارسانی یک بازی همکارانهٔ کلاسیک"
-      ],
-      "tags": [
-        "Research",
-        "Quantum"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T18:59:53Z"
-    },
-    {
-      "id": "arxiv:2612.49156",
-      "external_id": "arxiv:2612.49156",
-      "source": "arxiv",
-      "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
-      "url": "https://arxiv.org/abs/2612.49156",
-      "discussion_url": "https://arxiv.org/abs/2612.49156",
-      "author": "Mu Nan, Changmin Chen, Chenghan Xie",
-      "source_meta": {
-        "arxiv_id": "2612.49156",
-        "categories": [
-          "q-bio.NC",
-          "cs.LG"
-        ],
-        "authors": [
-          "Mu Nan",
-          "Changmin Chen",
-          "Chenghan Xie",
-          "Yujie Sun",
-          "Yiheng Zhang",
-          "Chunfeng Song"
-        ]
-      },
-      "tldr_bullets": [
-        "PANEA: in-context calibration enables universal motor decoding",
-        "arXiv 2612.49156, q-bio.NC/cs.LG; motor decoders normally need fine-tuning when subject, task or session changes",
-        "PANEA generalizes to novel brains across species with no fine-tuning: a few calibration trials infer per-unit functional descriptors, then one forward pass predicts movement"
-      ],
-      "tldr_bullets_fa": [
-        "PANEA: کالیبراسیون درون‌بافتی رمزگشایی حرکتی جهانی را ممکن می‌کند",
-        "arXiv 2612.49156 در q-bio.NC و cs.LG؛ رمزگشاهای حرکتی معمولاً با عوض‌شدن آزمودنی، کار یا جلسه به تنظیم دقیق نیاز دارند",
-        "PANEA بدون تنظیم دقیق به مغزهای تازه در گونه‌های مختلف تعمیم می‌یابد: چند کوشش کالیبراسیون توصیف‌گر کارکردی هر واحد را استنباط می‌کند و بعد یک گذر روبه‌جلو حرکت را پیش‌بینی می‌کند"
-      ],
-      "tags": [
-        "Research",
-        "Neuroscience",
-        "AI/ML"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T18:59:37Z"
-    },
-    {
-      "id": "hn:51122603",
-      "external_id": "hn:51122603",
-      "source": "hackernews",
-      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
-      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
-      "discussion_url": "https://news.ycombinator.com/item?id=51122603",
-      "author": "coloneltcb",
-      "source_meta": {
-        "points": 42,
-        "comments": 10
-      },
-      "tldr_bullets": [
-        "Card skimmer hiding inside an icon as an invisible 1px image",
-        "42 points and 10 comments on Hacker News, via Scott Helme",
-        "A payment-card skimmer concealed in a one-pixel invisible image inside an icon"
-      ],
-      "tldr_bullets_fa": [
-        "اسکیمر کارت پنهان‌شده درون یک آیکن به‌صورت تصویر نامرئی یک‌پیکسلی",
-        "۴۲ امتیاز و ۱۰ کامنت در Hacker News، از راه Scott Helme",
-        "اسکیمر کارت پرداخت پنهان در تصویر نامرئی یک‌پیکسلی داخل یک آیکن"
-      ],
-      "tags": [
-        "Security",
-        "Web"
-      ],
-      "difficulty": "intermediate",
-      "score": 50.8,
-      "published_at": "2026-12-30T18:58:40+00:00"
-    },
-    {
-      "id": "hn:51122560",
-      "external_id": "hn:51122560",
-      "source": "hackernews",
-      "title": "3D printing: How we print our own server parts",
-      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
-      "discussion_url": "https://news.ycombinator.com/item?id=51122560",
-      "author": "_____k",
-      "source_meta": {
-        "points": 77,
-        "comments": 27
-      },
-      "tldr_bullets": [
-        "Hetzner 3D-prints its own server parts: air ducts, drive mounts and brackets, 100k+ parts so far",
-        "40+ Prusa XL printers run ~20h/day making ~1,000 PETG air ducts a week in a former butcher shop",
-        "Custom-fit parts in-house save time and money and cut long supply chains"
-      ],
-      "tldr_bullets_fa": [
-        "Hetzner قطعات سرور خودش را چاپ سه‌بعدی می‌کند: کانال هوا، پایهٔ هارد و براکت، تا حالا بیش از ۱۰۰ هزار قطعه",
-        "بیش از ۴۰ پرینتر Prusa XL حدود ۲۰ ساعت در روز کار می‌کنند و هفته‌ای حدود ۱۰۰۰ کانال هوای PETG در یک قصابی سابق می‌سازند",
-        "قطعات دقیق و داخلی زمان و هزینه را کم می‌کند و زنجیرهٔ تأمین طولانی را حذف می‌کند"
-      ],
-      "tags": [
-        "Hardware",
-        "DevOps"
-      ],
-      "difficulty": "beginner",
-      "score": 60.77,
-      "published_at": "2026-12-30T18:55:50+00:00"
     }
   ]
 }
