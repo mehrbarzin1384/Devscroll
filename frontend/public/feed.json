@@ -1,6 +1,160 @@
 {
-  "generated_at": "2027-01-02T00:24:00+00:00",
+  "generated_at": "2027-01-02T02:23:00+00:00",
   "items": [
+    {
+      "author": "Pradhan et al., arXiv (2025)",
+      "difficulty": "advanced",
+      "discussion_url": null,
+      "external_id": "research:oxide-interface-polymorphic-devices-2025",
+      "id": "research:oxide-interface-polymorphic-devices-2025",
+      "published_at": "2027-01-02T02:23:00+00:00",
+      "score": 99,
+      "source": "arxiv",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tags": [
+        "Research",
+        "Hardware",
+        "Neuroscience"
+      ],
+      "title": "Oxide interface-based polymorphic electronic devices for neuromorphic computing (2025)",
+      "tldr_bullets": [
+        "LaAlO3/SrTiO3 oxide-interface devices switch between transistor, memristor and memcapacitor functions via lateral gates",
+        "Transistor+memcapacitor circuits show nonlinearity and short-term memory for physical reservoir computing",
+        "Transistor+memristor circuits move from short- to long-term synaptic plasticity, with in-situ logic storage"
+      ],
+      "tldr_bullets_fa": [
+        "دستگاه‌های رابط اکسیدی LaAlO3/SrTiO3 با گیت‌های جانبی بین کارکرد ترانزیستور، ممریستور و مم‌کپسیتور جابه‌جا می‌شوند",
+        "مدارهای ترانزیستور+مم‌کپسیتور غیرخطی‌بودن و حافظهٔ کوتاه‌مدت برای reservoir computing فیزیکی نشان می‌دهند",
+        "مدارهای ترانزیستور+ممریستور از پلاستیسیتهٔ سیناپسی کوتاه‌مدت به بلندمدت می‌رسند، با ذخیرهٔ منطق درجا"
+      ],
+      "url": "https://arxiv.org/html/2508.03515v2"
+    },
+    {
+      "author": "Luo, Angrick et al., medRxiv (2025)",
+      "difficulty": "advanced",
+      "discussion_url": null,
+      "external_id": "research:silent-speech-bci-device-control-2025",
+      "id": "research:silent-speech-bci-device-control-2025",
+      "published_at": "2027-01-02T02:22:00+00:00",
+      "score": 98,
+      "source": "arxiv",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "title": "Self-paced silent speech brain-computer interface for device control (2025)",
+      "tldr_bullets": [
+        "A participant with ALS used a chronically implanted ECoG BCI to control smart devices with silently mimed speech",
+        "Across 18 sessions, self-paced silent commands were decoded in real time at 97.1% median accuracy (chance 7.14%)",
+        "No exogenous timing cues were needed, supporting autonomous smart-device control by implantable BCI"
+      ],
+      "tldr_bullets_fa": [
+        "شرکت‌کننده‌ای مبتلا به ALS با BCI کاشت‌شدهٔ ECoG، دستگاه‌های هوشمند را با گفتار بی‌صدای لب‌خوانی کنترل کرد",
+        "در ۱۸ جلسه، فرمان‌های بی‌صدای خودآهنگ در لحظه با دقت میانهٔ ۹۷.۱٪ رمزگشایی شدند (شانس ۷.۱۴٪)",
+        "به نشانهٔ زمان‌بندی بیرونی نیاز نبود؛ گامی به‌سوی کنترل خودمختار دستگاه هوشمند با BCI کاشتنی"
+      ],
+      "url": "https://www.medrxiv.org/content/10.1101/2025.04.09.25325542v1.full.pdf"
+    },
+    {
+      "author": "MIT Technology Review (2025)",
+      "difficulty": "advanced",
+      "discussion_url": null,
+      "external_id": "research:bci-critical-test-mit-2025",
+      "id": "research:bci-critical-test-mit-2025",
+      "published_at": "2027-01-02T02:21:00+00:00",
+      "score": 97,
+      "source": "arxiv",
+      "source_meta": {
+        "categories": [
+          "neuromorphic research"
+        ]
+      },
+      "tags": [
+        "Research",
+        "Neuroscience",
+        "Hardware"
+      ],
+      "title": "Brain-computer interfaces face a critical test (2025)",
+      "tldr_bullets": [
+        "Implanted BCIs were readers' 11th Breakthrough Technology, with about 25 implant trials underway",
+        "Neuralink, Synchron and Neuracle are racing to get the first implanted BCI approved for sale",
+        "Only 71 people have ever controlled a computer directly with their neurons; larger trials must prove real benefit"
+      ],
+      "tldr_bullets_fa": [
+        "BCIهای کاشتنی «یازدهمین فناوری تحول‌آفرین» خوانندگان شدند و حدود ۲۵ کارآزمایی کاشت در جریان است",
+        "Neuralink و Synchron و Neuracle برای تأیید فروش اولین BCI کاشتنی رقابت می‌کنند",
+        "فقط ۷۱ نفر تاکنون مستقیم با نورون‌هایشان کامپیوتر کنترل کرده‌اند؛ کارآزمایی‌های بزرگ‌تر باید فایدهٔ واقعی را ثابت کنند"
+      ],
+      "url": "https://www.technologyreview.com/2025/04/01/1114009/brain-computer-interfaces-10-breakthrough-technologies-2025/"
+    },
+    {
+      "id": "hn:51155182",
+      "external_id": "hn:51155182",
+      "source": "hackernews",
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "discussion_url": "https://news.ycombinator.com/item?id=51155182",
+      "author": "p-s-v",
+      "source_meta": {
+        "points": 51,
+        "comments": 13
+      },
+      "tldr_bullets": [
+        "174 new Polymarket accounts bet 18.6x the normal volume before the Iran strike",
+        "A data analysis of suspicious prediction-market activity ahead of the event",
+        "51 points and 13 comments on Hacker News"
+      ],
+      "tldr_bullets_fa": [
+        "۱۷۴ حساب جدید Polymarket پیش از حمله به ایران، ۱۸.۶ برابر حجم معمول شرط بستند",
+        "تحلیل داده‌ای فعالیت مشکوک بازار پیش‌بینی پیش از رویداد",
+        "۵۱ امتیاز و ۱۳ کامنت در Hacker News"
+      ],
+      "tags": [
+        "Databases"
+      ],
+      "difficulty": "intermediate",
+      "score": 53.79,
+      "published_at": "2027-01-02T01:59:26+00:00"
+    },
+    {
+      "id": "hn:51154626",
+      "external_id": "hn:51154626",
+      "source": "hackernews",
+      "title": "OpenAudible Has Been Discontinued",
+      "url": "https://openaudible.org/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51154626",
+      "author": "lousando",
+      "source_meta": {
+        "points": 29,
+        "comments": 13
+      },
+      "tldr_bullets": [
+        "OpenAudible, the Audible library manager, has been discontinued",
+        "The project site now announces the shutdown",
+        "29 points and 13 comments on Hacker News"
+      ],
+      "tldr_bullets_fa": [
+        "OpenAudible، مدیر کتابخانهٔ Audible، تعطیل شد",
+        "سایت پروژه حالا تعطیلی را اعلام می‌کند",
+        "۲۹ امتیاز و ۱۳ کامنت در Hacker News"
+      ],
+      "tags": [
+        "Open Source"
+      ],
+      "difficulty": "beginner",
+      "score": 47.57,
+      "published_at": "2027-01-02T00:52:42+00:00"
+    },
     {
       "author": "Langner, Chiabrera, Alayo et al., Advanced Materials (2025)",
       "difficulty": "advanced",
@@ -96,6 +250,37 @@
         "از تکمیل خودکار کلمه استفاده نشد؛ این روش می‌تواند به گوشی و تبلت هم برسد"
       ],
       "url": "https://neuroscience.stanford.edu/news/brain-computer-interface-advance-allows-fast-accurate-typing-people-paralysis"
+    },
+    {
+      "id": "hn:51153896",
+      "external_id": "hn:51153896",
+      "source": "hackernews",
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "discussion_url": "https://news.ycombinator.com/item?id=51153896",
+      "author": "fredric-cover",
+      "source_meta": {
+        "points": 35,
+        "comments": 21
+      },
+      "tldr_bullets": [
+        "A C hash map in about 300 lines that outperforms Rust's HashMap",
+        "A hands-on look at hash table design and performance trade-offs",
+        "35 points and 21 comments on Hacker News"
+      ],
+      "tldr_bullets_fa": [
+        "یک hash map در C با حدود ۳۰۰ خط که از HashMap راست بهتر عمل می‌کند",
+        "نگاهی عملی به طراحی جدول هش و مصالحه‌های پرفورمنس",
+        "۳۵ امتیاز و ۲۱ کامنت در Hacker News"
+      ],
+      "tags": [
+        "Algorithms",
+        "Rust",
+        "Systems"
+      ],
+      "difficulty": "advanced",
+      "score": 51.2,
+      "published_at": "2027-01-01T23:40:58+00:00"
     },
     {
       "id": "hn:51153027",
@@ -1017,6 +1202,35 @@
         "نمونه‌برداری بوزونی گاوسی، طیف ارتعاشی مولکولی و شباهت گراف را نشان داد"
       ],
       "url": "https://www.kth.se/social/files/605a06720ca5db3500ace5bc/xanadu-nature.pdf"
+    },
+    {
+      "id": "hn:51148101",
+      "external_id": "hn:51148101",
+      "source": "hackernews",
+      "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
+      "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
+      "discussion_url": "https://news.ycombinator.com/item?id=51148101",
+      "author": "vunderba",
+      "source_meta": {
+        "points": 40,
+        "comments": 17
+      },
+      "tldr_bullets": [
+        "People hooked on farming in video games are now trying real farming",
+        "A Wall Street Journal story on the games-to-farm pipeline",
+        "40 points and 17 comments on Hacker News"
+      ],
+      "tldr_bullets_fa": [
+        "کسانی که به کشاورزی در بازی‌های ویدیویی معتاد شدند حالا کشاورزی واقعی را امتحان می‌کنند",
+        "گزارش Wall Street Journal دربارهٔ مسیر بازی تا مزرعه",
+        "۴۰ امتیاز و ۱۷ کامنت در Hacker News"
+      ],
+      "tags": [
+        "Career"
+      ],
+      "difficulty": "beginner",
+      "score": 51.97,
+      "published_at": "2027-01-01T16:00:15+00:00"
     },
     {
       "id": "hn:51148099",
@@ -9276,234 +9490,6 @@
         "هدفی ۳۰ ساله از کدهای Shor در ۱۹۹۵؛ Willow بنچمارکی را هم در کمتر از ۵ دقیقه اجرا کرد در برابر برآورد ۱۰ سپتیلیون سال کلاسیک"
       ],
       "url": "https://glorvixs.com/google-willow-chip-explained/"
-    },
-    {
-      "author": "Cortical Labs, Melbourne (2025)",
-      "difficulty": "intermediate",
-      "discussion_url": null,
-      "external_id": "research:cortical-labs-cl1-2025",
-      "id": "research:cortical-labs-cl1-2025",
-      "published_at": "2026-12-30T10:30:00+00:00",
-      "score": 99,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Neuroscience",
-        "Hardware"
-      ],
-      "title": "CL1: the first commercial computer made of living human neurons (2025)",
-      "tldr_bullets": [
-        "Cortical Labs' CL1 grows ~800,000 human neurons on a silicon electrode chip — code deployable directly to living cells",
-        "Life-support keeps cultures alive up to 6 months; launched March 2025 at ~$35,000 per unit, cloud access also offered",
-        "Built on DishBrain research where cultured neurons learned to play Pong; early 2026 units even played Doom at beginner level"
-      ],
-      "tldr_bullets_fa": [
-        "CL1 شرکت Cortical Labs حدود ۸۰۰ هزار نورون انسان را روی تراشهٔ الکترودی سیلیکونی رشد می‌دهد — کد مستقیم روی سلول‌های زنده اجرا می‌شود",
-        "سیستم پشتیبانی حیات، کشت‌ها را تا ۶ ماه زنده نگه می‌دارد؛ عرضه در مارس ۲۰۲۵ با قیمت حدود ۳۵ هزار دلار و دسترسی ابری",
-        "بر پایهٔ پژوهش DishBrain که در آن نورون‌های کشت‌شده Pong یاد گرفتند؛ واحدهای اوایل ۲۰۲۶ حتی Doom در سطح مبتدی بازی کردند"
-      ],
-      "url": "https://organoidprogramming.com/blog/cortical-labs-cl1-explained/"
-    },
-    {
-      "author": "Modha et al., IBM Research, Science (2023)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:ibm-northpole-2023",
-      "id": "research:ibm-northpole-2023",
-      "published_at": "2026-12-30T10:26:00+00:00",
-      "score": 97,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware"
-      ],
-      "title": "IBM NorthPole: brain-inspired chip 25x more energy-efficient than a GPU (2023)",
-      "tldr_bullets": [
-        "All memory lives on-chip, intertwined with compute — no off-chip memory bottleneck, like the brain",
-        "On ResNet-50 it beat a comparable 12nm GPU by 25x in energy efficiency and 22x in latency",
-        "256 cores, 22 billion transistors, low-precision 2/4/8-bit inference; fans are enough for cooling"
-      ],
-      "tldr_bullets_fa": [
-        "همهٔ حافظه روی خود تراشه و درهم‌تنیده با محاسبه است — بدون گلوگاه حافظهٔ بیرونی، مثل مغز",
-        "در ResNet-50 از GPU هم‌ردهٔ ۱۲ نانومتری ۲۵ برابر بهره‌وری انرژی و ۲۲ برابر تأخیر کمتر داشت",
-        "۲۵۶ هسته و ۲۲ میلیارد ترانزیستور با استنتاج کم‌دقت ۲/۴/۸ بیتی؛ فن برای خنک‌کاری کافی است"
-      ],
-      "url": "https://spectrum.ieee.org/neuromorphic-computing-ibm-northpole"
-    },
-    {
-      "id": "hn:51116563",
-      "external_id": "hn:51116563",
-      "source": "hackernews",
-      "title": "Why I love Julia",
-      "url": "https://blog.ofdisorder.de/blogs/006.html",
-      "discussion_url": "https://news.ycombinator.com/item?id=51116563",
-      "author": "ndr",
-      "source_meta": {
-        "points": 54,
-        "comments": 18
-      },
-      "tldr_bullets": [
-        "Why I love Julia",
-        "54 points and 18 comments on Hacker News",
-        "A personal case for the Julia programming language"
-      ],
-      "tldr_bullets_fa": [
-        "چرا Julia را دوست دارم",
-        "۵۴ امتیاز و ۱۸ کامنت در Hacker News",
-        "دفاعی شخصی از زبان برنامه‌نویسی Julia"
-      ],
-      "tags": [
-        "Career"
-      ],
-      "difficulty": "beginner",
-      "score": 55.48,
-      "published_at": "2026-12-30T09:22:20+00:00"
-    },
-    {
-      "author": "Brosler et al., UCSF / UC Berkeley, Nature Neuroscience (2026)",
-      "difficulty": "intermediate",
-      "discussion_url": null,
-      "external_id": "research:simultaneous-speech-gesture-bci",
-      "id": "research:simultaneous-speech-gesture-bci",
-      "published_at": "2026-12-30T08:28:00+00:00",
-      "score": 99,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Neuroscience",
-        "Hardware"
-      ],
-      "title": "One brain implant decodes speech and gestures at the same time",
-      "tldr_bullets": [
-        "A single high-density electrocorticography implant supported simultaneous decoding of speech and gestures in people with paralysis",
-        "Parallel speech and gesture decoders let participants control a personalized virtual avatar",
-        "Training on both isolated and simultaneous data improved performance across contexts — a step toward natural multimodal BCI communication"
-      ],
-      "tldr_bullets_fa": [
-        "یک ایمپلنت الکتروکورتیکوگرافی با چگالی بالا، رمزگشایی هم‌زمان گفتار و ژست را در افراد دچار فلج ممکن کرد",
-        "رمزگشاهای موازی گفتار و ژست به شرکت‌کننده‌ها اجازه دادند آواتار مجازی شخصی‌شان را کنترل کنند",
-        "آموزش روی داده‌های جدا و هم‌زمان، عملکرد را در همهٔ حالت‌ها بهتر کرد — گامی به‌سوی ارتباط طبیعی چندوجهی با BCI"
-      ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov:443/42736415/"
-    },
-    {
-      "author": "Xiang et al., Xidian University, Optica (2026)",
-      "difficulty": "advanced",
-      "discussion_url": null,
-      "external_id": "research:photonic-spiking-neuromorphic-chips",
-      "id": "research:photonic-spiking-neuromorphic-chips",
-      "published_at": "2026-12-30T08:27:00+00:00",
-      "score": 98,
-      "source": "arxiv",
-      "source_meta": {
-        "categories": [
-          "neuromorphic research"
-        ]
-      },
-      "tags": [
-        "Research",
-        "Hardware",
-        "Quantum"
-      ],
-      "title": "Photonic chips learn in real time with light-based spikes",
-      "tldr_bullets": [
-        "Two-chip photonic system does both linear and nonlinear computation in the optical domain — no electronics-based computation needed",
-        "16-channel neuromorphic chip with 272 trainable parameters plus a DFB laser array with saturable absorber for spiking activation",
-        "Reinforcement-learning decisions nearly matched software: only 1.5% drop on CartPole, 2% on Pendulum, at 1.39 TOPS/W"
-      ],
-      "tldr_bullets_fa": [
-        "سیستم فوتونیکی دوتراشه‌ای محاسبهٔ خطی و غیرخطی را هر دو در حوزهٔ نوری انجام می‌دهد — بدون نیاز به محاسبهٔ الکترونیکی",
-        "تراشهٔ نورومورفیک ۱۶ کاناله با ۲۷۲ پارامتر قابل‌آموزش، به‌علاوهٔ آرایهٔ لیزر DFB با جاذب اشباع‌پذیر برای فعال‌سازی اسپایکینگ",
-        "تصمیم‌های یادگیری تقویتی تقریباً با نرم‌افزار برابر بود: فقط ۱٫۵٪ افت در CartPole و ۲٪ در Pendulum، با ۱٫۳۹ TOPS/W"
-      ],
-      "url": "https://www.optica.org/about/newsroom/news_releases/2026/photonic_chips_advance_real-time_learning_in_spiking_neural_systems/"
-    },
-    {
-      "id": "arxiv:2612.47985",
-      "external_id": "arxiv:2612.47985",
-      "source": "arxiv",
-      "title": "Q-COORD: Region-Parallel Quantum Circuit Optimization Framework for Distributed Quantum Computing",
-      "url": "https://arxiv.org/abs/2612.47985",
-      "discussion_url": "https://arxiv.org/abs/2612.47985",
-      "author": "Shurong Shi, Ningning Chen, Wenjie Du",
-      "source_meta": {
-        "arxiv_id": "2612.47985",
-        "categories": [
-          "quant-ph",
-          "cs.ET"
-        ],
-        "authors": [
-          "Shurong Shi",
-          "Ningning Chen",
-          "Wenjie Du",
-          "Tingyu Luo",
-          "Yuxin Deng"
-        ]
-      },
-      "tldr_bullets": [
-        "Q-COORD: region-parallel quantum circuit optimization for distributed quantum computing",
-        "arXiv 2612.47985, quant-ph/cs.ET",
-        "Distributed quantum computing runs circuits beyond one processor's qubit capacity; Q-COORD tackles reducing weighted local and remote gate cost at scale"
-      ],
-      "tldr_bullets_fa": [
-        "Q-COORD: بهینه‌سازی موازی‌ناحیه‌ای مدار کوانتومی برای محاسبات کوانتومی توزیع‌شده",
-        "arXiv 2612.47985 در quant-ph و cs.ET",
-        "محاسبات کوانتومی توزیع‌شده مدارهایی فراتر از ظرفیت کیوبیت یک پردازنده اجرا می‌کند؛ Q-COORD کاهش هزینهٔ وزن‌دار گیت‌های محلی و دوردست را در مقیاس هدف می‌گیرد"
-      ],
-      "tags": [
-        "Research",
-        "Quantum",
-        "Hardware"
-      ],
-      "difficulty": "advanced",
-      "score": 62.0,
-      "published_at": "2026-12-30T08:17:42Z"
-    },
-    {
-      "id": "hn:51115843",
-      "external_id": "hn:51115843",
-      "source": "hackernews",
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "url": "https://arxiv.org/abs/2612.42643",
-      "discussion_url": "https://news.ycombinator.com/item?id=51115843",
-      "author": "matt_d",
-      "source_meta": {
-        "points": 53,
-        "comments": 12
-      },
-      "tldr_bullets": [
-        "A fast, formally verified and trustworthy Wasm compiler",
-        "arXiv via Hacker News, 53 points",
-        "Formal verification meets WebAssembly compilation speed"
-      ],
-      "tldr_bullets_fa": [
-        "کامپایلر Wasm سریع، رسماً راستی‌آزمایی‌شده و قابل اعتماد",
-        "مقالهٔ arXiv از Hacker News با ۵۳ امتیاز",
-        "راستی‌آزمایی رسمی در کنار سرعت کامپایل WebAssembly"
-      ],
-      "tags": [
-        "Research",
-        "Systems",
-        "Algorithms"
-      ],
-      "difficulty": "advanced",
-      "score": 53.95,
-      "published_at": "2026-12-30T07:55:12+00:00"
     }
   ]
 }
